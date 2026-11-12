@@ -1,0 +1,62 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.envrc
+.aws/
+.ssh/
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+credentials.*.json
+secrets.json
+secrets.*.json
+
+# Frontend dependencies and generated files
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Test and coverage output
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+
+# Logs
+*.log
+
+# Temporary files and local editor settings
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Local database storage
+/database/data/
+
+# Operating system files
+.DS_Store
+Thumbs.db
