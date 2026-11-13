@@ -1,0 +1,5 @@
+-r requirements-ocr.txt
+# Used directly for grid detection, deskew, cell crops and local previews.
+opencv-python==5.0.0.93
+Pillow==13.0.0
+# Optional benchmark executable: Tesseract 5.4.0, installed separately.

@@ -14,6 +14,14 @@ credentials.json
 credentials.*.json
 secrets.json
 secrets.*.json
+*.secret
+*.pgpass
+.pgpass
+pgpass.conf
+.pg_service.conf
+.npmrc
+.pypirc
+.netrc
 
 # Frontend dependencies and generated files
 node_modules/
@@ -56,6 +64,24 @@ temp/
 
 # Local database storage
 /database/data/
+/database/raw/
+/database/generated/
+pgdata/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.dump
+*.backup
+*.sql.gz
+
+# Official source documents and extracted bank exports stay local
+*.pdf
+bank.json
+confirmed.json
+needs-review.json
 
 # Operating system files
 .DS_Store

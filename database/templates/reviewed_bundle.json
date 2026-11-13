@@ -1,0 +1,12 @@
+{
+  "edition": "2025-10-29-225",
+  "scope": "sample",
+  "expected_question_count": 0,
+  "full_coverage_reviewed": false,
+  "reviewer": null,
+  "reviewed_at": null,
+  "document_hashes": {"questions": null, "answers": null},
+  "topics": [],
+  "questions": [],
+  "answer_key": []
+}

@@ -1,0 +1,4 @@
+-r requirements-dev.txt
+numpy==2.5.4
+Pillow==13.0.0
+pypdfium2==5.15.2
