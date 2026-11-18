@@ -22,7 +22,7 @@ def snapshot(conn):
 
 
 def bank_snapshot(conn):
-    mutable={'anonymous_profile','learning_run','learning_run_question','learning_attempt','learning_bookmark'}
+    mutable={'anonymous_profile','learning_run','learning_run_question','learning_attempt','learning_bookmark','exam_attempt','regulation_bookmark','regulation_progress','regulation_preference','user_preference','progress_clear_challenge','cleared_run_request'}
     return {k:v for k,v in snapshot(conn).items() if k not in mutable}
 
 
@@ -43,7 +43,7 @@ class DatabaseAPITests(unittest.TestCase):
         self.assertEqual(self.db.execute('SHOW default_transaction_read_only').fetchone()['default_transaction_read_only'],'on')
     def test_all_active_questions_pagination_and_no_answer_leaks(self):
         filters=[('categories',c.value) for c in VehicleCategory]+[('mode','exam')]
-        topics=self.client.get('/api/topics',params=filters).json();self.assertEqual(len(topics),65);self.assertEqual(sum(t['question_count'] for t in topics),2330)
+        topics=self.client.get('/api/topics',params=filters).json();self.assertEqual(len(topics),72);self.assertEqual(sum(t['question_count'] for t in topics),2330)
         seen=set();images=set()
         for topic in topics:
             found=0;page=1

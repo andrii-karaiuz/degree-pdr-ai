@@ -1,0 +1,3432 @@
+[
+  {
+    "id": 91,
+    "video_id": 16,
+    "start_seconds": 1072,
+    "end_seconds": 1081,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex зіставив точне 5.3 а), два варіанти 5:6, слайд і обидва локальні ASR. Читається заборона відвертати увагу й заважати керуванню під час руху; винятку про уточнення маршруту немає. Кадри й аудіо обмежують окреме речення до переходу до дверей. Акустична звірка машинна, людського прослуховування та незалежної експертизи немає. Практична роздільність меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001071000.png",
+          "sha256": "f69f7ce732e8d2f6ef334422ce34842827b2371704f02090606a1c162f9f34b5",
+          "seconds": 1071
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001073000.png",
+          "sha256": "868b2f753b82158f84cb82c8235240a7278946457249a56d70f2d93b3032b5b0",
+          "seconds": 1073
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001080000.png",
+          "sha256": "2c4b7e5e5a7b0c3563819c5b4553c31b043f3af3d42178c587c288ccba2042a4",
+          "seconds": 1080
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001082000.png",
+          "sha256": "347e087c1e88e040f2ff88fe736d6e0dfb0dd5a8e4751c48191ab0e2efb953a2",
+          "seconds": 1082
+        }
+      ],
+      "method": "manual",
+      "run_id": "d822f94682331ad5",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 1080540,
+      "source_sha256": "f6633c89d730d3c54e7a58af5038c31528e707da869328d100520d73c6da1750",
+      "audio_listened": false,
+      "exact_start_ms": 1072140,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/acoustic/1071-1082.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "21494e7b3b6674f3dacfcaa05145da82508383e5c8dddbf3f82ff79a91629935",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T17:51:03.913376+02:00",
+    "title": "Пасажиру заборонено відволікати водія",
+    "summary": "Відвертання уваги та перешкоджання керуванню під час руху заборонено."
+  },
+  {
+    "id": 147,
+    "video_id": 24,
+    "start_seconds": 1298,
+    "end_seconds": 1324,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Перевірено повний текст 31:17 і всі чотири варіанти; ілюстрації немає. Незалежний локальний medium повторює тезу про заборону експлуатації з несправним сигналом та рух до ремонту. Межі охоплюють завершену думку. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-001298000.png",
+          "sha256": "5fe3e41b3ca4c3f60ab28ecceae0a39669f9894a128259077e0a2d40c3aed2a8",
+          "seconds": 1298.0
+        },
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-001323000.png",
+          "sha256": "2c4ee6c31e9ec08b8a42e0517b83cf4c72c98db6681e3ba91a31cbe28c943dee",
+          "seconds": 1323.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "0fefd83f8915fe61",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 1324000,
+      "source_sha256": "8c099360488e46b96884a93bb052de3780345c988481d75cf2001af0cd2d3e47",
+      "audio_listened": false,
+      "exact_start_ms": 1298000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/acoustic/1296-1326.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "8a140336f7d80f1101b5461b8c90e5e2d41f091c66582bbde7373a7018d6d712",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T15:55:48.619049+02:00",
+    "title": "Несправний звуковий сигнал",
+    "summary": "Несправний звуковий сигнал"
+  },
+  {
+    "id": 123,
+    "video_id": 20,
+    "start_seconds": 1356,
+    "end_seconds": 1385,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Попереднє коротке medium-розпізнавання 1355–1386 містило змішані мовні артефакти; воно збережене й не використовується як підтвердження. Повторний medium на ширшому реальному аудіо 1350–1440 чітко підтвердив критичні слова ліворуч, праворуч та одночасність. Порівняно зі слайдом 10.3, первинним large-v3 та всіма варіантами й чотирма оригінальними схемами. Перевірений кліп містить лише повне читання двох абзаців, без подальшої мнемоніки. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/frame-001357000.png",
+          "sha256": "27a5b6f4cf53512d23dde4ef3632ed05aab1ba01b35edad9a3a96306d69a4387",
+          "seconds": 1357.0
+        },
+        {
+          "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/frame-001384000.png",
+          "sha256": "ce1ed7c56b01e68c2631bcb74d93bfd2491d84b794ffa82aceea78bf40bc0e9d",
+          "seconds": 1384.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "5d6adf869f1d2fa9",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 1384510,
+      "source_sha256": "78b5cb22119941f18e5670c01f138fdde60e7fb359c284351f9635cd90afa795",
+      "audio_listened": false,
+      "exact_start_ms": 1356430,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/acoustic/1350-1440.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "2ba38a6bf55854a5896082af6b98fd61a7150fb3d5e21f708ddcfa75bb393e5b",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T09:09:30.900622+02:00",
+    "title": "Перестроювання та одночасна зміна смуг",
+    "summary": "Перестроювання та одночасна зміна смуг"
+  },
+  {
+    "id": 105,
+    "video_id": 17,
+    "start_seconds": 1400,
+    "end_seconds": 1432,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Actual frames show warning signs 1.1/1.2 during the spoken explanation of warning-sign purpose. A second offline medium pass confirms anticipation of danger and safety measures. Question 315 and all five options were read; no image. Not human listening or independent expert confirmation. Practical boundary resolution about 1–2 seconds; no measured per-word timing error.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-001401000.png",
+          "sha256": "81cf97e98e99c29d55a5b11f283220ea1005826bbe6fc6df49f2b31b3fe8d70d",
+          "seconds": 1401.0
+        },
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-001430000.png",
+          "sha256": "168afa2b75c6e845f703f5389b7be741bab9693992b618eb2d4a09b8f402685f",
+          "seconds": 1430.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "74e9a1a59a119acc",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 1431100,
+      "source_sha256": "5cc6acd9ddf0c181a29aeb86b624676ff3ebf6afce206fd58d3f4dc0fabc616e",
+      "audio_listened": false,
+      "exact_start_ms": 1400380,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/acoustic/1399-1433.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "4778a3e74146776bd8267da60ddbb38975275c051e25d5ffa52e30a41a377bc0",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T18:34:34.091047+02:00",
+    "title": "Призначення попереджувальних знаків",
+    "summary": "Наближення до небезпеки й заходи для безпечного проїзду."
+  },
+  {
+    "id": 148,
+    "video_id": 24,
+    "start_seconds": 1431,
+    "end_seconds": 1450,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Прочитано три запитання, всі варіанти і 31.6а; зображень у цих запитаннях немає. Порівняно первинну ASR та незалежний medium на реальному вирізаному аудіо; наведено критерій мінімальної швидкості, а не будь-яку несправність. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-001431000.png",
+          "sha256": "fa5cd952298ced75c316acc61a435af2419d9043e60f1573e318a4b3b6f9b21f",
+          "seconds": 1431.0
+        },
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-001449000.png",
+          "sha256": "744e92abffdd3b7ca19a08020a33d3dcb9ddb27fd72aeb643cc3170bd44af468",
+          "seconds": 1449.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "0fefd83f8915fe61",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 1450000,
+      "source_sha256": "8c099360488e46b96884a93bb052de3780345c988481d75cf2001af0cd2d3e47",
+      "audio_listened": false,
+      "exact_start_ms": 1431000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/acoustic/1429-1452.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "ca6073d2235ef262f2b1c70cd7860658710173dcbd9cec67c76c0a86077281d6",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T15:55:48.637766+02:00",
+    "title": "Несправні гальма або рульове керування: заборона руху",
+    "summary": "Несправні гальма або рульове керування: заборона руху"
+  },
+  {
+    "id": 106,
+    "video_id": 17,
+    "start_seconds": 1431,
+    "end_seconds": 1455,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Actual frames show the warning-sign presentation; the independent local medium pass confirms both pairs of distances: 50–100 m in built-up areas and 150–300 m outside. Questions 1402 and 1403 ask those default distances with all four options read; no images. General exceptions are not represented as waived. Not human listening or independent expert confirmation. Practical boundary resolution about 1–2 seconds; no measured per-word timing error.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-001432000.png",
+          "sha256": "bf6d7869a8d14267709f65cfa9053fbbc970054f35d7047d0c5fb4be0ad34597",
+          "seconds": 1432.0
+        },
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-001453000.png",
+          "sha256": "403e15a241407f05e83070fa60dbf13c6800c88c5ee11dbca8753d1370f7113d",
+          "seconds": 1453.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "74e9a1a59a119acc",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 1454240,
+      "source_sha256": "5cc6acd9ddf0c181a29aeb86b624676ff3ebf6afce206fd58d3f4dc0fabc616e",
+      "audio_listened": false,
+      "exact_start_ms": 1431100,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/acoustic/1429-1456.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "52a2f702c4b839b5bcacbcd7b91fdfc7d873d3901d1732c5a4df69f33ea0e484",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T18:34:34.096049+02:00",
+    "title": "Відстані до небезпечної ділянки: 50–100 та 150–300 м",
+    "summary": "Відстані до небезпечної ділянки: 50–100 та 150–300 м"
+  },
+  {
+    "id": 126,
+    "video_id": 21,
+    "start_seconds": 1418,
+    "end_seconds": 1475,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Переглянуто фактичний слайд 12.2 із написом Зупинний шлях та оригінальну ілюстрацію 12:15, прочитано всі відповіді чотирьох запитань. Повторний локальний medium реального аудіо підтвердив повну зупинку у межах видимості та відсутність універсальної кількості метрів; є фонетичні помилки ASR, але критичне речення узгоджується з primary large-v3 й текстом слайда. Кліп закінчується перед окремими практичними порадами про звикання до автомобіля. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/frame-001418400.png",
+          "sha256": "352e02749360aaee104e47385628f25784918447d8927bc5eefbb30bde3081ad",
+          "seconds": 1418.4
+        },
+        {
+          "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/frame-001474000.png",
+          "sha256": "692215f3abec4352ee3a86295f520e9a1ab35c8437b4e2755f86a974875acca7",
+          "seconds": 1474.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "00f55d9963ef6a90",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 1474020,
+      "source_sha256": "042ee489b7df8ffdc1b24848587873452c5bde31bdd26df52c9e09a5c2de2ad6",
+      "audio_listened": false,
+      "exact_start_ms": 1418400,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/acoustic/1417-1476.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "c2513329ffaea963ee2c9d8acf7831526fcabe0a255d91fb5adf5c448a90cf15",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T09:36:19.915282+02:00",
+    "title": "У темряві зупинитися в межах видимості дороги",
+    "summary": "У темряві зупинитися в межах видимості дороги"
+  },
+  {
+    "id": 149,
+    "video_id": 24,
+    "start_seconds": 1450,
+    "end_seconds": 1480,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Звірено обидва запитання без ілюстрацій і всі варіанти з 31.6б. Другий локальний ASR підтвердив обидві часові/видимісні умови. Кадри належать цьому ж MP4, межі починаються після попередньої теми й закінчуються до склоочисників. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-001450000.png",
+          "sha256": "7a17d2e6e352a27e2e5d726f0756dee8f4cb5168c82a4d45a271c14573dd4991",
+          "seconds": 1450.0
+        },
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-001479000.png",
+          "sha256": "c7a0dc4377c1783bfe94f964e55ea09a4f140e6cbaac40982695d765805f68d2",
+          "seconds": 1479.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "0fefd83f8915fe61",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 1480000,
+      "source_sha256": "8c099360488e46b96884a93bb052de3780345c988481d75cf2001af0cd2d3e47",
+      "audio_listened": false,
+      "exact_start_ms": 1450000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/acoustic/1448-1482.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "32a9276c639a5b603157d543575a4c42d49e6bebae73f9db011a51d78639e68b",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T15:55:48.645610+02:00",
+    "title": "Несправне освітлення в темряві або за недостатньої видимості",
+    "summary": "Несправне освітлення в темряві або за недостатньої видимості"
+  },
+  {
+    "id": 115,
+    "video_id": 19,
+    "start_seconds": 1477,
+    "end_seconds": 1492,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Original question icon 33-146-1.png and all three options inspected. Actual source frames at 1478/1491 display the identical 5.28 escape-lane symbol. Separate offline medium pass confirms the definition: specially prepared emergency stopping lane for brake-system failure. Clip ends immediately after the definition, excluding later unverified recovery advice. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/frame-001478000.png",
+          "sha256": "9fc92ff84e6ef22f79f4f96a2d7d20f499e07b740485dc760d390594b7240f62",
+          "seconds": 1478.0
+        },
+        {
+          "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/frame-001491000.png",
+          "sha256": "17ce2a7a66a00dc50911360cace685e5acc0720bbc4c2c460ee1ce8142ea7907",
+          "seconds": 1491.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "9d4e050473fe66a9",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 1491810,
+      "source_sha256": "2d7ea20980b6f5e407f3fce8e6e0464952c0ad5661b3fa533c942dea34c4c505",
+      "audio_listened": false,
+      "exact_start_ms": 1477330,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/acoustic/1476-1494.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "c4696c52fe81cf97869ac8fcf0ca7e4677f58bdc838516eefe8d1c5895a39a90",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T19:34:40.817138+02:00",
+    "title": "Смуга для аварійної зупинки при відмові гальм",
+    "summary": "Смуга для аварійної зупинки при відмові гальм"
+  },
+  {
+    "id": 92,
+    "video_id": 16,
+    "start_seconds": 1492,
+    "end_seconds": 1513,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex зіставив весь 6.2, усі варіанти 6:10 і 6:11, кадри з кольорами та фарою, первинний large-v3 і medium на окремому реальному аудіо. Звуковий сигнал, білий/оранжевий/червоний кольори й установлена та увімкнена фара присутні в уривку. Межі відокремлюють читання правила від наступних узагальнень про інший транспорт. Акустична звірка машинна, людського прослуховування та незалежної експертизи немає. Практична роздільність меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001491000.png",
+          "sha256": "c4a0497405920098ddea0e7be265f65ffd74ddc0d5e6b0a1623a5e61054cbc8a",
+          "seconds": 1491
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001494000.png",
+          "sha256": "aecbea8705b9cc64f4682b54793a889f84aaa0c9f947d4c42ba343f9a95fb918",
+          "seconds": 1494
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001504000.png",
+          "sha256": "142b6c568cab3cd4c065a336ee73792e201f865fa40a2424a67b8ca00e0c6304",
+          "seconds": 1504
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001512000.png",
+          "sha256": "fb26ba46f2176fa8f07230e4ccd151b45f5b09c21980cedaec261bef53ed13ae",
+          "seconds": 1512
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001514000.png",
+          "sha256": "645380cae926c669d1bc4fa4e22c39cb5ab9fb32708ff493b576cb39d379924c",
+          "seconds": 1514
+        }
+      ],
+      "method": "manual",
+      "run_id": "d822f94682331ad5",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 1512360,
+      "source_sha256": "f6633c89d730d3c54e7a58af5038c31528e707da869328d100520d73c6da1750",
+      "audio_listened": false,
+      "exact_start_ms": 1492980,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/acoustic/1491-1514.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "b10bc72ca1e1e74e0f5c0ea7c8f9d1c2605b0ad2d366346ecb096d18a8fd57f2",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T17:51:03.935518+02:00",
+    "title": "Оснащення велосипеда: сигнал, світлоповертачі й фара",
+    "summary": "Звуковий сигнал; спереду білі, збоку оранжеві, ззаду червоні світлоповертачі; у темряві встановлена й увімкнена фара."
+  },
+  {
+    "id": 150,
+    "video_id": 24,
+    "start_seconds": 1525,
+    "end_seconds": 1570,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Звірено 58:2, всі три варіанти та 31.6г; ілюстрації немає. На реальному аудіо викладач пояснює несправний тягово-зчіпний пристрій і ризик розчеплення, що підтверджує незалежна локальна ASR. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-001525000.png",
+          "sha256": "412a1b154e123ca500036ace5a0ff83d024c1aa15b5ad839ba542096001760af",
+          "seconds": 1525.0
+        },
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-001569000.png",
+          "sha256": "a3d0ec066b0e7783b3d29ed1177f4b3b39902c0cbddc2b2fbce799b89a2820a0",
+          "seconds": 1569.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "0fefd83f8915fe61",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 1570000,
+      "source_sha256": "8c099360488e46b96884a93bb052de3780345c988481d75cf2001af0cd2d3e47",
+      "audio_listened": false,
+      "exact_start_ms": 1525000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/acoustic/1523-1572.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "9a951c746a7d7b501dd177fb3cc8ad8686e1ab8237f95ea6ff8cd965a0032ebb",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T15:55:48.658541+02:00",
+    "title": "Зіпсований зчіпний пристрій автопоїзда",
+    "summary": "Зіпсований зчіпний пристрій автопоїзда"
+  },
+  {
+    "id": 131,
+    "video_id": 22,
+    "start_seconds": 1580,
+    "end_seconds": 1605,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Коротке вторинне вікно не відтворило вступну умову, тому публікацію було затримано. Ширше реальне аудіо 1568–1606 при повторному локальному medium чітко підтвердило У населених пунктах, автобус/мікроавтобус/тролейбус, позначену зупинку в кишені та обовязок зменшити швидкість і за потреби зупинитися. Зіставлено з primary large-v3, слайдом 17.4 та повною умовою й усіма відповідями 17:7. Пізніший неперевірений коментар про дерева не входить у кліп. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/frame-001581000.png",
+          "sha256": "16d9b99610ceb19bea60d7fe4a768802f9ddc397e5ba140efb663e74dc87f7d1",
+          "seconds": 1581.0
+        },
+        {
+          "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/frame-001604000.png",
+          "sha256": "91b2990f15c6bfc0bd62dfb45d46c75c757c97e90e77b441b9ce084c7b7947d0",
+          "seconds": 1604.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "4f18c39cf12b34b5",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 1604530,
+      "source_sha256": "77cf21c9ffc66f6194b7b845e331f28b12ecc02e9f9322c90aeb6f7ad4bc2262",
+      "audio_listened": false,
+      "exact_start_ms": 1580710,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/acoustic/1568-1606.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "ed46607c1c015b035ba70a780dbc026ce1269a23b161d161339d6cfb8ae62e88",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:08:50.111702+02:00",
+    "title": "Дати маршрутному транспорту розпочати рух у населеному пункті",
+    "summary": "Дати маршрутному транспорту розпочати рух у населеному пункті"
+  },
+  {
+    "id": 160,
+    "video_id": 26,
+    "start_seconds": 1585,
+    "end_seconds": 1624,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Звірено повні формулювання й варіанти 2:2 та 37:51 з точним 2.10г. Переглянуто реальні кадри та первинну ASR, другий локальний ASR підтвердив виклик швидкої паралельно огляду й допомозі. Публікується лише організаційний обов’язок водія; клінічні протоколи СЛР, ліків, іммобілізації чи діагностики цим фрагментом не підтверджуються. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/S6PG8fLn7lM/review-evidence/frame-001585000.png",
+          "sha256": "117f5e8aa312b6ca6ce37a0306951cafd1513aea415b4b177aaa6eace69b39fd",
+          "seconds": 1585.0
+        },
+        {
+          "path": "database/generated/video-transcripts/S6PG8fLn7lM/review-evidence/frame-001623000.png",
+          "sha256": "17b8b1adccc302eb4978d08dbd5ed6118d2e483f0d92cacb232059eb6d533410",
+          "seconds": 1623.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "c3977c07dbaf1884",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 1624000,
+      "source_sha256": "9480c16c9ba3c7e8d499ab999df907350d0473b5afc9f113ce2ac49d61c890d7",
+      "audio_listened": false,
+      "exact_start_ms": 1585000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/S6PG8fLn7lM/review-evidence/acoustic/1583-1626.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "cdc30bf38ac212346e68f4b772e6b02f49a98f41796f132ec2948de1c10a0c75",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T21:41:45.058364+02:00",
+    "title": "Допомога постраждалому та негайний виклик медиків",
+    "summary": "Допомога постраждалому та негайний виклик медиків"
+  },
+  {
+    "id": 109,
+    "video_id": 18,
+    "start_seconds": 1568,
+    "end_seconds": 1665,
+    "review_status": "verified",
+    "evidence": {
+      "note": "All three original question illustrations and all answer options were read/viewed. The actual video displays sign 3.4 and explains that passenger cars with trailers are allowed while towing mechanical vehicles is prohibited, with truck/tractor trailers prohibited. Independent offline medium clipped-audio pass confirms both distinctions. No claim of human listening or independent expert confirmation; word timestamp error unmeasured.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/frame-001570000.png",
+          "sha256": "51925fc57ee63c439a23eb37ac9ac9326a2bb6492867c75f454e0e2bec1223a3",
+          "seconds": 1570.0
+        },
+        {
+          "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/frame-001664000.png",
+          "sha256": "86fa75624c7da77d2133a48847da579a9ec033ecddabaa29ffb05820b3dfb3b9",
+          "seconds": 1664.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "f055a9993af297cc",
+      "reviewer": "Codex exact-question and original-image review",
+      "exact_end_ms": 1664180,
+      "source_sha256": "9cbef2aa57a401b5f07b1d3a5a9f7c95c7dd3c76d81d838e0437a9bd4d1493a4",
+      "audio_listened": false,
+      "exact_start_ms": 1568920,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/acoustic/1567-1666.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "d22b33bc2932d7e2a2c3d01bfeae1d2989cbf0ac5ef54eae498e395196adb461",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T19:04:26.413148+02:00",
+    "title": "Причіп легкового автомобіля та буксирування під знаком 3.4",
+    "summary": "Причіп легкового автомобіля та буксирування під знаком 3.4"
+  },
+  {
+    "id": 93,
+    "video_id": 16,
+    "start_seconds": 1669,
+    "end_seconds": 1680,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex зіставив 6.4 та два варіанти 6:7: саме відсутність завад керуванню та перешкод іншим є критерієм; можливості закріпити предмет на рамі недостатньо. Первинний large-v3, medium реального аудіо й слайд збігаються за обома умовами. Кінець завершується до окремої поради про масу. Акустична звірка машинна, людського прослуховування та незалежної експертизи немає. Практична роздільність меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001668000.png",
+          "sha256": "6cadde4a96bf1c5950b84e2c2965113a142d206659995e7e94741b938860b9db",
+          "seconds": 1668
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001671000.png",
+          "sha256": "314941ea7744e6248f0a009fa99e830b101193c4896a9b492c6090711099deae",
+          "seconds": 1671
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001679000.png",
+          "sha256": "c18d1d07974e0fb5bad96e44d54fe2b31922110c1d46ccfc031404ddac29335b",
+          "seconds": 1679
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-001681000.png",
+          "sha256": "fcd3dadf8a30b59986f4448340c39175e8c8bca5091d3e589e8ac5a9f08b2c63",
+          "seconds": 1681
+        }
+      ],
+      "method": "manual",
+      "run_id": "d822f94682331ad5",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 1679440,
+      "source_sha256": "f6633c89d730d3c54e7a58af5038c31528e707da869328d100520d73c6da1750",
+      "audio_listened": false,
+      "exact_start_ms": 1669760,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/acoustic/1668-1681.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "acfeb397415fc5ca45fa71e8de9202dd7856c46d668b4c502d93644d00dfdb40",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T17:51:03.948742+02:00",
+    "title": "Який вантаж дозволено перевозити велосипедом",
+    "summary": "Вантаж не повинен заважати керуванню або створювати перешкоди іншим."
+  },
+  {
+    "id": 107,
+    "video_id": 17,
+    "start_seconds": 1959,
+    "end_seconds": 2010,
+    "review_status": "verified",
+    "evidence": {
+      "note": "The clip starts with the explicit introduction of the next signs; the slide transitions from the previous curve example to chevrons 1.4. Actual frames at 1960/1968/2008 and a second offline medium ASR pass of 1958–2011 verify the spoken name and purpose. Original question image 33-191-1.png and all three options inspected: chevrons indicate turning direction. No independent expert confirmation or human listening claimed; word timing error unmeasured.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-001960000.png",
+          "sha256": "375a276568872e2578cdd54f9a9bf69eeb870e45ceddec4c3830f81b576d9b57",
+          "seconds": 1960.0
+        },
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-002008000.png",
+          "sha256": "6b6955d07ff26271d5e81a162cddcbe042b975e22282888d03192ae18a6ab0e1",
+          "seconds": 2008.0
+        },
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-001968000.png",
+          "sha256": "6b9d21d01b14184ae6591e39b1c7a6c4721fb9a0e9d56270dfe802f1266b169b",
+          "seconds": 1968.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "74e9a1a59a119acc",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 2009610,
+      "source_sha256": "5cc6acd9ddf0c181a29aeb86b624676ff3ebf6afce206fd58d3f4dc0fabc616e",
+      "audio_listened": false,
+      "exact_start_ms": 1959510,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/acoustic/1958-2011.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "77465c0211d04692f6a7229704efce48dfc976ecb723c59986d926b2d217db4b",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T18:34:34.136199+02:00",
+    "title": "Напрямок повороту й об’їзду перешкоди",
+    "summary": "Напрямок повороту й об’їзду перешкоди"
+  },
+  {
+    "id": 94,
+    "video_id": 16,
+    "start_seconds": 2116,
+    "end_seconds": 2187,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex вручну зіставив повні 7.2 і 7.3 та всі варіанти 7:2–7:4. Кадри розрізняють світлоповертачі й увімкнені ліхтарі; первинний large-v3 і medium реального аудіо підтверджують білий спереду, червоний ззаду та саме лівий бік ліхтарів. Початок після вікового пункту, кінець після пояснення лівої контактної сторони, до загальних практичних міркувань. Акустична звірка машинна; людського прослуховування та незалежного експертного підтвердження немає. Практична точність меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002115000.png",
+          "sha256": "c116f6b2978a4834290e1f2ec3f94fce7628b5506bdd5dd8f6638f3785e0bd7b",
+          "seconds": 2115
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002118000.png",
+          "sha256": "c560f2723e042f658d3d93a62076eddad7c70250b5e765becc3b8e651a7cdb31",
+          "seconds": 2118
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002143000.png",
+          "sha256": "8ce854473e9bf247e4adc7ac52cb0ec8df572507f3783376be3fe80bc7b356f6",
+          "seconds": 2143
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002164000.png",
+          "sha256": "e1a99b1895e8b4706de9967b496e0e3eb0c65087603f65f7003a285628c1061e",
+          "seconds": 2164
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002186000.png",
+          "sha256": "fd936b4c6a8c0ba2e0ffb4482d12632f1a9f39a320b76df7d7c6c99f1a083a5e",
+          "seconds": 2186
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002188000.png",
+          "sha256": "514d53bdc69b44d27cd83c4c965bfa450edff7be6dede695753ac00e683aa37c",
+          "seconds": 2188
+        }
+      ],
+      "method": "manual",
+      "run_id": "d822f94682331ad5",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 2186390,
+      "source_sha256": "f6633c89d730d3c54e7a58af5038c31528e707da869328d100520d73c6da1750",
+      "audio_listened": false,
+      "exact_start_ms": 2116910,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/acoustic/2115-2188.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "7f88e25ca2ea2c003b0cc637e851dbd7da9c90160caf3652716e58f0e0164c35",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T17:51:03.972014+02:00",
+    "title": "Гужовий віз: світлоповертачі й ліхтарі з лівого боку",
+    "summary": "Білий спереду, червоний ззаду; для темряви ліхтарі встановлюють з лівого боку воза/саней."
+  },
+  {
+    "id": 74,
+    "video_id": 15,
+    "start_seconds": 2187,
+    "end_seconds": 2205,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex: вручну зіставлено повний текст 2.3 а), усі варіанти трьох запитань, первинний large-v3 і окремий medium на реальному аудіоуривку 2187–2206 с. Моделі узгоджують технічну справність, комплектність і вантаж; дрібні помилки ASR не змінюють змісту. Кадри 2186/2188 с обмежують початок зміни слайда, 2196/2204 с підтверджують текст, 2206 с — подальший виклад. Межі 2187,46–2204,58 с містять читання вимоги; до наступного судження 2206,20 с уривок завершується. Людина аудіо не прослуховувала, незалежної експертизи немає; акустична звірка автоматична окремою локальною моделлю. Практична точність меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002186000.png",
+          "sha256": "21a1353734f1ef094f991e14aef10d129c93ad611c0a69c846e737ed6f5979f8",
+          "seconds": 2186
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002188000.png",
+          "sha256": "ea50241c841bced82b893c7d3de3f830c9f195adbbe1901560da00835636ad09",
+          "seconds": 2188
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002196000.png",
+          "sha256": "19a44433b5563a3985027805a15afc9af69ab494fb9cc2cd88581e48d17a97f5",
+          "seconds": 2196
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002204000.png",
+          "sha256": "43d12eaeb8a785980850659c8df8ce592e17493305c798433e0a1114f3d6f01c",
+          "seconds": 2204
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002206000.png",
+          "sha256": "23c94f4db98be4cfbda63381c85fb21b7fac79505bcb60e0e36a23025e9b315e",
+          "seconds": 2206
+        }
+      ],
+      "method": "manual",
+      "run_id": "ead30f091f5cf208",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 2204580,
+      "source_sha256": "06d6db78cfcd3db06ba36bce2b7c1cc1e37ac4e04fb327b2a88f7a42614a4b75",
+      "audio_listened": false,
+      "exact_start_ms": 2187460,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/acoustic/2187-2206.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "8987bec2575f3aaacb1717f16ad8dda98bd49605275e802aa5dccb7335f55a82",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-14T23:42:53.392416+02:00",
+    "title": "Що перевірити перед виїздом",
+    "summary": "Технічно справний стан, комплектність транспортного засобу, розміщення та кріплення вантажу."
+  },
+  {
+    "id": 127,
+    "video_id": 21,
+    "start_seconds": 2277,
+    "end_seconds": 2325,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Зіставлено 12.7, основний large-v3 та чіткий повторний локальний medium реального аудіо. Оригінальні зображення 12:9 і 12:10 перевірені на наявність саме буксирування, всі відповіді прочитано. Перший кадр показує слайд трьох способів буксирування, заключний переходить до узгодженої таблиці; майбутній коментар про нібито мінімум 40 не входить у кліп. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/frame-002278000.png",
+          "sha256": "fadc7a21f70d0ef5fa1f6455025c3287853bcf6ac3f0b683efd3af2081df2950",
+          "seconds": 2278.0
+        },
+        {
+          "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/frame-002324000.png",
+          "sha256": "186d3c34e794f35eb188cc2112ce84fa37a181ca0831c6d49678e1cccb36f0a7",
+          "seconds": 2324.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "00f55d9963ef6a90",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 2324330,
+      "source_sha256": "042ee489b7df8ffdc1b24848587873452c5bde31bdd26df52c9e09a5c2de2ad6",
+      "audio_listened": false,
+      "exact_start_ms": 2277740,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/acoustic/2276-2326.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "1febae36aac6b0f733f7bedc6891612e11a5df1e36b1c1184922d0fe0a0826d4",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T09:36:19.979129+02:00",
+    "title": "Буксирування: максимум 50 км/год",
+    "summary": "Буксирування: максимум 50 км/год"
+  },
+  {
+    "id": 95,
+    "video_id": 16,
+    "start_seconds": 2592,
+    "end_seconds": 2605,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex зіставив весь 24.2, усі вікові варіанти 24:12,40:31,42:8,42:9, слайд та primary large-v3 і medium реального аудіо. Умова автомобіль 16 років, мотоцикл/мопед 14 і документ про вік присутні. Кінець 2604,55 с відсікає подальшу оцінку норми як неактуальної; вона не є частиною перевіреного пояснення. Акустична звірка машинна; людського прослуховування та незалежної експертизи немає. Практична роздільність меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002591000.png",
+          "sha256": "c90b6de54a3b16c853dcc6a24b0a9f067b5631a9ff80c66b063ce79c8dd30f74",
+          "seconds": 2591
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002593000.png",
+          "sha256": "0e6e3d127246b82cb6ba575dfef68e5c22d1572f94795e89bbe886f5c3ecb89b",
+          "seconds": 2593
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002604000.png",
+          "sha256": "08ca00648dcdfc9f89986232d7cb9397e0d2bb2e8a4c83d823ea6abddf75592b",
+          "seconds": 2604
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002606000.png",
+          "sha256": "e44b6b68a77a3c93395768c47a74eb953a97bb02f35da6ddd1ffcfe5ef1ceabb",
+          "seconds": 2606
+        }
+      ],
+      "method": "manual",
+      "run_id": "d822f94682331ad5",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 2604550,
+      "source_sha256": "f6633c89d730d3c54e7a58af5038c31528e707da869328d100520d73c6da1750",
+      "audio_listened": false,
+      "exact_start_ms": 2592970,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/acoustic/2591-2606.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "50b61a1769a98ee949b3eef32687df957340e63e739c697e44bafac3e7146f73",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T17:51:03.993901+02:00",
+    "title": "Вік для навчання автомобілю, мотоциклу та мопеду",
+    "summary": "Автомобіль — не менше 16 років; мотоцикл і мопед — 14; при собі документ про вік."
+  },
+  {
+    "id": 137,
+    "video_id": 23,
+    "start_seconds": 2597,
+    "end_seconds": 2638,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Основний і medium-ASR узгоджено 4 та 4–6, через кожний метр і виняток світлоповертального матеріалу; ASR пише діапазон комою, на реальному слайді він чіткий. Перевірено початок і кадр 2636 до переходу до 23.4. Запитання 23:14 про конкретні розміри прапорців цим кліпом не підтверджується і не прив’язано. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-002597240.png",
+          "sha256": "767993f0edd4999eed851a7af81273d5eb38752391ea646848cfc90467d545bf",
+          "seconds": 2597.24
+        },
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-002636000.png",
+          "sha256": "cab33045afb0e0553852a2126120e2eab81e34155f4b25d5033553fbaf0c3720",
+          "seconds": 2636.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "d32e689c7f87f924",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 2637220,
+      "source_sha256": "9336cdbd3c93677d6d3aef7b1f7b7fe684a12355bc407e547471d8de10f0f0ea",
+      "audio_listened": false,
+      "exact_start_ms": 2597240,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/acoustic/2596-2639.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "1a3c466d77593ec45f03f5c0c5d08eabb029bb251a7ec5bb5d7170e794d9a13d",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:42:44.637313+02:00",
+    "title": "Відстані при буксируванні та позначення троса",
+    "summary": "Відстані при буксируванні та позначення троса"
+  },
+  {
+    "id": 132,
+    "video_id": 22,
+    "start_seconds": 2628,
+    "end_seconds": 2651,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Слайд 18.4, первинний large-v3 і повторний локальний medium реального аудіо підтверджують усі умови сусідньої смуги та безпечного відновлення. Кадри на початку й кінці читання показують відповідну дорожню ситуацію. Оригінальна схема 18:5 переглянута, всі відповіді обох запитань прочитані; короткий кліп закінчується до наступного прикладу закритого огляду. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/frame-002629000.png",
+          "sha256": "29bedb55c9688a153a7ba000495c70ed89b21782f3893fb8e6fae2333eeee2b1",
+          "seconds": 2629.0
+        },
+        {
+          "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/frame-002650000.png",
+          "sha256": "44add9a688d89ac83548646d9bccf13828067154ba874ad4789d56264c9fa2d4",
+          "seconds": 2650.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "4f18c39cf12b34b5",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 2650830,
+      "source_sha256": "77cf21c9ffc66f6194b7b845e331f28b12ecc02e9f9322c90aeb6f7ad4bc2262",
+      "audio_listened": false,
+      "exact_start_ms": 2628070,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/acoustic/2627-2652.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "3f0e6ea90940daded0af2a39b9f9835d1c32027ba9d009af3bb6fcba74906134",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:08:50.175047+02:00",
+    "title": "Сусідній автомобіль сповільнився перед переходом",
+    "summary": "Сусідній автомобіль сповільнився перед переходом"
+  },
+  {
+    "id": 75,
+    "video_id": 15,
+    "start_seconds": 2731,
+    "end_seconds": 2751,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex зіставив повний 2.3 г), усі варіанти 43:20, 43:22–43:24, первинний ASR large-v3 і окремий medium на реальному аудіо 2727–2752 с. Обидві моделі передають вимогу застебнутого шолома для водія й пасажира; слайд 2731–2749 с показує ту саму вимогу. Початок уточнено до 2731,89 с після попередньої теми ременів; кінець 2750,37 с перед початком наступного речення. Кадри до/всередині/після інтервалу збережено. Акустична звірка автоматична; людського прослуховування та незалежної експертизи немає. Практична точність меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002728000.png",
+          "sha256": "ee2f820a05b27903f1a4f04bfa6cb1b854a69499ac71013a1a561a8a25132bdb",
+          "seconds": 2728
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002731000.png",
+          "sha256": "1c278defeb678aba63b91c4c5e6ad2ec34b832538d6b1de4c402e4f696234455",
+          "seconds": 2731
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002733000.png",
+          "sha256": "ac15bbb35f8493af129a3b11acc6199fd779fb5bb5f4a378e163042db67bd682",
+          "seconds": 2733
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002739000.png",
+          "sha256": "70f941c70d2a885ccd058a2b1695cacfc437db1a079ec849eadafd99b1b8359d",
+          "seconds": 2739
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002748000.png",
+          "sha256": "c206480d4bc6349478b069dae3430eedce629f4a1e03585f6b14802b4a878215",
+          "seconds": 2748
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002749000.png",
+          "sha256": "caadb5053080426870c34352aa342ee859b88395c71bd5092524cde3633615cb",
+          "seconds": 2749
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002750000.png",
+          "sha256": "41ba6faf5379b96ed6438ee638ba1786630a9e2e55c0800da4f27c3cdd023821",
+          "seconds": 2750
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-002752000.png",
+          "sha256": "05ade659f8875a437be04f5bee2f6ff3450e52ed39d65f3e52ca81502b2b3d75",
+          "seconds": 2752
+        }
+      ],
+      "method": "manual",
+      "run_id": "ead30f091f5cf208",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 2750370,
+      "source_sha256": "06d6db78cfcd3db06ba36bce2b7c1cc1e37ac4e04fb327b2a88f7a42614a4b75",
+      "audio_listened": false,
+      "exact_start_ms": 2731890,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/acoustic/2727-2752.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "bef2613b8581287026e1c2a96e30d2913a3080e45f09641bfb938d0714198b91",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-14T23:42:53.408117+02:00",
+    "title": "Мотошолом має бути застебнутий",
+    "summary": "Водій і пасажир мотоцикла або мопеда повинні користуватися саме застебнутими мотошоломами."
+  },
+  {
+    "id": 96,
+    "video_id": 16,
+    "start_seconds": 2726,
+    "end_seconds": 2760,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex зіставив повний 24.4 та всі варіанти 24:6 і 24:10. Primary large-v3, medium окремого реального аудіо та слайд підтверджують майданчик, автодром або місце без інших учасників. Жоден із звужених чи небезпечних варіантів не підміняє весь перелік. Акустична звірка машинна; людського прослуховування та незалежної експертизи немає. Практична роздільність меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002725000.png",
+          "sha256": "f8250057a58c1a34e997d78ed1bce343433e87f4297fe5f9ba8f09c15d40ab29",
+          "seconds": 2725
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002727000.png",
+          "sha256": "67cb44a669e9f42fd8fad353ead4a1c937c09eedfcd1623297e01d3bf1fd9ba5",
+          "seconds": 2727
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002740000.png",
+          "sha256": "bad4141f95c0f6f1808833cfd6ff2b7ac30abef3854b941f8b7efc9880896212",
+          "seconds": 2740
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002759000.png",
+          "sha256": "15f1dfae6d710dca9690435977a5fb8358fa1ae2af3a2523e7f53955be356594",
+          "seconds": 2759
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002761000.png",
+          "sha256": "61ec994aa0948be9286383cf423f416764d104b272db2560361b82e9708f0544",
+          "seconds": 2761
+        }
+      ],
+      "method": "manual",
+      "run_id": "d822f94682331ad5",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 2759510,
+      "source_sha256": "f6633c89d730d3c54e7a58af5038c31528e707da869328d100520d73c6da1750",
+      "audio_listened": false,
+      "exact_start_ms": 2726370,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/acoustic/2725-2761.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "aa35275e787ca8667450388ad44ead680458f3989e9a6edd0fabd5c3d2dd5c40",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T17:51:03.997245+02:00",
+    "title": "Де проводять початкове навчання водінню",
+    "summary": "Закриті майданчики, автодроми або місця без інших учасників дорожнього руху."
+  },
+  {
+    "id": 124,
+    "video_id": 20,
+    "start_seconds": 2732,
+    "end_seconds": 2778,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Прочитано обидва абзаци 10.8 у large-v3, порівняно зі слайдом та повторним локальним medium реального аудіо. Початок уточнено до Так, пункт 8 на 2732.61 с; після 2734 с на екрані відповідні смуги. Кінець завершує обовязок дати дорогу основному потоку, до подальших неформальних порад про добровільний пропуск. У medium є фонетичні помилки слів смуга/потік, первинний текст збережено без перезапису. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/frame-002734610.png",
+          "sha256": "776c2f7561f431493f7b5bedb4c46bddd259b4b3f1e9491301b5bf912266f8d8",
+          "seconds": 2734.61
+        },
+        {
+          "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/frame-002777000.png",
+          "sha256": "fc8c54ed4b05b6c2ac3e27a32df6dea3c4beadcefbc76fbb3cf0ab24a2f07f4a",
+          "seconds": 2777.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "5d6adf869f1d2fa9",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 2777940,
+      "source_sha256": "78b5cb22119941f18e5670c01f138fdde60e7fb359c284351f9635cd90afa795",
+      "audio_listened": false,
+      "exact_start_ms": 2732610,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/acoustic/2728-2779.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "fc645b6b460cf11a99f6f2525f325540e7d5296185fe86b06d356e0139b128a1",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T09:09:30.976185+02:00",
+    "title": "Смуга гальмування та смуга розгону",
+    "summary": "Смуга гальмування та смуга розгону"
+  },
+  {
+    "id": 138,
+    "video_id": 23,
+    "start_seconds": 2839,
+    "end_seconds": 2860,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Обидва незалежні локальні ASR узгоджено передають несправне кермове і часткове навантаження. Початковий кадр 23.7 показує підняту передню вісь; наприкінці слайд уже переходить до 23.8, але остання фраза ще чітко завершує 23.7. Питання і варіанти не підмінено правилом про несправні гальма. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-002839760.png",
+          "sha256": "dbd60941e5ae686e733eca474524f96a5025ee9e9ee4edb9cdb8c8493c1bd645",
+          "seconds": 2839.76
+        },
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-002859000.png",
+          "sha256": "39ecc8b3943bd4c76d0b72060d5671cff6958770806a0d50c93b6c6b9b2d8cd6",
+          "seconds": 2859.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "d32e689c7f87f924",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 2859260,
+      "source_sha256": "9336cdbd3c93677d6d3aef7b1f7b7fe684a12355bc407e547471d8de10f0f0ea",
+      "audio_listened": false,
+      "exact_start_ms": 2839760,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/acoustic/2838-2861.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "9b5ced89efdc0850b74faad4b1b7d8fff252e9e7ab18ba70ec5e8b4966aa35cc",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:42:44.661182+02:00",
+    "title": "Несправне кермове керування",
+    "summary": "Несправне кермове керування"
+  },
+  {
+    "id": 97,
+    "video_id": 16,
+    "start_seconds": 2872,
+    "end_seconds": 2936,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex зіставив весь 24.5, три варіанти 24:9, primary large-v3, medium на реальному аудіо й слайд. Початкова навичка та присутність спеціаліста прочитані, великий стаж без статусу спеціаліста прямо відхилено; кінець до 24.8. Акустична звірка машинна; людського прослуховування та незалежної експертизи немає. Практична роздільність меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002871000.png",
+          "sha256": "d393c8f9c78122825aec576775835a0a87cb7d325da8b75037a2c1a755570a4e",
+          "seconds": 2871
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002874000.png",
+          "sha256": "34bda4f9861c1966b8800ceb76dbd3f2376f2207d48dcc202fa3e647c8f500db",
+          "seconds": 2874
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002892000.png",
+          "sha256": "b9e8f58cb58833d943271b45a02853d679a6f5df269754b858bb3bc09c6b92cd",
+          "seconds": 2892
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002935000.png",
+          "sha256": "e0dadf166380e90c8f2e071a417efc4d34f384264a37d5be638c06f54e6e25df",
+          "seconds": 2935
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-002937000.png",
+          "sha256": "03b3913deb9fe64a45156b3257210d1547adb9f4992dd1ddccf635ce8a832802",
+          "seconds": 2937
+        }
+      ],
+      "method": "manual",
+      "run_id": "d822f94682331ad5",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 2935770,
+      "source_sha256": "f6633c89d730d3c54e7a58af5038c31528e707da869328d100520d73c6da1750",
+      "audio_listened": false,
+      "exact_start_ms": 2872830,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/acoustic/2871-2937.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "1996e306a87e9e9b6d66703167de2f5a182c4301dfcf1c3913ee71bf8145be5e",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T17:51:04.003134+02:00",
+    "title": "На дорозі навчає спеціаліст, а не просто досвідчений водій",
+    "summary": "Навчальна їзда на дорозі лише зі спеціалістом і достатніми початковими навичками; великий стаж сам по собі недостатній."
+  },
+  {
+    "id": 151,
+    "video_id": 24,
+    "start_seconds": 3087,
+    "end_seconds": 3125,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Перевірено оригінальну ілюстрацію 31:18, всі варіанти 31:11/31:18 і 31.4.4,31.6в. Пізніший фрагмент уточнює умову дощу/снігу, пропущену в ранньому огляді. На незалежній локальній ASR підтверджено і погодну умову, і бік водія; на кадрах цього інтервалу видно відповідний слайд. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-003087000.png",
+          "sha256": "678186b692af9da5dd9acd50e18016686dccaca6256a1f70c9a2b1fed4ac86e3",
+          "seconds": 3087.0
+        },
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-003124000.png",
+          "sha256": "1a3d2120be7b8f8a72a8ef07d3ca879a270474818620b6c4441e271cec93b759",
+          "seconds": 3124.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "0fefd83f8915fe61",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 3125000,
+      "source_sha256": "8c099360488e46b96884a93bb052de3780345c988481d75cf2001af0cd2d3e47",
+      "audio_listened": false,
+      "exact_start_ms": 3087000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/acoustic/3085-3127.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "5d86985944954d6f2725a2361c449fd0ac8295348427e4ebd39624425a2f1498",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T15:55:48.798156+02:00",
+    "title": "Склоочисники: різниця між експлуатацією та рухом у дощ",
+    "summary": "Склоочисники: різниця між експлуатацією та рухом у дощ"
+  },
+  {
+    "id": 110,
+    "video_id": 18,
+    "start_seconds": 3283,
+    "end_seconds": 3311,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Original images 33:273, 33:289 and 33:290 and every answer option were inspected. Actual frames show 3.25/3.26; separate offline medium acoustic check confirms the less-than-30 exception and individual-vehicle definition. The selected generic questions ask the meaning/applicability of 3.25, with no extra trajectory or unmentioned overtaking permission. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/frame-003283000.png",
+          "sha256": "8a0519783c6a460253cc5ab48ffc07214e193750c6600fef638734e31d3c82ec",
+          "seconds": 3283.0
+        },
+        {
+          "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/frame-003310000.png",
+          "sha256": "cbb35a044adbc3baa3d5a8cf69c6c728f0bbb12c27ed11dc7686a418f0f8e738",
+          "seconds": 3310.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "f055a9993af297cc",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 3310550,
+      "source_sha256": "9cbef2aa57a401b5f07b1d3a5a9f7c95c7dd3c76d81d838e0437a9bd4d1493a4",
+      "audio_listened": false,
+      "exact_start_ms": 3283390,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/acoustic/3282-3313.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "401faad18da882a355166a8bf282f2108e0b2d4adbe4655d389e04c3b03addaf",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T19:04:26.570493+02:00",
+    "title": "Обгін заборонено та виняток для поодиноких ТЗ",
+    "summary": "Обгін заборонено та виняток для поодиноких ТЗ"
+  },
+  {
+    "id": 128,
+    "video_id": 21,
+    "start_seconds": 3293,
+    "end_seconds": 3337,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Порівняно повний 13.4, primary large-v3 і повторний локальний medium реального аудіо. Обидва розрізняють загальний випадок перешкоди та спеціальний позначений крутий схил. Переглянуто оригінальні зображення 13:3/13:4 й усі варіанти 4 запитань. Відеокадри показують точний нормативний текст 13.4 і загальну рівну ділянку; правило схилу викладач у цьому кліпі пояснює словами. Наступний коментар про оперативний транспорт не входить у межі. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/frame-003294000.png",
+          "sha256": "ab877d02d53d0fa2e15f631495552f1df91f88460eeb4141c158571d1cbd78e3",
+          "seconds": 3294.0
+        },
+        {
+          "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/frame-003335000.png",
+          "sha256": "fa253d997afc8f0f616ba4e93781bb1a8fea56677e969bd685763cea4c5f126b",
+          "seconds": 3335.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "00f55d9963ef6a90",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 3336020,
+      "source_sha256": "042ee489b7df8ffdc1b24848587873452c5bde31bdd26df52c9e09a5c2de2ad6",
+      "audio_listened": false,
+      "exact_start_ms": 3293540,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/acoustic/3292-3338.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "2c1b0eeff058a7135a031640dbf0b63f92a75d3997e437880575be9ffa95f838",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T09:36:20.037171+02:00",
+    "title": "Зустрічний розїзд: перешкода та крутий схил",
+    "summary": "Зустрічний розїзд: перешкода та крутий схил"
+  },
+  {
+    "id": 98,
+    "video_id": 16,
+    "start_seconds": 3381,
+    "end_seconds": 3407,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex зіставив повний 30.1, всі варіанти 42:7 і 58:3 та окремо 30:14. Слайд містить нормативний текст, primary large-v3 й medium реального аудіо підтверджують механічний транспорт, причепи й число 10 від придбання/отримання/митного оформлення. Кінець 3406,12 с відсікає пораду про прострочення. Для питання 30:14 про ремонт/переобладнання залишено кандидатний зв’язок, бо цей випадок голосом окремо не пояснений. Машинна акустична звірка не є людським прослуховуванням або незалежною експертизою; практична точність меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-003380000.png",
+          "sha256": "2934f9d130150dc588885fdccaca354e7b828300b77919b467ab909ddb38039a",
+          "seconds": 3380
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-003382000.png",
+          "sha256": "ecc2dea0c057baef00bcb721981ca7ff8b3668e0d881cc00f5e9c0b439837db9",
+          "seconds": 3382
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-003398000.png",
+          "sha256": "472c8513ea885875693200d4cbc81d6febf0d315e70d86db6c092ab1ac0a3439",
+          "seconds": 3398
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-003406000.png",
+          "sha256": "2ebf8f69d82281d5aa63ce3309d3e00eed8c3c21138987479d4a2971c31ebbdc",
+          "seconds": 3406
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-003408000.png",
+          "sha256": "b6b22de4d33896af9a55ba7ab210ed08a5c24274312f3c24e04ce40042653e5e",
+          "seconds": 3408
+        }
+      ],
+      "method": "manual",
+      "run_id": "d822f94682331ad5",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 3406120,
+      "source_sha256": "f6633c89d730d3c54e7a58af5038c31528e707da869328d100520d73c6da1750",
+      "audio_listened": false,
+      "exact_start_ms": 3381180,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/acoustic/3380-3408.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "4d2123c0ed068f091e1519a4220e4c2248831d6fb2bbecb315b14cb96928b424",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T17:51:04.016303+02:00",
+    "title": "Реєстрація механічного транспортного засобу й причепа: 10 діб",
+    "summary": "Обов’язкова реєстрація та десятиденний строк від відповідної події."
+  },
+  {
+    "id": 139,
+    "video_id": 23,
+    "start_seconds": 3594,
+    "end_seconds": 3604,
+    "review_status": "verified",
+    "evidence": {
+      "note": "У первинному і вторинному ASR повна вимога одного ряду та виняток поліцейського супроводу. На реальному слайді точно правий край. Кінець 3603.86 до іншого речення з неперевіреним узагальненням про супроводження. Для комбінованого тесту показуються два індивідуально перевірені фрагменти. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-003594380.png",
+          "sha256": "4ca691fdcdb432a904df2375615d83a3d29ea61e2b16cc7b5a9337a787d8aec9",
+          "seconds": 3594.38
+        },
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-003603860.png",
+          "sha256": "74bace83f3a6eba25105daebca68af6668683086cf69c808efae9f7cb4fad28f",
+          "seconds": 3603.86
+        }
+      ],
+      "method": "manual",
+      "run_id": "d32e689c7f87f924",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 3603860,
+      "source_sha256": "9336cdbd3c93677d6d3aef7b1f7b7fe684a12355bc407e547471d8de10f0f0ea",
+      "audio_listened": false,
+      "exact_start_ms": 3594380,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/acoustic/3593-3605.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "6c550a45ee48f208850c497b25e26c7904f27d2d4755c560d44b7dddcffb0779",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:42:44.693401+02:00",
+    "title": "Колона без супроводження: один ряд праворуч",
+    "summary": "Колона без супроводження: один ряд праворуч"
+  },
+  {
+    "id": 116,
+    "video_id": 19,
+    "start_seconds": 3647,
+    "end_seconds": 3662,
+    "review_status": "verified",
+    "evidence": {
+      "note": "The clipped audio contains the exact current 8.3 rule; actual frames show that same rule. Independent local medium confirms controller signals over lights and signs. End is before the subsequent disputed author interpretation. Two generic questions and five inspected image questions/options were read individually. Image questions also receive the separate verified sideways-gesture clip so priority alone does not purport to explain the maneuver. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/frame-003648000.png",
+          "sha256": "f01b5b0598033fd94d5203a4ae1726c102ea2eb188835a89834f9bb9553e5cc7",
+          "seconds": 3648.0
+        },
+        {
+          "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/frame-003661000.png",
+          "sha256": "aba78b14d4dd047c4f250142632c42989ddd39df792f1ddeb532d10da44db4eb",
+          "seconds": 3661.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "9d4e050473fe66a9",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 3661460,
+      "source_sha256": "2d7ea20980b6f5e407f3fce8e6e0464952c0ad5661b3fa533c942dea34c4c505",
+      "audio_listened": false,
+      "exact_start_ms": 3647060,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/acoustic/3646-3663.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "2f6cb83d45fc7979153d934603769c33a86a21c8444198ce84d070b640a9583f",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T19:34:41.030506+02:00",
+    "title": "Сигнали регулювальника мають перевагу над світлофорами й знаками",
+    "summary": "Сигнали регулювальника мають перевагу над світлофорами й знаками"
+  },
+  {
+    "id": 140,
+    "video_id": 23,
+    "start_seconds": 3684,
+    "end_seconds": 3702,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Первинний і secondary-medium текст чітко передають не більше п’яти та можливість обгону саме групи. Кадри показують 25.3/25.4, кінець після повного речення і до додаткових прикладів. Публікація прив’язки лише разом із перевіреним кліпом 25.2 для повної комбінованої відповіді. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-003684800.png",
+          "sha256": "00300f8898e6cbd7366eda41efad7d3ddec6dc04b12e4b2e8f80b111ae5bcffe",
+          "seconds": 3684.8
+        },
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-003701000.png",
+          "sha256": "db498b75844f45f0aaa55763922458702405aff38e9d1d53473c037f05bde8af",
+          "seconds": 3701.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "d32e689c7f87f924",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 3701920,
+      "source_sha256": "9336cdbd3c93677d6d3aef7b1f7b7fe684a12355bc407e547471d8de10f0f0ea",
+      "audio_listened": false,
+      "exact_start_ms": 3684800,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/acoustic/3683-3704.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "6819a79ba23120be8cde1ab49e2a7fe3dbb8a0af67d36f351eeaa43b1725b13d",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:42:44.699859+02:00",
+    "title": "Групи до п’яти транспортних засобів",
+    "summary": "Групи до п’яти транспортних засобів"
+  },
+  {
+    "id": 63,
+    "video_id": 14,
+    "start_seconds": 3824,
+    "end_seconds": 3861,
+    "review_status": "verified",
+    "evidence": {
+      "note": "За реальними кадрами: о 1:03:44 ще попередній слайд, о 1:03:45 — безпечний інтервал; о 1:04:20 інтервал, о 1:04:21 наступна тема. Вибраний діапазон містить повне визначення та приклади. Текст зіставлено з n1292; зображення 13:7 та всі варіанти прочитані. Аудіо вручну не прослуховувалося; точність меж за відеослайдами — близько 1 с, не точність слів ASR.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/03824.jpg",
+          "sha256": "d9fc92d93cfc846f9e499b711cdefd773ed4cc9bdc0fcc12cacb49b8bfbc19fd",
+          "time_ms": 3824000
+        },
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/03825.jpg",
+          "sha256": "d6428c9060f5172a7ec614f8ab777f7e0213eac0d990f2e1a15f2a328d2d026d",
+          "time_ms": 3825000
+        },
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/03860.jpg",
+          "sha256": "ffbbbc1101205ae3a21f5618ad0bf4603e859744862d3ea6e1749c652e8be606",
+          "time_ms": 3860000
+        },
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/03861.jpg",
+          "sha256": "7274f9e8b2f5cd951e1e04bc7e527cc8650747c53718a1ddcd2221f1989f9aba",
+          "time_ms": 3861000
+        }
+      ],
+      "method": "manual",
+      "run_id": "79f710fd3a1b2e2d",
+      "exact_end_ms": 3861000,
+      "source_sha256": "706b83e4df42e3bb067dab4561bccfd1e9600e8f22fdfcbb66d727a5f9411a89",
+      "timing_method": "visual_slide_transition_brackets",
+      "audio_listened": false,
+      "exact_start_ms": 3824000,
+      "visual_sampling_ms": 1000,
+      "video_boundaries_checked": true,
+      "word_timestamp_accuracy_measured": false
+    },
+    "updated_at": "2026-11-14T22:33:30.342281+02:00",
+    "title": "Безпечний інтервал",
+    "summary": "Відстань між боковими частинами транспортних засобів або до інших об’єктів."
+  },
+  {
+    "id": 141,
+    "video_id": 23,
+    "start_seconds": 3904,
+    "end_seconds": 3940,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Обидва локальні ASR узгоджено передають усі частини 26.1. Оригінальні кадри показують дозволений рух по тротуару та проїзній частині й окрему заборону безпідставного блокування. Кінець до сумнівного коментаря про слово але, який до перевіреного кліпу не включений. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-003904600.png",
+          "sha256": "c08a7a0b275419322323fa9685ff3e6bd1e54ef46dfdc2e9d73e0c8d77528d9f",
+          "seconds": 3904.6
+        },
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-003939000.png",
+          "sha256": "757ffd8e8f0c0b6cc915b80eab78f287448d4c2c2d127a1b2d9c97a04f3f4ee1",
+          "seconds": 3939.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "d32e689c7f87f924",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 3939880,
+      "source_sha256": "9336cdbd3c93677d6d3aef7b1f7b7fe684a12355bc407e547471d8de10f0f0ea",
+      "audio_listened": false,
+      "exact_start_ms": 3904600,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/acoustic/3903-3941.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "2c8f79334ccecb8ec451c0181626b86d46f740adcde0e78ae47d18f17fcf2f1d",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:42:44.711069+02:00",
+    "title": "Пішоходи в житловій та пішохідній зоні",
+    "summary": "Пішоходи в житловій та пішохідній зоні"
+  },
+  {
+    "id": 117,
+    "video_id": 19,
+    "start_seconds": 3900,
+    "end_seconds": 3942,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Actual frame diagram contains the three equivalent sideways arm positions. Separate offline medium confirms non-rail vehicles straight/right with pedestrians yielded to, and tram straight only. All five original question images and all answer options were inspected; light/sign conflicts get the separate verified 8.3 clip. No arbitrary directional match inferred. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/frame-003901000.png",
+          "sha256": "887262ba536c563460a7417f9ba55b8a07d102a2daa848e428cf37f31b9ce609",
+          "seconds": 3901.0
+        },
+        {
+          "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/frame-003941000.png",
+          "sha256": "56eab2a5d668682671708e8edfc22f39e9bfe460468c896bbb5685f6b2a7563b",
+          "seconds": 3941.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "9d4e050473fe66a9",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 3941860,
+      "source_sha256": "2d7ea20980b6f5e407f3fce8e6e0464952c0ad5661b3fa533c942dea34c4c505",
+      "audio_listened": false,
+      "exact_start_ms": 3900260,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/acoustic/3899-3944.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "51f9a66b4ea390a23c437f80bf23ee1eb91eda2e9af41ffdbe007d5b22910bc3",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T19:34:41.055299+02:00",
+    "title": "Збоку регулювальника: авто прямо/праворуч, трамвай прямо",
+    "summary": "Збоку регулювальника: авто прямо/праворуч, трамвай прямо"
+  },
+  {
+    "id": 64,
+    "video_id": 14,
+    "start_seconds": 3914,
+    "end_seconds": 3962,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Кадр 1:05:13 показує попередній термін, 1:05:14 — слайд буксирування; 1:06:01 ще буксирування, 1:06:02 — вантажний автомобіль. На реальній схемі є гнучке/жорстке зчеплення, часткове навантаження та підпис Не є буксируванням під повним навантаженням. Це узгоджується з n1294 і повним набором відповідей 23:6. Аудіо вручну не слухалося, перевірка меж візуальна з кроком 1 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/03913.jpg",
+          "sha256": "bb36110de7dde3a5269e5a9bdf2ef49c2ba6fff7f29de18405ab12dc8b298e83",
+          "time_ms": 3913000
+        },
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/03914.jpg",
+          "sha256": "8374e21900015caa63f28fb1387c795e971261d55267bee90b77fb8198997c0f",
+          "time_ms": 3914000
+        },
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/03961.jpg",
+          "sha256": "9352d6898403a466c9b6f1fbc9d34ac31e4675b46043f6b771b888ef411ddc36",
+          "time_ms": 3961000
+        },
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/03962.jpg",
+          "sha256": "8006347b378936ae0fe4bab2017b8dd4f47ead1701b6f60efd048ba8c50de723",
+          "time_ms": 3962000
+        }
+      ],
+      "method": "manual",
+      "run_id": "79f710fd3a1b2e2d",
+      "exact_end_ms": 3962000,
+      "source_sha256": "706b83e4df42e3bb067dab4561bccfd1e9600e8f22fdfcbb66d727a5f9411a89",
+      "timing_method": "visual_slide_transition_brackets",
+      "audio_listened": false,
+      "exact_start_ms": 3914000,
+      "visual_sampling_ms": 1000,
+      "video_boundaries_checked": true,
+      "word_timestamp_accuracy_measured": false
+    },
+    "updated_at": "2026-11-14T22:33:30.360289+02:00",
+    "title": "Що вважається буксируванням",
+    "summary": "Жорстке й гнучке зчеплення, часткове навантаження; повне навантаження — перевезення."
+  },
+  {
+    "id": 129,
+    "video_id": 21,
+    "start_seconds": 3976,
+    "end_seconds": 3993,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Перевірено повне нормативне речення 14.3 на слайді, primary large-v3 і повторний локальний medium реального аудіо. Кадри оригіналу містять явний підпис заборони прискорюватися й небезпечно маневрувати. Оригінальні фото/схема двох запитань і всі відповіді трьох запитань прочитані та зіставлені; кліп не містить окремих неперевірених порад про світло фар. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/frame-003977000.png",
+          "sha256": "1edbaefe096c907c2daf66cdeaf1831e1ebf3651dd1f58111fe60cd221d104f6",
+          "seconds": 3977.0
+        },
+        {
+          "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/frame-003992000.png",
+          "sha256": "820a7f96de85f4286124b1fbcf7770986cab5bab98e2094e1069604f84aefd99",
+          "seconds": 3992.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "00f55d9963ef6a90",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 3992840,
+      "source_sha256": "042ee489b7df8ffdc1b24848587873452c5bde31bdd26df52c9e09a5c2de2ad6",
+      "audio_listened": false,
+      "exact_start_ms": 3976620,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/acoustic/3975-3994.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "d62319162875e5041a1f8baf61d4a3d25d7b113598c4295ef9cac9cd16bb8d27",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T09:36:20.078674+02:00",
+    "title": "Водієві, якого обганяють, не можна перешкоджати",
+    "summary": "Водієві, якого обганяють, не можна перешкоджати"
+  },
+  {
+    "id": 101,
+    "video_id": 17,
+    "start_seconds": 403,
+    "end_seconds": 414,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Actual original frames 404/413 display rule 8.2. A separate offline medium pass of the clipped audio confirms the statement that signs take precedence over markings. Each of the three selected questions and every answer option was read; none has an image. Exact rule block 1983, no trajectory inferred. Not independent expert confirmation or human listening; word timing error unmeasured.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-000404000.png",
+          "sha256": "49add75f8efad98713fc423a65146f8f926cbbb3d3465aab553308466896abe0",
+          "seconds": 404.0
+        },
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-000413000.png",
+          "sha256": "2f2f2fb8d0956b09a5ba8af4d3f243ce5b2e24e8d64f2550b59bff23631a4d4b",
+          "seconds": 413.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "74e9a1a59a119acc",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 413500,
+      "source_sha256": "5cc6acd9ddf0c181a29aeb86b624676ff3ebf6afce206fd58d3f4dc0fabc616e",
+      "audio_listened": false,
+      "exact_start_ms": 403640,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/acoustic/402-415.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "46b68f8a889c9998c0b9b908094fad0bf33136e752abccc35e691a8d9d665cd2",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T18:34:34.016717+02:00",
+    "title": "Дорожні знаки мають перевагу перед розміткою",
+    "summary": "Дорожні знаки мають перевагу перед розміткою"
+  },
+  {
+    "id": 65,
+    "video_id": 14,
+    "start_seconds": 4036,
+    "end_seconds": 4153,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Кадр 1:07:15 має попереднє визначення велосипедиста, 1:07:16 — окрему велосипедну доріжку з точним текстом. Кадр 1:09:12 ще доріжка, 1:09:13 — смуга в проїзній частині. Геометрію, круглий знак 4.14, дорожню розмітку та призначення зіставлено з n1298 і трьома реальними зображеннями 1:26–1:28. Межі підтверджено за відео приблизно до 1 с; аудіо вручну не прослуховувалося.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/04035.jpg",
+          "sha256": "a9eaa0341b5652cc18da63da54d16abb50d036bbbebe0ebf85a589296641893a",
+          "time_ms": 4035000
+        },
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/04036.jpg",
+          "sha256": "31269031b6a8d425f261dae27074b9f25dddcb20aa827d95363a18d4958e8e4f",
+          "time_ms": 4036000
+        },
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/04152.jpg",
+          "sha256": "9fb591b8622fa03e9d7e33c002ced0da21bdd70289f9d7ee1866e930e5967c04",
+          "time_ms": 4152000
+        },
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/04153.jpg",
+          "sha256": "39f0fcd7844bebaaefdbd6c7f730e59edcca58f970d5ffca923ec2da1396075b",
+          "time_ms": 4153000
+        }
+      ],
+      "method": "manual",
+      "run_id": "79f710fd3a1b2e2d",
+      "exact_end_ms": 4153000,
+      "source_sha256": "706b83e4df42e3bb067dab4561bccfd1e9600e8f22fdfcbb66d727a5f9411a89",
+      "timing_method": "visual_slide_transition_brackets",
+      "audio_listened": false,
+      "exact_start_ms": 4036000,
+      "visual_sampling_ms": 1000,
+      "video_boundaries_checked": true,
+      "word_timestamp_accuracy_measured": false
+    },
+    "updated_at": "2026-11-14T22:33:30.373995+02:00",
+    "title": "Велосипедна доріжка",
+    "summary": "Доріжка поза проїзною частиною: призначення, знак 4.14, розмітка та умови пішохідного руху."
+  },
+  {
+    "id": 66,
+    "video_id": 14,
+    "start_seconds": 4153,
+    "end_seconds": 4203,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Кадр 1:09:12 ще окрема доріжка, 1:09:13 — велосипедна смуга в проїзній частині з квадратним знаком 5.88. О 1:10:03 це ще смуга, о 1:10:04 вже велосипедний переїзд. Текст слайда й розташування смуги зіставлено з n1950; перевірені всі варіанти й зображення 1:29 та 6:19–6:21. Аудіо не слухалося вручну; межі перевірені візуально до близько 1 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/04152.jpg",
+          "sha256": "9fb591b8622fa03e9d7e33c002ced0da21bdd70289f9d7ee1866e930e5967c04",
+          "time_ms": 4152000
+        },
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/04153.jpg",
+          "sha256": "39f0fcd7844bebaaefdbd6c7f730e59edcca58f970d5ffca923ec2da1396075b",
+          "time_ms": 4153000
+        },
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/04203.jpg",
+          "sha256": "a7df2173288070a8827c7ef2e0ce738cdd13964c2ac7ba3ebd01f2a2cd320897",
+          "time_ms": 4203000
+        },
+        {
+          "path": "database/generated/video-transcripts/C2BBKodAOFw/visual-review/04204.jpg",
+          "sha256": "5f5914f51a9824646c67d17532e1da5061ad057c7097293a1732b92254b64b6f",
+          "time_ms": 4204000
+        }
+      ],
+      "method": "manual",
+      "run_id": "79f710fd3a1b2e2d",
+      "exact_end_ms": 4203000,
+      "source_sha256": "706b83e4df42e3bb067dab4561bccfd1e9600e8f22fdfcbb66d727a5f9411a89",
+      "timing_method": "visual_slide_transition_brackets",
+      "audio_listened": false,
+      "exact_start_ms": 4153000,
+      "visual_sampling_ms": 1000,
+      "video_boundaries_checked": true,
+      "word_timestamp_accuracy_measured": false
+    },
+    "updated_at": "2026-11-14T22:33:30.387344+02:00",
+    "title": "Велосипедна смуга",
+    "summary": "Смуга в межах проїзної частини, знак 5.88; звичайні мопеди та мотоцикли не допускаються."
+  },
+  {
+    "id": 133,
+    "video_id": 22,
+    "start_seconds": 4229,
+    "end_seconds": 4261,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Основний та незалежний medium-ASR кліпу узгоджено передають обидві гілки 19.3 і умову відновлення. У слові смуги є фонетична помилка обох ASR; нормативний текст на реальному слайді чітко підтверджує незмінність смуги. Перевірено початок, кінець до довільного коментаря про 10–15 секунд, повне запитання, усі варіанти й фото 19:30. Не заявляється людське прослуховування. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/frame-004229000.png",
+          "sha256": "d945a5074fbc220a16139923939143464ad296c83de13b8c7959f696275310e7",
+          "seconds": 4229.0
+        },
+        {
+          "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/frame-004260000.png",
+          "sha256": "373991898a198c5756072a4c0ddc8e8b5ec7df001a1b5d2bb952d7aff22bec20",
+          "seconds": 4260.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "4f18c39cf12b34b5",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 4260680,
+      "source_sha256": "77cf21c9ffc66f6194b7b845e331f28b12ecc02e9f9322c90aeb6f7ad4bc2262",
+      "audio_listened": false,
+      "exact_start_ms": 4229000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/acoustic/4228-4262.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "ca5ba9c7d2b17f0f06c6a2b0c77beef3ee2a6a482f9b5cce9a690576dee5c8ae",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:08:50.279434+02:00",
+    "title": "Погіршення видимості й засліплення водія",
+    "summary": "Погіршення видимості й засліплення водія"
+  },
+  {
+    "id": 76,
+    "video_id": 15,
+    "start_seconds": 4461,
+    "end_seconds": 4477,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex: вручну зіставлено повний 2.9 д), чотири варіанти 2:29, ASR large-v3 і друге локальне розпізнавання medium реального аудіо 4460–4478 с. Обидва передають заборону засобів зв’язку в руці та повну умову невідкладного службового завдання. Кадри 4460/4463 с обмежують зміну слайда, 4468/4475 с показують повний текст, 4477 с — наступне пояснення. Межа 4476,09 с відсікає неоднозначне прирівнювання службового завдання до ввімкнених маячків. Звірка акустики автоматична, людського прослуховування й незалежної експертизи немає. Межі перевірено з практичною точністю близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-004460000.png",
+          "sha256": "ac034cf4ed9001075328c5387e7e3a49a9f021a94887410870334e5b0b12f459",
+          "seconds": 4460
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-004463000.png",
+          "sha256": "79c5544e0e1897746bbbcc57032c890fe25f583f021dd35f87ec56f4307fb4ed",
+          "seconds": 4463
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-004468000.png",
+          "sha256": "40a432cc83ca329d33e20555608654a97a915b558cc7411a7a246f78d7ca1d26",
+          "seconds": 4468
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-004475000.png",
+          "sha256": "f861e7c268f4842349899df601f0c0feb69bed58815384c4048f07ed27dab4ef",
+          "seconds": 4475
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-004477000.png",
+          "sha256": "7200023097c618005642179a93ed74bec9d85b63afc8c9147b3c20c3bbd208b5",
+          "seconds": 4477
+        }
+      ],
+      "method": "manual",
+      "run_id": "ead30f091f5cf208",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 4476090,
+      "source_sha256": "06d6db78cfcd3db06ba36bce2b7c1cc1e37ac4e04fb327b2a88f7a42614a4b75",
+      "audio_listened": false,
+      "exact_start_ms": 4461850,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/acoustic/4460-4478.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "3a671896d97a75259baf05c8b22915b209ee2e26626412ecbc60aa591028e5af",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-14T23:42:53.460013+02:00",
+    "title": "Телефон у руці під час руху: заборона та вузький виняток",
+    "summary": "Заборона тримати засіб зв’язку в руці під час руху та виняток лише для оперативного транспорту під час невідкладного завдання."
+  },
+  {
+    "id": 152,
+    "video_id": 24,
+    "start_seconds": 4617,
+    "end_seconds": 4667,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Прочитано запитання і всі три варіанти, зображення відсутнє; звірено 32.1а та 32.2. Повторна ASR реального аудіо підтвердила орган і конкретні об’єкти, кадри та часові межі належать цьому MP4. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-004617000.png",
+          "sha256": "fffe899b5660980abeb4784e95e154ee5fe1dc5ea9464e7bf5a311e1ea604f9d",
+          "seconds": 4617.0
+        },
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-004666000.png",
+          "sha256": "85b01674cd62a8c6e2bbcf7a36f3d1924d73d1afdc80b2eb925acd0cfe86e1cd",
+          "seconds": 4666.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "0fefd83f8915fe61",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 4667000,
+      "source_sha256": "8c099360488e46b96884a93bb052de3780345c988481d75cf2001af0cd2d3e47",
+      "audio_listened": false,
+      "exact_start_ms": 4617000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/acoustic/4615-4669.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "0584e9e3ceef4aeba001bd7ea48e41278678dde4717dc3c479476834f99cb7f6",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T15:55:48.909376+02:00",
+    "title": "Кіоски й рекламоносії: погодження з поліцією",
+    "summary": "Кіоски й рекламоносії: погодження з поліцією"
+  },
+  {
+    "id": 153,
+    "video_id": 24,
+    "start_seconds": 4667,
+    "end_seconds": 4682,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Звірено всі чотири варіанти без зображення та 32.1б. На окремому вирізаному аудіо модель medium підтвердила точну межу понад п’ять; фрагмент закінчується до теми буксирування. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-004667000.png",
+          "sha256": "eeaa2c7626aebb60297a9d6f8612282e47b994f0787d9e4db6b31d776589710f",
+          "seconds": 4667.0
+        },
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-004681000.png",
+          "sha256": "5ce40df0f492313a63295d9101ff2bd94ddc257ed9a116932476311f2f685bb9",
+          "seconds": 4681.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "0fefd83f8915fe61",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 4682000,
+      "source_sha256": "8c099360488e46b96884a93bb052de3780345c988481d75cf2001af0cd2d3e47",
+      "audio_listened": false,
+      "exact_start_ms": 4667000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/acoustic/4665-4684.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "7d47139dc730bf6964a1084aa40720398bddd15653e624bc1a1bdb80bd833c3b",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T15:55:48.916747+02:00",
+    "title": "Колона понад п’ять механічних транспортних засобів",
+    "summary": "Колона понад п’ять механічних транспортних засобів"
+  },
+  {
+    "id": 154,
+    "video_id": 24,
+    "start_seconds": 4681,
+    "end_seconds": 4696,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Прочитано запитання та всі чотири варіанти, ілюстрації немає. Вірність кількості й органу звірено з 32.1в та незалежною ASR реального аудіо; часовий інтервал не включає зміну наступної теми. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-004681000.png",
+          "sha256": "5ce40df0f492313a63295d9101ff2bd94ddc257ed9a116932476311f2f685bb9",
+          "seconds": 4681.0
+        },
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-004695000.png",
+          "sha256": "9d116f9e022b77ae2de1658558ec24cd5e35f0400822e5c45c602356c17ac629",
+          "seconds": 4695.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "0fefd83f8915fe61",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 4696000,
+      "source_sha256": "8c099360488e46b96884a93bb052de3780345c988481d75cf2001af0cd2d3e47",
+      "audio_listened": false,
+      "exact_start_ms": 4681000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/acoustic/4679-4698.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "0a94f61f567daeceedf78017ac805383a1c8298746fac6df9dc0e23930ba4313",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T15:55:48.920096+02:00",
+    "title": "Погодження буксирування двох і більше транспортних засобів",
+    "summary": "Погодження буксирування двох і більше транспортних засобів"
+  },
+  {
+    "id": 155,
+    "video_id": 24,
+    "start_seconds": 4744,
+    "end_seconds": 4767,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Прочитано обидва варіанти й повний 32.2а з винятками; ілюстрації немає. Фрагмент визначає компетентний орган і не використовується для запитань на винятки оранжевих маячків. Незалежна ASR підтвердила зміст. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-004744000.png",
+          "sha256": "85e85fb7143c69ccc2b6f241a7ee7c976c7939700fdfbcc144c699c8363274f9",
+          "seconds": 4744.0
+        },
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-004766000.png",
+          "sha256": "e4978f48cc77029a266a1a041d9d4904812ed3644274f230074db5f2c9a6a6f4",
+          "seconds": 4766.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "0fefd83f8915fe61",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 4767000,
+      "source_sha256": "8c099360488e46b96884a93bb052de3780345c988481d75cf2001af0cd2d3e47",
+      "audio_listened": false,
+      "exact_start_ms": 4744000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/acoustic/4742-4769.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "6c7e9f039be2aa872d87a1b3bc22e2c476f529cbf4ee8f88b75e209371b47bb9",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T15:55:48.925690+02:00",
+    "title": "Спеціальні сигнали: територіальний сервісний орган МВС",
+    "summary": "Спеціальні сигнали: територіальний сервісний орган МВС"
+  },
+  {
+    "id": 142,
+    "video_id": 23,
+    "start_seconds": 4783,
+    "end_seconds": 4807,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Первинний та незалежний secondary-ASR підтверджують обидві частини 27.5. Точна пара оригінальних кадрів 4783.79 і 4806.76 переглянута: позначення зупинки та червоне перекреслення переміщення на розділювальну смугу. Межа до подальшої нечіткої репліки про узбіччя. Раніше неправильний набір кадрів відхилено до складання/публікації, доказ замінено на точні межі. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-004783790.png",
+          "sha256": "de6f6d561a60adb205070b65b8efe69ad7a65d08ca3cb05d458ab547ba53a72d",
+          "seconds": 4783.79
+        },
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-004806760.png",
+          "sha256": "d60eec5d5803f7b17a5d2d8411d519d47023a72a7afc0946476ba18bd00a4da8",
+          "seconds": 4806.76
+        }
+      ],
+      "method": "manual",
+      "run_id": "d32e689c7f87f924",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 4806760,
+      "source_sha256": "9336cdbd3c93677d6d3aef7b1f7b7fe684a12355bc407e547471d8de10f0f0ea",
+      "audio_listened": false,
+      "exact_start_ms": 4783790,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/acoustic/4782-4808.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "17e0283ce7e9d4a1cd3f5f5ffa9c2fd0c852ea2e55ba8ec57ad775d163a59674",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:42:44.750388+02:00",
+    "title": "Вимушена зупинка: позначення й прибирання праворуч",
+    "summary": "Вимушена зупинка: позначення й прибирання праворуч"
+  },
+  {
+    "id": 143,
+    "video_id": 23,
+    "start_seconds": 4873,
+    "end_seconds": 4886,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Короткий вторинний ASR 4872:4887 пропустив умови на початку; його не використано як достатній доказ. Ширший незалежний 4860:4887 чітко відтворив гірську дорогу, утруднений роз’їзд, спуск і підйом. Реальні кадри показують позначений знаками ухил та зустрічні авто. Кінець перед окремим неповним коментарем про оперативні служби, не перенесено на просто більші габарити. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-004873230.png",
+          "sha256": "33d4d7ebe117548edf80db973df601292ad1f74009d292ba6ed272bfe0087561",
+          "seconds": 4873.23
+        },
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-004885000.png",
+          "sha256": "8595c592cc6bc09c35983d53ff18fe560abc770f683032f65abd72865cf946be",
+          "seconds": 4885.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "d32e689c7f87f924",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 4885070,
+      "source_sha256": "9336cdbd3c93677d6d3aef7b1f7b7fe684a12355bc407e547471d8de10f0f0ea",
+      "audio_listened": false,
+      "exact_start_ms": 4873230,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/acoustic/4860-4887.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "c26b5b650c052a732bbcb260ba7ef49a61dee173a4c8f4752ca63c7b4dfd4284",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:42:44.758065+02:00",
+    "title": "Утруднений роз’їзд: на спуску дати дорогу",
+    "summary": "Утруднений роз’їзд: на спуску дати дорогу"
+  },
+  {
+    "id": 156,
+    "video_id": 24,
+    "start_seconds": 4904,
+    "end_seconds": 4955,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Прочитано всі три варіанти 32:5 та повний 32.3; ілюстрації немає. Зіставлено зачитаний припис, пояснення VIN, незалежне розпізнавання вирізаного аудіо та реальні кадри. Слів про обов’язкову згоду заводу немає. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-004904000.png",
+          "sha256": "5e344236bf8a4a60fa0c01a3079d0c238c8615a3da4f57d2f6b1ab63ec4d9346",
+          "seconds": 4904.0
+        },
+        {
+          "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/frame-004954000.png",
+          "sha256": "c0a21aaa8f2e953eb945748f316f2a674cf0fc876413b88c85547e7bf1e682a7",
+          "seconds": 4954.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "0fefd83f8915fe61",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 4955000,
+      "source_sha256": "8c099360488e46b96884a93bb052de3780345c988481d75cf2001af0cd2d3e47",
+      "audio_listened": false,
+      "exact_start_ms": 4904000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/rNwoH7R0m2I/review-evidence/acoustic/4902-4957.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "050de0ff1b8a3f72848cc3960b72394e0fc4541a77377be770096b174a39bad6",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T15:55:48.933996+02:00",
+    "title": "Зміна ідентифікаційних номерів",
+    "summary": "Зміна ідентифікаційних номерів"
+  },
+  {
+    "id": 134,
+    "video_id": 22,
+    "start_seconds": 5102,
+    "end_seconds": 5118,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Початок на оголошенні четвертого пункту, кінець після повної вимоги одного ряду і перед прикладами двох визначених смуг. Незалежний medium-ASR підтверджує умовне правило; кадри показують відсутність позначених смуг. Позитивне запитання 20:1 про розмічені смуги до цього короткого негативного прикладу не прив’язано. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/frame-005105000.png",
+          "sha256": "dd3f5d6989db4ed062eb950f8400de4c8872a44ab0bd1f5fafef3309affa6007",
+          "seconds": 5105.0
+        },
+        {
+          "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/frame-005117000.png",
+          "sha256": "22d120aef5ab0c65813628a2455b6aaec323523bb2b125b809aaa71d3dcd438e",
+          "seconds": 5117.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "4f18c39cf12b34b5",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 5117070,
+      "source_sha256": "77cf21c9ffc66f6194b7b845e331f28b12ecc02e9f9322c90aeb6f7ad4bc2262",
+      "audio_listened": false,
+      "exact_start_ms": 5102050,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/acoustic/5102-5118.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "0317a0cb5dce5b34ec0cd98616123abf4cadb1642ee0aa312d63cb4c245167c8",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:08:50.335529+02:00",
+    "title": "Один ряд через переїзд без визначених смуг",
+    "summary": "Один ряд через переїзд без визначених смуг"
+  },
+  {
+    "id": 125,
+    "video_id": 20,
+    "start_seconds": 5167,
+    "end_seconds": 5184,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Первинне large-v3, слайд 16.4 та вторинне локальне medium реального аудіокліпу узгоджено підтверджують усі умови заборони. Межі — початок читання пункту четвертого та кінець нормативного речення, перед подальшим коментарем про коробчасту розмітку. Перевірено обидві оригінальні схеми й усі відповіді трьох запитань. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/frame-005169690.png",
+          "sha256": "98d25c331d6529c76f5f71bc89c599df174142c46024f8579caa0c943bf66427",
+          "seconds": 5169.69
+        },
+        {
+          "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/frame-005183000.png",
+          "sha256": "21c786c5671cd93c393af652a28b445c3e43e0678f39672ec3f86a827dbe7e29",
+          "seconds": 5183.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "5d6adf869f1d2fa9",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 5183130,
+      "source_sha256": "78b5cb22119941f18e5670c01f138fdde60e7fb359c284351f9635cd90afa795",
+      "audio_listened": false,
+      "exact_start_ms": 5167690,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/acoustic/5166-5185.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "5436f00a2ebd5a3528fee4ffbbfd03174860b94c614243498f679e74a9f1c5a4",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T09:09:31.090504+02:00",
+    "title": "Затор за перехрестям: не вїжджати навіть на зелене",
+    "summary": "Затор за перехрестям: не вїжджати навіть на зелене"
+  },
+  {
+    "id": 157,
+    "video_id": 25,
+    "start_seconds": 5227,
+    "end_seconds": 5242,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Звірено 35:32, обидва варіанти та точний блок 13.1. Переглянуто кадри початку й кінця, незалежна локальна medium підтвердила формулювання. Межу кінця обрано до побутового вислову «впритул»; він не входить до публічного інтервалу 5227–5242 с. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/jiN_gq0SJmY/review-evidence/frame-005228000.png",
+          "sha256": "a527dfa174573e29261d01501ecca81451418c809315234a0c56a1fb40a1b154",
+          "seconds": 5228.0
+        },
+        {
+          "path": "database/generated/video-transcripts/jiN_gq0SJmY/review-evidence/frame-005241000.png",
+          "sha256": "9ef98380c9f53538df0fb00eea5f57c47d977c291c2be2661b94070bb6b5628b",
+          "seconds": 5241.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "af5ba29df120ff75",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 5241300,
+      "source_sha256": "20445a9d5d705c2635a56ab62767577d91c8bc45a8cb7d76d21a63670933e4e4",
+      "audio_listened": false,
+      "exact_start_ms": 5227500,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/jiN_gq0SJmY/review-evidence/acoustic/5226-5259.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "f78fff6cfe95aeddee15e6cc26477d7e37d57423ec43f30d3fa36a8edb91b113",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T16:29:10.221914+02:00",
+    "title": "Боковий інтервал зі збільшенням швидкості",
+    "summary": "Боковий інтервал зі збільшенням швидкості"
+  },
+  {
+    "id": 111,
+    "video_id": 18,
+    "start_seconds": 5234,
+    "end_seconds": 5268,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Actual video frames show SOS sign 6.3; original question 33:102 has the identical SOS icon. All options read. Independent offline medium confirms emergency-service use and explicit distinction from ordinary telephone 6.8. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/frame-005234000.png",
+          "sha256": "2d2132be5f7c8d5e7fccbc0eb158f0b0efa972200a9330680a0c619cb1429e2d",
+          "seconds": 5234.0
+        },
+        {
+          "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/frame-005267000.png",
+          "sha256": "ad11307657cd57c6448d26cefc8d6f67fbbd5e983ed5aa224bd487ef03e893a6",
+          "seconds": 5267.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "f055a9993af297cc",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 5267800,
+      "source_sha256": "9cbef2aa57a401b5f07b1d3a5a9f7c95c7dd3c76d81d838e0437a9bd4d1493a4",
+      "audio_listened": false,
+      "exact_start_ms": 5234000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/acoustic/5233-5270.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "aa3924f547e5d91d9eb611f6797cbeaf1f2561bedc35bd9d596a1c2dfabfee38",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T19:04:26.745989+02:00",
+    "title": "Телефон аварійної служби та звичайний телефон",
+    "summary": "Телефон аварійної служби та звичайний телефон"
+  },
+  {
+    "id": 144,
+    "video_id": 23,
+    "start_seconds": 5259,
+    "end_seconds": 5284,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Основний і secondary-medium ASR підтверджують названі два документи та відповідність Конвенції. Реальні кадри 29.1 показують ці документи; кінець до широких коментарів про визнання в усіх країнах. Не заявляється повнота усіх міжнародних вимог або незалежна експертиза. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-005259050.png",
+          "sha256": "e2f991cd3dde19082bb603af4a21683e2b9ff6e54f20a1075109171ba5187a6f",
+          "seconds": 5259.05
+        },
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-005283900.png",
+          "sha256": "10fb3a06a453450f28471cb5abe6bc75c178e6c22f743ace640bc2c1725c2088",
+          "seconds": 5283.9
+        }
+      ],
+      "method": "manual",
+      "run_id": "d32e689c7f87f924",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 5283970,
+      "source_sha256": "9336cdbd3c93677d6d3aef7b1f7b7fe684a12355bc407e547471d8de10f0f0ea",
+      "audio_listened": false,
+      "exact_start_ms": 5259050,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/acoustic/5258-5286.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "aa1800e4a8bf253acd58bdd5b3adf012e0a8dd17623360b3b123b1c65c9f766f",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:42:44.779803+02:00",
+    "title": "Документи водія для міжнародного руху",
+    "summary": "Документи водія для міжнародного руху"
+  },
+  {
+    "id": 112,
+    "video_id": 18,
+    "start_seconds": 5299,
+    "end_seconds": 5368,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Actual source frames show all seven fuel/charging combinations; original images 33:99/100/103 were viewed and every answer option read. The second offline medium acoustic pass confirms black petrol/diesel, blue gas, green electricity and combined blue-green. Selected questions only ask the exact depicted fuel/service symbols. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/frame-005318000.png",
+          "sha256": "021c435121b0d19920dde1d1632fe1d40e6b969933a70309f78a24ea33f1effd",
+          "seconds": 5318.0
+        },
+        {
+          "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/frame-005365000.png",
+          "sha256": "890c4f414ae292841cd4974945dce94dbc38ccaf3ced495df2ecc74da4adf6ec",
+          "seconds": 5365.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "f055a9993af297cc",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 5367680,
+      "source_sha256": "9cbef2aa57a401b5f07b1d3a5a9f7c95c7dd3c76d81d838e0437a9bd4d1493a4",
+      "audio_listened": false,
+      "exact_start_ms": 5299240,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/acoustic/5298-5370.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "4bf4374c468920cfe4f3e0353c515749534f678154af0efd225cd9de778310b0",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T19:04:26.767675+02:00",
+    "title": "Кольори паливних символів і зарядки електромобілів",
+    "summary": "Кольори паливних символів і зарядки електромобілів"
+  },
+  {
+    "id": 102,
+    "video_id": 17,
+    "start_seconds": 470,
+    "end_seconds": 549,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Separate offline medium audio confirms the 40/70 example and priority of temporary signs. Original frames show the yellow temporary speed restriction; question 313 has no image, all three options were read. Not human listening or independent expert confirmation. Word timestamp error is unmeasured.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-000471000.png",
+          "sha256": "6f55e53f78e239005cd138a4a03a2bae696112e6e66c770a2a9a8583c7900a29",
+          "seconds": 471.0
+        },
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-000548000.png",
+          "sha256": "354bcac8ddb8995347d4bcae3d210a6a1cb85985651bdc890860a340088c485d",
+          "seconds": 548.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "74e9a1a59a119acc",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 548200,
+      "source_sha256": "5cc6acd9ddf0c181a29aeb86b624676ff3ebf6afce206fd58d3f4dc0fabc616e",
+      "audio_listened": false,
+      "exact_start_ms": 470680,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/acoustic/469-550.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "92827b37ed7153c29a08f75f6232ef6593065f13d187066149c07efca6b2a059",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T18:34:34.032536+02:00",
+    "title": "Тимчасовий знак має перевагу перед постійним",
+    "summary": "Тимчасовий знак має перевагу перед постійним"
+  },
+  {
+    "id": 130,
+    "video_id": 21,
+    "start_seconds": 5534,
+    "end_seconds": 5564,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Повне 15.9г зіставлено з первинним large-v3 та повторним локальним medium реального аудіокліпу, на оригінальному слайді є схема відстаней до/після переходу. Прочитано всі відповіді та переглянуто обидві оригінальні ілюстрації. Межі починаються перед словом Далі й закінчуються повним застереженням про надання переваги, без наступного пункту про перехрестя. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/frame-005535000.png",
+          "sha256": "ac7f5977649322ba3b75c197ab2d1d5c2afea30753ed6b8ea61267bd5fa95b9c",
+          "seconds": 5535.0
+        },
+        {
+          "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/frame-005563000.png",
+          "sha256": "f2150cd69fa1dc9df81a69d8cb874e184ef24fda55c47f9c5439cc55e235064f",
+          "seconds": 5563.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "00f55d9963ef6a90",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 5563740,
+      "source_sha256": "042ee489b7df8ffdc1b24848587873452c5bde31bdd26df52c9e09a5c2de2ad6",
+      "audio_listened": false,
+      "exact_start_ms": 5534880,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/iWli9Iwd9SQ/review-evidence/acoustic/5533-5565.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "41151a459837000016a1525d968c2328c24462b3ff75e12b568b70892747b7f5",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T09:36:20.173319+02:00",
+    "title": "Не зупинятися на переході та ближче 10 м з обох боків",
+    "summary": "Не зупинятися на переході та ближче 10 м з обох боків"
+  },
+  {
+    "id": 118,
+    "video_id": 19,
+    "start_seconds": 5663,
+    "end_seconds": 5721,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Другий локальний medium на реальному аудіокліпі підтвердив залежність дозволу від нижнього сигналу та напрямку від верхніх. Кадри показують ту саму таблицю Т-подібного світлофора. Межі 5663.7–5720.48 охоплюють завершений опис без наступного окремого коментаря про перевагу трамвая. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/frame-005664000.png",
+          "sha256": "f9bed3fc420128639ed07838a2cb55a64db01aeaae78b92e093673cd914df08c",
+          "seconds": 5664.0
+        },
+        {
+          "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/frame-005720000.png",
+          "sha256": "adaddee2174b880ade070b239a42061fa4c91216ac50685f80325e166a77ca67",
+          "seconds": 5720.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "9d4e050473fe66a9",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 5720480,
+      "source_sha256": "2d7ea20980b6f5e407f3fce8e6e0464952c0ad5661b3fa533c942dea34c4c505",
+      "audio_listened": false,
+      "exact_start_ms": 5663700,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/acoustic/5621-5722.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "8731ef39f5511a39107b34ef082072662f5758dcfd79da5512db155ef74fbf13",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T19:34:41.159428+02:00",
+    "title": "Т-подібний трамвайний світлофор",
+    "summary": "Т-подібний трамвайний світлофор"
+  },
+  {
+    "id": 99,
+    "video_id": 16,
+    "start_seconds": 5684,
+    "end_seconds": 5731,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex вручну переглянув оригінальне зображення запитання 34:28 та всі три варіанти, зіставив повний блок 3086 (1.4), слайд лекції з жовтою крайовою суцільною, primary large-v3 та medium реального аудіо. Обидві моделі передають самостійну заборону зупинки/стоянки, що не залежить від наявності знака. Кінець до порівняння з жовтою переривчастою; ширші маневри по осьовій суцільній не використовувалися. Акустична звірка машинна; людського прослуховування й незалежного експертного підтвердження немає. Практична точність меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-005683000.png",
+          "sha256": "0585a45b2863c68446ae79d8d6719570582f637c4c475affd055b3cd9da58830",
+          "seconds": 5683
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-005686000.png",
+          "sha256": "d4a579329cfe8a7412f28972589166d11df39a95ee28c08a68bb7d826b1d7e8f",
+          "seconds": 5686
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-005705000.png",
+          "sha256": "1d24689217f960073ca97ae581c9f9edd47452a6008dcb3183546e08a6e6ad52",
+          "seconds": 5705
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-005715000.png",
+          "sha256": "796f5316f5ce60b8393c0f002ca8f597828331239252ec75649b402a541a0ea2",
+          "seconds": 5715
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-005730000.png",
+          "sha256": "dc10e109aa2fa1c858e12eaf1a9cb817d7ba9c6bcff592fcfe1785d065bf2c3b",
+          "seconds": 5730
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-005732000.png",
+          "sha256": "2df607f37194c437c94d5824b04cb84f24dc8495e1443be5d630dea7b969b2e2",
+          "seconds": 5732
+        }
+      ],
+      "method": "manual",
+      "run_id": "d822f94682331ad5",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 5730210,
+      "source_sha256": "f6633c89d730d3c54e7a58af5038c31528e707da869328d100520d73c6da1750",
+      "audio_listened": false,
+      "exact_start_ms": 5684430,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/acoustic/5683-5732.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "21a9faaadbc938ea30a8ed64cde8b46cf35fe697a95f45b1070493dce9c4e67b",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T17:51:04.181628+02:00",
+    "title": "Жовта суцільна 1.4: зупинка й стоянка заборонені",
+    "summary": "Жовта суцільна біля краю дороги самостійно або зі знаком забороняє зупинку та стоянку з цього боку."
+  },
+  {
+    "id": 108,
+    "video_id": 17,
+    "start_seconds": 5700,
+    "end_seconds": 5770,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Actual video frames at 5701/5738 show the same white lead car and yellow following car as original question 33:308, before STOP and the stop-line. Separate offline medium audio confirms that after the white car leaves the yellow driver must stop again at the required position. Original images for 1372 (STOP only) and 1374 (queue) and all options were inspected. Final frame 5768 transitions to a real prewarning photo after the explanation. Not human listening or independent expert confirmation; boundary precision not measured word by word.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-005701000.png",
+          "sha256": "a9adc04b2e554216056fb285783d57cafce9a12bc2b234e9ffe03326e2acf613",
+          "seconds": 5701.0
+        },
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-005738000.png",
+          "sha256": "94dc333c3c5810d3c2eab835eed6ff31f7dd67702c63fe8d136525fb11c24076",
+          "seconds": 5738.0
+        },
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-005768000.png",
+          "sha256": "dce3ee7956dc3a3add4be4bda99f86ce5a17302a436a48249d80c1188ab037d0",
+          "seconds": 5768.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "74e9a1a59a119acc",
+      "reviewer": "Codex exact-situation and frame review",
+      "exact_end_ms": 5769200,
+      "source_sha256": "5cc6acd9ddf0c181a29aeb86b624676ff3ebf6afce206fd58d3f4dc0fabc616e",
+      "audio_listened": false,
+      "exact_start_ms": 5700400,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/acoustic/5699-5771.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "944c856081c8aedf245df94a9f5917b443b0f4a1c232f6ffafb59d1245229e56",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T18:34:34.379035+02:00",
+    "title": "Повторна зупинка біля STOP після попутного автомобіля",
+    "summary": "Повторна зупинка біля STOP після попутного автомобіля"
+  },
+  {
+    "id": 135,
+    "video_id": 22,
+    "start_seconds": 5749,
+    "end_seconds": 5780,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Основний та вторинний ASR підтверджують зачинення перед початком і відчинення після зупинки. Реальні слайди 21.4 показують автобус з відкритими дверима й заборонений рух; кінець до конструктивного обговорення блокування дверей. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/frame-005749150.png",
+          "sha256": "98c943a4bde8b181c14452eec247467653905c6eee6b0604e7b7e2d7f0ea06c8",
+          "seconds": 5749.15
+        },
+        {
+          "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/frame-005779000.png",
+          "sha256": "69a0029025808fbc0110b333649244f0f7a1ac6ac21c3a046cdcd2d9715ed53a",
+          "seconds": 5779.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "4f18c39cf12b34b5",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 5779790,
+      "source_sha256": "77cf21c9ffc66f6194b7b845e331f28b12ecc02e9f9322c90aeb6f7ad4bc2262",
+      "audio_listened": false,
+      "exact_start_ms": 5749150,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/acoustic/5748-5781.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "20800440f6a8ba6a6cd3ad29ff4bcec802f8c8aaae7a6e46284e892ac248c457",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:08:50.392429+02:00",
+    "title": "Рух і повністю зачинені двері",
+    "summary": "Рух і повністю зачинені двері"
+  },
+  {
+    "id": 119,
+    "video_id": 19,
+    "start_seconds": 5772,
+    "end_seconds": 5825,
+    "review_status": "verified",
+    "evidence": {
+      "note": "На оригінальних кадрах таблиця містить червоний і жовтий з контурними стрілками. Незалежний локальний medium підтвердив пояснення: червоний/жовтий забороняє рух у всіх напрямках, стрілка повідомляє напрям на зелене. Кліп закінчується до теми розташування секцій. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/frame-005773000.png",
+          "sha256": "2b472743d0063e031ff6e14340e878a660056e5819c76a4216ea375d1eba215c",
+          "seconds": 5773.0
+        },
+        {
+          "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/frame-005824000.png",
+          "sha256": "3b354fbe1098da8824624de5a37f98ec8ff2f92db6daf6a6db0c475e362d0558",
+          "seconds": 5824.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "9d4e050473fe66a9",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 5824560,
+      "source_sha256": "2d7ea20980b6f5e407f3fce8e6e0464952c0ad5661b3fa533c942dea34c4c505",
+      "audio_listened": false,
+      "exact_start_ms": 5772880,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/acoustic/5772-5826.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "db60744423989e0187c0224e93ea09d7ddb19b91e876d4d18e65f12404324f9d",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T19:34:41.175494+02:00",
+    "title": "Контурні стрілки на червоному й жовтому",
+    "summary": "Контурні стрілки на червоному й жовтому"
+  },
+  {
+    "id": 103,
+    "video_id": 17,
+    "start_seconds": 576,
+    "end_seconds": 597,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Separate offline medium audio confirms portable devices, road equipment and yellow-background shield. All five options for question 314 were read; combination 1+2 is supported, not mounting above permanent signs. Not human listening or independent expert confirmation. Word timestamp error is unmeasured.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-000577000.png",
+          "sha256": "684b2031c34ad636471948672a3ff2b4aeecb3335b9b7fc552d88776023dba3d",
+          "seconds": 577.0
+        },
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-000596000.png",
+          "sha256": "7ccc4f711a20623f5287274a582896998a50f48b9b799d75a0d571ac198c3c4f",
+          "seconds": 596.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "74e9a1a59a119acc",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 596620,
+      "source_sha256": "5cc6acd9ddf0c181a29aeb86b624676ff3ebf6afce206fd58d3f4dc0fabc616e",
+      "audio_listened": false,
+      "exact_start_ms": 576620,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/acoustic/575-598.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "cd03760b58d4b76668484258b7d4ac5989f50009ab5716c46fba5bddbdbf809a",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T18:34:34.042154+02:00",
+    "title": "Де розміщують тимчасові дорожні знаки",
+    "summary": "Де розміщують тимчасові дорожні знаки"
+  },
+  {
+    "id": 120,
+    "video_id": 19,
+    "start_seconds": 6042,
+    "end_seconds": 6105,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Реальний відеокадр має намальовану табличку на рівні червоного, не світлову додаткову секцію. Другий локальний medium підтвердив крайню смугу та пропуск усіх інших учасників. Межі від початку умови якщо підїжджаєш до завершення потім повертаємо, без наступної поради одночасного маневру. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/frame-006043000.png",
+          "sha256": "e6a855325809d1b774363ea781f037061de3d1841ff78d98653fea46a589d4cc",
+          "seconds": 6043.0
+        },
+        {
+          "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/frame-006104000.png",
+          "sha256": "d8eaf324c205e2226e92933ea24d9570dbfb92c798b9689cad38034b04af9f3f",
+          "seconds": 6104.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "9d4e050473fe66a9",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 6104780,
+      "source_sha256": "2d7ea20980b6f5e407f3fce8e6e0464952c0ad5661b3fa533c942dea34c4c505",
+      "audio_listened": false,
+      "exact_start_ms": 6042600,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/B5EIYGHOIHw/review-evidence/acoustic/6041-6106.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "c04d96e46887e0812b86d5939f27c539d0fd605fc171ee74aa97bce27a6d0196",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T19:34:41.197567+02:00",
+    "title": "Табличка із зеленою стрілкою: крайня смуга й пропуск учасників",
+    "summary": "Табличка із зеленою стрілкою: крайня смуга й пропуск учасників"
+  },
+  {
+    "id": 77,
+    "video_id": 15,
+    "start_seconds": 6088,
+    "end_seconds": 6110,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Вручну зіставлено обидва абзаци 4.3, три варіанти 4:20, primary large-v3, окремий medium і слайд. На слайді повний перелік крісло/мотоцикл/мопед/велосипед; обидва ASR скорочують усний перелік, але основний напрямок збігається. Кадри 6087/6089 с показують перехід до точного 4.3, 6099 с — текст; кінець відсікає подальші узагальнення про ширину. Запитання про виняткову групу, не про будь-який великий предмет. Акустична перевірка автоматична окремою локальною моделлю; людського прослуховування та незалежного експертного підтвердження немає. Практична роздільність перевірки меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-006087000.png",
+          "sha256": "2958923ccf6448894e21c652e2e3eda654e10e8f8df050db8379c1ac82044a45",
+          "seconds": 6087
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-006089000.png",
+          "sha256": "a570e77a187917680e832a03319bb92c2ae64d3ec428994fc764df04a1efed4c",
+          "seconds": 6089
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-006099000.png",
+          "sha256": "d46889799a2fb7fa560052308b667b778a133c40f30ed4f6235b2247f867a515",
+          "seconds": 6099
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-006110000.png",
+          "sha256": "ca28f5e5efc507bb357c8fdb37108018acc095948668e621d6a3df5ddc07fe8f",
+          "seconds": 6110
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-006112000.png",
+          "sha256": "6737ece1adca7b46a8296760001d2d6a01645155edd03465a6de8888fbfff693",
+          "seconds": 6112
+        }
+      ],
+      "method": "manual",
+      "run_id": "ead30f091f5cf208",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 6109820,
+      "source_sha256": "06d6db78cfcd3db06ba36bce2b7c1cc1e37ac4e04fb327b2a88f7a42614a4b75",
+      "audio_listened": false,
+      "exact_start_ms": 6088880,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/acoustic/6088-6111.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "619a8b88e267865a10b7a840053e09285ff659dc049956f1afe69dc4c1e35313",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-14T23:42:53.562094+02:00",
+    "title": "Напрямок руху пішоходів поза населеним пунктом",
+    "summary": "Звичайні пішоходи йдуть назустріч, а особи, які ведуть транспорт або рухаються у кріслах без двигуна, — у напрямку руху."
+  },
+  {
+    "id": 158,
+    "video_id": 25,
+    "start_seconds": 6192,
+    "end_seconds": 6227,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Зіставлено первинний розбір зчеплення й нейтралі, пізніше пояснення на спуску, точний 28.3а та три конкретні запитання з усіма варіантами. На слайді показано відповідне запитання про вимкнення двигуна; незалежна локальна ASR реального аудіо підтвердила обидві причини. Це не універсальна інструкція з устрою допоміжних систем кожної моделі. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/jiN_gq0SJmY/review-evidence/frame-006192000.png",
+          "sha256": "6a106489ecd0ac703542a64a96f0a53ea620833640ec47bac8e37432a8059c06",
+          "seconds": 6192.0
+        },
+        {
+          "path": "database/generated/video-transcripts/jiN_gq0SJmY/review-evidence/frame-006226000.png",
+          "sha256": "6d1e3f5bb7d3879efac653344210e833e386d8748117a6b4fe2e642dad9a9f36",
+          "seconds": 6226.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "af5ba29df120ff75",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 6227000,
+      "source_sha256": "20445a9d5d705c2635a56ab62767577d91c8bc45a8cb7d76d21a63670933e4e4",
+      "audio_listened": false,
+      "exact_start_ms": 6192000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/jiN_gq0SJmY/review-evidence/acoustic/6190-6229.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "f85dee744139dd28425d53f47e8eb80570ecc43768512f38dba8a1326e0f3f21",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T16:29:10.234859+02:00",
+    "title": "Чому не можна від’єднувати або вимикати двигун на спуску",
+    "summary": "Чому не можна від’єднувати або вимикати двигун на спуску"
+  },
+  {
+    "id": 113,
+    "video_id": 18,
+    "start_seconds": 6184,
+    "end_seconds": 6248,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Actual original frames display rule 9.4 with 50–100 m. A second offline medium pass confirms the urban and rural distances and distinguishes 150–200 from warning-sign installation distances. All four questions/options read; no images in these questions. No unstated lane or trajectory inference. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/frame-006191000.png",
+          "sha256": "bf88762880f4b1cccb3e78a362a0ff6ce156c40fbe1ec3f48e71704750ec90b9",
+          "seconds": 6191.0
+        },
+        {
+          "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/frame-006246000.png",
+          "sha256": "1a1261e72c30b897be72502d0845112ceaf1c0337008ca3f57fea95fe621a5a1",
+          "seconds": 6246.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "f055a9993af297cc",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 6247200,
+      "source_sha256": "9cbef2aa57a401b5f07b1d3a5a9f7c95c7dd3c76d81d838e0437a9bd4d1493a4",
+      "audio_listened": false,
+      "exact_start_ms": 6184080,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/acoustic/6183-6249.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "043da797246ba2324dd5797c65a0885f3f67fbb647ca8291e2f5a6ebf1dbb3ad",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T19:04:26.866974+02:00",
+    "title": "Завчасний сигнал: 50–100 м та 150–200 м",
+    "summary": "Завчасний сигнал: 50–100 м та 150–200 м"
+  },
+  {
+    "id": 114,
+    "video_id": 18,
+    "start_seconds": 6248,
+    "end_seconds": 6282,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Actual source frames show the 9.4 slide. Independent offline medium clipped-audio pass confirms the explicit contrast: indicator immediately after the maneuver, hand signal immediately before it. Both motorcycle question texts and every option read, with no question images. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/frame-006249000.png",
+          "sha256": "4c3932f6bd4c5f5f898d9840468629073c47115c7876ecc3d4992ddc8b1d0d71",
+          "seconds": 6249.0
+        },
+        {
+          "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/frame-006280000.png",
+          "sha256": "fb7dacf71bc61970f935a679b292c40dbd666784ad2a5311305d6846f27a06cb",
+          "seconds": 6280.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "f055a9993af297cc",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 6281290,
+      "source_sha256": "9cbef2aa57a401b5f07b1d3a5a9f7c95c7dd3c76d81d838e0437a9bd4d1493a4",
+      "audio_listened": false,
+      "exact_start_ms": 6248570,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/4n0C-D6cSfQ/review-evidence/acoustic/6247-6283.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "b738f5d277bb34d92639365d34b932fa39c94fa37ced43a3a6ed203526d5d081",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T19:04:26.874318+02:00",
+    "title": "Коли припиняти сигнал покажчиком і рукою",
+    "summary": "Коли припиняти сигнал покажчиком і рукою"
+  },
+  {
+    "id": 78,
+    "video_id": 15,
+    "start_seconds": 6312,
+    "end_seconds": 6341,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Вручну зіставлено весь 4.6 і обидва питання 4:15–4:16 з усіма варіантами. Окремий medium підтвердив реальне аудіо про тротуари, узбіччя за напрямком, лише вдень із дорослими та заборону виходу на проїзну частину. Кадри перед/усередині/після показують перехід від дорослих до дітей і далі до 4.7; фрагмент завершується після пояснення максимум узбіччя. Акустична перевірка автоматична окремою локальною моделлю; людського прослуховування та незалежного експертного підтвердження немає. Практична роздільність перевірки меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-006310000.png",
+          "sha256": "e14ce53508495cd062575206a2f28a99620b2baba5bab738f6054d4b1f5e15eb",
+          "seconds": 6310
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-006313000.png",
+          "sha256": "73bdc0b19dddb957595d41844c4ed2378514fc275e0a84a81d046c433cbecbf5",
+          "seconds": 6313
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-006330000.png",
+          "sha256": "edd45885bffe130e3f595bdfa282b8537c452da7a4ce89425b9e3eda8def2126",
+          "seconds": 6330
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-006353000.png",
+          "sha256": "092d11d70ef48ec120d0af73a58bde9c9d4582bd319f5be0d62fd360f4c3e93e",
+          "seconds": 6353
+        },
+        {
+          "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/frame-006355000.png",
+          "sha256": "c5aa9512b60aad1def4addb7fd7ebb2f47168782977d22e6e620b5d1476359ed",
+          "seconds": 6355
+        }
+      ],
+      "method": "manual",
+      "run_id": "ead30f091f5cf208",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 6340160,
+      "source_sha256": "06d6db78cfcd3db06ba36bce2b7c1cc1e37ac4e04fb327b2a88f7a42614a4b75",
+      "audio_listened": false,
+      "exact_start_ms": 6312080,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/nzcp6-asEsE/review-evidence/acoustic/6309-6355.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "8628ef9247f0106462317f0eadf135ce94202b6718ed48aca843c2088de2dde7",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-14T23:42:53.576798+02:00",
+    "title": "Організовані групи дітей: тільки вдень із дорослими",
+    "summary": "Тротуари й доріжки, за їх відсутності узбіччя за напрямком руху; вихід на проїзну частину не дозволяється."
+  },
+  {
+    "id": 145,
+    "video_id": 23,
+    "start_seconds": 6326,
+    "end_seconds": 6356,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Первинний і secondary-medium текст підтверджують нерухомість, синій маячок із сиреною або без, 40 км/год, умовну зупинку й дозвіл регулювальника. Переглянуто фактичні кадри 3.5 на початку/кінці та оригінал запитання; завершення до прикладів жестів. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-006326350.png",
+          "sha256": "d19153827ebda77f74fbaec44208bca81e2b3b122eef0ff306522617c3b88698",
+          "seconds": 6326.35
+        },
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-006355330.png",
+          "sha256": "4349beb3a696b058ce86f24d81d80c4694ab1eadb7d8f549f047c1adf1c514dd",
+          "seconds": 6355.33
+        }
+      ],
+      "method": "manual",
+      "run_id": "d32e689c7f87f924",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 6355330,
+      "source_sha256": "9336cdbd3c93677d6d3aef7b1f7b7fe684a12355bc407e547471d8de10f0f0ea",
+      "audio_listened": false,
+      "exact_start_ms": 6326350,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/acoustic/6325-6357.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "a026ac06523d4a7fbf5afc6762790f6fca247b2e8bbade00baaf02a5cfa4e6f7",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:42:44.820645+02:00",
+    "title": "Нерухоме авто із синім маячком: 40 км/год та регулювальник",
+    "summary": "Нерухоме авто із синім маячком: 40 км/год та регулювальник"
+  },
+  {
+    "id": 146,
+    "video_id": 23,
+    "start_seconds": 6383,
+    "end_seconds": 6406,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Обидва локальні ASR чітко розрізняють оранжевий і відсутність переваги. На слайді той самий клас дорожньо-експлуатаційної техніки та окремий напис про відсутність переваги. Кінець перед початком речення про спеціальні відступи, що не є пріоритетом; не підмінено синім оперативним маячком. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-006383860.png",
+          "sha256": "425e8781d60701b2d06b824bcd71ef084b1c608f8e9d1496202a5379223257ff",
+          "seconds": 6383.86
+        },
+        {
+          "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/frame-006405060.png",
+          "sha256": "df26c4afa2f9af643c6ad3cb5aa3c2c94c2f8f4f4209613704c25699246fb1ef",
+          "seconds": 6405.06
+        }
+      ],
+      "method": "manual",
+      "run_id": "d32e689c7f87f924",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 6405060,
+      "source_sha256": "9336cdbd3c93677d6d3aef7b1f7b7fe684a12355bc407e547471d8de10f0f0ea",
+      "audio_listened": false,
+      "exact_start_ms": 6383860,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/i4uReojV6OM/review-evidence/acoustic/6382-6407.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "38cc75bf3d39d8172a8eb006db18197235017e4fec37f8b984f60cb54383d5b0",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:42:44.828509+02:00",
+    "title": "Оранжевий маячок не надає переваги",
+    "summary": "Оранжевий маячок не надає переваги"
+  },
+  {
+    "id": 104,
+    "video_id": 17,
+    "start_seconds": 605,
+    "end_seconds": 675,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Original video frames show the mandatory right-direction sign on a yellow shield. Separate medium audio confirms that the yellow shield identifies the temporary sign. Question 310 original three-panel image was viewed: panel 1 has the yellow shield, panels 2/3 do not. Question 309 has different arrows and stays candidate. Not human listening or independent expert confirmation. Word timestamp error is unmeasured.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-000608000.png",
+          "sha256": "cb03537396ace4d5530d2e33f11c7d8d6d5262cbcbde7335413a3cd2acd0ce60",
+          "seconds": 608.0
+        },
+        {
+          "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/frame-000673000.png",
+          "sha256": "80b9343e94bfeea4674c04971c06b9c01e666535119c68cc9d1f78b79e430868",
+          "seconds": 673.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "74e9a1a59a119acc",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 674200,
+      "source_sha256": "5cc6acd9ddf0c181a29aeb86b624676ff3ebf6afce206fd58d3f4dc0fabc616e",
+      "audio_listened": false,
+      "exact_start_ms": 605660,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/aa6Pmj6Lnss/review-evidence/acoustic/604-676.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "d9de48db16c63c030f0f0babef7bb0508aadff78eace08aaabf1ced7d92f161b",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T18:34:34.050947+02:00",
+    "title": "Жовтий щит: як розпізнати тимчасовий знак",
+    "summary": "Жовтий щит: як розпізнати тимчасовий знак"
+  },
+  {
+    "id": 136,
+    "video_id": 22,
+    "start_seconds": 6957,
+    "end_seconds": 6981,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Первинний ASR чітко 0,4 м; вторинний medium помилково пише 4 м, але одразу чітко 40 сантиметрів. Оригінальний слайд 22.4 підтверджує 0,4 м, 1 м та відлік від ліхтаря. Межу 6980.68 уточнено за словами після 30 розділу, раніше неперевіреного твердження про 200×200 та довільну стрічку. Перевірено фактичні кадри початку й кінця. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/frame-006957140.png",
+          "sha256": "726f753592c0f60f56dea270b4966746182a006aff3fbb42650ee67faf91f1e3",
+          "seconds": 6957.14
+        },
+        {
+          "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/frame-006980680.png",
+          "sha256": "a9eaebc7b50a4c29a62d48b17d48e341f61fd2fe3873826503093eeeb8b575d3",
+          "seconds": 6980.68
+        }
+      ],
+      "method": "manual",
+      "run_id": "4f18c39cf12b34b5",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 6980680,
+      "source_sha256": "77cf21c9ffc66f6194b7b845e331f28b12ecc02e9f9322c90aeb6f7ad4bc2262",
+      "audio_listened": false,
+      "exact_start_ms": 6957140,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/YULfWHqTo_U/review-evidence/acoustic/6956-6987.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "e298c315b9f635cda2e0ac8e846305c44e35d2a0cfdf93eb4a427fc81aa5e6b1",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T10:08:50.501775+02:00",
+    "title": "Позначення вантажу, що виступає",
+    "summary": "Позначення вантажу, що виступає"
+  },
+  {
+    "id": 90,
+    "video_id": 16,
+    "start_seconds": 702,
+    "end_seconds": 755,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Codex прочитав повний 5.1 і всі варіанти 5:1, 5:11–5:14, 35:122. Первинний large-v3, незалежний medium на реальному аудіо та слайд підтверджують всю послідовність місць посадки, зупинку, заборону суміжного боку та умову безпеки. Кадри до/всередині/після і короткий аудіоінтервал збережено. Кінець 754,36 с відсікає наступний розмовний приклад про дозвіл водія. Акустична звірка машинна, людського прослуховування та незалежної експертизи немає. Практична роздільність меж — близько 1–2 с.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-000701000.png",
+          "sha256": "272a2ddd5adc4f59620e161e53af95aa53c0fae39f2a9a6011b0c691d1417a24",
+          "seconds": 701
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-000703000.png",
+          "sha256": "d7d27b704c9b6ce01b20695e78997edf371520d4f6f6722eea953358d71a262f",
+          "seconds": 703
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-000721000.png",
+          "sha256": "a4864e438b9e31df08ca3c86a8a480d6d7a4fa3619eccadf34c05861122715a7",
+          "seconds": 721
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-000741000.png",
+          "sha256": "65b780f26f2a962dfdc4aceb5f9c0f7a2304e70a2184e162b19c0b6b3e45d848",
+          "seconds": 741
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-000754000.png",
+          "sha256": "9f1aa946074f2ecadd1c23c398a08c1667dbdb6c69ec5b070a9e600c836a082f",
+          "seconds": 754
+        },
+        {
+          "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/frame-000756000.png",
+          "sha256": "ed84db832e09fb463214ca611dc7656bacc3d1e30544c9ddbb7ba61bf405fe97",
+          "seconds": 756
+        }
+      ],
+      "method": "manual",
+      "run_id": "d822f94682331ad5",
+      "reviewer": "Codex semantic and frame review",
+      "exact_end_ms": 754360,
+      "source_sha256": "f6633c89d730d3c54e7a58af5038c31528e707da869328d100520d73c6da1750",
+      "audio_listened": false,
+      "exact_start_ms": 702320,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/1HfA9xoKsVE/review-evidence/acoustic/701-756.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "6ad6917bd4453e86489fa90a70a734a4bcdf01d3f307b5e84336eded127cc8f1",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-15T17:51:03.893679+02:00",
+    "title": "Безпечна посадка й висадка пасажирів",
+    "summary": "Після зупинки: майданчик, за відсутності тротуар/узбіччя, як виняток крайня смуга без виходу на суміжну та лише безпечно."
+  },
+  {
+    "id": 159,
+    "video_id": 25,
+    "start_seconds": 7731,
+    "end_seconds": 7757,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Переглянуто слайд на межах і текст 2.3а, два запитання без зображень та всі варіанти. Незалежна локальна ASR аудіо підтвердила названі обов’язки. Фрагмент завершується до неточного узагальнення оснащення для кожного транспортного засобу. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/jiN_gq0SJmY/review-evidence/frame-007732000.png",
+          "sha256": "d6f5590a3831a18b033d562ef79d8cd52a9ed12998a109270161a2869776db25",
+          "seconds": 7732.0
+        },
+        {
+          "path": "database/generated/video-transcripts/jiN_gq0SJmY/review-evidence/frame-007755000.png",
+          "sha256": "05c1537eafe4379c658c4f71cd57001a15083760fa7ebd14b7bd0955544825cc",
+          "seconds": 7755.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "af5ba29df120ff75",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 7757000,
+      "source_sha256": "20445a9d5d705c2635a56ab62767577d91c8bc45a8cb7d76d21a63670933e4e4",
+      "audio_listened": false,
+      "exact_start_ms": 7731000,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/jiN_gq0SJmY/review-evidence/acoustic/7729-7759.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "ac111154292929e5eeea7ea6027b6b03c6b54b0ae87cbfcc7e6f81b462ea8f0d",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T16:29:10.243379+02:00",
+    "title": "Перевірка автомобіля перед виїздом",
+    "summary": "Перевірка автомобіля перед виїздом"
+  },
+  {
+    "id": 121,
+    "video_id": 20,
+    "start_seconds": 799,
+    "end_seconds": 812,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Зіставлено точне читання 10.1 із локальним блоком 2132, кадрами цього слайда та повторним локальним medium. Початок 799.47 с включає перед початком руху, кінець 811.73 с завершує нормативне речення. Питання про нічне раптове гальмування не привязане: це інша дорожня ситуація. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/frame-000801000.png",
+          "sha256": "88147d1b6d7649f811f578236658ccb5894ffc6f6a8307dec1fd1c027448488b",
+          "seconds": 801.0
+        },
+        {
+          "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/frame-000811000.png",
+          "sha256": "12e8179650855617fa14fe60809afcc9ca543d2c9b20eee30af7673e57f8eb9a",
+          "seconds": 811.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "5d6adf869f1d2fa9",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 811730,
+      "source_sha256": "78b5cb22119941f18e5670c01f138fdde60e7fb359c284351f9635cd90afa795",
+      "audio_listened": false,
+      "exact_start_ms": 799470,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/acoustic/799-813.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "2648a32385a597386dfcef4a223d182b4f0b9dc1a8912be98b4762e7116cccf3",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T09:09:30.853181+02:00",
+    "title": "Перед маневром переконатися в безпеці",
+    "summary": "Перед маневром переконатися в безпеці"
+  },
+  {
+    "id": 122,
+    "video_id": 20,
+    "start_seconds": 899,
+    "end_seconds": 962,
+    "review_status": "verified",
+    "evidence": {
+      "note": "Переглянуто реальний слайд виїзду з прилеглої території, точний текст 10.2 і вторинне розпізнавання реального аудіо. Уривок містить обидві категорії пропуску та пояснює незалежність обовязку від встановлення знаків; не охоплює подальші поради про неформальну черговість у вузькому виїзді. Not human listening or independent expert confirmation. Word timing error unmeasured; practical boundary resolution about 1–2 seconds.",
+      "frames": [
+        {
+          "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/frame-000900000.png",
+          "sha256": "83a768bfded2e34acbbf2985cb0ef1e8011822b5874e427e6533f6423b4b37c0",
+          "seconds": 900.0
+        },
+        {
+          "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/frame-000961000.png",
+          "sha256": "0347be20dc94c8b0116f900bf2abf097508198f3db077ff5564a5312e5b48b54",
+          "seconds": 961.0
+        }
+      ],
+      "method": "manual",
+      "run_id": "5d6adf869f1d2fa9",
+      "reviewer": "Codex semantic and original-frame review",
+      "exact_end_ms": 961850,
+      "source_sha256": "78b5cb22119941f18e5670c01f138fdde60e7fb359c284351f9635cd90afa795",
+      "audio_listened": false,
+      "exact_start_ms": 899830,
+      "acoustic_crosscheck": {
+        "path": "database/generated/video-transcripts/AuScGp-de0A/review-evidence/acoustic/898-963.json",
+        "method": "independent_local_asr_spot_check",
+        "sha256": "79bfc40700e27167a9a1e9a0d69c74d6e13f6c388b869b6ea877a0f954bbfc24",
+        "human_listening": false
+      },
+      "video_boundaries_checked": true,
+      "independent_expert_confirmation": false
+    },
+    "updated_at": "2026-11-16T09:09:30.869978+02:00",
+    "title": "Виїзд із прилеглої території: пропуск пішоходів і транспорту",
+    "summary": "Виїзд із прилеглої території: пропуск пішоходів і транспорту"
+  }
+]

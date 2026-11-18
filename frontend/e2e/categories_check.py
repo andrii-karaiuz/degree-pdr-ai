@@ -10,7 +10,7 @@ ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
 from backend.app.config import Settings
 from backend.app.categories import VehicleCategory
 from backend.tests.test_database_api import snapshot
-MUTABLE={'anonymous_profile','learning_run','learning_run_question','learning_attempt','learning_bookmark'}
+MUTABLE={'anonymous_profile','learning_run','learning_run_question','learning_attempt','learning_bookmark','exam_attempt','regulation_bookmark','regulation_progress','regulation_preference'}
 def bank_snapshot(conn):return {k:v for k,v in snapshot(conn).items() if k not in MUTABLE}
 
 
@@ -41,7 +41,7 @@ def run():
             expected=[c for c in codes if c in selected]
             page.wait_for_function('(codes)=>JSON.stringify(JSON.parse(localStorage.getItem("pdr:categories:v1")))===JSON.stringify(codes)',arg=expected)
             page.get_by_role('navigation').get_by_role('button',name='Тести',exact=True).click()
-            expect(page.locator('.topic-row')).to_have_count(41 if not selected else 41+4*len({('A' if c in ['A','A1'] else 'B' if c in ['B','B1'] else 'C' if c in ['C','C1'] else 'D' if c in ['D','D1'] else 'T' if c=='T' else 'E') for c in selected}))
+            expect(page.locator('.topic-row')).to_have_count(48 if not selected else 48+4*len({('A' if c in ['A','A1'] else 'B' if c in ['B','B1'] else 'C' if c in ['C','C1'] else 'D' if c in ['D','D1'] else 'T' if c=='T' else 'E') for c in selected}))
             assert not page.evaluate('document.documentElement.scrollWidth>innerWidth')
         try:
             page.goto('http://127.0.0.1:5173/');expect(page.locator('.splash-screen')).to_have_count(0)
@@ -86,7 +86,7 @@ def run():
             page.get_by_role('button',name='Зберегти вибір',exact=True).click();dialog=page.get_by_role('dialog');expect(dialog).to_be_visible()
             dialog.get_by_role('button',name='Продовжити тест',exact=True).click();assert page.evaluate('localStorage.getItem("pdr:categories:v1")')=='["B"]'
             page.get_by_role('button',name='Зберегти вибір',exact=True).click();page.get_by_role('dialog').get_by_role('button',name='Змінити категорії',exact=True).click()
-            page.get_by_role('navigation').get_by_role('button',name='Тести',exact=True).click();expect(page.locator('.topic-row')).to_have_count(45)
+            page.get_by_role('navigation').get_by_role('button',name='Тести',exact=True).click();expect(page.locator('.topic-row')).to_have_count(52)
             expect(page.locator('#question-title')).to_have_count(0)
             checks.append('filtered_specialty_quiz_post_and_confirmed_session_reset')
             assert not errors,errors

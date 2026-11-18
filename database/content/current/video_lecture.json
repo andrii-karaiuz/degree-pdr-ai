@@ -1,0 +1,249 @@
+[
+  {
+    "id": 14,
+    "youtube_id": "C2BBKodAOFw",
+    "title": "Заняття 1 Розділ 1",
+    "checked_at": "2026-11-13T17:24:58.755832+02:00",
+    "description": "",
+    "duration_seconds": 7724,
+    "thumbnail_url": "https://i.ytimg.com/vi/C2BBKodAOFw/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Заняття 1 Розділ 1",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=C2BBKodAOFw",
+      "mapping_basis": "author_title",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  },
+  {
+    "id": 15,
+    "youtube_id": "nzcp6-asEsE",
+    "title": "Заняття 2 Розділ  2, 4",
+    "checked_at": "2026-11-13T17:24:58.756911+02:00",
+    "description": "",
+    "duration_seconds": 7424,
+    "thumbnail_url": "https://i.ytimg.com/vi/nzcp6-asEsE/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Заняття 2 Розділ  2, 4",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=nzcp6-asEsE",
+      "mapping_basis": "author_title",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  },
+  {
+    "id": 16,
+    "youtube_id": "1HfA9xoKsVE",
+    "title": "Заняття 3 Розділи 5, 6, 7, 24, 30, 34",
+    "checked_at": "2026-11-13T17:24:58.757741+02:00",
+    "description": "",
+    "duration_seconds": 8107,
+    "thumbnail_url": "https://i.ytimg.com/vi/1HfA9xoKsVE/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Заняття 3 Розділи 5, 6, 7, 24, 30, 34",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=1HfA9xoKsVE",
+      "mapping_basis": "author_title",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  },
+  {
+    "id": 17,
+    "youtube_id": "aa6Pmj6Lnss",
+    "title": "Заняття 4 Розділи 33.1, 33.2, 33.4",
+    "checked_at": "2026-11-13T17:24:58.760055+02:00",
+    "description": "",
+    "duration_seconds": 7617,
+    "thumbnail_url": "https://i.ytimg.com/vi/aa6Pmj6Lnss/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Заняття 4 Розділи 33.1, 33.2, 33.4",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=aa6Pmj6Lnss",
+      "mapping_basis": "author_title",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  },
+  {
+    "id": 18,
+    "youtube_id": "4n0C-D6cSfQ",
+    "title": "Заняття 5 Розділи 33.3, 33.6, 9",
+    "checked_at": "2026-11-13T17:24:58.761518+02:00",
+    "description": "",
+    "duration_seconds": 7187,
+    "thumbnail_url": "https://i.ytimg.com/vi/4n0C-D6cSfQ/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Заняття 5 Розділи 33.3, 33.6, 9",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=4n0C-D6cSfQ",
+      "mapping_basis": "author_title",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  },
+  {
+    "id": 19,
+    "youtube_id": "B5EIYGHOIHw",
+    "title": "Заняття 6 Розділи 33.5, 8",
+    "checked_at": "2026-11-13T17:24:58.762811+02:00",
+    "description": "",
+    "duration_seconds": 6563,
+    "thumbnail_url": "https://i.ytimg.com/vi/B5EIYGHOIHw/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Заняття 6 Розділи 33.5, 8",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=B5EIYGHOIHw",
+      "mapping_basis": "author_title",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  },
+  {
+    "id": 20,
+    "youtube_id": "AuScGp-de0A",
+    "title": "Заняття 7 Розділи 10, 11, 16",
+    "checked_at": "2026-11-13T17:24:58.764204+02:00",
+    "description": "",
+    "duration_seconds": 7342,
+    "thumbnail_url": "https://i.ytimg.com/vi/AuScGp-de0A/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Заняття 7 Розділи 10, 11, 16",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=AuScGp-de0A",
+      "mapping_basis": "author_title",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  },
+  {
+    "id": 21,
+    "youtube_id": "iWli9Iwd9SQ",
+    "title": "Заняття 8 Розділи 12, 13, 14, 15",
+    "checked_at": "2026-11-13T17:24:58.764882+02:00",
+    "description": "",
+    "duration_seconds": 6572,
+    "thumbnail_url": "https://i.ytimg.com/vi/iWli9Iwd9SQ/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Заняття 8 Розділи 12, 13, 14, 15",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=iWli9Iwd9SQ",
+      "mapping_basis": "author_title",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  },
+  {
+    "id": 22,
+    "youtube_id": "YULfWHqTo_U",
+    "title": "Заняття 9 Розділи 17, 18, 19, 20, 21, 22",
+    "checked_at": "2026-11-13T17:24:58.765783+02:00",
+    "description": "",
+    "duration_seconds": 7128,
+    "thumbnail_url": "https://i.ytimg.com/vi/YULfWHqTo_U/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Заняття 9 Розділи 17, 18, 19, 20, 21, 22",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=YULfWHqTo_U",
+      "mapping_basis": "author_title",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  },
+  {
+    "id": 23,
+    "youtube_id": "i4uReojV6OM",
+    "title": "Заняття 10 Розділи 23, 25, 26, 27, 28, 29, 3",
+    "checked_at": "2026-11-13T17:24:58.766888+02:00",
+    "description": "",
+    "duration_seconds": 6711,
+    "thumbnail_url": "https://i.ytimg.com/vi/i4uReojV6OM/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Заняття 10 Розділи 23, 25, 26, 27, 28, 29, 3",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=i4uReojV6OM",
+      "mapping_basis": "author_title",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  },
+  {
+    "id": 24,
+    "youtube_id": "rNwoH7R0m2I",
+    "title": "Заняття 11 Розділи 31, 32",
+    "checked_at": "2026-11-13T17:24:58.768132+02:00",
+    "description": "",
+    "duration_seconds": 5650,
+    "thumbnail_url": "https://i.ytimg.com/vi/rNwoH7R0m2I/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Заняття 11 Розділи 31, 32",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=rNwoH7R0m2I",
+      "mapping_basis": "author_title",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  },
+  {
+    "id": 25,
+    "youtube_id": "jiN_gq0SJmY",
+    "title": "Будова автомобіля",
+    "checked_at": "2026-11-13T17:24:58.768616+02:00",
+    "description": "",
+    "duration_seconds": 8567,
+    "thumbnail_url": "https://i.ytimg.com/vi/jiN_gq0SJmY/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Будова автомобіля",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=jiN_gq0SJmY",
+      "mapping_basis": "needs_review",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  },
+  {
+    "id": 26,
+    "youtube_id": "S6PG8fLn7lM",
+    "title": "Медицина",
+    "checked_at": "2026-11-13T17:24:58.768835+02:00",
+    "description": "",
+    "duration_seconds": 7702,
+    "thumbnail_url": "https://i.ytimg.com/vi/S6PG8fLn7lM/hqdefault.jpg",
+    "metadata_status": "youtube",
+    "embedding_status": "allowed",
+    "metadata_evidence": {
+      "title": "Медицина",
+      "oembed_url": "https://www.youtube.com/oembed",
+      "source_url": "https://www.youtube.com/watch?v=S6PG8fLn7lM",
+      "mapping_basis": "needs_review",
+      "description_available": false,
+      "caption_text_available": false
+    }
+  }
+]

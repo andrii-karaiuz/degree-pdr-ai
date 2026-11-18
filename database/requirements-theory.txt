@@ -1,0 +1,2 @@
+# Import-time HTML parser; the backend itself uses PostgreSQL only.
+beautifulsoup4==4.15.0

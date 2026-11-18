@@ -1,0 +1,858 @@
+[
+  {
+    "source_key": "51:41",
+    "question_id": 2076,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Порівняно повний текст, усі варіанти та локальні нормативні витяги; ілюстрацію, якщо є, переглянуто.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n711",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2450",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2451",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2457",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2458",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2477",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2500",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF#Text"
+    ]
+  },
+  {
+    "source_key": "52:53",
+    "question_id": 2131,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Порівняно повний текст, усі варіанти та локальні нормативні витяги; ілюстрацію, якщо є, переглянуто.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n711",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2450",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2451",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2457",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2458",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2477",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2500",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF#Text"
+    ]
+  },
+  {
+    "source_key": "54:9",
+    "question_id": 2197,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Порівняно повний текст, усі варіанти та локальні нормативні витяги; ілюстрацію, якщо є, переглянуто.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n682",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n695",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n697",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n1932",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n1933",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n1934",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n1935",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF#Text"
+    ]
+  },
+  {
+    "source_key": "54:14",
+    "question_id": 2202,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Порівняно повний текст, усі варіанти та локальні нормативні витяги; ілюстрацію, якщо є, переглянуто.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n842",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n887",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n896",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n899",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF#Text"
+    ]
+  },
+  {
+    "source_key": "55:4",
+    "question_id": 2227,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Пункт 9.8 вимагає ближнє світло і для організованих груп дітей, і поза населеними пунктами за відсутності ДХВ. Правильна сукупна відповідь №4 («2 і 3»), а не лише №2. Оригінальний PDF-ключ теж містить №2. Порівняно повний текст, усі варіанти та локальні нормативні витяги; ілюстрацію, якщо є, переглянуто.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n432",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n435",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n1382",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF#Text"
+    ]
+  },
+  {
+    "source_key": "35:20",
+    "question_id": 1478,
+    "status": "insufficient_sources",
+    "has_learning_text": true,
+    "reason": "Обмеження застосування й відмінність від універсальної поради прямо наведені в навчальному тексті.",
+    "sources": []
+  },
+  {
+    "source_key": "35:38",
+    "question_id": 1496,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Не знайдено первинного дослідження, яке підтверджує саме недооцінювання швидкості зустрічного автомобіля одночасно вночі та в похмуру погоду. Дослідження контрасту/власної швидкості не доводять це конкретне твердження.",
+    "sources": []
+  },
+  {
+    "source_key": "35:47",
+    "question_id": 1505,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Категоричність «завжди» не підтверджена дослідженнями; ефект сприйняття швидкості залежить від умов.",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3479833/"
+    ]
+  },
+  {
+    "source_key": "35:147",
+    "question_id": 1605,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Те саме непідтверджене узагальнення щодо зустрічного автомобіля, що у 35:38. Не можна замінити його доказами про власну швидкість або назвати закономірність без умов спостереження.",
+    "sources": []
+  },
+  {
+    "source_key": "36:8",
+    "question_id": 1637,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Стаття 122-4: громадські роботи у варіанті 1 не відповідають чинній санкції.",
+    "sources": [
+      "https://npm.ombudsman.gov.ua/wp-content/uploads/2026/02/kodeks-ukrayiny-pro-administratyvni-pravoporushennya.pdf#page=99",
+      "https://npm.ombudsman.gov.ua/wp-content/uploads/2026/02/kodeks-ukrayiny-pro-administratyvni-pravoporushennya.pdf"
+    ]
+  },
+  {
+    "source_key": "37:16",
+    "question_id": 1653,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Повний розбір конкретних варіантів. Для заблокованих карток потрібне уточнення умови або ключа; змін у банку немає.",
+    "sources": [
+      "https://moz.gov.ua/uploads/8/40962-dn_441_09032022_dod4.pdf#page=2"
+    ]
+  },
+  {
+    "source_key": "37:22",
+    "question_id": 1659,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Повний розбір конкретних варіантів. Для заблокованих карток потрібне уточнення умови або ключа; змін у банку немає.",
+    "sources": [
+      "https://moz.gov.ua/uploads/8/40971-dn_441_09032022_dod18.pdf#page=2"
+    ]
+  },
+  {
+    "source_key": "37:23",
+    "question_id": 1660,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Повний розбір конкретних варіантів. Для заблокованих карток потрібне уточнення умови або ключа; змін у банку немає.",
+    "sources": [
+      "https://moz.gov.ua/uploads/8/40960-dn_441_09032022_dod10.pdf#page=1"
+    ]
+  },
+  {
+    "source_key": "37:26",
+    "question_id": 1663,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Повний розбір конкретних варіантів. Для заблокованих карток потрібне уточнення умови або ключа; змін у банку немає.",
+    "sources": [
+      "https://moz.gov.ua/uploads/8/40957-dn_441_09032022_dod6.pdf#page=1"
+    ]
+  },
+  {
+    "source_key": "41:3",
+    "question_id": 1751,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Для інтервалу 6000 км потрібна конкретна модель і сервісний графік мотоцикла. Доступні загальні настанови Honda не підтверджують такого універсального інтервалу перевірки зчеплення.",
+    "sources": [
+      "https://yume-honda.com.ua/images/upload/files/ab/e5/6b4216a7ffbedbd9a582d0502d2d6f1960c8829d3e5ab.pdf#page=5"
+    ]
+  },
+  {
+    "source_key": "41:5",
+    "question_id": 1753,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Не знайдено методики виробника, що дозволяє визначати воду в довільній гальмівній рідині саме за густиною. Потрібні тип рідини, температура й метод; не підмінено густину електропровідністю чи температурою кипіння.",
+    "sources": []
+  },
+  {
+    "source_key": "43:4",
+    "question_id": 1785,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Потрібне підтвердження техніки корекції сильного пориву з урахуванням мотоцикла. Ключ включає небезпечне безумовне «наскільки це можливо нахиліть»; не можна перетворювати це на пораду максимального нахилу.",
+    "sources": []
+  },
+  {
+    "source_key": "43:9",
+    "question_id": 1790,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Потрібно визначити, чи йдеться про вже нахилений мотоцикл і можливість його вирівняти. Офіційний мотоциклетний посібник допускає обережне гальмування на слизькому; він не підтверджує безумовну заборону будь-якого гальмування з варіанта 3.",
+    "sources": [
+      "https://msf-usa.org/wp-content/uploads/2023/02/motorcycle-operator-manual.pdf#page=27"
+    ]
+  },
+  {
+    "source_key": "43:34",
+    "question_id": 1815,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Умова прямо задає коляску справа. Її колесо схильне підійматися в правому, а не лівому повороті. Гальмування без гальма коляски може тягнути вліво. Тому правильний варіант №2, а не «1 і 2» (№3). Помилкове формулювання й ключ є в оригінальному джерелі. Підтверджено напрямок ризику підняття правої коляски: правий поворот. Відкритий аудит ключа 3 проти змістовно обґрунтованого 2.",
+    "sources": [
+      "https://open.alberta.ca/dataset/d66a9083-ffd6-44c9-9547-ed2afdccee78/resource/43172645-6d54-4f86-a9f1-27860bed2ec1/download/tran-riders-guide-2023-04.pdf"
+    ]
+  },
+  {
+    "source_key": "44:4",
+    "question_id": 1819,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Програма №229 підтверджує навчання на майданчику, рух назад і керування у темряві, але не знайдено прямої обов’язкової вимоги для кожного учня B відпрацьовувати саме майданчик у темну пору. Поєднаний ключ потребує точної програми вправ.",
+    "sources": []
+  },
+  {
+    "source_key": "46:2",
+    "question_id": 1866,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Стаття 266: відеозапис, свідки — коли його застосування неможливе. Ключ незмінний.",
+    "sources": [
+      "https://mka.court.gov.ua/userfiles/media/new_folder_for_uploads/sud4812/sud4812/Uzagal%20Verh%20Sud.pdf#page=9",
+      "https://ccu.gov.ua/sites/default/files/docs/146_22_2021.pdf"
+    ]
+  },
+  {
+    "source_key": "46:3",
+    "question_id": 1867,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Умова не розрізняє поверхневу перевірку, адміністративний огляд і кримінальний обшук автомобіля. Для них різні підстави й умови; стверджувати, що для будь-якого огляду обов’язкові два поняті, не можна.",
+    "sources": [
+      "https://legalaid.gov.ua/bez-kategoriyi/administratyvne-zatrymannya-organamy-vnutrishnih-sprav-shho-potribno-znaty/"
+    ]
+  },
+  {
+    "source_key": "46:4",
+    "question_id": 1868,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Стаття 264: особистий огляд і огляд речей мають різні умови. Не можна поширити 2 понятих на будь-який огляд речей.",
+    "sources": [
+      "https://legalaid.gov.ua/bez-kategoriyi/administratyvne-zatrymannya-organamy-vnutrishnih-sprav-shho-potribno-znaty/",
+      "https://zakon.rada.gov.ua/laws/show/80732-10#Text"
+    ]
+  },
+  {
+    "source_key": "46:9",
+    "question_id": 1873,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Об’єднаний варіант включає застарілу безумовну вимогу двох свідків.",
+    "sources": [
+      "https://mka.court.gov.ua/userfiles/media/new_folder_for_uploads/sud4812/sud4812/Uzagal%20Verh%20Sud.pdf#page=9",
+      "https://ccu.gov.ua/sites/default/files/docs/146_22_2021.pdf"
+    ]
+  },
+  {
+    "source_key": "47:6",
+    "question_id": 1879,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Не знайдено перевіреного джерела, яке доводить категоричне невпливання освіти на час реакції в усіх умовах. Освіта не є прямим фізіологічним чинником, але це не тотожне доказу нульового впливу навчання чи досвіду.",
+    "sources": []
+  },
+  {
+    "source_key": "48:51",
+    "question_id": 1931,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Редакція з 26.07.2026: 56 год керування, середній робочий час 48 год. Ключ 2 залишено; погодження заблоковане.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "48:52",
+    "question_id": 1932,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Звичайні 9 год не є абсолютним максимумом; дозволені продовження до 10 год. Питання містить стару конструкцію норми.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "48:53",
+    "question_id": 1933,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Стара спеціальна 8-годинна межа не відтворена в новій редакції №340. Погодження заблоковане.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "48:54",
+    "question_id": 1934,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Застаріла спеціальна норма без підтвердження в редакції з 26.07.2026.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "48:55",
+    "question_id": 1935,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Застарілий тижневий ліміт керування 48 год; нова редакція 56 год. Не змінює ключ у банку.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "48:59",
+    "question_id": 1939,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Для домкрата безпечне місце визначає виробник автомобіля, а не лише близькість до маточини. Немає моделі/схеми опорних точок; варіант 1 не можна видавати за універсальну інструкцію піднімання.",
+    "sources": []
+  },
+  {
+    "source_key": "48:64",
+    "question_id": 1944,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Нова редакція: звичайний відпочинок 11 год, скорочений від 9 год; у варіантах 10/12.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "48:67",
+    "question_id": 1947,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Тривалість 45 хв правильна, момент обов’язкової перерви в умові застарів: 4 замість 4,5 год.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "48:68",
+    "question_id": 1948,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Умова не розрізняє 9-годинний звичайний день та 10-годинне продовження.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "48:85",
+    "question_id": 1965,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Потрібна схема дозволених точок піднімання конкретного автомобіля. Формула «якнайближче до колеса» без такої точки може пошкодити кузов; загальна настанова не обґрунтовує ключ як самодостатню інструкцію.",
+    "sources": []
+  },
+  {
+    "source_key": "49:22",
+    "question_id": 1990,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Не вказано конструкцію чи модель безпроміжкового зчіпного пристрою. Потрібна таблиця підбору виробника з D/Dc/V/S та геометрією; каталог типів RINGFEDER не доводить, що довжина причепа ніколи не впливає на підбір.",
+    "sources": []
+  },
+  {
+    "source_key": "49:23",
+    "question_id": 1991,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Умова змішує назви деталей гакового і пальцевого пристроїв, не даючи моделі або кресленика. Схема гакового RINGFEDER не доводить однозначності саме напрямного фланця проти підйомного приладдя шкворня.",
+    "sources": []
+  },
+  {
+    "source_key": "49:27",
+    "question_id": 1995,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Індивідуальний технічний розбір. Граничні режими, конструктивні винятки та потребу заводського регламенту не підмінено універсальними числами.",
+    "sources": [
+      "https://ford-vidi.com.ua/uploads/dcsite/files/ford/operating-instructions/Ford%20Mondeo%20UM%20FEB2015%20UA%20Preview_compressed.pdf#page=44"
+    ]
+  },
+  {
+    "source_key": "49:33",
+    "question_id": 2001,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Індивідуальний технічний розбір. Граничні режими, конструктивні винятки та потребу заводського регламенту не підмінено універсальними числами.",
+    "sources": [
+      "https://web.posibnyky.vntu.edu.ua/fmbt/avto3_zelinskij_metodvkaz_labrob_avtomob1/p2.html"
+    ]
+  },
+  {
+    "source_key": "49:36",
+    "question_id": 2004,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Індивідуальний технічний розбір. Граничні режими, конструктивні винятки та потребу заводського регламенту не підмінено універсальними числами.",
+    "sources": []
+  },
+  {
+    "source_key": "50:3",
+    "question_id": 2026,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Частину 2 статті 53 виключено Законом №4337-IX; стара вимога трьох років не підтверджена чинною статтею.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/2344-14#Text"
+    ]
+  },
+  {
+    "source_key": "51:10",
+    "question_id": 2045,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Низькошвидкісний поріг ABS залежить від моделі. Не знайдено інструкції конкретної системи, що підтверджує саме 10 км/год; загальну цифру не можна переносити на всі вантажівки.",
+    "sources": []
+  },
+  {
+    "source_key": "51:29",
+    "question_id": 2064,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Помилково змішано загальну ширину 2,6 м із величиною виступу вантажу.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n711",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2450",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2451",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2457",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2458",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2477",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2500",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF#Text"
+    ]
+  },
+  {
+    "source_key": "51:35",
+    "question_id": 2070,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Ключ №2 радить привідкрити гарячу систему охолодження. Інструкція виробника забороняє це через ризик опіку: слід дочекатися охолодження, як у варіанті №3. Оригінальні PDF також містять ключ №2; імпорт його відтворив. Виправлення потребує підтвердження. Існуючий відкритий аудит: ключ 2 проти безпечного варіанта 3. Банк не змінено.",
+    "sources": [
+      "https://ford-vidi.com.ua/uploads/dcsite/files/ford/operating-instructions/Ford%20Mondeo%20UM%20FEB2015%20UA%20Preview_compressed.pdf#page=42",
+      "https://www.ford.co.uk/support/how-tos/owner-resources/vehicle-maintenance/how-to-check-and-add-engine-coolant"
+    ]
+  },
+  {
+    "source_key": "52:11",
+    "question_id": 2089,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Знак 5.3 не підтверджує розділювальної смуги. Мікроавтобуси виключені з підпункту 12.6(г); застосовують 12.6(ґ) за конструкцією дороги.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2146",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n505",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n512",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF#Text"
+    ]
+  },
+  {
+    "source_key": "52:21",
+    "question_id": 2099,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Екіпаж: мінімум 9 год у 30-годинному періоді, а не 8 год.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "52:24",
+    "question_id": 2102,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Умова: 4 год; чинна норма: 4 год 30 хв. Ключ не змінено.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "52:25",
+    "question_id": 2103,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Змішано робочий час і час керування; 90 год — тільки керування.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "52:26",
+    "question_id": 2104,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Ключ відсилає до старого порога 4 год замість 4 год 30 хв.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "52:29",
+    "question_id": 2107,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Стара підстава у статті 53 вилучена. Не змінює ключ і не стверджує відсутність усіх інших вимог до допуску.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/2344-14#Text"
+    ]
+  },
+  {
+    "source_key": "52:30",
+    "question_id": 2108,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Редакція 2026: 9 год у 30 год, ключ указує старі 8 год.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "52:31",
+    "question_id": 2109,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "56 год — керування; умова питає про загальний робочий час.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "52:33",
+    "question_id": 2111,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "10 год — застарілий загальний мінімум; чинна система 11/9 год.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "52:42",
+    "question_id": 2120,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Після 26.07.2026 тижневе керування 56 год; варіанти застаріли.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "52:45",
+    "question_id": 2123,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Невідповідність актуальній редакції Положення №340.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "52:49",
+    "question_id": 2127,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Автобус потрібно піднімати в передбачених виробником точках. Без моделі та інструкції не можна обґрунтувати місце лише словами «якнайближче до колеса».",
+    "sources": []
+  },
+  {
+    "source_key": "52:54",
+    "question_id": 2132,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Варіанти не містять чинних 4,5 год керування.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "52:55",
+    "question_id": 2133,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Число 45 хв підтримується, чотиригодинна умова застаріла.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "52:60",
+    "question_id": 2138,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Розбіжність включної межі: у законі понад 500 км, у варіанті 500 км і більше.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/2344-14#Text"
+    ]
+  },
+  {
+    "source_key": "52:62",
+    "question_id": 2140,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Стара 8-годинна межа екіпажного відпочинку.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "52:63",
+    "question_id": 2141,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Конфлікт із чинними 11 год звичайного та 9 год скороченого щоденного відпочинку.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0098-26#Text"
+    ]
+  },
+  {
+    "source_key": "53:17",
+    "question_id": 2161,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Індивідуально розібрано конкретні варіанти; взаємозв’язок конструктивних елементів пояснено без зміни ключа.",
+    "sources": [
+      "https://ford-vidi.com.ua/uploads/dcsite/files/ford/operating-instructions/Ford%20Mondeo%20UM%20FEB2015%20UA%20Preview_compressed.pdf#page=44"
+    ]
+  },
+  {
+    "source_key": "53:22",
+    "question_id": 2166,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Індивідуально розібрано конкретні варіанти; взаємозв’язок конструктивних елементів пояснено без зміни ключа.",
+    "sources": []
+  },
+  {
+    "source_key": "53:29",
+    "question_id": 2173,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Індивідуально розібрано конкретні варіанти; взаємозв’язок конструктивних елементів пояснено без зміни ключа.",
+    "sources": [
+      "https://web.posibnyky.vntu.edu.ua/fmbt/avto3_zelinskij_metodvkaz_labrob_avtomob1/p2.html"
+    ]
+  },
+  {
+    "source_key": "53:37",
+    "question_id": 2181,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "16.11.2026: користувач особисто перевірив 53:37 і залишив №3 «Камерні і безкамерні». У PDF ГСЦ номер №37 розташований на с. 10, відповідь у продовженні таблиці на с. 11 — №2. Розбіжність залишається відкритою для уточнення. №3 не є офіційно підтвердженим цією таблицею ключем; відповіді в БД не змінено. Офіційна таблиця ключів ГСЦ: номер 37 на с. 10, відповідь у продовженні на с. 11 — 2. У PostgreSQL збережено 3 за особистим рішенням користувача. Конфлікт відкритий; публікаційне погодження заблоковане. Для самостійної публікації технічного пояснення потрібне перевірене профільне джерело, окрім переліку запитань.",
+    "sources": []
+  },
+  {
+    "source_key": "54:13",
+    "question_id": 2201,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "ПДР відсилають до встановлених норм і доступних місць, а постанова №1128 містить інші мінімальні вимоги залежно від маси. Для безумовних двох вогнегасників із заданим розміщенням потрібні клас автобуса та точна чинна технічна норма.",
+    "sources": []
+  },
+  {
+    "source_key": "54:15",
+    "question_id": 2203,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Недостатні умови щодо класу відновлення шин; інший варіант використовує неправильний загальний поріг маси автобуса 3,5 т замість 5 т.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n842",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n887",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n896",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n899",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF#Text"
+    ]
+  },
+  {
+    "source_key": "54:16",
+    "question_id": 2204,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Застарілий документ «талон» замість протоколу перевірки технічного стану; 31.3 вимагає проходження ОТК.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n836",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n838",
+      "https://zakon.rada.gov.ua/laws/show/137-2012-%D0%BF#Text"
+    ]
+  },
+  {
+    "source_key": "54:19",
+    "question_id": 2207,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Пункт 43: до 14 років, а не до 10; у 54:23 банк уже використовує межу 14.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/176-97-%D0%BF#Text"
+    ]
+  },
+  {
+    "source_key": "54:20",
+    "question_id": 2208,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Не знайдено чинної загальної норми, яка наказує висаджувати всіх пасажирів при будь-якій ДТП незалежно від небезпеки виходу, травм і зовнішньої обстановки. Потрібне уточнення сценарію; безумовну пораду не створено.",
+    "sources": []
+  },
+  {
+    "source_key": "54:33",
+    "question_id": 2220,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Наявна прив’язка статті 40 веде до переліку заборон для таксі. Конфлікт джерела й суб’єкта норми, а не автоматичне твердження, що автобусу дозволено перелічене.",
+    "sources": [
+      "https://mininfra.gov.ua/diialnist/napriamy/avtomobilnyi-ta-miskyi-transport/vnutrishni-pasazhyrski-perevezennia/informatsiia-shchodo-prav-ta-oboviazkiv-vodiiv-pereviznykiv-i-pasazhyriv-pid-chas-korystuvannia-posluhamy-avtomobilnoho-pasazhyrskoho-transportu",
+      "https://zakon.rada.gov.ua/laws/show/2344-14#Text"
+    ]
+  },
+  {
+    "source_key": "54:34",
+    "question_id": 2221,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Питання базується на вилученій частині 2 статті 53; ключ не змінено.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/2344-14#Text"
+    ]
+  },
+  {
+    "source_key": "55:16",
+    "question_id": 2239,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Ключ «у будь-якому випадку» потребує нормативного підтвердження. Евакуація за загрози потрібна, але вихід може бути небезпечним через рух, вогонь або травми; не підмінено це твердженням, якого немає у 2.10 ПДР.",
+    "sources": []
+  },
+  {
+    "source_key": "55:24",
+    "question_id": 2247,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Ключ №2 радить привідкрити гарячу систему охолодження. Інструкція виробника забороняє це через ризик опіку: слід дочекатися охолодження, як у варіанті №3. Оригінальні PDF також містять ключ №2; імпорт його відтворив. Виправлення потребує підтвердження. Підтверджене застереження виробника суперечить ключу 2; можливий правильний 3. Жодного виправлення банку.",
+    "sources": [
+      "https://ford-vidi.com.ua/uploads/dcsite/files/ford/operating-instructions/Ford%20Mondeo%20UM%20FEB2015%20UA%20Preview_compressed.pdf#page=42",
+      "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?ProcUid=G1873566&Uid=G1873565&buildtype=web&countryCode=USA&div=f&languageCode=en&moidRef=G539654&userMarket=USA&vFilteringEnabled=False&variantid=6152"
+    ]
+  },
+  {
+    "source_key": "55:26",
+    "question_id": 2249,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Не названо модель ABS автобуса. Порогове значення 10 км/год не підтверджується як універсальне для всіх антиблокувальних систем; потрібен посібник виробника.",
+    "sources": []
+  },
+  {
+    "source_key": "56:4",
+    "question_id": 2257,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "110 км/год залежить від конструкції дороги за 12.6(ґ), якої в умові немає. Немає підстав домислювати розділювальну смугу.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n2146",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n505",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print#n512",
+      "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF#Text"
+    ]
+  },
+  {
+    "source_key": "59:4",
+    "question_id": 2286,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Усі перелічені фактори можуть сприяти перекиданню, але для слова «найчастіше» потрібна статистика з визначеною вибіркою. Джерело такої частотної оцінки для причепів не знайдено.",
+    "sources": []
+  },
+  {
+    "source_key": "60:9",
+    "question_id": 2306,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "У перевірених загальнодержавних правилах №36 та №1735 не знайдено межі саме 0,3 м. Місцеві правила вимагають під’їхати якомога ближче; не підмінено їх точною відстанню без нормативної підстави.",
+    "sources": []
+  },
+  {
+    "source_key": "61:3",
+    "question_id": 2318,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Правила №36 називають противідкотний упор, але не підтверджують тут кількість два й поріг маси тролейбуса 3,5 т. Потрібна чинна норма комплектування або інструкція конкретного рухомого складу.",
+    "sources": []
+  },
+  {
+    "source_key": "61:6",
+    "question_id": 2321,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Не знайдено норми, яка безумовно вимагає саме два вогнегасники для кожного тролейбуса з указаним розміщенням. №36 вимагає екіпірування вогнегасником; кількість/місця потрібно звірити з документацією типу.",
+    "sources": []
+  },
+  {
+    "source_key": "61:7",
+    "question_id": 2322,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Потрібні тип трамвайного вагона, кількість секцій та норма комплектування. Загальне оснащення за №36 не доводить рівно двох вогнегасників для будь-якого вагона; число не вигадано.",
+    "sources": []
+  },
+  {
+    "source_key": "62:3",
+    "question_id": 2325,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Наявна картка не має джерела для точного комбінованого переліку щодо трамвая. Перелік зі статті 40 для таксі не можна переносити; потрібні чинні правила користування й умови пакування небезпечних предметів.",
+    "sources": []
+  },
+  {
+    "source_key": "62:4",
+    "question_id": 2326,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Не підтверджено точну правову підставу комбінованого переліку для тролейбуса та винятки щодо безпечно упакованих предметів. Норми про таксі не використано як доказ для іншого транспорту.",
+    "sources": []
+  },
+  {
+    "source_key": "62:14",
+    "question_id": 2336,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Безумовне «у будь-якому разі» не підтверджене перевіреними правилами експлуатації трамвая. Потрібно врахувати контактну мережу, місце виходу та стан потерпілих; 2.10 ПДР не містить такої універсальної команди.",
+    "sources": []
+  },
+  {
+    "source_key": "62:15",
+    "question_id": 2337,
+    "status": "insufficient_sources",
+    "has_learning_text": false,
+    "reason": "Не знайдено універсального обов’язку виходу всіх пасажирів після будь-якої ДТП тролейбуса. Потрібні умови загрози та електробезпеки; безпечний алгоритм не можна замінити безумовним ключем.",
+    "sources": []
+  },
+  {
+    "source_key": "63:6",
+    "question_id": 2344,
+    "status": "conflict",
+    "has_learning_text": true,
+    "reason": "Неясно, яка частина не має гальм; буквальна умова суперечить допуску до руху. Не підмінено її вигаданим звичайним причепом.",
+    "sources": [
+      "https://zakon.rada.gov.ua/laws/show/z0353-20#Text"
+    ]
+  }
+]

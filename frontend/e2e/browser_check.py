@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright,expect
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
 from backend.app.config import Settings
 from backend.tests.test_database_api import snapshot
-MUTABLE={'anonymous_profile','learning_run','learning_run_question','learning_attempt','learning_bookmark'}
+MUTABLE={'anonymous_profile','learning_run','learning_run_question','learning_attempt','learning_bookmark','exam_attempt','regulation_bookmark','regulation_progress','regulation_preference'}
 def bank_snapshot(conn):return {k:v for k,v in snapshot(conn).items() if k not in MUTABLE}
 
 
@@ -51,13 +51,14 @@ def run():
             assert result['history_saved'] is True
             return result
         try:
-            page.goto('http://127.0.0.1:5173');expect(page.locator('.feature-count')).to_contain_text('65 тем')
-            expect(page.locator('.splash-screen')).to_have_count(0);expect(page.locator('.format-card')).to_have_count(6);page.screenshot(path=str(out/'home-desktop.png'),full_page=True)
-            for tab in ['Теорія','Іспит']:
+            page.goto('http://127.0.0.1:5173');expect(page.locator('.feature-count')).to_contain_text('72 теми')
+            expect(page.locator('.splash-screen')).to_have_count(0);expect(page.locator('.format-card')).to_have_count(7);page.screenshot(path=str(out/'home-desktop.png'),full_page=True)
+            for tab in ['Теорія']:
                 page.get_by_role('button',name=tab,exact=True).click();expect(page.locator('.placeholder-card')).to_be_visible()
+            page.get_by_role('button',name='Іспит',exact=True).click();expect(page.locator('[data-screen="exam-intro"]')).to_be_visible()
             page.get_by_role('button',name='Параметри',exact=True).click();expect(page.locator('.settings-category-row')).to_be_visible()
-            page.get_by_role('button',name='Тести',exact=True).click();passed('four_navigation_tabs_and_seven_formats')
-            page.get_by_role('button',name='За темами',exact=True).click();expect(page.locator('.topic-row')).to_have_count(65)
+            page.get_by_role('button',name='Тести',exact=True).click();passed('four_navigation_tabs_and_eight_formats')
+            page.get_by_role('button',name='За темами',exact=True).click();expect(page.locator('.topic-row')).to_have_count(72)
             passed('all_65_real_topics_loaded')
             select_topic('29');expect(page.locator('.answer-option.correct')).to_have_count(0)
             result=choose(1);first_correct=result['is_correct']

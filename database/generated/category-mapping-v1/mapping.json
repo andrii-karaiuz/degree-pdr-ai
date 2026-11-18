@@ -1,0 +1,1598 @@
+{
+  "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+  "source_bank_sha256": "4842e1f5c5a29a71844a9e06491f5a639b86640596029483d5eb67b57e5b5344",
+  "category_codes": [
+    "A",
+    "A1",
+    "B",
+    "B1",
+    "BE",
+    "C",
+    "C1",
+    "CE",
+    "C1E",
+    "D",
+    "D1",
+    "DE",
+    "D1E",
+    "T"
+  ],
+  "topics": [
+    {
+      "topic_code": "1",
+      "source_heading": "ЗАГАЛЬНІ ПОЛОЖЕННЯ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 1,
+      "end_exclusive": {
+        "page": 15,
+        "top": 96.97476377952808
+      },
+      "question_count": 79,
+      "active_count": 79,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/1.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.401489+00:00",
+        "crop_sha256": "892e5276cc7df0a0ba766a11a8549e5f3d46a2ab71e48aea3dd79596a95e5b59"
+      }
+    },
+    {
+      "topic_code": "2",
+      "source_heading": "ОБОВ'ЯЗКИ І ПРАВА ВОДІЇВ МЕХАНІЧНИХ ТРАНСПОРТНИХ ЗАСОБІВ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 15,
+      "end_exclusive": {
+        "page": 25,
+        "top": 341.17476377952806
+      },
+      "question_count": 37,
+      "active_count": 37,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/2.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.401684+00:00",
+        "crop_sha256": "54af809ee68ddf2cb3ecc726cad3681f0edc1211b96d85a23673b2c206522b6a"
+      }
+    },
+    {
+      "topic_code": "3",
+      "source_heading": "РУХ ТРАНСПОРТНИХ ЗАСОБІВ ІЗ СПЕЦІАЛЬНИМИ СИГНАЛАМИ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 25,
+      "end_exclusive": {
+        "page": 30,
+        "top": 348.92476377952806
+      },
+      "question_count": 16,
+      "active_count": 16,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/3.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.401833+00:00",
+        "crop_sha256": "00ca5455eca0b6463083df674d2c8fe5b409b46afcb639b7979dee4babe3fb5e"
+      }
+    },
+    {
+      "topic_code": "4",
+      "source_heading": "ОБОВ'ЯЗКИ І ПРАВА ПІШОХОДІВ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 30,
+      "end_exclusive": {
+        "page": 35,
+        "top": 623.774763779528
+      },
+      "question_count": 26,
+      "active_count": 26,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/4.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.401965+00:00",
+        "crop_sha256": "34d128692b1d7594d945b9901e59510955561553e75d0a9492114041073dfd10"
+      }
+    },
+    {
+      "topic_code": "5",
+      "source_heading": "ОБОВ'ЯЗКИ І ПРАВА ПАСАЖИРІВ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 35,
+      "end_exclusive": {
+        "page": 39,
+        "top": 293.77476377952803
+      },
+      "question_count": 16,
+      "active_count": 16,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/5.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.402092+00:00",
+        "crop_sha256": "ff86f2afee08251c3dbdbf68f336198d97c4fbb7c4a2100556e9cb85794f1eb2"
+      }
+    },
+    {
+      "topic_code": "6",
+      "source_heading": "ВИМОГИ ДО ВЕЛОСИПЕДИСТІВ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 39,
+      "end_exclusive": {
+        "page": 44,
+        "top": 129.47476377952808
+      },
+      "question_count": 22,
+      "active_count": 22,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/6.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.402274+00:00",
+        "crop_sha256": "7bb20d5b3da82157ed69d60401f8bd0c1a1ce1849736c72f1c00695c5e2a29da"
+      }
+    },
+    {
+      "topic_code": "7",
+      "source_heading": "ВИМОГИ ДО ОСІБ, ЯКІ КЕРУЮТЬ ГУЖОВИМ ТРАНСПОРТОМ, І ПОГОНИЧІВ ТВАРИН",
+      "scope": "common",
+      "categories": [],
+      "source_page": 44,
+      "end_exclusive": {
+        "page": 45,
+        "top": 371.224763779528
+      },
+      "question_count": 8,
+      "active_count": 8,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/7.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.402448+00:00",
+        "crop_sha256": "509c087823a61a5041d17a8ccdf7f26af075ebe6222fae57590cc24ec5c9a7b2"
+      }
+    },
+    {
+      "topic_code": "8.1",
+      "source_heading": "РЕГУЛЮВАННЯ ДОРОЖНЬОГО РУХУ (РЕГУЛЬОВАНІ ПЕРЕХРЕСТЯ)",
+      "scope": "common",
+      "categories": [],
+      "source_page": 45,
+      "end_exclusive": {
+        "page": 69,
+        "top": 145.22476377952808
+      },
+      "question_count": 84,
+      "active_count": 84,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/8.1.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.402601+00:00",
+        "crop_sha256": "1d84bd0b6e04abb8877b9ccfffbbe58a3f63b6975b5d069c3a9c97ae4dad9c54"
+      }
+    },
+    {
+      "topic_code": "8.2",
+      "source_heading": "РЕГУЛЮВАННЯ ДОРОЖНЬОГО РУХУ (НЕРЕГУЛЬОВАНІ ПЕРЕХРЕСТЯ)",
+      "scope": "common",
+      "categories": [],
+      "source_page": 69,
+      "end_exclusive": {
+        "page": 70,
+        "top": 536.2247637795281
+      },
+      "question_count": 7,
+      "active_count": 7,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/8.2.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.402845+00:00",
+        "crop_sha256": "f3fbe59ea7d2a36aeb57d321b46d7db4992dcb2d6cedccc3c5ffdd3431ae4b64"
+      }
+    },
+    {
+      "topic_code": "9",
+      "source_heading": "ПОПЕРЕДЖУВАЛЬНІ СИГНАЛИ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 70,
+      "end_exclusive": {
+        "page": 82,
+        "top": 716.824763779528
+      },
+      "question_count": 60,
+      "active_count": 60,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/9.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.403012+00:00",
+        "crop_sha256": "2f184e1f90826caca4409ef47f87c39e9ce3f86a69f700254341e2523af48968"
+      }
+    },
+    {
+      "topic_code": "10",
+      "source_heading": "ПОЧАТОК РУХУ ТА ЗМІНА ЙОГО НАПРЯМКУ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 82,
+      "end_exclusive": {
+        "page": 103,
+        "top": 319.574763779528
+      },
+      "question_count": 76,
+      "active_count": 76,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/10.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.403163+00:00",
+        "crop_sha256": "4a3993a08cd5766e340103a21082c09a56f6940fa27f19c41062d33aee414255"
+      }
+    },
+    {
+      "topic_code": "11",
+      "source_heading": "РОЗТАШУВАННЯ ТРАНСПОРТНИХ ЗАСОБІВ НА ДОРОЗІ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 103,
+      "end_exclusive": {
+        "page": 112,
+        "top": 418.87476377952805
+      },
+      "question_count": 39,
+      "active_count": 39,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/11.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.403317+00:00",
+        "crop_sha256": "3cbc82e286211f6533d95e0c46243b4f78cbecebe3ff109503396167502c1d94"
+      }
+    },
+    {
+      "topic_code": "12",
+      "source_heading": "ШВИДКІСТЬ РУХУ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 112,
+      "end_exclusive": {
+        "page": 124,
+        "top": 297.424763779528
+      },
+      "question_count": 41,
+      "active_count": 41,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/12.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.403468+00:00",
+        "crop_sha256": "524bcdf62036174ac9758ea1bc0587cacdb38a2fcf636a2a6869918ec98b24a5"
+      }
+    },
+    {
+      "topic_code": "13",
+      "source_heading": "ДИСТАНЦІЯ, ІНТЕРВАЛ, ЗУСТРІЧНИЙ РОЗ'ЇЗД",
+      "scope": "common",
+      "categories": [],
+      "source_page": 124,
+      "end_exclusive": {
+        "page": 128,
+        "top": 48.42476377952801
+      },
+      "question_count": 13,
+      "active_count": 13,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/13.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.403663+00:00",
+        "crop_sha256": "7d09933773b2c9db3c9be5902ebf97777b63bbb53d3ad2d96dfe17f501270db7"
+      }
+    },
+    {
+      "topic_code": "14",
+      "source_heading": "ОБГІН",
+      "scope": "common",
+      "categories": [],
+      "source_page": 128,
+      "end_exclusive": {
+        "page": 144,
+        "top": 507.87476377952805
+      },
+      "question_count": 56,
+      "active_count": 56,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/14.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.403834+00:00",
+        "crop_sha256": "82402214a1a1802de457a7325cc6dc8b4292275c12be4fa204ff45272aedda4e"
+      }
+    },
+    {
+      "topic_code": "15",
+      "source_heading": "ЗУПИНКА І СТОЯНКА",
+      "scope": "common",
+      "categories": [],
+      "source_page": 144,
+      "end_exclusive": {
+        "page": 173,
+        "top": 514.124763779528
+      },
+      "question_count": 97,
+      "active_count": 97,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/15.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.404026+00:00",
+        "crop_sha256": "b584a29a4912d709ef64dde6847b386912a026994521426f74c3abd29f219eef"
+      }
+    },
+    {
+      "topic_code": "16.1",
+      "source_heading": "ПРОЇЗД ПЕРЕХРЕСТЬ (РЕГУЛЬОВАНІ ПЕРЕХРЕСТЯ)",
+      "scope": "common",
+      "categories": [],
+      "source_page": 173,
+      "end_exclusive": {
+        "page": 184,
+        "top": 65.37476377952805
+      },
+      "question_count": 34,
+      "active_count": 34,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/16.1.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.404183+00:00",
+        "crop_sha256": "a65e5aaf77f10beb4f74e362eb70d3170226c9f0b0d5eb4d06c19a289c4449ed"
+      }
+    },
+    {
+      "topic_code": "16.2",
+      "source_heading": "ПРОЇЗД ПЕРЕХРЕСТЬ (НЕРЕГУЛЬОВАНІ ПЕРЕХРЕСТЯ)",
+      "scope": "common",
+      "categories": [],
+      "source_page": 184,
+      "end_exclusive": {
+        "page": 220,
+        "top": 48.42476377952801
+      },
+      "question_count": 109,
+      "active_count": 109,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/16.2.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.404588+00:00",
+        "crop_sha256": "2bc0633f950dc3fd15e6a71f53dc839bfc1c1ed1f6a354a4c226f8a71f579cac"
+      }
+    },
+    {
+      "topic_code": "17",
+      "source_heading": "ПЕРЕВАГИ МАРШРУТНИХ ТРАНСПОРТНИХ ЗАСОБІВ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 220,
+      "end_exclusive": {
+        "page": 223,
+        "top": 50.12476377952805
+      },
+      "question_count": 11,
+      "active_count": 11,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/17.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.404786+00:00",
+        "crop_sha256": "936ed31284f0e48768a6f1e2cf3d38f56ce238536f8588c4cd8d0783625cf132"
+      }
+    },
+    {
+      "topic_code": "18",
+      "source_heading": "ПРОЇЗД ПІШОХІДНИХ ПЕРЕХОДІВ І ЗУПИНОК ТРАНСПОРТНИХ ЗАСОБІВ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 223,
+      "end_exclusive": {
+        "page": 228,
+        "top": 502.724763779528
+      },
+      "question_count": 19,
+      "active_count": 19,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/18.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.404929+00:00",
+        "crop_sha256": "7ff68f313237f428bef4b626c5b57bc2ff48847c3c99ec9efb6fd274020ec7c0"
+      }
+    },
+    {
+      "topic_code": "19",
+      "source_heading": "КОРИСТУВАННЯ ЗОВНІШНІМИ СВІТЛОВИМИ ПРИЛАДАМИ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 228,
+      "end_exclusive": {
+        "page": 234,
+        "top": 286.7247637795281
+      },
+      "question_count": 33,
+      "active_count": 33,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/19.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.405065+00:00",
+        "crop_sha256": "0a94b5161fc86847f907b3594e75a90e6dc94d7087663a47997073fdb529364b"
+      }
+    },
+    {
+      "topic_code": "20",
+      "source_heading": "РУХ ЧЕРЕЗ ЗАЛІЗНИЧНІ ПЕРЕЇЗДИ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 234,
+      "end_exclusive": {
+        "page": 240,
+        "top": 770.174763779528
+      },
+      "question_count": 31,
+      "active_count": 31,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/20.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.405202+00:00",
+        "crop_sha256": "3bc406e788d074d9e7feed16f44c57b183b336d15beb0f1a99d6739bc60f7a70"
+      }
+    },
+    {
+      "topic_code": "21",
+      "source_heading": "ПЕРЕВЕЗЕННЯ ПАСАЖИРІВ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 240,
+      "end_exclusive": {
+        "page": 244,
+        "top": 65.37476377952805
+      },
+      "question_count": 12,
+      "active_count": 12,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/21.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.405333+00:00",
+        "crop_sha256": "22590d9175d0fe1a248a88f2a7f94cfe2537a4a7f81c20b4f939bd3c78c02956"
+      }
+    },
+    {
+      "topic_code": "22",
+      "source_heading": "ПЕРЕВЕЗЕННЯ ВАНТАЖУ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 244,
+      "end_exclusive": {
+        "page": 245,
+        "top": 270.62476377952805
+      },
+      "question_count": 6,
+      "active_count": 6,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/22.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.405506+00:00",
+        "crop_sha256": "090b234314fee085fe0978310b8973e0c79729a8aea72c72ed3200309202302c"
+      }
+    },
+    {
+      "topic_code": "23",
+      "source_heading": "БУКСИРУВАННЯ ТА ЕКСПЛУАТАЦІЯ ТРАНСПОРТНИХ СОСТАВІВ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 245,
+      "end_exclusive": {
+        "page": 248,
+        "top": 510.92476377952806
+      },
+      "question_count": 20,
+      "active_count": 20,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/23.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.405703+00:00",
+        "crop_sha256": "f27949759e65569ac9fa25c6615ed645235e40d5cf24f6294b5cf2ebb843b376"
+      }
+    },
+    {
+      "topic_code": "24",
+      "source_heading": "НАВЧАЛЬНА ЇЗДА",
+      "scope": "common",
+      "categories": [],
+      "source_page": 248,
+      "end_exclusive": {
+        "page": 251,
+        "top": 351.87476377952805
+      },
+      "question_count": 14,
+      "active_count": 14,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/24.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.405851+00:00",
+        "crop_sha256": "e952a93f37232c63feabd20635bc5d5379b2c4796b0610fefdfe93de0bc65327"
+      }
+    },
+    {
+      "topic_code": "25",
+      "source_heading": "РУХ ТРАНСПОРТНИХ ЗАСОБІВ У КОЛОНАХ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 251,
+      "end_exclusive": {
+        "page": 253,
+        "top": 65.37476377952805
+      },
+      "question_count": 8,
+      "active_count": 8,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/25.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.405991+00:00",
+        "crop_sha256": "6f4e6dd25d1582e40ba78290eb1684675249fa0baaaa0705dd42ba545fd093e2"
+      }
+    },
+    {
+      "topic_code": "26",
+      "source_heading": "РУХ У ЖИТЛОВІЙ ТА ПІШОХІДНІЙ ЗОНІ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 253,
+      "end_exclusive": {
+        "page": 255,
+        "top": 796.374763779528
+      },
+      "question_count": 13,
+      "active_count": 13,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/26.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.406119+00:00",
+        "crop_sha256": "86dd37dcabf6daf52f4e5b5af127605b467ea95648b634d3e1561c8989e69547"
+      }
+    },
+    {
+      "topic_code": "27",
+      "source_heading": "РУХ ПО АВТОМАГІСТРАЛЯХ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 255,
+      "end_exclusive": {
+        "page": 258,
+        "top": 394.67476377952806
+      },
+      "question_count": 13,
+      "active_count": 13,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/27.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.406256+00:00",
+        "crop_sha256": "7d45edd822453fc90bfad482b46b9f89532b2376874a22a218befe38dc1c2fb6"
+      }
+    },
+    {
+      "topic_code": "28",
+      "source_heading": "РУХ ПО ГІРСЬКИХ ДОРОГАХ І НА КРУТИХ СПУСКАХ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 258,
+      "end_exclusive": {
+        "page": 259,
+        "top": 676.674763779528
+      },
+      "question_count": 8,
+      "active_count": 8,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/28.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.406393+00:00",
+        "crop_sha256": "d23272927526d77a1bd0214688c968d82bea7338167a179f948cfc3d845ef311"
+      }
+    },
+    {
+      "topic_code": "29",
+      "source_heading": "МІЖНАРОДНИЙ РУХ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 259,
+      "end_exclusive": {
+        "page": 260,
+        "top": 65.37476377952805
+      },
+      "question_count": 1,
+      "active_count": 1,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/29.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.406524+00:00",
+        "crop_sha256": "c7c686929943144e1c9f52695976d94c9e4e6503fcdffe5f777026659738ed59"
+      }
+    },
+    {
+      "topic_code": "30",
+      "source_heading": "НОМЕРНІ, РОЗПІЗНАВАЛЬНІ ЗНАКИ, НАПИСИ І ПОЗНАЧЕННЯ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 260,
+      "end_exclusive": {
+        "page": 263,
+        "top": 193.37476377952805
+      },
+      "question_count": 14,
+      "active_count": 14,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/30.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.406648+00:00",
+        "crop_sha256": "596006cad59173782cea43b37c4a5470d75d13fe9cf554ccceb8011664a4a946"
+      }
+    },
+    {
+      "topic_code": "31",
+      "source_heading": "ТЕХНІЧНИЙ СТАН ТРАНСПОРТНИХ ЗАСОБІВ ТА ЇХ ОБЛАДНАННЯ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 263,
+      "end_exclusive": {
+        "page": 266,
+        "top": 81.424763779528
+      },
+      "question_count": 18,
+      "active_count": 18,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/31.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.406793+00:00",
+        "crop_sha256": "1ceebe584b3da6f0ac2d79dd1512c0098cdfbdd715bdd99b77ce0ef211a7dc5c"
+      }
+    },
+    {
+      "topic_code": "32",
+      "source_heading": "ОКРЕМІ ПИТАННЯ ДОРОЖНЬОГО РУХУ, ЩО ПОТРЕБУЮТЬ УЗГОДЖЕННЯ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 266,
+      "end_exclusive": {
+        "page": 266,
+        "top": 797.374763779528
+      },
+      "question_count": 5,
+      "active_count": 5,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/32.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.406927+00:00",
+        "crop_sha256": "d180ecf5724f2fa2d91563aa7f43720751bb6ba27f25a8f95bff2c618739d506"
+      }
+    },
+    {
+      "topic_code": "33",
+      "source_heading": "ДОРОЖНІ ЗНАКИ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 266,
+      "end_exclusive": {
+        "page": 351,
+        "top": 660.4747637795281
+      },
+      "question_count": 357,
+      "active_count": 357,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/33.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.407064+00:00",
+        "crop_sha256": "e6df78da92447e1142f90ef210f0cc83f5281635978d71bf4c565e5816a841cf"
+      }
+    },
+    {
+      "topic_code": "34",
+      "source_heading": "ДОРОЖНЯ РОЗМІТКА",
+      "scope": "common",
+      "categories": [],
+      "source_page": 351,
+      "end_exclusive": {
+        "page": 361,
+        "top": 588.124763779528
+      },
+      "question_count": 35,
+      "active_count": 35,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/34.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.407188+00:00",
+        "crop_sha256": "75317e1b90d66d69766207ebf55f21cedc51d34d912dd1e2872145d88b7bb548"
+      }
+    },
+    {
+      "topic_code": "35",
+      "source_heading": "ОСНОВИ БЕЗПЕЧНОГО ВОДІННЯ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 361,
+      "end_exclusive": {
+        "page": 404,
+        "top": 383.52476377952803
+      },
+      "question_count": 171,
+      "active_count": 171,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/35.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.407311+00:00",
+        "crop_sha256": "e643a0b0a9dfabf5d6d7b77442db519ac7dba177f46230fc409597c0ca032eab"
+      }
+    },
+    {
+      "topic_code": "36",
+      "source_heading": "ОСНОВИ ПРАВА В ОБЛАСТІ ДОРОЖНЬОГО РУХУ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 404,
+      "end_exclusive": {
+        "page": 405,
+        "top": 515.374763779528
+      },
+      "question_count": 8,
+      "active_count": 8,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/36.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.407437+00:00",
+        "crop_sha256": "783c4052ef8f174a1a50ed04d7e4035b25f4313a1745b91997634fe9d30b3682"
+      }
+    },
+    {
+      "topic_code": "37",
+      "source_heading": "НАДАННЯ ДОМЕДИЧНОЇ ДОПОМОГИ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 405,
+      "end_exclusive": {
+        "page": 414,
+        "top": 805.924763779528
+      },
+      "question_count": 60,
+      "active_count": 60,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/37.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.407572+00:00",
+        "crop_sha256": "2a88b9b9bb8e0fde631411b29c03ea5683349d11893eebf1ba5a060495405ac9"
+      }
+    },
+    {
+      "topic_code": "38",
+      "source_heading": "ЕТИКА ВОДІННЯ, КУЛЬТУРА ТА ВІДПОЧИНОК ВОДІЯ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 414,
+      "end_exclusive": {
+        "page": 417,
+        "top": 688.024763779528
+      },
+      "question_count": 14,
+      "active_count": 14,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/38.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.407710+00:00",
+        "crop_sha256": "24fe04575ba1b773ab7a10796243d1a7dba7b6dcfe6c2b6a31ec2b89dadc5a85"
+      }
+    },
+    {
+      "topic_code": "39",
+      "source_heading": "ЄВРОПРОТОКОЛ",
+      "scope": "common",
+      "categories": [],
+      "source_page": 417,
+      "end_exclusive": {
+        "page": 419,
+        "top": 65.674763779528
+      },
+      "question_count": 6,
+      "active_count": 6,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "pre_supplement_common_block_1_39",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/39.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.407841+00:00",
+        "crop_sha256": "b74ec310e6b7e1b20e58124de3fd04544c576318a05f264f88fb218037661ec0"
+      }
+    },
+    {
+      "topic_code": "40",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ А1, А (ЗАГАЛЬНІ)",
+      "scope": "specific",
+      "categories": [
+        "A1",
+        "A"
+      ],
+      "source_page": 419,
+      "end_exclusive": {
+        "page": 425,
+        "top": 262.074763779528
+      },
+      "question_count": 31,
+      "active_count": 31,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/40.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.407964+00:00",
+        "crop_sha256": "d508a4e2276751ca3ac9adbf9a8adb862e2376cda4b92e26aaad96383d7d488d"
+      }
+    },
+    {
+      "topic_code": "41",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ А1, А (БУДОВА І ТЕРМІНИ)",
+      "scope": "specific",
+      "categories": [
+        "A1",
+        "A"
+      ],
+      "source_page": 425,
+      "end_exclusive": {
+        "page": 427,
+        "top": 274.62476377952805
+      },
+      "question_count": 13,
+      "active_count": 13,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/41.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.408094+00:00",
+        "crop_sha256": "d338d0eeee5963e4b8eb10eca3036325a3a17d36fc25d510bd50ca1dc6660999"
+      }
+    },
+    {
+      "topic_code": "42",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ А1, А (ЮРИДИЧНА ВІДПОВІДАЛЬНІСТЬ)",
+      "scope": "specific",
+      "categories": [
+        "A1",
+        "A"
+      ],
+      "source_page": 427,
+      "end_exclusive": {
+        "page": 432,
+        "top": 324.4247637795281
+      },
+      "question_count": 20,
+      "active_count": 20,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/42.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.408226+00:00",
+        "crop_sha256": "4742e7672fb2b5ef029ae074a6680a3693c50df13b74fe67b89f2acd6eb2e768"
+      }
+    },
+    {
+      "topic_code": "43",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ А1, А (БЕЗПЕКА)",
+      "scope": "specific",
+      "categories": [
+        "A1",
+        "A"
+      ],
+      "source_page": 432,
+      "end_exclusive": {
+        "page": 438,
+        "top": 774.124763779528
+      },
+      "question_count": 34,
+      "active_count": 34,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/43.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.408359+00:00",
+        "crop_sha256": "7bfc74b9e4f869d1c4ffdd54dcb4e1cf1cc86d3af4bf44760e80ba4968ebb9c3"
+      }
+    },
+    {
+      "topic_code": "44",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ В1, В (ЗАГАЛЬНІ)",
+      "scope": "specific",
+      "categories": [
+        "B1",
+        "B"
+      ],
+      "source_page": 438,
+      "end_exclusive": {
+        "page": 442,
+        "top": 50.12476377952805
+      },
+      "question_count": 16,
+      "active_count": 16,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/44.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.408493+00:00",
+        "crop_sha256": "b76a098b642b50c3984dac14affb2372a545b970c16ad1e4ebdbbf96c2d94aa3"
+      }
+    },
+    {
+      "topic_code": "45",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ В1, В (БУДОВА І ТЕРМІНИ)",
+      "scope": "specific",
+      "categories": [
+        "B1",
+        "B"
+      ],
+      "source_page": 442,
+      "end_exclusive": {
+        "page": 452,
+        "top": 50.12476377952805
+      },
+      "question_count": 33,
+      "active_count": 33,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/45.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.408622+00:00",
+        "crop_sha256": "aca4c99b0c8d7f47d21348e8553c81d380aedb07ad38d79a393bcdf47831ffe6"
+      }
+    },
+    {
+      "topic_code": "46",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ В1, В (ЮРИДИЧНА ВІДПОВІДАЛЬНІСТЬ)",
+      "scope": "specific",
+      "categories": [
+        "B1",
+        "B"
+      ],
+      "source_page": 452,
+      "end_exclusive": {
+        "page": 453,
+        "top": 427.42476377952806
+      },
+      "question_count": 9,
+      "active_count": 9,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/46.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.408827+00:00",
+        "crop_sha256": "90358f856381f35420706cd3a7622301cc7ad9da670fe6ae054a330eef1e87e0"
+      }
+    },
+    {
+      "topic_code": "47",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ В1, В (БЕЗПЕКА)",
+      "scope": "specific",
+      "categories": [
+        "B1",
+        "B"
+      ],
+      "source_page": 453,
+      "end_exclusive": {
+        "page": 454,
+        "top": 501.974763779528
+      },
+      "question_count": 7,
+      "active_count": 7,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/47.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.408981+00:00",
+        "crop_sha256": "4af539f5b941b6d6a86f29e6e20b2b2e3f781e3ddce2deb86a1024cb1b41eb79"
+      }
+    },
+    {
+      "topic_code": "48",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ C1,C (ЗАГАЛЬНІ)",
+      "scope": "specific",
+      "categories": [
+        "C1",
+        "C"
+      ],
+      "source_page": 454,
+      "end_exclusive": {
+        "page": 475,
+        "top": 669.7247637795281
+      },
+      "question_count": 88,
+      "active_count": 88,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/48.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.409113+00:00",
+        "crop_sha256": "fcaa824d6ec3c618add88588f4edf38200b9b3e48d509354f6d64c33f235c739"
+      }
+    },
+    {
+      "topic_code": "49",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ C1,C (БУДОВА І ТЕРМІНИ)",
+      "scope": "specific",
+      "categories": [
+        "C1",
+        "C"
+      ],
+      "source_page": 475,
+      "end_exclusive": {
+        "page": 482,
+        "top": 693.124763779528
+      },
+      "question_count": 55,
+      "active_count": 55,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/49.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.409250+00:00",
+        "crop_sha256": "328fb596ad883919d1fa861f30d3f2a35ebf93982a40563436a8008877cebc05"
+      }
+    },
+    {
+      "topic_code": "50",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ C1,C (ЮРИДИЧНА ВІДПОВІДАЛЬНІСТЬ)",
+      "scope": "specific",
+      "categories": [
+        "C1",
+        "C"
+      ],
+      "source_page": 482,
+      "end_exclusive": {
+        "page": 484,
+        "top": 484.12476377952805
+      },
+      "question_count": 12,
+      "active_count": 12,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/50.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.409383+00:00",
+        "crop_sha256": "96d39a8e08ecdd48580686b8c8a443c72a47f772a024a0d0bbdaa917decb0940"
+      }
+    },
+    {
+      "topic_code": "51",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ C1,C (БЕЗПЕКА)",
+      "scope": "specific",
+      "categories": [
+        "C1",
+        "C"
+      ],
+      "source_page": 484,
+      "end_exclusive": {
+        "page": 492,
+        "top": 310.37476377952805
+      },
+      "question_count": 43,
+      "active_count": 43,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/51.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.409514+00:00",
+        "crop_sha256": "aa4e93fb8948b1f139093fca71bbe0f8a24df3cc98aa92a64f170a258137c7df"
+      }
+    },
+    {
+      "topic_code": "52",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ D1, D (ЗАГАЛЬНІ)",
+      "scope": "specific",
+      "categories": [
+        "D1",
+        "D"
+      ],
+      "source_page": 492,
+      "end_exclusive": {
+        "page": 507,
+        "top": 65.12476377952805
+      },
+      "question_count": 66,
+      "active_count": 66,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/52.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.409708+00:00",
+        "crop_sha256": "9910eff9fa999b285df8ab10ee3238d59355f6adbaf1155ed9f4b4513fb09d20"
+      }
+    },
+    {
+      "topic_code": "53",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДОКАТЕГОРІЙD1, D (БУДОВА І ТЕРМІНИ)",
+      "scope": "specific",
+      "categories": [
+        "D1",
+        "D"
+      ],
+      "source_page": 507,
+      "end_exclusive": {
+        "page": 513,
+        "top": 65.12476377952805
+      },
+      "question_count": 45,
+      "active_count": 44,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/53.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.410179+00:00",
+        "crop_sha256": "7f8b8d3f46c95b8b8656055dbfe82b11011a87a798c85922b981ffabcb9794fc"
+      }
+    },
+    {
+      "topic_code": "54",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ D1, D (ЮРИДИЧНА ВІДПОВІДАЛЬНІСТЬ)",
+      "scope": "specific",
+      "categories": [
+        "D1",
+        "D"
+      ],
+      "source_page": 513,
+      "end_exclusive": {
+        "page": 518,
+        "top": 262.12476377952805
+      },
+      "question_count": 36,
+      "active_count": 35,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/54.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.410761+00:00",
+        "crop_sha256": "c2b318fafad2b9cfb5933c5e1bf63e408888e492dc53314fbcb6c6fd0f086d6a"
+      }
+    },
+    {
+      "topic_code": "55",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ D1, D (БЕЗПЕКА)",
+      "scope": "specific",
+      "categories": [
+        "D1",
+        "D"
+      ],
+      "source_page": 518,
+      "end_exclusive": {
+        "page": 523,
+        "top": 48.42476377952801
+      },
+      "question_count": 30,
+      "active_count": 30,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/55.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.410943+00:00",
+        "crop_sha256": "2f3d3aea8cd25d065b936e84c759ec3644c64b59cb0b33d4c39e36688f598d8a"
+      }
+    },
+    {
+      "topic_code": "56",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ BE, C1E, CE, D1E, DE (ЗАГАЛЬНІ)",
+      "scope": "specific",
+      "categories": [
+        "BE",
+        "C1E",
+        "CE",
+        "D1E",
+        "DE"
+      ],
+      "source_page": 523,
+      "end_exclusive": {
+        "page": 527,
+        "top": 527.824763779528
+      },
+      "question_count": 21,
+      "active_count": 21,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/56.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.411120+00:00",
+        "crop_sha256": "57e96b5cf45c7ea2683cfe8fba3988d10604de0016c6fab03bd8e90b5c0ae773"
+      }
+    },
+    {
+      "topic_code": "57",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ BE, C1E, CE, D1E, DE (БУДОВА И ТЕРМІНИ)",
+      "scope": "specific",
+      "categories": [
+        "BE",
+        "C1E",
+        "CE",
+        "D1E",
+        "DE"
+      ],
+      "source_page": 527,
+      "end_exclusive": {
+        "page": 528,
+        "top": 524.024763779528
+      },
+      "question_count": 5,
+      "active_count": 5,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/57.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.411314+00:00",
+        "crop_sha256": "df351a31a8b2186633576a93854a33f4327eefcb4bc25598242dc2aafcd64b1f"
+      }
+    },
+    {
+      "topic_code": "58",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ BE, C1E, CE, D1E, DE (ЮРИДИЧНА ВІДПОВІЛЬНІСТЬ)",
+      "scope": "specific",
+      "categories": [
+        "BE",
+        "C1E",
+        "CE",
+        "D1E",
+        "DE"
+      ],
+      "source_page": 528,
+      "end_exclusive": {
+        "page": 529,
+        "top": 109.27476377952803
+      },
+      "question_count": 3,
+      "active_count": 3,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/58.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.411508+00:00",
+        "crop_sha256": "4734cbba68790a81cf045e758f0d71b9904e1c04af6870534107ba8d4334ca41"
+      }
+    },
+    {
+      "topic_code": "59",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ BE, C1E, CE, D1E, DE (БЕЗПЕКА)",
+      "scope": "specific",
+      "categories": [
+        "BE",
+        "C1E",
+        "CE",
+        "D1E",
+        "DE"
+      ],
+      "source_page": 529,
+      "end_exclusive": {
+        "page": 531,
+        "top": 71.424763779528
+      },
+      "question_count": 15,
+      "active_count": 15,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/59.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.411795+00:00",
+        "crop_sha256": "d02853b52109c62c4730fa4e82d61d9e3e043b2dda65da73d213bf613c91294a"
+      }
+    },
+    {
+      "topic_code": "60",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЇ T (ЗАГАЛЬНІ)",
+      "scope": "specific",
+      "categories": [
+        "T"
+      ],
+      "source_page": 531,
+      "end_exclusive": {
+        "page": 534,
+        "top": 273.77476377952803
+      },
+      "question_count": 18,
+      "active_count": 18,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/60.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.412073+00:00",
+        "crop_sha256": "426bd752a711779ae4b9711f6c7ae97749e48d0b769a1b73f6574c1bc0e4b647"
+      }
+    },
+    {
+      "topic_code": "61",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЇ Т (БУДОВА І ТЕРМІНИ)",
+      "scope": "specific",
+      "categories": [
+        "T"
+      ],
+      "source_page": 534,
+      "end_exclusive": {
+        "page": 535,
+        "top": 489.474763779528
+      },
+      "question_count": 7,
+      "active_count": 7,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/61.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.412339+00:00",
+        "crop_sha256": "f778edc4da0c25db48275676ddc99c4054fe78f73846d3ec992ee8c0227f4006"
+      }
+    },
+    {
+      "topic_code": "62",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЇ Т (ЮРИДИЧНА ВІДПОВІЛЬНІСТЬ)",
+      "scope": "specific",
+      "categories": [
+        "T"
+      ],
+      "source_page": 535,
+      "end_exclusive": {
+        "page": 538,
+        "top": 65.37476377952805
+      },
+      "question_count": 16,
+      "active_count": 16,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/62.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.412656+00:00",
+        "crop_sha256": "68d348d528efecda7aa7ee8239887f0e491ec09ddb3bcdd1a5c03e26c44f173b"
+      }
+    },
+    {
+      "topic_code": "63",
+      "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЇ Т (БЕЗПЕКА)",
+      "scope": "specific",
+      "categories": [
+        "T"
+      ],
+      "source_page": 538,
+      "end_exclusive": {
+        "page": 539,
+        "top": 841.889763779528,
+        "document_end": true
+      },
+      "question_count": 12,
+      "active_count": 12,
+      "source_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "evidence_method": "explicit_heading",
+      "heading_pdf_text_match": true,
+      "visual_review": "verified",
+      "heading_crop": "database/generated/category-mapping-v1/headings/63.png",
+      "visual_evidence": {
+        "reviewer": "Codex: direct visual inspection of all 65 original PDF heading crops in five contact sheets",
+        "reviewed_at": "2026-11-13T08:32:01.412820+00:00",
+        "crop_sha256": "cb6093082c0125542586a8e0c2e39c5d1524a09810682bfa63536189b0bf2ebc"
+      }
+    }
+  ]
+}

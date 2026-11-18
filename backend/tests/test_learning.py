@@ -10,7 +10,7 @@ from backend.app.config import Settings
 from backend.app.identity import COOKIE
 from backend.tests.test_database_api import snapshot
 
-MUTABLE={'anonymous_profile','learning_run','learning_run_question','learning_attempt','learning_bookmark'}
+MUTABLE={'anonymous_profile','learning_run','learning_run_question','learning_attempt','learning_bookmark','exam_attempt','regulation_bookmark','regulation_progress','regulation_preference'}
 
 
 @unittest.skipUnless(os.environ.get('PDR_RUN_DB_TESTS')=='1','Requires existing local test DB')

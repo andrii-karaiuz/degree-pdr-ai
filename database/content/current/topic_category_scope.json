@@ -1,0 +1,1187 @@
+[
+  {
+    "topic_id": 110,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 432,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ А1, А (БЕЗПЕКА)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "A1",
+        "A"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 108,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 425,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ А1, А (БУДОВА І ТЕРМІНИ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "A1",
+        "A"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 107,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 419,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ А1, А (ЗАГАЛЬНІ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "A1",
+        "A"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 109,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 427,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ А1, А (ЮРИДИЧНА ВІДПОВІДАЛЬНІСТЬ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "A1",
+        "A"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 114,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 453,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ В1, В (БЕЗПЕКА)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "B1",
+        "B"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 112,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 442,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ В1, В (БУДОВА І ТЕРМІНИ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "B1",
+        "B"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 111,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 438,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ В1, В (ЗАГАЛЬНІ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "B1",
+        "B"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 113,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 452,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ В1, В (ЮРИДИЧНА ВІДПОВІДАЛЬНІСТЬ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "B1",
+        "B"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 126,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 529,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ BE, C1E, CE, D1E, DE (БЕЗПЕКА)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "BE",
+        "C1E",
+        "CE",
+        "D1E",
+        "DE"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 124,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 527,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ BE, C1E, CE, D1E, DE (БУДОВА И ТЕРМІНИ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "BE",
+        "C1E",
+        "CE",
+        "D1E",
+        "DE"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 123,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 523,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ BE, C1E, CE, D1E, DE (ЗАГАЛЬНІ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "BE",
+        "C1E",
+        "CE",
+        "D1E",
+        "DE"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 125,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 528,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ BE, C1E, CE, D1E, DE (ЮРИДИЧНА ВІДПОВІЛЬНІСТЬ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "BE",
+        "C1E",
+        "CE",
+        "D1E",
+        "DE"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 118,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 484,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ C1,C (БЕЗПЕКА)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "C1",
+        "C"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 116,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 475,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ C1,C (БУДОВА І ТЕРМІНИ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "C1",
+        "C"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 115,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 454,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ C1,C (ЗАГАЛЬНІ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "C1",
+        "C"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 117,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 482,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ C1,C (ЮРИДИЧНА ВІДПОВІДАЛЬНІСТЬ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "C1",
+        "C"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 122,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 518,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ D1, D (БЕЗПЕКА)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "D1",
+        "D"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 119,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 492,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ D1, D (ЗАГАЛЬНІ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "D1",
+        "D"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 121,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 513,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЙ D1, D (ЮРИДИЧНА ВІДПОВІДАЛЬНІСТЬ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "D1",
+        "D"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 120,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 507,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДОКАТЕГОРІЙD1, D (БУДОВА І ТЕРМІНИ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "D1",
+        "D"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 127,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 531,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЇ T (ЗАГАЛЬНІ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "T"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 130,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 538,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЇ Т (БЕЗПЕКА)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "T"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 128,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 534,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЇ Т (БУДОВА І ТЕРМІНИ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "T"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 129,
+    "scope": "specific",
+    "source_document_id": 3,
+    "source_page": 535,
+    "source_heading": "ДОДАТКОВІ ПИТАННЯ ЩОДО КАТЕГОРІЇ Т (ЮРИДИЧНА ВІДПОВІЛЬНІСТЬ)",
+    "evidence": {
+      "method": "explicit_heading",
+      "categories": [
+        "T"
+      ],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 106,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 417,
+    "source_heading": "ЄВРОПРОТОКОЛ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 90,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 245,
+    "source_heading": "БУКСИРУВАННЯ ТА ЕКСПЛУАТАЦІЯ ТРАНСПОРТНИХ СОСТАВІВ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 71,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 39,
+    "source_heading": "ВИМОГИ ДО ВЕЛОСИПЕДИСТІВ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 72,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 44,
+    "source_heading": "ВИМОГИ ДО ОСІБ, ЯКІ КЕРУЮТЬ ГУЖОВИМ ТРАНСПОРТОМ, І ПОГОНИЧІВ ТВАРИН",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 79,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 124,
+    "source_heading": "ДИСТАНЦІЯ, ІНТЕРВАЛ, ЗУСТРІЧНИЙ РОЗ'ЇЗД",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 100,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 266,
+    "source_heading": "ДОРОЖНІ ЗНАКИ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 101,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 351,
+    "source_heading": "ДОРОЖНЯ РОЗМІТКА",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 105,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 414,
+    "source_heading": "ЕТИКА ВОДІННЯ, КУЛЬТУРА ТА ВІДПОЧИНОК ВОДІЯ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 66,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 1,
+    "source_heading": "ЗАГАЛЬНІ ПОЛОЖЕННЯ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 81,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 144,
+    "source_heading": "ЗУПИНКА І СТОЯНКА",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 86,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 228,
+    "source_heading": "КОРИСТУВАННЯ ЗОВНІШНІМИ СВІТЛОВИМИ ПРИЛАДАМИ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 96,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 259,
+    "source_heading": "МІЖНАРОДНИЙ РУХ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 91,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 248,
+    "source_heading": "НАВЧАЛЬНА ЇЗДА",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 104,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 405,
+    "source_heading": "НАДАННЯ ДОМЕДИЧНОЇ ДОПОМОГИ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 97,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 260,
+    "source_heading": "НОМЕРНІ, РОЗПІЗНАВАЛЬНІ ЗНАКИ, НАПИСИ І ПОЗНАЧЕННЯ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 80,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 128,
+    "source_heading": "ОБГІН",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 67,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 15,
+    "source_heading": "ОБОВ'ЯЗКИ І ПРАВА ВОДІЇВ МЕХАНІЧНИХ ТРАНСПОРТНИХ ЗАСОБІВ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 69,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 30,
+    "source_heading": "ОБОВ'ЯЗКИ І ПРАВА ПІШОХОДІВ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 70,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 35,
+    "source_heading": "ОБОВ'ЯЗКИ І ПРАВА ПАСАЖИРІВ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 99,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 266,
+    "source_heading": "ОКРЕМІ ПИТАННЯ ДОРОЖНЬОГО РУХУ, ЩО ПОТРЕБУЮТЬ УЗГОДЖЕННЯ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 102,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 361,
+    "source_heading": "ОСНОВИ БЕЗПЕЧНОГО ВОДІННЯ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 103,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 404,
+    "source_heading": "ОСНОВИ ПРАВА В ОБЛАСТІ ДОРОЖНЬОГО РУХУ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 84,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 220,
+    "source_heading": "ПЕРЕВАГИ МАРШРУТНИХ ТРАНСПОРТНИХ ЗАСОБІВ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 89,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 244,
+    "source_heading": "ПЕРЕВЕЗЕННЯ ВАНТАЖУ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 88,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 240,
+    "source_heading": "ПЕРЕВЕЗЕННЯ ПАСАЖИРІВ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 75,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 70,
+    "source_heading": "ПОПЕРЕДЖУВАЛЬНІ СИГНАЛИ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 76,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 82,
+    "source_heading": "ПОЧАТОК РУХУ ТА ЗМІНА ЙОГО НАПРЯМКУ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 85,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 223,
+    "source_heading": "ПРОЇЗД ПІШОХІДНИХ ПЕРЕХОДІВ І ЗУПИНОК ТРАНСПОРТНИХ ЗАСОБІВ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 83,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 184,
+    "source_heading": "ПРОЇЗД ПЕРЕХРЕСТЬ (НЕРЕГУЛЬОВАНІ ПЕРЕХРЕСТЯ)",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 82,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 173,
+    "source_heading": "ПРОЇЗД ПЕРЕХРЕСТЬ (РЕГУЛЬОВАНІ ПЕРЕХРЕСТЯ)",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 74,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 69,
+    "source_heading": "РЕГУЛЮВАННЯ ДОРОЖНЬОГО РУХУ (НЕРЕГУЛЬОВАНІ ПЕРЕХРЕСТЯ)",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 73,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 45,
+    "source_heading": "РЕГУЛЮВАННЯ ДОРОЖНЬОГО РУХУ (РЕГУЛЬОВАНІ ПЕРЕХРЕСТЯ)",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 77,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 103,
+    "source_heading": "РОЗТАШУВАННЯ ТРАНСПОРТНИХ ЗАСОБІВ НА ДОРОЗІ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 94,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 255,
+    "source_heading": "РУХ ПО АВТОМАГІСТРАЛЯХ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 95,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 258,
+    "source_heading": "РУХ ПО ГІРСЬКИХ ДОРОГАХ І НА КРУТИХ СПУСКАХ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 68,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 25,
+    "source_heading": "РУХ ТРАНСПОРТНИХ ЗАСОБІВ ІЗ СПЕЦІАЛЬНИМИ СИГНАЛАМИ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 92,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 251,
+    "source_heading": "РУХ ТРАНСПОРТНИХ ЗАСОБІВ У КОЛОНАХ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 93,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 253,
+    "source_heading": "РУХ У ЖИТЛОВІЙ ТА ПІШОХІДНІЙ ЗОНІ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 87,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 234,
+    "source_heading": "РУХ ЧЕРЕЗ ЗАЛІЗНИЧНІ ПЕРЕЇЗДИ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 98,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 263,
+    "source_heading": "ТЕХНІЧНИЙ СТАН ТРАНСПОРТНИХ ЗАСОБІВ ТА ЇХ ОБЛАДНАННЯ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  },
+  {
+    "topic_id": 78,
+    "scope": "common",
+    "source_document_id": 3,
+    "source_page": 112,
+    "source_heading": "ШВИДКІСТЬ РУХУ",
+    "evidence": {
+      "method": "pre_supplement_common_block_1_39",
+      "categories": [],
+      "pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+      "visual_review": "verified",
+      "heading_text_match": true,
+      "common_block_boundary": "40",
+      "no_cross_category_inheritance": true
+    },
+    "verified_at": "2026-11-13T10:32:02.555251+02:00"
+  }
+]

@@ -6,21 +6,17 @@ export function QuestionCarousel({ questions, answers, index, disabled, onGo }: 
   const ref = useRef<HTMLDivElement>(null); const id = useId();
   useLayoutEffect(() => {
     const rail = ref.current;
-    function reveal() {
-      if (!rail) return;
-      const button = rail.querySelector<HTMLElement>('[aria-current="step"]'); if (!button) return;
-      const left = button.offsetLeft; const right = left + button.offsetWidth;
-      if (left < rail.scrollLeft + 8 || right > rail.scrollLeft + rail.clientWidth - 8) {
-        const target = Math.max(0, Math.min(rail.scrollWidth - rail.clientWidth, left - rail.clientWidth / 2 + button.offsetWidth / 2));
-        if (rail.scrollTo) rail.scrollTo({ left: target, behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-        else rail.scrollLeft = target;
-      }
-      if (rail.contains(document.activeElement)) button.focus({ preventScroll: true });
+    if (!rail) return;
+    const button = rail.querySelector<HTMLElement>('[aria-current="step"]'); if (!button) return;
+    // Offsets are relative to the positioned rail, so an in-flight animation
+    // or a manual scroll cannot change the destination. Clamping keeps the
+    // opening numbers at the start and never adds space at either end.
+    const target = Math.max(0, Math.min(rail.scrollWidth - rail.clientWidth, button.offsetLeft + button.offsetWidth / 2 - rail.clientWidth / 2));
+    if (Math.abs(rail.scrollLeft - target) > 1) {
+      if (rail.scrollTo) rail.scrollTo({ left: target, behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      else rail.scrollLeft = target;
     }
-    reveal();
-    const observer = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(reveal) : null;
-    if (rail) observer?.observe(rail);
-    return () => observer?.disconnect();
+    if (rail.contains(document.activeElement)) button.focus({ preventScroll: true });
   }, [index, questions.length]);
   return <div ref={ref} className="question-carousel" role="navigation" aria-label="Номери запитань" onKeyDown={event => {
     const next = event.key === 'ArrowRight' ? Math.min(index + 1, questions.length - 1) : event.key === 'ArrowLeft' ? Math.max(index - 1, 0) : event.key === 'Home' ? 0 : event.key === 'End' ? questions.length - 1 : null;

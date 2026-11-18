@@ -2,6 +2,7 @@ from pathlib import Path
 from pydantic import Field,SecretStr,field_validator
 from pydantic_settings import BaseSettings,SettingsConfigDict
 from psycopg.conninfo import conninfo_to_dict
+from typing import Literal
 
 PROJECT_ROOT=Path(__file__).resolve().parents[2]
 
@@ -19,6 +20,7 @@ class Settings(BaseSettings):
     media_root:Path=Field(default=PROJECT_ROOT/'database/generated',validation_alias='PDR_MEDIA_ROOT')
     pool_size:int=Field(default=4,ge=1,le=10,validation_alias='PDR_DB_POOL_SIZE')
     cookie_secure:bool=Field(default=False,validation_alias='PDR_COOKIE_SECURE')
+    analytics_origin:Literal['unclassified','learner','test']=Field(default='unclassified',validation_alias='PDR_ANALYTICS_ORIGIN')
     allowed_origins:list[str]=Field(default=['http://127.0.0.1:5173','http://localhost:5173','http://127.0.0.1:8000','http://localhost:8000'],validation_alias='PDR_ALLOWED_ORIGINS')
 
     @field_validator('passfile','media_root')

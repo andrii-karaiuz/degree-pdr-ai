@@ -1,0 +1,674 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 26,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26",
+  "page_sha256": "c4e16b1d941e5d5cfa3198f6f2d161aa0eac64333e0a5e8e1d34639693cb2f4d",
+  "items": [
+    {
+      "code": "gw-s26-4628a091124e02-n764",
+      "section": 26,
+      "point_code": "26.1",
+      "locator": "n764",
+      "body_sha256": "0a4ec2118767900975ba02f76713b2fafc1f372932f9ace816a015edaa66a660",
+      "title": "26.1 · пішоходам дозволяється рухатися у житловій та пішохідній зоні як по тротуарах, так і по проїзній частині",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-1-ruh-u-zhytlovij-zoni1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "26.1. Пішоходам дозволяється рухатися у житловій та пішохідній зоні як по тротуарах, так і по проїзній частині. Пішоходи мають перевагу перед транспортними засобами, але не повинні створювати безпідставних перешкод для їхнього руху.",
+      "local_text": "26.1. Пішоходам дозволяється рухатися у житловій та пішохідній зоні як по тротуарах, так і по проїзній частині. Пішоходи мають перевагу перед транспортними засобами, але не повинні створювати безпідставних перешкод для їхнього руху.",
+      "binding_candidates": [
+        "n764"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-1-ruh-u-zhytlovij-zoni1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/626e46877d2eacc6cecc2d3b452f6dac0f51bc9e10b2df7678a96d156a0acc64.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-1-ruh-u-zhytlovij-zoni1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-1-ruh-u-zhytlovij-zoni1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/626e46877d2eacc6cecc2d3b452f6dac0f51bc9e10b2df7678a96d156a0acc64.jpg",
+          "original_sha256": "626e46877d2eacc6cecc2d3b452f6dac0f51bc9e10b2df7678a96d156a0acc64",
+          "local_path": "database/generated/theory-illustrations/assets/626e46877d2eacc6cecc2d3b452f6dac0f51bc9e10b2df7678a96d156a0acc64.jpg",
+          "sha256": "626e46877d2eacc6cecc2d3b452f6dac0f51bc9e10b2df7678a96d156a0acc64",
+          "width": 1200,
+          "height": 480,
+          "bytes": 695982,
+          "served_bytes": 695982
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-1-ruh-u-zhytlovij-zoni1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/626e46877d2eacc6cecc2d3b452f6dac0f51bc9e10b2df7678a96d156a0acc64.jpg",
+      "original_sha256": "626e46877d2eacc6cecc2d3b452f6dac0f51bc9e10b2df7678a96d156a0acc64",
+      "sha256": "626e46877d2eacc6cecc2d3b452f6dac0f51bc9e10b2df7678a96d156a0acc64",
+      "width": 1200,
+      "height": 480,
+      "bytes": 695982,
+      "served_bytes": 695982,
+      "review_note": "Пішохід має перевагу на всій ширині, але не створює безпідставних перешкод.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s26-ff8d5371ff2e25-n764",
+      "section": 26,
+      "point_code": "26.1",
+      "locator": "n764",
+      "body_sha256": "0a4ec2118767900975ba02f76713b2fafc1f372932f9ace816a015edaa66a660",
+      "title": "26.1 · пішоходам дозволяється рухатися у житловій та пішохідній зоні як по тротуарах, так і по проїзній частині",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-1-ruh-u-zhytlovij-zoni2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "26.1. Пішоходам дозволяється рухатися у житловій та пішохідній зоні як по тротуарах, так і по проїзній частині. Пішоходи мають перевагу перед транспортними засобами, але не повинні створювати безпідставних перешкод для їхнього руху.",
+      "local_text": "26.1. Пішоходам дозволяється рухатися у житловій та пішохідній зоні як по тротуарах, так і по проїзній частині. Пішоходи мають перевагу перед транспортними засобами, але не повинні створювати безпідставних перешкод для їхнього руху.",
+      "binding_candidates": [
+        "n764"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-1-ruh-u-zhytlovij-zoni2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/8c066d8a8cc67f6d9c5aefc3a0b2e7892d07cb5b278442d4d764a948b70d8514.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-1-ruh-u-zhytlovij-zoni2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-1-ruh-u-zhytlovij-zoni2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/8c066d8a8cc67f6d9c5aefc3a0b2e7892d07cb5b278442d4d764a948b70d8514.jpg",
+          "original_sha256": "8c066d8a8cc67f6d9c5aefc3a0b2e7892d07cb5b278442d4d764a948b70d8514",
+          "local_path": "database/generated/theory-illustrations/assets/8c066d8a8cc67f6d9c5aefc3a0b2e7892d07cb5b278442d4d764a948b70d8514.jpg",
+          "sha256": "8c066d8a8cc67f6d9c5aefc3a0b2e7892d07cb5b278442d4d764a948b70d8514",
+          "width": 1200,
+          "height": 480,
+          "bytes": 682795,
+          "served_bytes": 682795
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-1-ruh-u-zhytlovij-zoni2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/8c066d8a8cc67f6d9c5aefc3a0b2e7892d07cb5b278442d4d764a948b70d8514.jpg",
+      "original_sha256": "8c066d8a8cc67f6d9c5aefc3a0b2e7892d07cb5b278442d4d764a948b70d8514",
+      "sha256": "8c066d8a8cc67f6d9c5aefc3a0b2e7892d07cb5b278442d4d764a948b70d8514",
+      "width": 1200,
+      "height": 480,
+      "bytes": 682795,
+      "served_bytes": 682795,
+      "review_note": "Пішохід має перевагу на всій ширині, але не створює безпідставних перешкод.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s26-f72e7baff5551f-n766",
+      "section": 26,
+      "point_code": "26.2 а)",
+      "locator": "n766",
+      "body_sha256": "7ad935d464e296fb3892132eb2ac46cc06a1aac043e924baab0049790da4f441",
+      "title": "26.2 а) · у житловій зоні забороняється транзитний рух транспортних засобів",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-a-ruh-u-zhytlovij-zoni.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_2_a",
+      "source_context": "paragraph_2_a",
+      "source_text": "а) транзитний рух транспортних засобів;",
+      "local_text": "а) транзитний рух транспортних засобів;",
+      "binding_candidates": [
+        "n766"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-a-ruh-u-zhytlovij-zoni.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/1102e5facb13eccdaf0aa71360943890db192ca6c38fa44650284c08687fdf6c.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-a-ruh-u-zhytlovij-zoni.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-a-ruh-u-zhytlovij-zoni.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/1102e5facb13eccdaf0aa71360943890db192ca6c38fa44650284c08687fdf6c.jpg",
+          "original_sha256": "1102e5facb13eccdaf0aa71360943890db192ca6c38fa44650284c08687fdf6c",
+          "local_path": "database/generated/theory-illustrations/assets/1102e5facb13eccdaf0aa71360943890db192ca6c38fa44650284c08687fdf6c.jpg",
+          "sha256": "1102e5facb13eccdaf0aa71360943890db192ca6c38fa44650284c08687fdf6c",
+          "width": 1200,
+          "height": 480,
+          "bytes": 691782,
+          "served_bytes": 691782
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-a-ruh-u-zhytlovij-zoni.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/1102e5facb13eccdaf0aa71360943890db192ca6c38fa44650284c08687fdf6c.jpg",
+      "original_sha256": "1102e5facb13eccdaf0aa71360943890db192ca6c38fa44650284c08687fdf6c",
+      "sha256": "1102e5facb13eccdaf0aa71360943890db192ca6c38fa44650284c08687fdf6c",
+      "width": 1200,
+      "height": 480,
+      "bytes": 691782,
+      "served_bytes": 691782,
+      "review_note": "Транзит через житлову зону заборонений; об'їзд по зовнішній дорозі показаний зеленим.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s26-dabfc5ea8250df-n767",
+      "section": 26,
+      "point_code": "26.2 б)",
+      "locator": "n767",
+      "body_sha256": "0536004aee59d13c356fabd3036099323d9cdfd9a1c78faa244b371363406d51",
+      "title": "26.2 б) · у житловій зоні забороняється стоянка транспортних засобів поза спеціально відведеними місцями",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-b-ruh-u-zhytlovij-zoni.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_2_b",
+      "source_context": "paragraph_2_b",
+      "source_text": "б) стоянка транспортних засобів поза спеціально відведеними місцями і таке їх розташування, яке утруднює рух пішоходів і проїзд оперативних чи спеціальних транспортних засобів;",
+      "local_text": "б) стоянка транспортних засобів поза спеціально відведеними місцями і таке їх розташування, яке утруднює рух пішоходів і проїзд оперативних чи спеціальних транспортних засобів;",
+      "binding_candidates": [
+        "n767"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-b-ruh-u-zhytlovij-zoni.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/385ec8efe624c0f2da2d0204b0b0b21f0338d95bbbc13d659ac0405a28664a7c.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-b-ruh-u-zhytlovij-zoni.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-b-ruh-u-zhytlovij-zoni.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/385ec8efe624c0f2da2d0204b0b0b21f0338d95bbbc13d659ac0405a28664a7c.jpg",
+          "original_sha256": "385ec8efe624c0f2da2d0204b0b0b21f0338d95bbbc13d659ac0405a28664a7c",
+          "local_path": "database/generated/theory-illustrations/assets/385ec8efe624c0f2da2d0204b0b0b21f0338d95bbbc13d659ac0405a28664a7c.jpg",
+          "sha256": "385ec8efe624c0f2da2d0204b0b0b21f0338d95bbbc13d659ac0405a28664a7c",
+          "width": 1200,
+          "height": 480,
+          "bytes": 718515,
+          "served_bytes": 718515
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-b-ruh-u-zhytlovij-zoni.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/385ec8efe624c0f2da2d0204b0b0b21f0338d95bbbc13d659ac0405a28664a7c.jpg",
+      "original_sha256": "385ec8efe624c0f2da2d0204b0b0b21f0338d95bbbc13d659ac0405a28664a7c",
+      "sha256": "385ec8efe624c0f2da2d0204b0b0b21f0338d95bbbc13d659ac0405a28664a7c",
+      "width": 1200,
+      "height": 480,
+      "bytes": 718515,
+      "served_bytes": 718515,
+      "review_note": "Стоянка поза відведеними місцями й блокування проходу/спецтранспорту заборонені.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s26-c0776317cf26dd-n768",
+      "section": 26,
+      "point_code": "26.2 в)",
+      "locator": "n768",
+      "body_sha256": "1fc7abfea2e095764510d943ecd386980f5482cafa881e62b6a9b9d356cc070e",
+      "title": "26.2 в) · у житловій зоні забороняється стоянка з працюючим двигуном",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-v-ruh-u-zhytlovij-zoni.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_2_v",
+      "source_context": "paragraph_2_v",
+      "source_text": "в) стоянка з працюючим двигуном;",
+      "local_text": "в) стоянка з працюючим двигуном;",
+      "binding_candidates": [
+        "n768"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-v-ruh-u-zhytlovij-zoni.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/ed4faad9c6efcc4064905c85b6a351143c3a001f91fa27826f247764395c181a.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-v-ruh-u-zhytlovij-zoni.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-v-ruh-u-zhytlovij-zoni.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/ed4faad9c6efcc4064905c85b6a351143c3a001f91fa27826f247764395c181a.jpg",
+          "original_sha256": "ed4faad9c6efcc4064905c85b6a351143c3a001f91fa27826f247764395c181a",
+          "local_path": "database/generated/theory-illustrations/assets/ed4faad9c6efcc4064905c85b6a351143c3a001f91fa27826f247764395c181a.jpg",
+          "sha256": "ed4faad9c6efcc4064905c85b6a351143c3a001f91fa27826f247764395c181a",
+          "width": 1200,
+          "height": 480,
+          "bytes": 640404,
+          "served_bytes": 640404
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-v-ruh-u-zhytlovij-zoni.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/ed4faad9c6efcc4064905c85b6a351143c3a001f91fa27826f247764395c181a.jpg",
+      "original_sha256": "ed4faad9c6efcc4064905c85b6a351143c3a001f91fa27826f247764395c181a",
+      "sha256": "ed4faad9c6efcc4064905c85b6a351143c3a001f91fa27826f247764395c181a",
+      "width": 1200,
+      "height": 480,
+      "bytes": 640404,
+      "served_bytes": 640404,
+      "review_note": "Стоянка з працюючим двигуном заборонена.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s26-3d779ebf2c20df-n769",
+      "section": 26,
+      "point_code": "26.2 г)",
+      "locator": "n769",
+      "body_sha256": "060eb411a0c79c8e2185fc96c32e81515a68ecec56e442f42e71667670cdebcd",
+      "title": "26.2 г) · у житловій зоні забороняється навчальна їзда",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-h-zaboronjajetsja-navchannja-vodinnju-tz-u-zhytlovij-zoni.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_2_h",
+      "source_context": "paragraph_2_h",
+      "source_text": "г) навчальна їзда;",
+      "local_text": "г) навчальна їзда;",
+      "binding_candidates": [
+        "n769"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-h-zaboronjajetsja-navchannja-vodinnju-tz-u-zhytlovij-zoni.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/404b14c778241b47c7c101c75eff174b9f79ad77ee76ac2e6fe5a83fdad12e5f.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-h-zaboronjajetsja-navchannja-vodinnju-tz-u-zhytlovij-zoni.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-h-zaboronjajetsja-navchannja-vodinnju-tz-u-zhytlovij-zoni.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/404b14c778241b47c7c101c75eff174b9f79ad77ee76ac2e6fe5a83fdad12e5f.jpg",
+          "original_sha256": "404b14c778241b47c7c101c75eff174b9f79ad77ee76ac2e6fe5a83fdad12e5f",
+          "local_path": "database/generated/theory-illustrations/assets/404b14c778241b47c7c101c75eff174b9f79ad77ee76ac2e6fe5a83fdad12e5f.jpg",
+          "sha256": "404b14c778241b47c7c101c75eff174b9f79ad77ee76ac2e6fe5a83fdad12e5f",
+          "width": 1200,
+          "height": 481,
+          "bytes": 629429,
+          "served_bytes": 629429
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-h-zaboronjajetsja-navchannja-vodinnju-tz-u-zhytlovij-zoni.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/404b14c778241b47c7c101c75eff174b9f79ad77ee76ac2e6fe5a83fdad12e5f.jpg",
+      "original_sha256": "404b14c778241b47c7c101c75eff174b9f79ad77ee76ac2e6fe5a83fdad12e5f",
+      "sha256": "404b14c778241b47c7c101c75eff174b9f79ad77ee76ac2e6fe5a83fdad12e5f",
+      "width": 1200,
+      "height": 481,
+      "bytes": 629429,
+      "served_bytes": 629429,
+      "review_note": "Навчальна їзда в житловій зоні заборонена.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s26-ba98a5f54afb30-n770",
+      "section": 26,
+      "point_code": "26.2 ґ)",
+      "locator": "n770",
+      "body_sha256": "7da26032d47249ed3282e4866cadc54422842eed2ca446c39f87ddd68f2ff6ae",
+      "title": "26.2 ґ) · 5.34 «Житлова зона»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.34.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_2_g",
+      "source_context": "paragraph_2_g",
+      "source_text": "ґ) рух вантажних автомобілів, тракторів, самохідних машин і механізмів (крім тих, що обслуговують об’єкти і громадян, виконують технологічні роботи або належать громадянам, що проживають у цій зоні).",
+      "local_text": "ґ) рух вантажних автомобілів, тракторів, самохідних машин і механізмів (крім тих, що обслуговують об'єкти і громадян, виконують технологічні роботи або належать громадянам, що проживають у цій зоні).",
+      "binding_candidates": [
+        "n770"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.34.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативний дорожній знак України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/section-1/assets/statutory-sign-5.34.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.34.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.34.svg",
+          "original_path": "database/generated/theory-illustrations/section-1/assets/statutory-sign-5.34.png",
+          "original_sha256": "994e4527306bc7f4a634f0ab4732e8af7f607f14e82cb03a9916a7b0203521e2",
+          "local_path": "database/generated/theory-illustrations/section-1/assets/statutory-sign-5.34.png",
+          "sha256": "994e4527306bc7f4a634f0ab4732e8af7f607f14e82cb03a9916a7b0203521e2",
+          "width": 83,
+          "height": 126,
+          "bytes": 1917,
+          "served_bytes": 1917
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.34.svg",
+      "original_path": "database/generated/theory-illustrations/section-1/assets/statutory-sign-5.34.png",
+      "original_sha256": "994e4527306bc7f4a634f0ab4732e8af7f607f14e82cb03a9916a7b0203521e2",
+      "sha256": "994e4527306bc7f4a634f0ab4732e8af7f607f14e82cb03a9916a7b0203521e2",
+      "width": 83,
+      "height": 126,
+      "bytes": 1917,
+      "served_bytes": 1917,
+      "review_note": "Житлова зона, до якої належать заборони 26.2.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s26-bd7505f3619d6c-n770",
+      "section": 26,
+      "point_code": "26.2 ґ)",
+      "locator": "n770",
+      "body_sha256": "7da26032d47249ed3282e4866cadc54422842eed2ca446c39f87ddd68f2ff6ae",
+      "title": "26.2 ґ) · рух у житловiй та пiшохiднiй зонi",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-g-ruh-u-zhytlovij-zoni.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_2_g",
+      "source_context": "paragraph_2_g",
+      "source_text": "ґ) рух вантажних автомобілів, тракторів, самохідних машин і механізмів (крім тих, що обслуговують об’єкти і громадян, виконують технологічні роботи або належать громадянам, що проживають у цій зоні).",
+      "local_text": "ґ) рух вантажних автомобілів, тракторів, самохідних машин і механізмів (крім тих, що обслуговують об'єкти і громадян, виконують технологічні роботи або належать громадянам, що проживають у цій зоні).",
+      "binding_candidates": [
+        "n770"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-g-ruh-u-zhytlovij-zoni.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/7e2b47646275238a28afdf5c854a54218931fa68d5498c7bf851bf9ece304aba.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-g-ruh-u-zhytlovij-zoni.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-g-ruh-u-zhytlovij-zoni.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/7e2b47646275238a28afdf5c854a54218931fa68d5498c7bf851bf9ece304aba.jpg",
+          "original_sha256": "7e2b47646275238a28afdf5c854a54218931fa68d5498c7bf851bf9ece304aba",
+          "local_path": "database/generated/theory-illustrations/assets/7e2b47646275238a28afdf5c854a54218931fa68d5498c7bf851bf9ece304aba.jpg",
+          "sha256": "7e2b47646275238a28afdf5c854a54218931fa68d5498c7bf851bf9ece304aba",
+          "width": 1200,
+          "height": 472,
+          "bytes": 366644,
+          "served_bytes": 366644
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-2-g-ruh-u-zhytlovij-zoni.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/7e2b47646275238a28afdf5c854a54218931fa68d5498c7bf851bf9ece304aba.jpg",
+      "original_sha256": "7e2b47646275238a28afdf5c854a54218931fa68d5498c7bf851bf9ece304aba",
+      "sha256": "7e2b47646275238a28afdf5c854a54218931fa68d5498c7bf851bf9ece304aba",
+      "width": 1200,
+      "height": 472,
+      "bytes": 366644,
+      "served_bytes": 366644,
+      "review_note": "Вантажівки/трактори/механізми: винятки для обслуговування, технологічних робіт і мешканців наведено прямо на схемі.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s26-568de46dbd67f7-n771",
+      "section": 26,
+      "point_code": "26.3",
+      "locator": "n771",
+      "body_sha256": "b3b3dcd99e72e5877e180778222680d852f51210fcb309b45c50cc627bf682f6",
+      "title": "26.3 · 5.36 «Пішохідна зона»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.36.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "26.3. У пішохідну зону в’їзд дозволяється лише транспортним засобам, що обслуговують громадян і підприємства, які розташовані у зазначеній зоні, а також транспортним засобам, що належать громадянам, які проживають або працюють у цій зоні, чи автомобілям (мотоколяскам), позначеним розпізнавальним знаком “Водій з інвалідністю” , якими керують водії з інвалідністю або водії, які перевозять пасажирів з інвалідністю. Якщо до об’єктів, розташованих на цій території, є інші під’їзди, водії повинні користуватися лише ними.",
+      "local_text": "26.3. У пішохідну зону в'їзд дозволяється лише транспортним засобам, що обслуговують громадян і підприємства, які розташовані у зазначеній зоні, а також транспортним засобам, що належать громадянам, які проживають або працюють у цій зоні, чи автомобілям (мотоколяскам), позначеним розпізнавальним знаком “Водій з інвалідністю”, якими керують водії з інвалідністю або водії, які перевозять пасажирів з інвалідністю. Якщо до об'єктів, розташованих на цій території, є інші під'їзди, водії повинні користуватися лише ними.",
+      "binding_candidates": [
+        "n771"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.36.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативний дорожній знак України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/49e3f4bd34c8f271c65d468ae368c3cf75dc5d525274c8986cd59c92beefb0e5.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.36.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.36.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-568de46dbd67f7bcabd458eb.svg",
+          "original_sha256": "efd66d92d7401ff71906181479ab1d3136d946ab41e0e0dade884d6a397b2d0a",
+          "local_path": "database/generated/theory-illustrations/assets/49e3f4bd34c8f271c65d468ae368c3cf75dc5d525274c8986cd59c92beefb0e5.png",
+          "sha256": "49e3f4bd34c8f271c65d468ae368c3cf75dc5d525274c8986cd59c92beefb0e5",
+          "width": 124,
+          "height": 124,
+          "bytes": 3601,
+          "served_bytes": 2514
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.36.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-568de46dbd67f7bcabd458eb.svg",
+      "original_sha256": "efd66d92d7401ff71906181479ab1d3136d946ab41e0e0dade884d6a397b2d0a",
+      "sha256": "49e3f4bd34c8f271c65d468ae368c3cf75dc5d525274c8986cd59c92beefb0e5",
+      "width": 124,
+      "height": 124,
+      "bytes": 3601,
+      "served_bytes": 2514,
+      "review_note": "Пішохідна зона, правила в'їзду 26.3.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s26-31f862eb1feb7b-n771",
+      "section": 26,
+      "point_code": "26.3",
+      "locator": "n771",
+      "body_sha256": "b3b3dcd99e72e5877e180778222680d852f51210fcb309b45c50cc627bf682f6",
+      "title": "26.3 · В'їзд у пішохідну зону: дотримуватися всіх умов 26.3",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-3-ruh-u-zhytlovij-zoni1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "26.3. У пішохідну зону в’їзд дозволяється лише транспортним засобам, що обслуговують громадян і підприємства, які розташовані у зазначеній зоні, а також транспортним засобам, що належать громадянам, які проживають або працюють у цій зоні, чи автомобілям (мотоколяскам), позначеним розпізнавальним знаком “Водій з інвалідністю” , якими керують водії з інвалідністю або водії, які перевозять пасажирів з інвалідністю. Якщо до об’єктів, розташованих на цій території, є інші під’їзди, водії повинні користуватися лише ними.",
+      "local_text": "26.3. У пішохідну зону в'їзд дозволяється лише транспортним засобам, що обслуговують громадян і підприємства, які розташовані у зазначеній зоні, а також транспортним засобам, що належать громадянам, які проживають або працюють у цій зоні, чи автомобілям (мотоколяскам), позначеним розпізнавальним знаком “Водій з інвалідністю”, якими керують водії з інвалідністю або водії, які перевозять пасажирів з інвалідністю. Якщо до об'єктів, розташованих на цій території, є інші під'їзди, водії повинні користуватися лише ними.",
+      "binding_candidates": [
+        "n771"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-3-ruh-u-zhytlovij-zoni1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/3d469c6dd0fbeea335f0de5f01791e7a512114d15f50b5c78f8b7015955a4921.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-3-ruh-u-zhytlovij-zoni1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-3-ruh-u-zhytlovij-zoni1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/3d469c6dd0fbeea335f0de5f01791e7a512114d15f50b5c78f8b7015955a4921.jpg",
+          "original_sha256": "3d469c6dd0fbeea335f0de5f01791e7a512114d15f50b5c78f8b7015955a4921",
+          "local_path": "database/generated/theory-illustrations/assets/3d469c6dd0fbeea335f0de5f01791e7a512114d15f50b5c78f8b7015955a4921.jpg",
+          "sha256": "3d469c6dd0fbeea335f0de5f01791e7a512114d15f50b5c78f8b7015955a4921",
+          "width": 1200,
+          "height": 480,
+          "bytes": 558916,
+          "served_bytes": 558916
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-3-ruh-u-zhytlovij-zoni1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/3d469c6dd0fbeea335f0de5f01791e7a512114d15f50b5c78f8b7015955a4921.jpg",
+      "original_sha256": "3d469c6dd0fbeea335f0de5f01791e7a512114d15f50b5c78f8b7015955a4921",
+      "sha256": "3d469c6dd0fbeea335f0de5f01791e7a512114d15f50b5c78f8b7015955a4921",
+      "width": 1200,
+      "height": 480,
+      "bytes": 558916,
+      "served_bytes": 558916,
+      "review_note": "В'їзд для обслуговування, проживання/роботи та належно позначеного авто з особою з інвалідністю; за наявності інших під'їздів користуватися ними.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s26-d3d1e6e1bdeb88-n771",
+      "section": 26,
+      "point_code": "26.3",
+      "locator": "n771",
+      "body_sha256": "b3b3dcd99e72e5877e180778222680d852f51210fcb309b45c50cc627bf682f6",
+      "title": "26.3 · В'їзд у пішохідну зону: дотримуватися всіх умов 26.3",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-3-ruh-u-zhytlovij-zoni3.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "26.3. У пішохідну зону в’їзд дозволяється лише транспортним засобам, що обслуговують громадян і підприємства, які розташовані у зазначеній зоні, а також транспортним засобам, що належать громадянам, які проживають або працюють у цій зоні, чи автомобілям (мотоколяскам), позначеним розпізнавальним знаком “Водій з інвалідністю” , якими керують водії з інвалідністю або водії, які перевозять пасажирів з інвалідністю. Якщо до об’єктів, розташованих на цій території, є інші під’їзди, водії повинні користуватися лише ними.",
+      "local_text": "26.3. У пішохідну зону в'їзд дозволяється лише транспортним засобам, що обслуговують громадян і підприємства, які розташовані у зазначеній зоні, а також транспортним засобам, що належать громадянам, які проживають або працюють у цій зоні, чи автомобілям (мотоколяскам), позначеним розпізнавальним знаком “Водій з інвалідністю”, якими керують водії з інвалідністю або водії, які перевозять пасажирів з інвалідністю. Якщо до об'єктів, розташованих на цій території, є інші під'їзди, водії повинні користуватися лише ними.",
+      "binding_candidates": [
+        "n771"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-3-ruh-u-zhytlovij-zoni3.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/5c09437049219d0499f285c7cb0606f809e2422dafe38066ec79970b057ce059.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-3-ruh-u-zhytlovij-zoni3.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-3-ruh-u-zhytlovij-zoni3.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/5c09437049219d0499f285c7cb0606f809e2422dafe38066ec79970b057ce059.jpg",
+          "original_sha256": "5c09437049219d0499f285c7cb0606f809e2422dafe38066ec79970b057ce059",
+          "local_path": "database/generated/theory-illustrations/assets/5c09437049219d0499f285c7cb0606f809e2422dafe38066ec79970b057ce059.jpg",
+          "sha256": "5c09437049219d0499f285c7cb0606f809e2422dafe38066ec79970b057ce059",
+          "width": 1200,
+          "height": 480,
+          "bytes": 601283,
+          "served_bytes": 601283
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-3-ruh-u-zhytlovij-zoni3.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/5c09437049219d0499f285c7cb0606f809e2422dafe38066ec79970b057ce059.jpg",
+      "original_sha256": "5c09437049219d0499f285c7cb0606f809e2422dafe38066ec79970b057ce059",
+      "sha256": "5c09437049219d0499f285c7cb0606f809e2422dafe38066ec79970b057ce059",
+      "width": 1200,
+      "height": 480,
+      "bytes": 601283,
+      "served_bytes": 601283,
+      "review_note": "В'їзд для обслуговування, проживання/роботи та належно позначеного авто з особою з інвалідністю; за наявності інших під'їздів користуватися ними.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s26-60b3db36759746-n772",
+      "section": 26,
+      "point_code": "26.4",
+      "locator": "n772",
+      "body_sha256": "aca095e337a7b091f3d29348413434c4b98a2acf73a995a504efdde99b74a20c",
+      "title": "26.4 · під час виїзду з житлової та пішохідної зони водії повинні дати дорогу іншим учасникам дорожнього руху",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-4-ruh-u-zhytlovij-zoni1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "26.4. Під час виїзду з житлової та пішохідної зони водії повинні дати дорогу іншим учасникам дорожнього руху.",
+      "local_text": "26.4. Під час виїзду з житлової та пішохідної зони водії повинні дати дорогу іншим учасникам дорожнього руху.",
+      "binding_candidates": [
+        "n772"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-4-ruh-u-zhytlovij-zoni1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/59e53d9c7aea2478fd21809fda9b03a30a03216814bbf3763f83f498920ddd19.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-4-ruh-u-zhytlovij-zoni1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-4-ruh-u-zhytlovij-zoni1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/59e53d9c7aea2478fd21809fda9b03a30a03216814bbf3763f83f498920ddd19.jpg",
+          "original_sha256": "59e53d9c7aea2478fd21809fda9b03a30a03216814bbf3763f83f498920ddd19",
+          "local_path": "database/generated/theory-illustrations/assets/59e53d9c7aea2478fd21809fda9b03a30a03216814bbf3763f83f498920ddd19.jpg",
+          "sha256": "59e53d9c7aea2478fd21809fda9b03a30a03216814bbf3763f83f498920ddd19",
+          "width": 1200,
+          "height": 480,
+          "bytes": 696026,
+          "served_bytes": 696026
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-4-ruh-u-zhytlovij-zoni1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/59e53d9c7aea2478fd21809fda9b03a30a03216814bbf3763f83f498920ddd19.jpg",
+      "original_sha256": "59e53d9c7aea2478fd21809fda9b03a30a03216814bbf3763f83f498920ddd19",
+      "sha256": "59e53d9c7aea2478fd21809fda9b03a30a03216814bbf3763f83f498920ddd19",
+      "width": 1200,
+      "height": 480,
+      "bytes": 696026,
+      "served_bytes": 696026,
+      "review_note": "При виїзді із зони поступитися транспортним засобам і пішоходам на зовнішній дорозі.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s26-76651e91597282-n772",
+      "section": 26,
+      "point_code": "26.4",
+      "locator": "n772",
+      "body_sha256": "aca095e337a7b091f3d29348413434c4b98a2acf73a995a504efdde99b74a20c",
+      "title": "26.4 · під час виїзду з житлової та пішохідної зони водії повинні дати дорогу іншим учасникам дорожнього руху",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-4-ruh-u-zhytlovij-zoni2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "26.4. Під час виїзду з житлової та пішохідної зони водії повинні дати дорогу іншим учасникам дорожнього руху.",
+      "local_text": "26.4. Під час виїзду з житлової та пішохідної зони водії повинні дати дорогу іншим учасникам дорожнього руху.",
+      "binding_candidates": [
+        "n772"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-4-ruh-u-zhytlovij-zoni2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/ebc647dcf20172e77665b365ad1ddfcf2560d826e0258fa21cd7981aadd00c41.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-4-ruh-u-zhytlovij-zoni2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-4-ruh-u-zhytlovij-zoni2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/ebc647dcf20172e77665b365ad1ddfcf2560d826e0258fa21cd7981aadd00c41.jpg",
+          "original_sha256": "ebc647dcf20172e77665b365ad1ddfcf2560d826e0258fa21cd7981aadd00c41",
+          "local_path": "database/generated/theory-illustrations/assets/ebc647dcf20172e77665b365ad1ddfcf2560d826e0258fa21cd7981aadd00c41.jpg",
+          "sha256": "ebc647dcf20172e77665b365ad1ddfcf2560d826e0258fa21cd7981aadd00c41",
+          "width": 1200,
+          "height": 480,
+          "bytes": 728251,
+          "served_bytes": 728251
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_26/26-4-ruh-u-zhytlovij-zoni2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/ebc647dcf20172e77665b365ad1ddfcf2560d826e0258fa21cd7981aadd00c41.jpg",
+      "original_sha256": "ebc647dcf20172e77665b365ad1ddfcf2560d826e0258fa21cd7981aadd00c41",
+      "sha256": "ebc647dcf20172e77665b365ad1ddfcf2560d826e0258fa21cd7981aadd00c41",
+      "width": 1200,
+      "height": 480,
+      "bytes": 728251,
+      "served_bytes": 728251,
+      "review_note": "При виїзді із зони поступитися транспортним засобам і пішоходам на зовнішній дорозі.",
+      "reviewed_at": "2026-11-14T16:56:51.039253+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T16:35:55.540293+00:00"
+}

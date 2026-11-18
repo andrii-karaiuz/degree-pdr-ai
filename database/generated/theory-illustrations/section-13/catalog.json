@@ -1,0 +1,420 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 13,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-13",
+  "page_sha256": "170cfb5a962f8ddb470280c9a3e00559eb00d9cac06b19c07d2b8e7ec97b4557",
+  "items": [
+    {
+      "code": "gw-s13-2d4743d70643ed-n538",
+      "section": 13,
+      "point_code": "13.1",
+      "locator": "n538",
+      "body_sha256": "7095d1b77206d6d0ef03cf2e8a9b09bc7327d729561d2fb2029c022b4f1cc031",
+      "title": "13.1 · дистанція",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-1-dystancija.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-13#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "13.1. Водій залежно від швидкості руху, дорожньої обстановки, особливостей вантажу, що перевозиться, і стану транспортного засобу повинен дотримувати безпечної дистанції та безпечного інтервалу.",
+      "local_text": "13.1. Водій залежно від швидкості руху, дорожньої обстановки, особливостей вантажу, що перевозиться, і стану транспортного засобу повинен дотримувати безпечної дистанції та безпечного інтервалу.",
+      "binding_candidates": [
+        "n538"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-1-dystancija.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/eb73e59479595d19d2656a5654b0a028c59e6ba42338d1a542ef0bc1f2738fc8.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-1-dystancija.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-1-dystancija.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/eb73e59479595d19d2656a5654b0a028c59e6ba42338d1a542ef0bc1f2738fc8.jpg",
+          "original_sha256": "eb73e59479595d19d2656a5654b0a028c59e6ba42338d1a542ef0bc1f2738fc8",
+          "local_path": "database/generated/theory-illustrations/assets/eb73e59479595d19d2656a5654b0a028c59e6ba42338d1a542ef0bc1f2738fc8.jpg",
+          "sha256": "eb73e59479595d19d2656a5654b0a028c59e6ba42338d1a542ef0bc1f2738fc8",
+          "width": 1200,
+          "height": 600,
+          "bytes": 739798,
+          "served_bytes": 739798
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-1-dystancija.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/eb73e59479595d19d2656a5654b0a028c59e6ba42338d1a542ef0bc1f2738fc8.jpg",
+      "original_sha256": "eb73e59479595d19d2656a5654b0a028c59e6ba42338d1a542ef0bc1f2738fc8",
+      "sha256": "eb73e59479595d19d2656a5654b0a028c59e6ba42338d1a542ef0bc1f2738fc8",
+      "width": 1200,
+      "height": 600,
+      "bytes": 739798,
+      "served_bytes": 739798,
+      "review_note": "Дистанція вздовж руху та поперечний інтервал між автомобілями.",
+      "reviewed_at": "2026-11-14T16:56:41.807671+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s13-2574a1a224884d-n540",
+      "section": 13,
+      "point_code": "13.2",
+      "locator": "n539",
+      "body_sha256": "c3262c9fa3d471b5c4ad31ca51370e324981610685ab74e64924283ca3c97c47",
+      "title": "13.2 · тихохідний ТЗ",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-2-dystancija.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-13#paragraph_2",
+      "source_context": "paragraph_2",
+      "source_text": "13.2. На дорогах поза населеними пунктами водії транспортних засобів, швидкість яких не перевищує 40 км/год, повинні дотримувати такої дистанції, щоб транспортні засоби, які виконують обгін, мали змогу безперешкодно повернутися на раніше займану смугу руху Ця вимога не діє, якщо водій тихохідного транспортного засобу подає попереджувальні сигнали про виконання обгону чи об’їзду.",
+      "local_text": "13.2. На дорогах поза населеними пунктами водії транспортних засобів, швидкість яких не перевищує 40 км/год, повинні дотримувати такої дистанції, щоб транспортні засоби, які виконують обгін, мали змогу безперешкодно повернутися на раніше займану смугу руху.",
+      "binding_candidates": [
+        "n539",
+        "n540"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-2-dystancija.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/25807e59548037f79d15bb30b3f63f5da76efefd0e9c28337e3ef9d4dd0865db.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-2-dystancija.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-2-dystancija.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/25807e59548037f79d15bb30b3f63f5da76efefd0e9c28337e3ef9d4dd0865db.jpg",
+          "original_sha256": "25807e59548037f79d15bb30b3f63f5da76efefd0e9c28337e3ef9d4dd0865db",
+          "local_path": "database/generated/theory-illustrations/assets/25807e59548037f79d15bb30b3f63f5da76efefd0e9c28337e3ef9d4dd0865db.jpg",
+          "sha256": "25807e59548037f79d15bb30b3f63f5da76efefd0e9c28337e3ef9d4dd0865db",
+          "width": 1200,
+          "height": 360,
+          "bytes": 619670,
+          "served_bytes": 619670
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-2-dystancija.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/25807e59548037f79d15bb30b3f63f5da76efefd0e9c28337e3ef9d4dd0865db.jpg",
+      "original_sha256": "25807e59548037f79d15bb30b3f63f5da76efefd0e9c28337e3ef9d4dd0865db",
+      "sha256": "25807e59548037f79d15bb30b3f63f5da76efefd0e9c28337e3ef9d4dd0865db",
+      "width": 1200,
+      "height": 360,
+      "bytes": 619670,
+      "served_bytes": 619670,
+      "review_note": "Дистанція між тихохідними ТЗ залишає місце для повернення автомобіля після обгону; прив'язано до основної вимоги 13.2, а не абзацу винятку.",
+      "reviewed_at": "2026-11-14T16:56:41.807671+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s13-a0f8ac58a121f6-n541",
+      "section": 13,
+      "point_code": "13.3",
+      "locator": "n541",
+      "body_sha256": "3718a60556ce18a665d76a0510a5229b9315d4c9f547721ac58316bdb1dc2d24",
+      "title": "13.3 · безпечний інтервал",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-3-dystancija.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-13#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "13.3. Під час обгону, випередження, об’їзду перешкоди чи зустрічного роз’їзду необхідно дотримувати безпечного інтервалу, щоб не створювати небезпеки для дорожнього руху.",
+      "local_text": "13.3. Під час обгону, випередження, об'їзду перешкоди чи зустрічного роз'їзду необхідно дотримувати безпечного інтервалу, щоб не створювати небезпеки для дорожнього руху.",
+      "binding_candidates": [
+        "n541"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-3-dystancija.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/f2e8a1be1385268309e39f69b30a0f0d2ffca645e794ef6f47a2483f33b635bc.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-3-dystancija.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-3-dystancija.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/f2e8a1be1385268309e39f69b30a0f0d2ffca645e794ef6f47a2483f33b635bc.jpg",
+          "original_sha256": "f2e8a1be1385268309e39f69b30a0f0d2ffca645e794ef6f47a2483f33b635bc",
+          "local_path": "database/generated/theory-illustrations/assets/f2e8a1be1385268309e39f69b30a0f0d2ffca645e794ef6f47a2483f33b635bc.jpg",
+          "sha256": "f2e8a1be1385268309e39f69b30a0f0d2ffca645e794ef6f47a2483f33b635bc",
+          "width": 1200,
+          "height": 600,
+          "bytes": 583651,
+          "served_bytes": 583651
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-3-dystancija.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/f2e8a1be1385268309e39f69b30a0f0d2ffca645e794ef6f47a2483f33b635bc.jpg",
+      "original_sha256": "f2e8a1be1385268309e39f69b30a0f0d2ffca645e794ef6f47a2483f33b635bc",
+      "sha256": "f2e8a1be1385268309e39f69b30a0f0d2ffca645e794ef6f47a2483f33b635bc",
+      "width": 1200,
+      "height": 600,
+      "bytes": 583651,
+      "served_bytes": 583651,
+      "review_note": "Безпечний інтервал при роз'їзді з вантажівкою та випередженні велосипедиста.",
+      "reviewed_at": "2026-11-14T16:56:41.807671+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s13-24f1723181eb16-n542",
+      "section": 13,
+      "point_code": "13.4",
+      "locator": "n542",
+      "body_sha256": "2b59893e1fcfec49d63959d75e121e69b3225c97482c77640450760aae2be594",
+      "title": "13.4 · 1.6 «Крутий підйом»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.6.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-13#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "13.4. Якщо зустрічний роз’їзд утруднений, водій, на смузі руху якого є перешкода чи габарити транспортного засобу, яким він керує, заважають зустрічному руху, повинен дати дорогу. На ділянках доріг, позначених знаками 1.6 «Крутий підйом» і 1.7 «Крутий спуск» , за наявності перешкоди дати дорогу повинен водій транспортного засобу, що рухається на спуск.",
+      "local_text": "13.4. Якщо зустрічний роз'їзд утруднений, водій, на смузі руху якого є перешкода чи габарити транспортного засобу, яким він керує, заважають зустрічному руху, повинен дати дорогу. На ділянках доріг, позначених знаками 1.6 \"Крутий підйом\" і 1.7 \"Крутий спуск\", за наявності перешкоди дати дорогу повинен водій транспортного засобу, що рухається на спуск.",
+      "binding_candidates": [
+        "n542"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.6.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/3f1672d9101dbd477b45cdaf8b17cd38b235b363f13e9baa2fa3a6f6e0fa1191.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.6.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.6.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-24f1723181eb16f7b0e1b0e2.svg",
+          "original_sha256": "2991aea71ba586da4f59910381a831aa9df37b3c9a0aaeb2b86bc3e14a08a5a5",
+          "local_path": "database/generated/theory-illustrations/assets/3f1672d9101dbd477b45cdaf8b17cd38b235b363f13e9baa2fa3a6f6e0fa1191.png",
+          "sha256": "3f1672d9101dbd477b45cdaf8b17cd38b235b363f13e9baa2fa3a6f6e0fa1191",
+          "width": 124,
+          "height": 111,
+          "bytes": 3653,
+          "served_bytes": 2551
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.6.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-24f1723181eb16f7b0e1b0e2.svg",
+      "original_sha256": "2991aea71ba586da4f59910381a831aa9df37b3c9a0aaeb2b86bc3e14a08a5a5",
+      "sha256": "3f1672d9101dbd477b45cdaf8b17cd38b235b363f13e9baa2fa3a6f6e0fa1191",
+      "width": 124,
+      "height": 111,
+      "bytes": 3653,
+      "served_bytes": 2551,
+      "review_note": "Знаки 1.6/1.7, прямо названі в 13.4.",
+      "reviewed_at": "2026-11-14T16:56:41.807671+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s13-49faeb3e75d726-n542",
+      "section": 13,
+      "point_code": "13.4",
+      "locator": "n542",
+      "body_sha256": "2b59893e1fcfec49d63959d75e121e69b3225c97482c77640450760aae2be594",
+      "title": "13.4 · 1.7 «Крутий спуск»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.7.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-13#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "13.4. Якщо зустрічний роз’їзд утруднений, водій, на смузі руху якого є перешкода чи габарити транспортного засобу, яким він керує, заважають зустрічному руху, повинен дати дорогу. На ділянках доріг, позначених знаками 1.6 «Крутий підйом» і 1.7 «Крутий спуск» , за наявності перешкоди дати дорогу повинен водій транспортного засобу, що рухається на спуск.",
+      "local_text": "13.4. Якщо зустрічний роз'їзд утруднений, водій, на смузі руху якого є перешкода чи габарити транспортного засобу, яким він керує, заважають зустрічному руху, повинен дати дорогу. На ділянках доріг, позначених знаками 1.6 \"Крутий підйом\" і 1.7 \"Крутий спуск\", за наявності перешкоди дати дорогу повинен водій транспортного засобу, що рухається на спуск.",
+      "binding_candidates": [
+        "n542"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.7.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/1300069b9e71290aaa09e7a071cec0d12a1622445b2e645f994a429e13d5f7bf.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.7.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.7.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-49faeb3e75d7265950c11c55.svg",
+          "original_sha256": "e5ecdbf563afc57492bff9396ecdf718df4cd194f7ea96db60fea831f0bd8401",
+          "local_path": "database/generated/theory-illustrations/assets/1300069b9e71290aaa09e7a071cec0d12a1622445b2e645f994a429e13d5f7bf.png",
+          "sha256": "1300069b9e71290aaa09e7a071cec0d12a1622445b2e645f994a429e13d5f7bf",
+          "width": 124,
+          "height": 111,
+          "bytes": 3609,
+          "served_bytes": 2520
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.7.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-49faeb3e75d7265950c11c55.svg",
+      "original_sha256": "e5ecdbf563afc57492bff9396ecdf718df4cd194f7ea96db60fea831f0bd8401",
+      "sha256": "1300069b9e71290aaa09e7a071cec0d12a1622445b2e645f994a429e13d5f7bf",
+      "width": 124,
+      "height": 111,
+      "bytes": 3609,
+      "served_bytes": 2520,
+      "review_note": "Знаки 1.6/1.7, прямо названі в 13.4.",
+      "reviewed_at": "2026-11-14T16:56:41.807671+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s13-4a22b795a06ab5-n542",
+      "section": 13,
+      "point_code": "13.4",
+      "locator": "n542",
+      "body_sha256": "2b59893e1fcfec49d63959d75e121e69b3225c97482c77640450760aae2be594",
+      "title": "13.4 · зустрічний роз'їзд",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-13#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "13.4. Якщо зустрічний роз’їзд утруднений, водій, на смузі руху якого є перешкода чи габарити транспортного засобу, яким він керує, заважають зустрічному руху, повинен дати дорогу. На ділянках доріг, позначених знаками 1.6 «Крутий підйом» і 1.7 «Крутий спуск» , за наявності перешкоди дати дорогу повинен водій транспортного засобу, що рухається на спуск.",
+      "local_text": "13.4. Якщо зустрічний роз'їзд утруднений, водій, на смузі руху якого є перешкода чи габарити транспортного засобу, яким він керує, заважають зустрічному руху, повинен дати дорогу. На ділянках доріг, позначених знаками 1.6 \"Крутий підйом\" і 1.7 \"Крутий спуск\", за наявності перешкоди дати дорогу повинен водій транспортного засобу, що рухається на спуск.",
+      "binding_candidates": [
+        "n542"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/56f36d9cabc901595e3b03b79e119d16a72efaff0f24f41917f1b8c86790b27c.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/56f36d9cabc901595e3b03b79e119d16a72efaff0f24f41917f1b8c86790b27c.jpg",
+          "original_sha256": "56f36d9cabc901595e3b03b79e119d16a72efaff0f24f41917f1b8c86790b27c",
+          "local_path": "database/generated/theory-illustrations/assets/56f36d9cabc901595e3b03b79e119d16a72efaff0f24f41917f1b8c86790b27c.jpg",
+          "sha256": "56f36d9cabc901595e3b03b79e119d16a72efaff0f24f41917f1b8c86790b27c",
+          "width": 1200,
+          "height": 601,
+          "bytes": 650602,
+          "served_bytes": 650602
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/56f36d9cabc901595e3b03b79e119d16a72efaff0f24f41917f1b8c86790b27c.jpg",
+      "original_sha256": "56f36d9cabc901595e3b03b79e119d16a72efaff0f24f41917f1b8c86790b27c",
+      "sha256": "56f36d9cabc901595e3b03b79e119d16a72efaff0f24f41917f1b8c86790b27c",
+      "width": 1200,
+      "height": 601,
+      "bytes": 650602,
+      "served_bytes": 650602,
+      "review_note": "Перешкода на своїй смузі: поступитися зустрічному автомобілю.",
+      "reviewed_at": "2026-11-14T16:56:41.807671+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s13-bd7b786266d0cb-n542",
+      "section": 13,
+      "point_code": "13.4",
+      "locator": "n542",
+      "body_sha256": "2b59893e1fcfec49d63959d75e121e69b3225c97482c77640450760aae2be594",
+      "title": "13.4 · зустрічний роз'їзд",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-13#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "13.4. Якщо зустрічний роз’їзд утруднений, водій, на смузі руху якого є перешкода чи габарити транспортного засобу, яким він керує, заважають зустрічному руху, повинен дати дорогу. На ділянках доріг, позначених знаками 1.6 «Крутий підйом» і 1.7 «Крутий спуск» , за наявності перешкоди дати дорогу повинен водій транспортного засобу, що рухається на спуск.",
+      "local_text": "13.4. Якщо зустрічний роз'їзд утруднений, водій, на смузі руху якого є перешкода чи габарити транспортного засобу, яким він керує, заважають зустрічному руху, повинен дати дорогу. На ділянках доріг, позначених знаками 1.6 \"Крутий підйом\" і 1.7 \"Крутий спуск\", за наявності перешкоди дати дорогу повинен водій транспортного засобу, що рухається на спуск.",
+      "binding_candidates": [
+        "n542"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/d95dc3f92cad48a9ffb30877fa38ec1d0849f125acb7885df0f22f4191c9d7bd.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/d95dc3f92cad48a9ffb30877fa38ec1d0849f125acb7885df0f22f4191c9d7bd.jpg",
+          "original_sha256": "d95dc3f92cad48a9ffb30877fa38ec1d0849f125acb7885df0f22f4191c9d7bd",
+          "local_path": "database/generated/theory-illustrations/assets/d95dc3f92cad48a9ffb30877fa38ec1d0849f125acb7885df0f22f4191c9d7bd.jpg",
+          "sha256": "d95dc3f92cad48a9ffb30877fa38ec1d0849f125acb7885df0f22f4191c9d7bd",
+          "width": 1200,
+          "height": 601,
+          "bytes": 851160,
+          "served_bytes": 851160
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/d95dc3f92cad48a9ffb30877fa38ec1d0849f125acb7885df0f22f4191c9d7bd.jpg",
+      "original_sha256": "d95dc3f92cad48a9ffb30877fa38ec1d0849f125acb7885df0f22f4191c9d7bd",
+      "sha256": "d95dc3f92cad48a9ffb30877fa38ec1d0849f125acb7885df0f22f4191c9d7bd",
+      "width": 1200,
+      "height": 601,
+      "bytes": 851160,
+      "served_bytes": 851160,
+      "review_note": "На позначених підйомі/спуску за перешкоди перевага руху вгору; поступається той, хто їде на спуск.",
+      "reviewed_at": "2026-11-14T16:56:41.807671+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s13-b81dc5b9ccfc38-n542",
+      "section": 13,
+      "point_code": "13.4",
+      "locator": "n542",
+      "body_sha256": "2b59893e1fcfec49d63959d75e121e69b3225c97482c77640450760aae2be594",
+      "title": "13.4 · зустрічний роз'їзд",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd3.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-13#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "13.4. Якщо зустрічний роз’їзд утруднений, водій, на смузі руху якого є перешкода чи габарити транспортного засобу, яким він керує, заважають зустрічному руху, повинен дати дорогу. На ділянках доріг, позначених знаками 1.6 «Крутий підйом» і 1.7 «Крутий спуск» , за наявності перешкоди дати дорогу повинен водій транспортного засобу, що рухається на спуск.",
+      "local_text": "13.4. Якщо зустрічний роз'їзд утруднений, водій, на смузі руху якого є перешкода чи габарити транспортного засобу, яким він керує, заважають зустрічному руху, повинен дати дорогу. На ділянках доріг, позначених знаками 1.6 \"Крутий підйом\" і 1.7 \"Крутий спуск\", за наявності перешкоди дати дорогу повинен водій транспортного засобу, що рухається на спуск.",
+      "binding_candidates": [
+        "n542"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd3.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/3967aa794b7982fd999c402fe030a6d7906d9d113652718a6984c29b2a8862ed.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd3.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd3.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/3967aa794b7982fd999c402fe030a6d7906d9d113652718a6984c29b2a8862ed.jpg",
+          "original_sha256": "3967aa794b7982fd999c402fe030a6d7906d9d113652718a6984c29b2a8862ed",
+          "local_path": "database/generated/theory-illustrations/assets/3967aa794b7982fd999c402fe030a6d7906d9d113652718a6984c29b2a8862ed.jpg",
+          "sha256": "3967aa794b7982fd999c402fe030a6d7906d9d113652718a6984c29b2a8862ed",
+          "width": 1200,
+          "height": 481,
+          "bytes": 582588,
+          "served_bytes": 582588
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_13/13-4-zustrichnyj-rozizd3.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/3967aa794b7982fd999c402fe030a6d7906d9d113652718a6984c29b2a8862ed.jpg",
+      "original_sha256": "3967aa794b7982fd999c402fe030a6d7906d9d113652718a6984c29b2a8862ed",
+      "sha256": "3967aa794b7982fd999c402fe030a6d7906d9d113652718a6984c29b2a8862ed",
+      "width": 1200,
+      "height": 481,
+      "bytes": 582588,
+      "served_bytes": 582588,
+      "review_note": "На позначених підйомі/спуску за перешкоди перевага руху вгору; поступається той, хто їде на спуск.",
+      "reviewed_at": "2026-11-14T16:56:41.807671+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T16:22:55.274539+00:00"
+}

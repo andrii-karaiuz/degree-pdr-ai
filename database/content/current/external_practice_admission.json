@@ -1,0 +1,22 @@
+[
+  {
+    "id": 2352,
+    "release_id": 2,
+    "source_key": "54:24",
+    "topic_id": 121,
+    "source_fingerprint": "554ae5b3d0e470070d0a5825db4c2b5f7959a7d449176c3aff5775e6393e7df3",
+    "correct_ordinal": 1,
+    "approval_note": "Explicit user authorization: confirmed_external allowed for ordinary practice, excluded from official exam",
+    "admitted_at": "2026-11-13T11:03:43.742659+02:00"
+  },
+  {
+    "id": 2351,
+    "release_id": 2,
+    "source_key": "53:39",
+    "topic_id": 120,
+    "source_fingerprint": "dc7b78c1485d395c05aebbb631d2927666ef70023b5544ff2214fe03c7523b53",
+    "correct_ordinal": 4,
+    "approval_note": "Explicit user authorization: confirmed_external allowed for ordinary practice, excluded from official exam",
+    "admitted_at": "2026-11-13T11:03:43.742659+02:00"
+  }
+]

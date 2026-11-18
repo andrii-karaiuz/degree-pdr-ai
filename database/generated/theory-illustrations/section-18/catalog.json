@@ -1,0 +1,624 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 18,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18",
+  "page_sha256": "e35b188dde52a08dd5f465b1a05952d14a6720de0ca120961f460eeeec2a64d5",
+  "items": [
+    {
+      "code": "gw-s18-4aed02500047f4-n634",
+      "section": 18,
+      "point_code": "18.1",
+      "locator": "n634",
+      "body_sha256": "b29497be2df34ece7b456f658eabd056b59c1113bb60a170278b5199dff6e602",
+      "title": "18.1 · водій повинен дати дорогу пішоходам",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-1-proizd-pishohidnyh-perehodiv.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "18.1. Водій транспортного засобу, що наближається до нерегульованого пішохідного переходу, на якому перебувають пішоходи, повинен зменшити швидкість, а в разі потреби зупинитися, щоб дати дорогу пішоходам, для яких може бути створена перешкода чи небезпека.",
+      "local_text": "18.1. Водій транспортного засобу, що наближається до нерегульованого пішохідного переходу, на якому перебувають пішоходи, повинен зменшити швидкість, а в разі потреби зупинитися, щоб дати дорогу пішоходам, для яких може бути створена перешкода чи небезпека.",
+      "binding_candidates": [
+        "n634"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-1-proizd-pishohidnyh-perehodiv.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/dfd969070ca3f22ff3ab2cbe2d1501884c8552412fd0c7178bfc7889242013a4.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-1-proizd-pishohidnyh-perehodiv.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-1-proizd-pishohidnyh-perehodiv.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/dfd969070ca3f22ff3ab2cbe2d1501884c8552412fd0c7178bfc7889242013a4.jpg",
+          "original_sha256": "dfd969070ca3f22ff3ab2cbe2d1501884c8552412fd0c7178bfc7889242013a4",
+          "local_path": "database/generated/theory-illustrations/assets/dfd969070ca3f22ff3ab2cbe2d1501884c8552412fd0c7178bfc7889242013a4.jpg",
+          "sha256": "dfd969070ca3f22ff3ab2cbe2d1501884c8552412fd0c7178bfc7889242013a4",
+          "width": 1200,
+          "height": 480,
+          "bytes": 521771,
+          "served_bytes": 521771
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-1-proizd-pishohidnyh-perehodiv.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/dfd969070ca3f22ff3ab2cbe2d1501884c8552412fd0c7178bfc7889242013a4.jpg",
+      "original_sha256": "dfd969070ca3f22ff3ab2cbe2d1501884c8552412fd0c7178bfc7889242013a4",
+      "sha256": "dfd969070ca3f22ff3ab2cbe2d1501884c8552412fd0c7178bfc7889242013a4",
+      "width": 1200,
+      "height": 480,
+      "bytes": 521771,
+      "served_bytes": 521771,
+      "review_note": "Нерегульований перехід із пішоходом: зменшення швидкості й за потреби зупинка.",
+      "reviewed_at": "2026-11-14T16:56:46.147679+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s18-268ba47d30e2f4-n635",
+      "section": 18,
+      "point_code": "18.2",
+      "locator": "n635",
+      "body_sha256": "f6fced43a9e07734bf28ebd1952717e7205524772f96dcfdf84351d2a45a6958",
+      "title": "18.2 · водій повинен дати дорогу пішоходу, який закінчує перехід",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-2-proizd-pishohidnyh-perehodiv_new.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18#paragraph_2",
+      "source_context": "paragraph_2",
+      "source_text": "18.2. На регульованих пішохідних переходах і перехрестях при сигналі світлофора чи регулювальника, що дозволяє рух транспортним засобам, водій повинен дати дорогу пішоходам, які закінчують перехід проїзної частини відповідного напрямку руху і для яких може бути створена перешкода чи небезпека.",
+      "local_text": "18.2. На регульованих пішохідних переходах і перехрестях при сигналі світлофора чи регулювальника, що дозволяє рух транспортним засобам, водій повинен дати дорогу пішоходам, які закінчують перехід проїзної частини відповідного напрямку руху і для яких може бути створена перешкода чи небезпека.",
+      "binding_candidates": [
+        "n635"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-2-proizd-pishohidnyh-perehodiv_new.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/042a56b739fdf2870041f66964a1ee49044dc7cb85f2594ce15ad33bb3d42d72.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-2-proizd-pishohidnyh-perehodiv_new.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-2-proizd-pishohidnyh-perehodiv_new.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/042a56b739fdf2870041f66964a1ee49044dc7cb85f2594ce15ad33bb3d42d72.jpg",
+          "original_sha256": "042a56b739fdf2870041f66964a1ee49044dc7cb85f2594ce15ad33bb3d42d72",
+          "local_path": "database/generated/theory-illustrations/assets/042a56b739fdf2870041f66964a1ee49044dc7cb85f2594ce15ad33bb3d42d72.jpg",
+          "sha256": "042a56b739fdf2870041f66964a1ee49044dc7cb85f2594ce15ad33bb3d42d72",
+          "width": 1200,
+          "height": 600,
+          "bytes": 654205,
+          "served_bytes": 654205
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-2-proizd-pishohidnyh-perehodiv_new.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/042a56b739fdf2870041f66964a1ee49044dc7cb85f2594ce15ad33bb3d42d72.jpg",
+      "original_sha256": "042a56b739fdf2870041f66964a1ee49044dc7cb85f2594ce15ad33bb3d42d72",
+      "sha256": "042a56b739fdf2870041f66964a1ee49044dc7cb85f2594ce15ad33bb3d42d72",
+      "width": 1200,
+      "height": 600,
+      "bytes": 654205,
+      "served_bytes": 654205,
+      "review_note": "На зелений для авто пропустити пішоходів, які завершують перехід.",
+      "reviewed_at": "2026-11-14T16:56:46.147679+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s18-b793d3fb64d8fd-n636",
+      "section": 18,
+      "point_code": "18.3",
+      "locator": "n636",
+      "body_sha256": "ed6c017110117f9f20fd84d04144aeeb1f64e52428a2fa52b6650df3acbdbdd7",
+      "title": "18.3 · безпечний інтервал",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-3-proizd-pishohidnyh-perehodiv1_new.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "18.3. Проїжджаючи повз пішоходів, які не встигли закінчити перехід проїзної частини і вимушено перебувають на острівці безпеки або лінії, що розділяє транс­портні потоки протилежних напрямків, водії повинні дотримувати безпечного інтервалу.",
+      "local_text": "18.3. Проїжджаючи повз пішоходів, які не встигли закінчити перехід проїзної частини і вимушено перебувають на острівці безпеки або лінії, що розділяє транспортні потоки протилежних напрямків, водії повинні дотримувати безпечного інтервалу.",
+      "binding_candidates": [
+        "n636"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-3-proizd-pishohidnyh-perehodiv1_new.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/22d244290d41903052150ea32fa1ec2a8aa7b985d3c322cd2650ec66a5376508.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-3-proizd-pishohidnyh-perehodiv1_new.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-3-proizd-pishohidnyh-perehodiv1_new.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/22d244290d41903052150ea32fa1ec2a8aa7b985d3c322cd2650ec66a5376508.jpg",
+          "original_sha256": "22d244290d41903052150ea32fa1ec2a8aa7b985d3c322cd2650ec66a5376508",
+          "local_path": "database/generated/theory-illustrations/assets/22d244290d41903052150ea32fa1ec2a8aa7b985d3c322cd2650ec66a5376508.jpg",
+          "sha256": "22d244290d41903052150ea32fa1ec2a8aa7b985d3c322cd2650ec66a5376508",
+          "width": 1200,
+          "height": 720,
+          "bytes": 852521,
+          "served_bytes": 852521
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-3-proizd-pishohidnyh-perehodiv1_new.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/22d244290d41903052150ea32fa1ec2a8aa7b985d3c322cd2650ec66a5376508.jpg",
+      "original_sha256": "22d244290d41903052150ea32fa1ec2a8aa7b985d3c322cd2650ec66a5376508",
+      "sha256": "22d244290d41903052150ea32fa1ec2a8aa7b985d3c322cd2650ec66a5376508",
+      "width": 1200,
+      "height": 720,
+      "bytes": 852521,
+      "served_bytes": 852521,
+      "review_note": "Пішохід на острівці/роздільній лінії: безпечний інтервал.",
+      "reviewed_at": "2026-11-14T16:56:46.147679+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s18-bdc69d9ef2f8fa-n636",
+      "section": 18,
+      "point_code": "18.3",
+      "locator": "n636",
+      "body_sha256": "ed6c017110117f9f20fd84d04144aeeb1f64e52428a2fa52b6650df3acbdbdd7",
+      "title": "18.3 · безпечний інтервал",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-3-bezpechnyj-interval1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "18.3. Проїжджаючи повз пішоходів, які не встигли закінчити перехід проїзної частини і вимушено перебувають на острівці безпеки або лінії, що розділяє транс­портні потоки протилежних напрямків, водії повинні дотримувати безпечного інтервалу.",
+      "local_text": "18.3. Проїжджаючи повз пішоходів, які не встигли закінчити перехід проїзної частини і вимушено перебувають на острівці безпеки або лінії, що розділяє транспортні потоки протилежних напрямків, водії повинні дотримувати безпечного інтервалу.",
+      "binding_candidates": [
+        "n636"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-3-bezpechnyj-interval1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/760abcd5a27d60e1fec2edf6835c310cb881d643c903fc9b98834d842f1c62f4.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-3-bezpechnyj-interval1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-3-bezpechnyj-interval1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/760abcd5a27d60e1fec2edf6835c310cb881d643c903fc9b98834d842f1c62f4.jpg",
+          "original_sha256": "760abcd5a27d60e1fec2edf6835c310cb881d643c903fc9b98834d842f1c62f4",
+          "local_path": "database/generated/theory-illustrations/assets/760abcd5a27d60e1fec2edf6835c310cb881d643c903fc9b98834d842f1c62f4.jpg",
+          "sha256": "760abcd5a27d60e1fec2edf6835c310cb881d643c903fc9b98834d842f1c62f4",
+          "width": 1200,
+          "height": 480,
+          "bytes": 566629,
+          "served_bytes": 566629
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-3-bezpechnyj-interval1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/760abcd5a27d60e1fec2edf6835c310cb881d643c903fc9b98834d842f1c62f4.jpg",
+      "original_sha256": "760abcd5a27d60e1fec2edf6835c310cb881d643c903fc9b98834d842f1c62f4",
+      "sha256": "760abcd5a27d60e1fec2edf6835c310cb881d643c903fc9b98834d842f1c62f4",
+      "width": 1200,
+      "height": 480,
+      "bytes": 566629,
+      "served_bytes": 566629,
+      "review_note": "Пішохід на острівці/роздільній лінії: безпечний інтервал.",
+      "reviewed_at": "2026-11-14T16:56:46.147679+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s18-63d8772fea0ead-n637",
+      "section": 18,
+      "point_code": "18.4",
+      "locator": "n637",
+      "body_sha256": "1beddf83bf42483d4db8bb7caf77ae6f879f28624613e4ab6d12551bb87325ae",
+      "title": "18.4 · якщо перед переходом інше ТЗ зупинилося",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-4-proizd-pishohidnyh-perehodiv.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "18.4. Якщо перед нерегульованим пішохідним переходом зменшує швидкість чи зупинився транспортний засіб, водії інших транспортних засобів, що рухаються по сусідніх смугах, повинні зменшити швидкість, а в разі потреби зупинитися і можуть продовжити (відновити) рух лише переконавшись, що на пішохідному переході немає пішоходів, для яких може бути створена перешкода чи небезпека.",
+      "local_text": "18.4. Якщо перед нерегульованим пішохідним переходом зменшує швидкість чи зупинився транспортний засіб, водії інших транспортних засобів, що рухаються по сусідніх смугах, повинні зменшити швидкість, а в разі потреби зупинитися і можуть продовжити (відновити) рух лише переконавшись, що на пішохідному переході немає пішоходів, для яких може бути створена перешкода чи небезпека.",
+      "binding_candidates": [
+        "n637"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-4-proizd-pishohidnyh-perehodiv.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/bddcac9b75d800af3d887c5140d4b12cc377c3cc6455e9f028647b09ea209afd.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-4-proizd-pishohidnyh-perehodiv.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-4-proizd-pishohidnyh-perehodiv.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/bddcac9b75d800af3d887c5140d4b12cc377c3cc6455e9f028647b09ea209afd.jpg",
+          "original_sha256": "bddcac9b75d800af3d887c5140d4b12cc377c3cc6455e9f028647b09ea209afd",
+          "local_path": "database/generated/theory-illustrations/assets/bddcac9b75d800af3d887c5140d4b12cc377c3cc6455e9f028647b09ea209afd.jpg",
+          "sha256": "bddcac9b75d800af3d887c5140d4b12cc377c3cc6455e9f028647b09ea209afd",
+          "width": 1200,
+          "height": 600,
+          "bytes": 720062,
+          "served_bytes": 720062
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-4-proizd-pishohidnyh-perehodiv.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/bddcac9b75d800af3d887c5140d4b12cc377c3cc6455e9f028647b09ea209afd.jpg",
+      "original_sha256": "bddcac9b75d800af3d887c5140d4b12cc377c3cc6455e9f028647b09ea209afd",
+      "sha256": "bddcac9b75d800af3d887c5140d4b12cc377c3cc6455e9f028647b09ea209afd",
+      "width": 1200,
+      "height": 600,
+      "bytes": 720062,
+      "served_bytes": 720062,
+      "review_note": "Сусідній ТЗ сповільнився перед переходом: також сповільнитися й перевірити пішоходів, не продовжувати наосліп.",
+      "reviewed_at": "2026-11-14T16:56:46.147679+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s18-1192bd21216482-n638",
+      "section": 18,
+      "point_code": "18.5",
+      "locator": "n638",
+      "body_sha256": "37ce30940a04e33c04418dacdcdb9ca053ecf50e7371eb8e1073148a82c47394",
+      "title": "18.5 · водій зобов'язаний пропускати сліпих пішоходів",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-5-slipi-pishohody.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18#paragraph_5",
+      "source_context": "paragraph_5",
+      "source_text": "18.5. У будь-якому місці водій повинен пропустити пішоходів з порушенням зору, які подають сигнал тростиною білого кольору, спрямованою вперед.",
+      "local_text": "18.5. У будь-якому місці водій повинен пропустити пішоходів з порушенням зору, які подають сигнал тростиною білого кольору, спрямованою вперед.",
+      "binding_candidates": [
+        "n638"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-5-slipi-pishohody.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/afdb536dc89bcc540ce944165905da562e8ca2f12e36151d4fdbd3014ecbb52e.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-5-slipi-pishohody.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-5-slipi-pishohody.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/afdb536dc89bcc540ce944165905da562e8ca2f12e36151d4fdbd3014ecbb52e.jpg",
+          "original_sha256": "afdb536dc89bcc540ce944165905da562e8ca2f12e36151d4fdbd3014ecbb52e",
+          "local_path": "database/generated/theory-illustrations/assets/afdb536dc89bcc540ce944165905da562e8ca2f12e36151d4fdbd3014ecbb52e.jpg",
+          "sha256": "afdb536dc89bcc540ce944165905da562e8ca2f12e36151d4fdbd3014ecbb52e",
+          "width": 1200,
+          "height": 600,
+          "bytes": 734422,
+          "served_bytes": 734422
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-5-slipi-pishohody.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/afdb536dc89bcc540ce944165905da562e8ca2f12e36151d4fdbd3014ecbb52e.jpg",
+      "original_sha256": "afdb536dc89bcc540ce944165905da562e8ca2f12e36151d4fdbd3014ecbb52e",
+      "sha256": "afdb536dc89bcc540ce944165905da562e8ca2f12e36151d4fdbd3014ecbb52e",
+      "width": 1200,
+      "height": 600,
+      "bytes": 734422,
+      "served_bytes": 734422,
+      "review_note": "Людина з білою тростиною — дати дорогу в будь-якому місці.",
+      "reviewed_at": "2026-11-14T16:56:46.147679+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s18-caa2af0af73a3d-n639",
+      "section": 18,
+      "point_code": "18.6",
+      "locator": "n639",
+      "body_sha256": "35124be728a8fedcb328d7b191c846bc7304fce87e7b94f541a591bba176d377",
+      "title": "18.6 · забороняється виїжджати на перехід якщо за ним утворився затор",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-6-vyizd-na-perehid.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18#paragraph_6",
+      "source_context": "paragraph_6",
+      "source_text": "18.6. Забороняється в’їжджати на пішохідний перехід, якщо за ним утворився затор, який змусить водія зупинитися на цьому переході.",
+      "local_text": "18.6. Забороняється в'їжджати на пішохідний перехід, якщо за ним утворився затор, який змусить водія зупинитися на цьому переході.",
+      "binding_candidates": [
+        "n639"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-6-vyizd-na-perehid.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/73b477227dc68ee090d6cf4cd9be029266aa8f711461b1abb34fa68216b35047.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-6-vyizd-na-perehid.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-6-vyizd-na-perehid.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/73b477227dc68ee090d6cf4cd9be029266aa8f711461b1abb34fa68216b35047.jpg",
+          "original_sha256": "73b477227dc68ee090d6cf4cd9be029266aa8f711461b1abb34fa68216b35047",
+          "local_path": "database/generated/theory-illustrations/assets/73b477227dc68ee090d6cf4cd9be029266aa8f711461b1abb34fa68216b35047.jpg",
+          "sha256": "73b477227dc68ee090d6cf4cd9be029266aa8f711461b1abb34fa68216b35047",
+          "width": 1200,
+          "height": 600,
+          "bytes": 705039,
+          "served_bytes": 705039
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-6-vyizd-na-perehid.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/73b477227dc68ee090d6cf4cd9be029266aa8f711461b1abb34fa68216b35047.jpg",
+      "original_sha256": "73b477227dc68ee090d6cf4cd9be029266aa8f711461b1abb34fa68216b35047",
+      "sha256": "73b477227dc68ee090d6cf4cd9be029266aa8f711461b1abb34fa68216b35047",
+      "width": 1200,
+      "height": 600,
+      "bytes": 705039,
+      "served_bytes": 705039,
+      "review_note": "Затор після переходу: не в'їжджати й не блокувати перехід.",
+      "reviewed_at": "2026-11-14T16:56:46.147679+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s18-ee266943c3c45d-n640",
+      "section": 18,
+      "point_code": "18.7",
+      "locator": "n640",
+      "body_sha256": "682eb951b7e89d3ccf8c26aa1d7e68b9f7b11c53c9beeab02d336dc48a2ced96",
+      "title": "18.7 · зупинка на вимогу членів шкільного патруля",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-7-zupynka-na-vymogu1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18#paragraph_7",
+      "source_context": "paragraph_7",
+      "source_text": "18.7. Водії повинні зупинитися перед пішохідним переходом на сигнал, передбачений підпунктом «в» пункту 8.8 цих Правил, якщо така вимога надійшла від членів шкільного патруля, загону юних інспекторів руху, відповідним чином екіпірованих, або осіб, що супроводжують групи дітей, і дати дорогу дітям, які переходять проїзну частину дороги.",
+      "local_text": "18.7. Водії повинні зупинитися перед пішохідним переходом на сигнал, передбачений підпунктом \"в\" пункту 8.8 цих Правил, якщо така вимога надійшла від членів шкільного патруля, загону юних інспекторів руху, відповідним чином екіпірованих, або осіб, що супроводжують групи дітей, і дати дорогу дітям, які переходять проїзну частину дороги.",
+      "binding_candidates": [
+        "n640"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-7-zupynka-na-vymogu1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/9c9069c15ed719fc2c1bd00824bbfe2a4a8ce4c2e2da4930a459e65068aad94c.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-7-zupynka-na-vymogu1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-7-zupynka-na-vymogu1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/9c9069c15ed719fc2c1bd00824bbfe2a4a8ce4c2e2da4930a459e65068aad94c.jpg",
+          "original_sha256": "9c9069c15ed719fc2c1bd00824bbfe2a4a8ce4c2e2da4930a459e65068aad94c",
+          "local_path": "database/generated/theory-illustrations/assets/9c9069c15ed719fc2c1bd00824bbfe2a4a8ce4c2e2da4930a459e65068aad94c.jpg",
+          "sha256": "9c9069c15ed719fc2c1bd00824bbfe2a4a8ce4c2e2da4930a459e65068aad94c",
+          "width": 1200,
+          "height": 480,
+          "bytes": 524241,
+          "served_bytes": 524241
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-7-zupynka-na-vymogu1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/9c9069c15ed719fc2c1bd00824bbfe2a4a8ce4c2e2da4930a459e65068aad94c.jpg",
+      "original_sha256": "9c9069c15ed719fc2c1bd00824bbfe2a4a8ce4c2e2da4930a459e65068aad94c",
+      "sha256": "9c9069c15ed719fc2c1bd00824bbfe2a4a8ce4c2e2da4930a459e65068aad94c",
+      "width": 1200,
+      "height": 480,
+      "bytes": 524241,
+      "served_bytes": 524241,
+      "review_note": "Піднята рука супроводжувача/шкільного патруля: зупинитися й пропустити дітей.",
+      "reviewed_at": "2026-11-14T16:56:46.147679+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s18-ea1569ec7692e8-n640",
+      "section": 18,
+      "point_code": "18.7",
+      "locator": "n640",
+      "body_sha256": "682eb951b7e89d3ccf8c26aa1d7e68b9f7b11c53c9beeab02d336dc48a2ced96",
+      "title": "18.7 · зупинка на вимогу членів шкільного патруля",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-7-zupynka-na-vymogu2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18#paragraph_7",
+      "source_context": "paragraph_7",
+      "source_text": "18.7. Водії повинні зупинитися перед пішохідним переходом на сигнал, передбачений підпунктом «в» пункту 8.8 цих Правил, якщо така вимога надійшла від членів шкільного патруля, загону юних інспекторів руху, відповідним чином екіпірованих, або осіб, що супроводжують групи дітей, і дати дорогу дітям, які переходять проїзну частину дороги.",
+      "local_text": "18.7. Водії повинні зупинитися перед пішохідним переходом на сигнал, передбачений підпунктом \"в\" пункту 8.8 цих Правил, якщо така вимога надійшла від членів шкільного патруля, загону юних інспекторів руху, відповідним чином екіпірованих, або осіб, що супроводжують групи дітей, і дати дорогу дітям, які переходять проїзну частину дороги.",
+      "binding_candidates": [
+        "n640"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-7-zupynka-na-vymogu2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/d572e06046d4cd052c85afce3bf8b323417cf202a6f77de14e73545b53c601aa.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-7-zupynka-na-vymogu2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-7-zupynka-na-vymogu2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/d572e06046d4cd052c85afce3bf8b323417cf202a6f77de14e73545b53c601aa.jpg",
+          "original_sha256": "d572e06046d4cd052c85afce3bf8b323417cf202a6f77de14e73545b53c601aa",
+          "local_path": "database/generated/theory-illustrations/assets/d572e06046d4cd052c85afce3bf8b323417cf202a6f77de14e73545b53c601aa.jpg",
+          "sha256": "d572e06046d4cd052c85afce3bf8b323417cf202a6f77de14e73545b53c601aa",
+          "width": 1200,
+          "height": 480,
+          "bytes": 568417,
+          "served_bytes": 568417
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-7-zupynka-na-vymogu2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/d572e06046d4cd052c85afce3bf8b323417cf202a6f77de14e73545b53c601aa.jpg",
+      "original_sha256": "d572e06046d4cd052c85afce3bf8b323417cf202a6f77de14e73545b53c601aa",
+      "sha256": "d572e06046d4cd052c85afce3bf8b323417cf202a6f77de14e73545b53c601aa",
+      "width": 1200,
+      "height": 480,
+      "bytes": 568417,
+      "served_bytes": 568417,
+      "review_note": "Піднята рука супроводжувача/шкільного патруля: зупинитися й пропустити дітей.",
+      "reviewed_at": "2026-11-14T16:56:46.147679+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s18-25dec4e17f6fed-n642",
+      "section": 18,
+      "point_code": "18.8",
+      "locator": "n641",
+      "body_sha256": "bff54fd6c6a265b0e6ee3cb6285d8da6cb420b0b093715581784dca529c423d3",
+      "title": "18.8 · зупинка перед трамвайною зупинкою",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-8-zupynka-pered-tramvajnoju-zupynkoju.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18#paragraph_8",
+      "source_context": "paragraph_8",
+      "source_text": "18.8. Водій транспортного засобу повинен зупинитися, щоб дати дорогу пішоходам, які йдуть з боку відчинених дверей до (або від) трамвая, що стоїть на зупинці, якщо посадка чи висадка проводиться з проїзної частини чи посадкового майданчика, розміщеного на ній. Продовжувати рух дозволяється лише тоді, коли пішоходи залишать проїзну частину і в трамваї зачиняться двері.",
+      "local_text": "18.8. Водій транспортного засобу повинен зупинитися, щоб дати дорогу пішоходам, які йдуть з боку відчинених дверей до (або від) трамвая, що стоїть на зупинці, якщо посадка чи висадка проводиться з проїзної частини чи посадкового майданчика, розміщеного на ній.",
+      "binding_candidates": [
+        "n641",
+        "n642"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-8-zupynka-pered-tramvajnoju-zupynkoju.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/970c1fb8cdb722ac3f6126412262af8f51b73acecf842869d5498c7e647ec8ef.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-8-zupynka-pered-tramvajnoju-zupynkoju.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-8-zupynka-pered-tramvajnoju-zupynkoju.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/970c1fb8cdb722ac3f6126412262af8f51b73acecf842869d5498c7e647ec8ef.jpg",
+          "original_sha256": "970c1fb8cdb722ac3f6126412262af8f51b73acecf842869d5498c7e647ec8ef",
+          "local_path": "database/generated/theory-illustrations/assets/970c1fb8cdb722ac3f6126412262af8f51b73acecf842869d5498c7e647ec8ef.jpg",
+          "sha256": "970c1fb8cdb722ac3f6126412262af8f51b73acecf842869d5498c7e647ec8ef",
+          "width": 1200,
+          "height": 600,
+          "bytes": 871066,
+          "served_bytes": 871066
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-8-zupynka-pered-tramvajnoju-zupynkoju.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/970c1fb8cdb722ac3f6126412262af8f51b73acecf842869d5498c7e647ec8ef.jpg",
+      "original_sha256": "970c1fb8cdb722ac3f6126412262af8f51b73acecf842869d5498c7e647ec8ef",
+      "sha256": "970c1fb8cdb722ac3f6126412262af8f51b73acecf842869d5498c7e647ec8ef",
+      "width": 1200,
+      "height": 600,
+      "bytes": 871066,
+      "served_bytes": 871066,
+      "review_note": "Відчинені двері трамвая та люди між ним і тротуаром: зупинитися; перенесено до першого абзацу 18.8.",
+      "reviewed_at": "2026-11-14T16:56:46.147679+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s18-b04e0a67d7ccfe-n643",
+      "section": 18,
+      "point_code": "18.9",
+      "locator": "n643",
+      "body_sha256": "3edcea3d5681512d882ab0f8d7cb49d40a419754c8428f5b36376bb798644e41",
+      "title": "18.9 · Розпізнавальний знак «Діти»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/deti.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18#paragraph_9",
+      "source_context": "paragraph_9",
+      "source_text": "18.9. Наближаючись до транспортного засобу з розпізнавальним знаком “Діти” , що зупинився з увімкненими проблисковими маячками оранжевого кольору та (або) аварійною світловою сигналізацією, водії транспортних засобів, що рухаються по суміжній смузі, повинні зменшити швидкість, а в разі потреби зупинитися, щоб уникнути наїзду на дітей.",
+      "local_text": "18.9. Наближаючись до транспортного засобу з розпізнавальним знаком \"Діти\", що зупинився з увімкненими проблисковими маячками оранжевого кольору та (або) аварійною світловою сигналізацією, водії транспортних засобів, що рухаються по суміжній смузі, повинні зменшити швидкість, а в разі потреби зупинитися, щоб уникнути наїзду на дітей.",
+      "binding_candidates": [
+        "n643"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/deti.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативний розпізнавальний знак України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/c577c5c81e67c6a8e8d03f50207e52e774c7eadea75d5a52d292d9aed2a423de.svg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/deti.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/deti.svg",
+          "original_path": "database/generated/theory-illustrations/assets/c577c5c81e67c6a8e8d03f50207e52e774c7eadea75d5a52d292d9aed2a423de.svg",
+          "original_sha256": "c577c5c81e67c6a8e8d03f50207e52e774c7eadea75d5a52d292d9aed2a423de",
+          "local_path": "database/generated/theory-illustrations/assets/c577c5c81e67c6a8e8d03f50207e52e774c7eadea75d5a52d292d9aed2a423de.svg",
+          "sha256": "c577c5c81e67c6a8e8d03f50207e52e774c7eadea75d5a52d292d9aed2a423de",
+          "width": 128,
+          "height": 128,
+          "bytes": 1761,
+          "served_bytes": 1761
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/deti.svg",
+      "original_path": "database/generated/theory-illustrations/assets/c577c5c81e67c6a8e8d03f50207e52e774c7eadea75d5a52d292d9aed2a423de.svg",
+      "original_sha256": "c577c5c81e67c6a8e8d03f50207e52e774c7eadea75d5a52d292d9aed2a423de",
+      "sha256": "c577c5c81e67c6a8e8d03f50207e52e774c7eadea75d5a52d292d9aed2a423de",
+      "width": 128,
+      "height": 128,
+      "bytes": 1761,
+      "served_bytes": 1761,
+      "review_note": "Розпізнавальний знак «Діти», прямо названий у 18.9; оригінальний SVG.",
+      "reviewed_at": "2026-11-14T16:56:46.147679+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s18-911512214d88af-n643",
+      "section": 18,
+      "point_code": "18.9",
+      "locator": "n643",
+      "body_sha256": "3edcea3d5681512d882ab0f8d7cb49d40a419754c8428f5b36376bb798644e41",
+      "title": "18.9 · наближаючись до ТЗ зі знаком діти",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-9-znak-dity.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18#paragraph_9",
+      "source_context": "paragraph_9",
+      "source_text": "18.9. Наближаючись до транспортного засобу з розпізнавальним знаком “Діти” , що зупинився з увімкненими проблисковими маячками оранжевого кольору та (або) аварійною світловою сигналізацією, водії транспортних засобів, що рухаються по суміжній смузі, повинні зменшити швидкість, а в разі потреби зупинитися, щоб уникнути наїзду на дітей.",
+      "local_text": "18.9. Наближаючись до транспортного засобу з розпізнавальним знаком \"Діти\", що зупинився з увімкненими проблисковими маячками оранжевого кольору та (або) аварійною світловою сигналізацією, водії транспортних засобів, що рухаються по суміжній смузі, повинні зменшити швидкість, а в разі потреби зупинитися, щоб уникнути наїзду на дітей.",
+      "binding_candidates": [
+        "n643"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-9-znak-dity.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/0071fca1dd22a5b7473d477e59ff2ddf320b8f39cf949b42ec886a038cbb81b0.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-9-znak-dity.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-9-znak-dity.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/0071fca1dd22a5b7473d477e59ff2ddf320b8f39cf949b42ec886a038cbb81b0.jpg",
+          "original_sha256": "0071fca1dd22a5b7473d477e59ff2ddf320b8f39cf949b42ec886a038cbb81b0",
+          "local_path": "database/generated/theory-illustrations/assets/0071fca1dd22a5b7473d477e59ff2ddf320b8f39cf949b42ec886a038cbb81b0.jpg",
+          "sha256": "0071fca1dd22a5b7473d477e59ff2ddf320b8f39cf949b42ec886a038cbb81b0",
+          "width": 1200,
+          "height": 600,
+          "bytes": 767512,
+          "served_bytes": 767512
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_18/18-9-znak-dity.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/0071fca1dd22a5b7473d477e59ff2ddf320b8f39cf949b42ec886a038cbb81b0.jpg",
+      "original_sha256": "0071fca1dd22a5b7473d477e59ff2ddf320b8f39cf949b42ec886a038cbb81b0",
+      "sha256": "0071fca1dd22a5b7473d477e59ff2ddf320b8f39cf949b42ec886a038cbb81b0",
+      "width": 1200,
+      "height": 600,
+      "bytes": 767512,
+      "served_bytes": 767512,
+      "review_note": "Автобус із дітьми та увімкненою сигналізацією: сповільнитися, за потреби зупинитися для безпеки дітей.",
+      "reviewed_at": "2026-11-14T16:56:46.147679+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T16:27:24.488287+00:00"
+}

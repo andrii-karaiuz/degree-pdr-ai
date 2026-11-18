@@ -1,0 +1,422 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 25,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-25",
+  "page_sha256": "7c650289ee17ce7e5f7fd0b3b8e54b003d3668efe57e56dada260e4f24d56c0b",
+  "items": [
+    {
+      "code": "gw-s25-2a583e32e3d971-n757",
+      "section": 25,
+      "point_code": "25.1",
+      "locator": "n756",
+      "body_sha256": "34c44e09041bbe9b6968b278e0d70214006fc96619633b2e533dae6941b4f2ad",
+      "title": "25.1 · Розпізнавальний знак «Колона»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/kolona.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-25#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "25.1. На кожному транспортному засобі, що рухається в складі колони, встановлюється розпізнавальний знак «Колона», передбачений підпунктом «є» пункту 30.3 цих Правил, і вмикається ближнє світло фар. Розпізнавальний знак може не встановлюватися, якщо колону супроводжують оперативні транспортні засоби з увімкненими червоним, синім і червоним, зеленим або синім і зеленим проблисковими маячками та (або) спеціальними звуковими сигналами.",
+      "local_text": "25.1. На кожному транспортному засобі, що рухається в складі колони, встановлюється розпізнавальний знак \"Колона\", передбачений підпунктом \"є\" пункту 30.3 цих Правил, і вмикається ближнє світло фар.",
+      "binding_candidates": [
+        "n756",
+        "n757"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/kolona.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативний розпізнавальний знак України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/df11735df72bf2a19da88770a21e17890f0973f4998a31b4e6adb91a56a64546.svg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/kolona.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/kolona.svg",
+          "original_path": "database/generated/theory-illustrations/assets/df11735df72bf2a19da88770a21e17890f0973f4998a31b4e6adb91a56a64546.svg",
+          "original_sha256": "df11735df72bf2a19da88770a21e17890f0973f4998a31b4e6adb91a56a64546",
+          "local_path": "database/generated/theory-illustrations/assets/df11735df72bf2a19da88770a21e17890f0973f4998a31b4e6adb91a56a64546.svg",
+          "sha256": "df11735df72bf2a19da88770a21e17890f0973f4998a31b4e6adb91a56a64546",
+          "width": 128,
+          "height": 128,
+          "bytes": 846,
+          "served_bytes": 846
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/kolona.svg",
+      "original_path": "database/generated/theory-illustrations/assets/df11735df72bf2a19da88770a21e17890f0973f4998a31b4e6adb91a56a64546.svg",
+      "original_sha256": "df11735df72bf2a19da88770a21e17890f0973f4998a31b4e6adb91a56a64546",
+      "sha256": "df11735df72bf2a19da88770a21e17890f0973f4998a31b4e6adb91a56a64546",
+      "width": 128,
+      "height": 128,
+      "bytes": 846,
+      "served_bytes": 846,
+      "review_note": "Знак «Колона», названий у першому абзаці 25.1.",
+      "reviewed_at": "2026-11-14T16:56:50.600470+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s25-84490d540e86f5-n757",
+      "section": 25,
+      "point_code": "25.1",
+      "locator": "n756",
+      "body_sha256": "34c44e09041bbe9b6968b278e0d70214006fc96619633b2e533dae6941b4f2ad",
+      "title": "25.1 · розпізнавальний знак «Колона»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-1-ruh-u-kolonah1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-25#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "25.1. На кожному транспортному засобі, що рухається в складі колони, встановлюється розпізнавальний знак «Колона», передбачений підпунктом «є» пункту 30.3 цих Правил, і вмикається ближнє світло фар. Розпізнавальний знак може не встановлюватися, якщо колону супроводжують оперативні транспортні засоби з увімкненими червоним, синім і червоним, зеленим або синім і зеленим проблисковими маячками та (або) спеціальними звуковими сигналами.",
+      "local_text": "25.1. На кожному транспортному засобі, що рухається в складі колони, встановлюється розпізнавальний знак \"Колона\", передбачений підпунктом \"є\" пункту 30.3 цих Правил, і вмикається ближнє світло фар.",
+      "binding_candidates": [
+        "n756",
+        "n757"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-1-ruh-u-kolonah1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/772b0b925df639a1adf48c6dcb0d9f8788e77186dec22389bdaadb525f246e03.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-1-ruh-u-kolonah1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-1-ruh-u-kolonah1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/772b0b925df639a1adf48c6dcb0d9f8788e77186dec22389bdaadb525f246e03.jpg",
+          "original_sha256": "772b0b925df639a1adf48c6dcb0d9f8788e77186dec22389bdaadb525f246e03",
+          "local_path": "database/generated/theory-illustrations/assets/772b0b925df639a1adf48c6dcb0d9f8788e77186dec22389bdaadb525f246e03.jpg",
+          "sha256": "772b0b925df639a1adf48c6dcb0d9f8788e77186dec22389bdaadb525f246e03",
+          "width": 1200,
+          "height": 480,
+          "bytes": 675740,
+          "served_bytes": 675740
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-1-ruh-u-kolonah1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/772b0b925df639a1adf48c6dcb0d9f8788e77186dec22389bdaadb525f246e03.jpg",
+      "original_sha256": "772b0b925df639a1adf48c6dcb0d9f8788e77186dec22389bdaadb525f246e03",
+      "sha256": "772b0b925df639a1adf48c6dcb0d9f8788e77186dec22389bdaadb525f246e03",
+      "width": 1200,
+      "height": 480,
+      "bytes": 675740,
+      "served_bytes": 675740,
+      "review_note": "На кожному ТЗ знак колони й ближнє світло; не абзац винятку.",
+      "reviewed_at": "2026-11-14T16:56:50.600470+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s25-67c8d523d4e944-n757",
+      "section": 25,
+      "point_code": "25.1",
+      "locator": "n757",
+      "body_sha256": "0714ab4c51bf2e09683bb992124620808994f1814b6e4e538223d94f43e369c0",
+      "title": "25.1 · розпізнавальний знак «Колона»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-1-ruh-u-kolonah2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-25#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "25.1. На кожному транспортному засобі, що рухається в складі колони, встановлюється розпізнавальний знак «Колона», передбачений підпунктом «є» пункту 30.3 цих Правил, і вмикається ближнє світло фар. Розпізнавальний знак може не встановлюватися, якщо колону супроводжують оперативні транспортні засоби з увімкненими червоним, синім і червоним, зеленим або синім і зеленим проблисковими маячками та (або) спеціальними звуковими сигналами.",
+      "local_text": "Розпізнавальний знак може не встановлюватися, якщо колону супроводжують оперативні транспортні засоби з увімкненими червоним, синім і червоним, зеленим або синім і зеленим проблисковими маячками та (або) спеціальними звуковими сигналами.",
+      "binding_candidates": [
+        "n756",
+        "n757"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-1-ruh-u-kolonah2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/b7ca22ae2d6ada6fe8877ab3667bbfaa4065c32379feb151c98b5d63e10cc87e.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-1-ruh-u-kolonah2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-1-ruh-u-kolonah2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/b7ca22ae2d6ada6fe8877ab3667bbfaa4065c32379feb151c98b5d63e10cc87e.jpg",
+          "original_sha256": "b7ca22ae2d6ada6fe8877ab3667bbfaa4065c32379feb151c98b5d63e10cc87e",
+          "local_path": "database/generated/theory-illustrations/assets/b7ca22ae2d6ada6fe8877ab3667bbfaa4065c32379feb151c98b5d63e10cc87e.jpg",
+          "sha256": "b7ca22ae2d6ada6fe8877ab3667bbfaa4065c32379feb151c98b5d63e10cc87e",
+          "width": 1200,
+          "height": 480,
+          "bytes": 531812,
+          "served_bytes": 531812
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-1-ruh-u-kolonah2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/b7ca22ae2d6ada6fe8877ab3667bbfaa4065c32379feb151c98b5d63e10cc87e.jpg",
+      "original_sha256": "b7ca22ae2d6ada6fe8877ab3667bbfaa4065c32379feb151c98b5d63e10cc87e",
+      "sha256": "b7ca22ae2d6ada6fe8877ab3667bbfaa4065c32379feb151c98b5d63e10cc87e",
+      "width": 1200,
+      "height": 480,
+      "bytes": 531812,
+      "served_bytes": 531812,
+      "review_note": "Оперативне супроводження з відповідними маячками: знак колони може не встановлюватися.",
+      "reviewed_at": "2026-11-14T16:56:50.600470+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s25-28ba7758dd4a12-n758",
+      "section": 25,
+      "point_code": "25.2",
+      "locator": "n758",
+      "body_sha256": "e1b47b60d60e55f23c7022a5ab5aaed7f6836a251edcadb7b1252f2f700097e2",
+      "title": "25.2 · ТЗ повинні рухатися в колоні лише в один ряд якнайближче до правого краю проїзної частини",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-2-ruh-u-kolonah.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-25#paragraph_2",
+      "source_context": "paragraph_2",
+      "source_text": "25.2. Транспортні засоби повинні рухатися в колоні лише в один ряд якнайближче до правого краю проїзної частини, за винятком випадків, коли вони супроводжуються оперативними транспортними засобами.",
+      "local_text": "25.2. Транспортні засоби повинні рухатися в колоні лише в один ряд якнайближче до правого краю проїзної частини, за винятком випадків, коли вони супроводжуються оперативними транспортними засобами.",
+      "binding_candidates": [
+        "n758"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-2-ruh-u-kolonah.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/302c980b362749624e53a18fb35de16c02bca99e5f2f28ac70cc4797ef33694f.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-2-ruh-u-kolonah.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-2-ruh-u-kolonah.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/302c980b362749624e53a18fb35de16c02bca99e5f2f28ac70cc4797ef33694f.jpg",
+          "original_sha256": "302c980b362749624e53a18fb35de16c02bca99e5f2f28ac70cc4797ef33694f",
+          "local_path": "database/generated/theory-illustrations/assets/302c980b362749624e53a18fb35de16c02bca99e5f2f28ac70cc4797ef33694f.jpg",
+          "sha256": "302c980b362749624e53a18fb35de16c02bca99e5f2f28ac70cc4797ef33694f",
+          "width": 1200,
+          "height": 420,
+          "bytes": 539220,
+          "served_bytes": 539220
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-2-ruh-u-kolonah.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/302c980b362749624e53a18fb35de16c02bca99e5f2f28ac70cc4797ef33694f.jpg",
+      "original_sha256": "302c980b362749624e53a18fb35de16c02bca99e5f2f28ac70cc4797ef33694f",
+      "sha256": "302c980b362749624e53a18fb35de16c02bca99e5f2f28ac70cc4797ef33694f",
+      "width": 1200,
+      "height": 420,
+      "bytes": 539220,
+      "served_bytes": 539220,
+      "review_note": "Без супроводу один ряд праворуч; оперативний супровід — виняток із цієї вимоги.",
+      "reviewed_at": "2026-11-14T16:56:50.600470+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s25-3c98817b7e7377-n758",
+      "section": 25,
+      "point_code": "25.2",
+      "locator": "n758",
+      "body_sha256": "e1b47b60d60e55f23c7022a5ab5aaed7f6836a251edcadb7b1252f2f700097e2",
+      "title": "25.2 · ТЗ повинні рухатися в колоні лише в один ряд якнайближче до правого краю проїзної частини",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-2-ruh-v-koloni1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-25#paragraph_2",
+      "source_context": "paragraph_2",
+      "source_text": "25.2. Транспортні засоби повинні рухатися в колоні лише в один ряд якнайближче до правого краю проїзної частини, за винятком випадків, коли вони супроводжуються оперативними транспортними засобами.",
+      "local_text": "25.2. Транспортні засоби повинні рухатися в колоні лише в один ряд якнайближче до правого краю проїзної частини, за винятком випадків, коли вони супроводжуються оперативними транспортними засобами.",
+      "binding_candidates": [
+        "n758"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-2-ruh-v-koloni1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/2f5cffce8ebdd921196f0aa71307e4b85cc9285ef7ff0812b4e08802de9a5103.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-2-ruh-v-koloni1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-2-ruh-v-koloni1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/2f5cffce8ebdd921196f0aa71307e4b85cc9285ef7ff0812b4e08802de9a5103.jpg",
+          "original_sha256": "2f5cffce8ebdd921196f0aa71307e4b85cc9285ef7ff0812b4e08802de9a5103",
+          "local_path": "database/generated/theory-illustrations/assets/2f5cffce8ebdd921196f0aa71307e4b85cc9285ef7ff0812b4e08802de9a5103.jpg",
+          "sha256": "2f5cffce8ebdd921196f0aa71307e4b85cc9285ef7ff0812b4e08802de9a5103",
+          "width": 1200,
+          "height": 480,
+          "bytes": 576936,
+          "served_bytes": 576936
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-2-ruh-v-koloni1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/2f5cffce8ebdd921196f0aa71307e4b85cc9285ef7ff0812b4e08802de9a5103.jpg",
+      "original_sha256": "2f5cffce8ebdd921196f0aa71307e4b85cc9285ef7ff0812b4e08802de9a5103",
+      "sha256": "2f5cffce8ebdd921196f0aa71307e4b85cc9285ef7ff0812b4e08802de9a5103",
+      "width": 1200,
+      "height": 480,
+      "bytes": 576936,
+      "served_bytes": 576936,
+      "review_note": "Без супроводу один ряд праворуч; оперативний супровід — виняток із цієї вимоги.",
+      "reviewed_at": "2026-11-14T16:56:50.600470+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s25-41202390ed3822-n760",
+      "section": 25,
+      "point_code": "25.4",
+      "locator": "n760",
+      "body_sha256": "ae9589708ea53ce7d3709b6109366969c3b2ffdca6f11d6f0b0a921ed7d0cffa",
+      "title": "25.4 · колона без супроводження",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-4-kolona-bez-suprovodzhennja.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-25#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "25.4. Колона, що рухається без супроводження оперативними транспортними засобами, повинна бути розділена на групи (не більше п’яти транспортних засобів у кожній), дистанція між якими повинна забезпечувати можливість обгону групи іншими транспортними засобами.",
+      "local_text": "25.4. Колона, що рухається без супроводження оперативними транспортними засобами, повинна бути розділена на групи (не більше п'яти транспортних засобів у кожній), дистанція між якими повинна забезпечувати можливість обгону групи іншими транспортними засобами.",
+      "binding_candidates": [
+        "n760"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-4-kolona-bez-suprovodzhennja.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/3989434ab40557733c594efcb97cb502104ae8c68518a036ea8b38c247bb0926.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-4-kolona-bez-suprovodzhennja.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-4-kolona-bez-suprovodzhennja.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/3989434ab40557733c594efcb97cb502104ae8c68518a036ea8b38c247bb0926.jpg",
+          "original_sha256": "3989434ab40557733c594efcb97cb502104ae8c68518a036ea8b38c247bb0926",
+          "local_path": "database/generated/theory-illustrations/assets/3989434ab40557733c594efcb97cb502104ae8c68518a036ea8b38c247bb0926.jpg",
+          "sha256": "3989434ab40557733c594efcb97cb502104ae8c68518a036ea8b38c247bb0926",
+          "width": 1200,
+          "height": 600,
+          "bytes": 841638,
+          "served_bytes": 841638
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-4-kolona-bez-suprovodzhennja.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/3989434ab40557733c594efcb97cb502104ae8c68518a036ea8b38c247bb0926.jpg",
+      "original_sha256": "3989434ab40557733c594efcb97cb502104ae8c68518a036ea8b38c247bb0926",
+      "sha256": "3989434ab40557733c594efcb97cb502104ae8c68518a036ea8b38c247bb0926",
+      "width": 1200,
+      "height": 600,
+      "bytes": 841638,
+      "served_bytes": 841638,
+      "review_note": "Без супроводу групи максимум по п'ять ТЗ з дистанцією для обгону групи.",
+      "reviewed_at": "2026-11-14T16:56:50.600470+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s25-a777f0ba4df6a1-n761",
+      "section": 25,
+      "point_code": "25.5",
+      "locator": "n761",
+      "body_sha256": "fb888d1bb32eb0ac6d7c1ebe7246eff49e0beb9e4ecac4c62fbba9fa5ffca08d",
+      "title": "25.5 · у разі зупинки колони на дорозі на всіх ТЗ вмикається аварійна сигналізація",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-5-ruh-u-kolonah.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-25#paragraph_5",
+      "source_context": "paragraph_5",
+      "source_text": "25.5. У разі зупинки колони на дорозі на всіх транспортних засобах вмикається аварійна сигналізація.",
+      "local_text": "25.5. У разі зупинки колони на дорозі на всіх транспортних засобах вмикається аварійна сигналізація.",
+      "binding_candidates": [
+        "n761"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-5-ruh-u-kolonah.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/e41bbc2727081d2e110a4e99b21cd1fc64d7946b453b19503bbea516350ddbdd.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-5-ruh-u-kolonah.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-5-ruh-u-kolonah.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/e41bbc2727081d2e110a4e99b21cd1fc64d7946b453b19503bbea516350ddbdd.jpg",
+          "original_sha256": "e41bbc2727081d2e110a4e99b21cd1fc64d7946b453b19503bbea516350ddbdd",
+          "local_path": "database/generated/theory-illustrations/assets/e41bbc2727081d2e110a4e99b21cd1fc64d7946b453b19503bbea516350ddbdd.jpg",
+          "sha256": "e41bbc2727081d2e110a4e99b21cd1fc64d7946b453b19503bbea516350ddbdd",
+          "width": 1200,
+          "height": 480,
+          "bytes": 597644,
+          "served_bytes": 597644
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-5-ruh-u-kolonah.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/e41bbc2727081d2e110a4e99b21cd1fc64d7946b453b19503bbea516350ddbdd.jpg",
+      "original_sha256": "e41bbc2727081d2e110a4e99b21cd1fc64d7946b453b19503bbea516350ddbdd",
+      "sha256": "e41bbc2727081d2e110a4e99b21cd1fc64d7946b453b19503bbea516350ddbdd",
+      "width": 1200,
+      "height": 480,
+      "bytes": 597644,
+      "served_bytes": 597644,
+      "review_note": "При зупинці колони аварійна сигналізація всіх ТЗ.",
+      "reviewed_at": "2026-11-14T16:56:50.600470+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s25-7cf3eab2805838-n762",
+      "section": 25,
+      "point_code": "25.6",
+      "locator": "n762",
+      "body_sha256": "78f3cda4ba8ca7fa8cb89b314d42efc6d8b2dc84cd9200081fd5d5eef6dbebea",
+      "title": "25.6 · іншим ТЗ забороняється займати місце для постійного руху в колоні",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-6-ruh-u-kolonah.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-25#paragraph_6",
+      "source_context": "paragraph_6",
+      "source_text": "25.6. Іншим транспортним засобам забороняється займати місце для постійного руху в колоні.",
+      "local_text": "25.6. Іншим транспортним засобам забороняється займати місце для постійного руху в колоні.",
+      "binding_candidates": [
+        "n762"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-6-ruh-u-kolonah.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/af16e39e33004931bf13136a288d9e07d5a4d174fc5f2e533023d88417c2fef8.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-6-ruh-u-kolonah.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-6-ruh-u-kolonah.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/af16e39e33004931bf13136a288d9e07d5a4d174fc5f2e533023d88417c2fef8.jpg",
+          "original_sha256": "af16e39e33004931bf13136a288d9e07d5a4d174fc5f2e533023d88417c2fef8",
+          "local_path": "database/generated/theory-illustrations/assets/af16e39e33004931bf13136a288d9e07d5a4d174fc5f2e533023d88417c2fef8.jpg",
+          "sha256": "af16e39e33004931bf13136a288d9e07d5a4d174fc5f2e533023d88417c2fef8",
+          "width": 1200,
+          "height": 480,
+          "bytes": 533394,
+          "served_bytes": 533394
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_25/25-6-ruh-u-kolonah.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/af16e39e33004931bf13136a288d9e07d5a4d174fc5f2e533023d88417c2fef8.jpg",
+      "original_sha256": "af16e39e33004931bf13136a288d9e07d5a4d174fc5f2e533023d88417c2fef8",
+      "sha256": "af16e39e33004931bf13136a288d9e07d5a4d174fc5f2e533023d88417c2fef8",
+      "width": 1200,
+      "height": 480,
+      "bytes": 533394,
+      "served_bytes": 533394,
+      "review_note": "Не приєднуватися до колони для постійного руху; тимчасове повернення після обгону відрізняється.",
+      "reviewed_at": "2026-11-14T16:56:50.600470+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T16:35:19.179496+00:00"
+}

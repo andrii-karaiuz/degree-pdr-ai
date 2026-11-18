@@ -1,5 +1,6 @@
 """Local connection routing and importer snapshot tests without a database."""
-import json,os,sys,tempfile,unittest,uuid
+import json,os,sys,tempfile,unittest,uuid,subprocess
+import psycopg
 from pathlib import Path
 from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
@@ -43,6 +44,37 @@ class ConnectionGuardTests(unittest.TestCase):
            'input_bank':'synthetic.json','input_bank_sha256':'a'*64}
         rehash_sample(b);validate_bundle(b)
         self.assertEqual(b['bundle_sha256'],fingerprint({k:v for k,v in b.items() if k not in {'bundle_sha256','input_bank','input_bank_sha256'}}))
+    def pid_file(self):
+        self.db.data.mkdir();(self.db.data/'postmaster.pid').write_text('12345\n')
+    def test_reachable_existing_server_is_not_started_again(self):
+        self.pid_file()
+        with patch.object(self.db,'identity',return_value={'running':True}),patch.object(self.db,'command') as command:
+            self.assertEqual(self.db.start(),{'running':True});command.assert_not_called()
+    def test_stale_pid_recovers_using_postgres_without_deleting_lock(self):
+        self.pid_file()
+        with patch.object(self.db,'identity',side_effect=[psycopg.OperationalError('timeout'),{'running':True}]), \
+                patch('local_postgres.subprocess.run',return_value=subprocess.CompletedProcess([],3)), \
+                patch('local_postgres.socket.socket') as sock,patch.object(self.db,'command') as command:
+            self.assertEqual(self.db.start(),{'running':True})
+            command.assert_called_once()
+            self.assertTrue((self.db.data/'postmaster.pid').exists())
+            sock.return_value.__enter__.return_value.bind.assert_called_once_with(('127.0.0.1',PORT))
+    def test_unreachable_live_or_unknown_process_never_triggers_start(self):
+        self.pid_file()
+        for code in (0,1,2,4):
+            with patch.object(self.db,'identity',side_effect=psycopg.OperationalError('timeout')), \
+                    patch('local_postgres.subprocess.run',return_value=subprocess.CompletedProcess([],code)), \
+                    patch.object(self.db,'command') as command:
+                with self.assertRaises(RuntimeError):self.db.start()
+                command.assert_not_called()
+    def test_port_conflict_prevents_stale_cluster_start(self):
+        self.pid_file()
+        with patch.object(self.db,'identity',side_effect=psycopg.OperationalError('timeout')), \
+                patch('local_postgres.subprocess.run',return_value=subprocess.CompletedProcess([],3)), \
+                patch('local_postgres.socket.socket') as sock,patch.object(self.db,'command') as command:
+            sock.return_value.__enter__.return_value.bind.side_effect=OSError('occupied')
+            with self.assertRaises(OSError):self.db.start()
+            command.assert_not_called()
 
 
 if __name__=='__main__':unittest.main()

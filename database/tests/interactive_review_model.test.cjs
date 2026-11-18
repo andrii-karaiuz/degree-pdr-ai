@@ -1,0 +1,28 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const crypto=require('node:crypto');
+const fs=require('node:fs');
+const path=require('node:path');
+const M=require('../review-ui/model.js');
+const root=path.resolve(__dirname,'../..');
+const D=JSON.parse(fs.readFileSync(path.join(root,'database/generated/expert-review/20261114/interactive-review/questions.json'),'utf8'));
+const clone=x=>structuredClone(x);
+const sign=x=>{x.sha256=M.sha256(M.canonical(x.payload));return x;};
+const now='2026-11-14T12:34:56.789Z';
+function edited(){const state=M.blankState(D);D.questions.forEach((q,i)=>{const d=state.decisions[q.id];d.status=M.STATUSES[i%M.STATUSES.length];d.final_explanation=`Український текст № ${i}; "лапки"\nДругий рядок 🛑 <script>alert(1)</script>`;d.notes=i%2?'=SUM(A1:A2)':'Зауваження;\nновий рядок';d.viewed_at=d.updated_at=now;});state.last_question_id=D.questions[467].id;return state;}
+test('SHA-256 agrees with Node crypto, including UTF-8 and multi-block values',()=>{for(const input of ['', 'abc', 'Українська мова 🚦', 'a'.repeat(100000),M.canonical(D)])assert.equal(M.sha256(input),crypto.createHash('sha256').update(input,'utf8').digest('hex'));});
+test('legacy dataset keeps its storage identity and migrates only through explicit snapshot compatibility',()=>{
+ const current=JSON.parse(fs.readFileSync(path.join(root,'database/review-ui/data.json'),'utf8'));
+ assert.match(D.dataset_id,/^[a-f0-9]{64}$/);
+ assert(current.compatibility.previous_dataset_ids.includes(D.dataset_id));
+ const migrated=M.importEnvelope(current,M.exportEnvelope(D,edited(),now));
+ for(const q of current.questions){assert.equal(migrated.decisions[q.id].final_explanation,edited().decisions[q.id].final_explanation);assert.equal(migrated.decisions[q.id].question_sha256,q.question_sha256);}
+});
+test('all 468 edited decisions round trip exactly, including multiline Unicode and markup',()=>{const state=edited(),envelope=M.exportEnvelope(D,state,now);assert.deepEqual({...M.importEnvelope(D,JSON.parse(JSON.stringify(envelope))),decisions:{...M.importEnvelope(D,envelope).decisions}},state);});
+test('reject damaged checksum before importing any decision',()=>{const e=M.exportEnvelope(D,edited(),now);e.payload.decisions[0].notes+='corruption';assert.throws(()=>M.importEnvelope(D,e),/сума/);});
+test('reject wrong dataset, missing, duplicated, foreign, or changed snapshots even if rechecksummed',()=>{const seed=M.exportEnvelope(D,edited(),now);const cases=[e=>e.payload.dataset_id='foreign',e=>e.payload.decisions.pop(),e=>e.payload.decisions[1]=clone(e.payload.decisions[0]),e=>e.payload.decisions[0].question_id=9999999,e=>e.payload.decisions[0].question_sha256='0'.repeat(64),e=>e.payload.decisions[0].state_sha256='0'.repeat(64),e=>e.payload.last_question_id=-1];for(const change of cases){const e=clone(seed);change(e);assert.throws(()=>M.importEnvelope(D,sign(e)));}});
+test('reject unknown fields, invalid dates, oversized values and empty approvals atomically',()=>{const seed=M.exportEnvelope(D,edited(),now);for(const change of [d=>d.extra='x',d=>d.status='publish',d=>d.updated_at='yesterday',d=>d.notes='a'.repeat(50001),d=>{d.status='approved';d.final_explanation='  ';}]){const e=clone(seed);change(e.payload.decisions[0]);assert.throws(()=>M.importEnvelope(D,sign(e)));}const e=clone(seed);e.payload.extra=true;assert.throws(()=>M.importEnvelope(D,sign(e)));});
+test('merge preserves conflicting local edits by default and imports nonconflicting remote decisions',()=>{const local=M.blankState(D),remote=M.blankState(D),a=D.questions[0],b=D.questions[1];local.decisions[a.id].notes='локальне';remote.decisions[a.id].notes='з файлу';remote.decisions[b.id].notes='друге';remote.last_question_id=b.id;let r=M.merge(D,local,remote);assert.equal(r.conflicts,1);assert.equal(r.state.decisions[a.id].notes,'локальне');assert.equal(r.state.decisions[b.id].notes,'друге');assert.equal(r.state.last_question_id,b.id);r=M.merge(D,local,remote,true);assert.equal(r.state.decisions[a.id].notes,'з файлу');assert.equal(local.decisions[a.id].notes,'локальне');});
+test('viewing a card alone does not overwrite an edited remote explanation on import',()=>{const local=M.blankState(D),remote=M.blankState(D),q=D.questions[0];local.decisions[q.id].viewed_at=now;remote.decisions[q.id].final_explanation='Редакція з файлу';remote.decisions[q.id].updated_at=now;const r=M.merge(D,local,remote);assert.equal(r.conflicts,0);assert.equal(r.state.decisions[q.id].final_explanation,'Редакція з файлу');});
+test('filters preserve risk-first order and distinguish decisions, topics and issues',()=>{const state=M.blankState(D),q=D.questions[0];assert.equal(D.questions.slice(0,19).filter(q=>q.risk).length,19);assert.equal(M.filter(D,state,{query:q.source_key})[0].id,q.id);assert(M.filter(D,state,{topic:q.topic.code}).every(x=>x.topic.code===q.topic.code));assert(M.filter(D,state,{issue:'risk'}).every(x=>x.risk));state.decisions[q.id].status='approved';assert(!M.filter(D,state,{status:'unreviewed'}).some(x=>x.id===q.id));assert(M.filter(D,state,{status:'approved'}).some(x=>x.id===q.id));assert.equal(M.stats(D,state).decided,1);});
+test('CSV includes all decisions, quotes multiline cells and neutralizes spreadsheet formula values',()=>{const state=edited(),csv=M.exportCSV(D,state);assert(csv.startsWith('\ufeff'));assert(csv.includes('"\'=SUM(A1:A2)"'));assert(csv.includes('""лапки""'));const output=path.join(root,'database/generated/expert-review/20261114/interactive-validation');fs.writeFileSync(path.join(output,'model-roundtrip.json'),JSON.stringify(M.exportEnvelope(D,state,now)));fs.writeFileSync(path.join(output,'model-roundtrip.csv'),csv);});

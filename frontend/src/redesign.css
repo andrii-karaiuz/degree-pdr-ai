@@ -20,7 +20,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .bottom-tab:hover{background:#f8f8fa}
 .formats-page{max-width:880px;margin:auto}
 .formats-intro{padding:5px 0 24px}
-.formats-intro .eyebrow{color:#a06d74;letter-spacing:1.6px;font-size:10px;margin-bottom:10px}
 .formats-intro h1{font-size:30px;color:#28282e;letter-spacing:-.9px;margin-bottom:9px}
 .formats-intro p{font-size:14px;color:var(--muted);margin:0}
 .format-list{background:white;border:1px solid var(--border);border-radius:18px;overflow:hidden}
@@ -34,7 +33,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .format-copy{display:flex;flex-direction:column;align-items:flex-start;gap:5px;flex:1;min-width:0}
 .format-title{font-size:19px;font-weight:750;line-height:1.35;letter-spacing:-.35px;color:#28282e;overflow-wrap:anywhere}
 .format-description{font-size:13px;color:#77777f;line-height:1.6}
-.format-row .feature-count{font-size:12px;color:#b7283b;font-weight:650}
+.format-row .feature-count{font-size:12px;color:#b7283b;font-weight:650;white-space:nowrap}
 .format-row .coming-tag{border:0;background:#f5f5f7;color:#888890;font-size:10px;padding:3px 7px;border-radius:5px;margin-top:2px}
 .row-chevron{color:#bebec5}
 .available .row-chevron{color:var(--primary)}
@@ -80,7 +79,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
   .main-content{padding:23px 16px 20px}
   .main-content:has(.formats-page){padding:0 0 18px;background:white}
   .formats-intro{padding:24px 20px 20px;background:#f6f6f8}
-  .formats-intro .eyebrow{font-size:8px;letter-spacing:1.1px}
   .formats-intro h1{font-size:24px;line-height:1.35;letter-spacing:-.6px}
   .formats-intro p{font-size:12px}
   .format-list{border-inline:0;border-radius:0}

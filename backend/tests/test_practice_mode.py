@@ -45,7 +45,7 @@ class PracticeModeDatabaseTests(unittest.TestCase):
     def test_mode_counts_and_category_differences(self):
         for mode,total in [('practice',2332),('exam',2330)]:
             topics=self.client.get('/api/topics',params=self.params(self.codes)+[('mode',mode)]).json()
-            self.assertEqual(len(topics),65);self.assertEqual(sum(t['question_count'] for t in topics),total)
+            self.assertEqual(len(topics),72);self.assertEqual(sum(t['question_count'] for t in topics),total)
         practice={c['code']:c for c in self.client.get('/api/categories').json()}
         exam={c['code']:c for c in self.client.get('/api/categories?mode=exam').json()}
         for code in self.codes:self.assertEqual(practice[code]['question_count']-exam[code]['question_count'],2 if code in ['D','D1'] else 0)

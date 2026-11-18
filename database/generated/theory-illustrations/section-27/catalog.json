@@ -1,0 +1,983 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 27,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27",
+  "page_sha256": "787dcc0ba9cf46845daf4b1ce05ad95507d2243f5622a411e2384b640f350335",
+  "items": [
+    {
+      "code": "gw-s27-8519528d46b22d-n774",
+      "section": 27,
+      "point_code": "27.1",
+      "locator": "n774",
+      "body_sha256": "794be81a50ae2cfedd2ded20e5a65a5cc6144e4af02dcbe4e618747d0cb0e688",
+      "title": "27.1 · під час виїзду на автомагістраль або дорогу для автомобілів водії повинні дати дорогу ТЗ, що рухаються по них",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-1-ruh-po-avtomagistraljah.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "27.1. Під час виїзду на автомагістраль або дорогу для автомобілів водії повинні дати дорогу транспортним засобам, що рухаються по них.",
+      "local_text": "27.1. Під час виїзду на автомагістраль або дорогу для автомобілів водії повинні дати дорогу транспортним засобам, що рухаються по них.",
+      "binding_candidates": [
+        "n774"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-1-ruh-po-avtomagistraljah.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/bbb4bda3cc59b1a76f45bdad61135e7d08b10c761498c4f3a153048deea9bd43.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-1-ruh-po-avtomagistraljah.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-1-ruh-po-avtomagistraljah.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/bbb4bda3cc59b1a76f45bdad61135e7d08b10c761498c4f3a153048deea9bd43.jpg",
+          "original_sha256": "bbb4bda3cc59b1a76f45bdad61135e7d08b10c761498c4f3a153048deea9bd43",
+          "local_path": "database/generated/theory-illustrations/assets/bbb4bda3cc59b1a76f45bdad61135e7d08b10c761498c4f3a153048deea9bd43.jpg",
+          "sha256": "bbb4bda3cc59b1a76f45bdad61135e7d08b10c761498c4f3a153048deea9bd43",
+          "width": 1200,
+          "height": 480,
+          "bytes": 656597,
+          "served_bytes": 656597
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-1-ruh-po-avtomagistraljah.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/bbb4bda3cc59b1a76f45bdad61135e7d08b10c761498c4f3a153048deea9bd43.jpg",
+      "original_sha256": "bbb4bda3cc59b1a76f45bdad61135e7d08b10c761498c4f3a153048deea9bd43",
+      "sha256": "bbb4bda3cc59b1a76f45bdad61135e7d08b10c761498c4f3a153048deea9bd43",
+      "width": 1200,
+      "height": 480,
+      "bytes": 656597,
+      "served_bytes": 656597,
+      "review_note": "При в'їзді поступитися вже наявному потоку.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-9703c8de6b91e9-n776",
+      "section": 27,
+      "point_code": "27.2 а)",
+      "locator": "n776",
+      "body_sha256": "7bb7bfd85e45bf0faecd5fe93d069f67eb7723377e843b5deaf392274fd11716",
+      "title": "27.2 а) · на автомагістралях і дорогах для автомобілів забороняється рух тракторів, самохідних машин і механізмів",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-a-ruh-po-avtomagistraljah.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_2_a",
+      "source_context": "paragraph_2_a",
+      "source_text": "а) рух тракторів, самохідних машин і механізмів;",
+      "local_text": "а) рух тракторів, самохідних машин і механізмів;",
+      "binding_candidates": [
+        "n776"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-a-ruh-po-avtomagistraljah.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/2bc8e245f4e4063e1bb363907a32f10cd28c74b312c3fc75dd2a8d5532ff7660.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-a-ruh-po-avtomagistraljah.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-a-ruh-po-avtomagistraljah.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/2bc8e245f4e4063e1bb363907a32f10cd28c74b312c3fc75dd2a8d5532ff7660.jpg",
+          "original_sha256": "2bc8e245f4e4063e1bb363907a32f10cd28c74b312c3fc75dd2a8d5532ff7660",
+          "local_path": "database/generated/theory-illustrations/assets/2bc8e245f4e4063e1bb363907a32f10cd28c74b312c3fc75dd2a8d5532ff7660.jpg",
+          "sha256": "2bc8e245f4e4063e1bb363907a32f10cd28c74b312c3fc75dd2a8d5532ff7660",
+          "width": 1200,
+          "height": 480,
+          "bytes": 646584,
+          "served_bytes": 646584
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-a-ruh-po-avtomagistraljah.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/2bc8e245f4e4063e1bb363907a32f10cd28c74b312c3fc75dd2a8d5532ff7660.jpg",
+      "original_sha256": "2bc8e245f4e4063e1bb363907a32f10cd28c74b312c3fc75dd2a8d5532ff7660",
+      "sha256": "2bc8e245f4e4063e1bb363907a32f10cd28c74b312c3fc75dd2a8d5532ff7660",
+      "width": 1200,
+      "height": 480,
+      "bytes": 646584,
+      "served_bytes": 646584,
+      "review_note": "Трактор/самохідна техніка заборонені.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-d8f1bc8108d4e2-n777",
+      "section": 27,
+      "point_code": "27.2 б)",
+      "locator": "n777",
+      "body_sha256": "6c6eeb801e639ea41b1159dc008b6027de6c9180949e4713d889da87534beeda",
+      "title": "27.2 б) · рух вантажних транспортних засобів із дозволеною максимальною масою понад 3,5 т",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-b-ruh-po-avtomagistraljah1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_2_b",
+      "source_context": "paragraph_2_b",
+      "source_text": "б) рух вантажних транспортних засобів із дозволеною максимальною масою понад 3,5 т поза першою і другою смугами руху (за винятком повороту ліворуч чи розвороту на дорогах для автомобілів);",
+      "local_text": "б) рух вантажних транспортних засобів із дозволеною максимальною масою понад 3,5 т поза першою і другою смугами руху (за винятком повороту ліворуч чи розвороту на дорогах для автомобілів);",
+      "binding_candidates": [
+        "n777"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-b-ruh-po-avtomagistraljah1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/fc59810005935f8a4270f417baba3db341f10b1306ce0e170ba40495f6ffc01b.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-b-ruh-po-avtomagistraljah1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-b-ruh-po-avtomagistraljah1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/fc59810005935f8a4270f417baba3db341f10b1306ce0e170ba40495f6ffc01b.jpg",
+          "original_sha256": "fc59810005935f8a4270f417baba3db341f10b1306ce0e170ba40495f6ffc01b",
+          "local_path": "database/generated/theory-illustrations/assets/fc59810005935f8a4270f417baba3db341f10b1306ce0e170ba40495f6ffc01b.jpg",
+          "sha256": "fc59810005935f8a4270f417baba3db341f10b1306ce0e170ba40495f6ffc01b",
+          "width": 1200,
+          "height": 480,
+          "bytes": 503474,
+          "served_bytes": 503474
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-b-ruh-po-avtomagistraljah1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/fc59810005935f8a4270f417baba3db341f10b1306ce0e170ba40495f6ffc01b.jpg",
+      "original_sha256": "fc59810005935f8a4270f417baba3db341f10b1306ce0e170ba40495f6ffc01b",
+      "sha256": "fc59810005935f8a4270f417baba3db341f10b1306ce0e170ba40495f6ffc01b",
+      "width": 1200,
+      "height": 480,
+      "bytes": 503474,
+      "served_bytes": 503474,
+      "review_note": "Вантажні понад 3,5 т — перша/друга смуги, виняток для лівого повороту/розвороту тільки на дорозі для автомобілів.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-5cf60a9fc09b5c-n777",
+      "section": 27,
+      "point_code": "27.2 б)",
+      "locator": "n777",
+      "body_sha256": "6c6eeb801e639ea41b1159dc008b6027de6c9180949e4713d889da87534beeda",
+      "title": "27.2 б) · рух вантажних транспортних засобів із дозволеною максимальною масою понад 3,5 т",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-b-ruh-po-avtomagistraljah2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_2_b",
+      "source_context": "paragraph_2_b",
+      "source_text": "б) рух вантажних транспортних засобів із дозволеною максимальною масою понад 3,5 т поза першою і другою смугами руху (за винятком повороту ліворуч чи розвороту на дорогах для автомобілів);",
+      "local_text": "б) рух вантажних транспортних засобів із дозволеною максимальною масою понад 3,5 т поза першою і другою смугами руху (за винятком повороту ліворуч чи розвороту на дорогах для автомобілів);",
+      "binding_candidates": [
+        "n777"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-b-ruh-po-avtomagistraljah2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/32526444f292871cdefb58fce106b7b1422b945e2ed772a04cf4fe5744d34459.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-b-ruh-po-avtomagistraljah2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-b-ruh-po-avtomagistraljah2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/32526444f292871cdefb58fce106b7b1422b945e2ed772a04cf4fe5744d34459.jpg",
+          "original_sha256": "32526444f292871cdefb58fce106b7b1422b945e2ed772a04cf4fe5744d34459",
+          "local_path": "database/generated/theory-illustrations/assets/32526444f292871cdefb58fce106b7b1422b945e2ed772a04cf4fe5744d34459.jpg",
+          "sha256": "32526444f292871cdefb58fce106b7b1422b945e2ed772a04cf4fe5744d34459",
+          "width": 1200,
+          "height": 480,
+          "bytes": 531792,
+          "served_bytes": 531792
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-b-ruh-po-avtomagistraljah2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/32526444f292871cdefb58fce106b7b1422b945e2ed772a04cf4fe5744d34459.jpg",
+      "original_sha256": "32526444f292871cdefb58fce106b7b1422b945e2ed772a04cf4fe5744d34459",
+      "sha256": "32526444f292871cdefb58fce106b7b1422b945e2ed772a04cf4fe5744d34459",
+      "width": 1200,
+      "height": 480,
+      "bytes": 531792,
+      "served_bytes": 531792,
+      "review_note": "Вантажні понад 3,5 т — перша/друга смуги, виняток для лівого повороту/розвороту тільки на дорозі для автомобілів.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-9affa68fb381e0-n778",
+      "section": 27,
+      "point_code": "27.2 в)",
+      "locator": "n778",
+      "body_sha256": "732e095c1103b64fd0a0b8241c86efc507ac546e0bbf15c4e0e089b89f64e7b2",
+      "title": "27.2 в) · 5.42.1 «Місце для стоянки».",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.1.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_2_v",
+      "source_context": "paragraph_2_v",
+      "source_text": "в) зупинка поза спеціальними місцями для стоянки, позначеними дорожніми знаками 5.42.1, 5.42.2, 5.42.3, 5.43  або 6.15",
+      "local_text": "в) зупинка поза спеціальними місцями для стоянки, позначеними дорожніми знаками 5.42.1, 5.42.2, 5.42.3, 5.43 або 6.15;",
+      "binding_candidates": [
+        "n778"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.1.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/b74b0bbda6a53ed8556005c3d83ad30dd4ecd3576f5735e302f7ffde6048870b.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.1.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.1.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-9affa68fb381e0d4736ded75.svg",
+          "original_sha256": "a99a63c8d2259aebfb0c36a984f6daf55295292f478309b1c657525bd9dcf35d",
+          "local_path": "database/generated/theory-illustrations/assets/b74b0bbda6a53ed8556005c3d83ad30dd4ecd3576f5735e302f7ffde6048870b.png",
+          "sha256": "b74b0bbda6a53ed8556005c3d83ad30dd4ecd3576f5735e302f7ffde6048870b",
+          "width": 124,
+          "height": 124,
+          "bytes": 2345,
+          "served_bytes": 1571
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.1.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-9affa68fb381e0d4736ded75.svg",
+      "original_sha256": "a99a63c8d2259aebfb0c36a984f6daf55295292f478309b1c657525bd9dcf35d",
+      "sha256": "b74b0bbda6a53ed8556005c3d83ad30dd4ecd3576f5735e302f7ffde6048870b",
+      "width": 124,
+      "height": 124,
+      "bytes": 2345,
+      "served_bytes": 1571,
+      "review_note": "Знаки 5.42.1/2/3,5.43,6.15 для спеціальних місць стоянки.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-aa585e76b51e5c-n778",
+      "section": 27,
+      "point_code": "27.2 в)",
+      "locator": "n778",
+      "body_sha256": "732e095c1103b64fd0a0b8241c86efc507ac546e0bbf15c4e0e089b89f64e7b2",
+      "title": "27.2 в) · 5.42.1 «Місце для стоянки».",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.2.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_2_v",
+      "source_context": "paragraph_2_v",
+      "source_text": "в) зупинка поза спеціальними місцями для стоянки, позначеними дорожніми знаками 5.42.1, 5.42.2, 5.42.3, 5.43  або 6.15",
+      "local_text": "в) зупинка поза спеціальними місцями для стоянки, позначеними дорожніми знаками 5.42.1, 5.42.2, 5.42.3, 5.43 або 6.15;",
+      "binding_candidates": [
+        "n778"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.2.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/e551dc257b34ec9b12bbe4545540c7d174f67466f86a3bbd73d611215993ee22.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.2.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.2.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-aa585e76b51e5c401d8709fb.svg",
+          "original_sha256": "328f603dfafec05c1198ebca907c4b7ac62d6f4e471724565bd416fbdfe00da8",
+          "local_path": "database/generated/theory-illustrations/assets/e551dc257b34ec9b12bbe4545540c7d174f67466f86a3bbd73d611215993ee22.png",
+          "sha256": "e551dc257b34ec9b12bbe4545540c7d174f67466f86a3bbd73d611215993ee22",
+          "width": 124,
+          "height": 124,
+          "bytes": 2481,
+          "served_bytes": 1673
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.2.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-aa585e76b51e5c401d8709fb.svg",
+      "original_sha256": "328f603dfafec05c1198ebca907c4b7ac62d6f4e471724565bd416fbdfe00da8",
+      "sha256": "e551dc257b34ec9b12bbe4545540c7d174f67466f86a3bbd73d611215993ee22",
+      "width": 124,
+      "height": 124,
+      "bytes": 2481,
+      "served_bytes": 1673,
+      "review_note": "Знаки 5.42.1/2/3,5.43,6.15 для спеціальних місць стоянки.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-3809a471ab69ca-n778",
+      "section": 27,
+      "point_code": "27.2 в)",
+      "locator": "n778",
+      "body_sha256": "732e095c1103b64fd0a0b8241c86efc507ac546e0bbf15c4e0e089b89f64e7b2",
+      "title": "27.2 в) · 5.42.1 «Місце для стоянки».",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.3.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_2_v",
+      "source_context": "paragraph_2_v",
+      "source_text": "в) зупинка поза спеціальними місцями для стоянки, позначеними дорожніми знаками 5.42.1, 5.42.2, 5.42.3, 5.43  або 6.15",
+      "local_text": "в) зупинка поза спеціальними місцями для стоянки, позначеними дорожніми знаками 5.42.1, 5.42.2, 5.42.3, 5.43 або 6.15;",
+      "binding_candidates": [
+        "n778"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.3.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/c7d63f65ccb002b4b39975fc7dc5b76b8167f270f1036241ae364fc2eff543c5.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.3.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.3.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-3809a471ab69ca68fd222a99.svg",
+          "original_sha256": "a9c4670e233d752bcdf438715fc09e74a0dcca06c2258e984efcd0fc49a83c66",
+          "local_path": "database/generated/theory-illustrations/assets/c7d63f65ccb002b4b39975fc7dc5b76b8167f270f1036241ae364fc2eff543c5.png",
+          "sha256": "c7d63f65ccb002b4b39975fc7dc5b76b8167f270f1036241ae364fc2eff543c5",
+          "width": 89,
+          "height": 128,
+          "bytes": 2434,
+          "served_bytes": 1640
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.42.3.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-3809a471ab69ca68fd222a99.svg",
+      "original_sha256": "a9c4670e233d752bcdf438715fc09e74a0dcca06c2258e984efcd0fc49a83c66",
+      "sha256": "c7d63f65ccb002b4b39975fc7dc5b76b8167f270f1036241ae364fc2eff543c5",
+      "width": 89,
+      "height": 128,
+      "bytes": 2434,
+      "served_bytes": 1640,
+      "review_note": "Знаки 5.42.1/2/3,5.43,6.15 для спеціальних місць стоянки.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-2a3369fc9a6c59-n778",
+      "section": 27,
+      "point_code": "27.2 в)",
+      "locator": "n778",
+      "body_sha256": "732e095c1103b64fd0a0b8241c86efc507ac546e0bbf15c4e0e089b89f64e7b2",
+      "title": "27.2 в) · 5.43 «Зона стоянки»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.43.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_2_v",
+      "source_context": "paragraph_2_v",
+      "source_text": "в) зупинка поза спеціальними місцями для стоянки, позначеними дорожніми знаками 5.42.1, 5.42.2, 5.42.3, 5.43  або 6.15",
+      "local_text": "в) зупинка поза спеціальними місцями для стоянки, позначеними дорожніми знаками 5.42.1, 5.42.2, 5.42.3, 5.43 або 6.15;",
+      "binding_candidates": [
+        "n778"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.43.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/f23978b2795bac9445b867ed41d0115e1364f4492c6506c966c16847005d3064.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.43.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.43.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-2a3369fc9a6c591b01068189.svg",
+          "original_sha256": "3a326cec06c306a39a783782e690b60c3c8a58d739c95741bdf1bf9726cefbf1",
+          "local_path": "database/generated/theory-illustrations/assets/f23978b2795bac9445b867ed41d0115e1364f4492c6506c966c16847005d3064.png",
+          "sha256": "f23978b2795bac9445b867ed41d0115e1364f4492c6506c966c16847005d3064",
+          "width": 83,
+          "height": 126,
+          "bytes": 2326,
+          "served_bytes": 1560
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.43.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-2a3369fc9a6c591b01068189.svg",
+      "original_sha256": "3a326cec06c306a39a783782e690b60c3c8a58d739c95741bdf1bf9726cefbf1",
+      "sha256": "f23978b2795bac9445b867ed41d0115e1364f4492c6506c966c16847005d3064",
+      "width": 83,
+      "height": 126,
+      "bytes": 2326,
+      "served_bytes": 1560,
+      "review_note": "Знаки 5.42.1/2/3,5.43,6.15 для спеціальних місць стоянки.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-a4fdc58131fabd-n778",
+      "section": 27,
+      "point_code": "27.2 в)",
+      "locator": "n778",
+      "body_sha256": "732e095c1103b64fd0a0b8241c86efc507ac546e0bbf15c4e0e089b89f64e7b2",
+      "title": "27.2 в) · 6.15 «Місце відпочинку»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/6.15.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_2_v",
+      "source_context": "paragraph_2_v",
+      "source_text": "в) зупинка поза спеціальними місцями для стоянки, позначеними дорожніми знаками 5.42.1, 5.42.2, 5.42.3, 5.43  або 6.15",
+      "local_text": "в) зупинка поза спеціальними місцями для стоянки, позначеними дорожніми знаками 5.42.1, 5.42.2, 5.42.3, 5.43 або 6.15;",
+      "binding_candidates": [
+        "n778"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/6.15.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/ddf28c9d25bd2afce9ffcb8172f67615dfe9c717481e4718abe0fb73b4612267.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/6.15.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/6.15.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-a4fdc58131fabd57a2aad6c2.svg",
+          "original_sha256": "7198aed0991047ce5e76dd4a20283c710f6e19b33d249bbe0b289dfc65656554",
+          "local_path": "database/generated/theory-illustrations/assets/ddf28c9d25bd2afce9ffcb8172f67615dfe9c717481e4718abe0fb73b4612267.png",
+          "sha256": "ddf28c9d25bd2afce9ffcb8172f67615dfe9c717481e4718abe0fb73b4612267",
+          "width": 83,
+          "height": 126,
+          "bytes": 2318,
+          "served_bytes": 1552
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/6.15.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-a4fdc58131fabd57a2aad6c2.svg",
+      "original_sha256": "7198aed0991047ce5e76dd4a20283c710f6e19b33d249bbe0b289dfc65656554",
+      "sha256": "ddf28c9d25bd2afce9ffcb8172f67615dfe9c717481e4718abe0fb73b4612267",
+      "width": 83,
+      "height": 126,
+      "bytes": 2318,
+      "served_bytes": 1552,
+      "review_note": "Знаки 5.42.1/2/3,5.43,6.15 для спеціальних місць стоянки.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-7d9231b7dcd4bd-n778",
+      "section": 27,
+      "point_code": "27.2 в)",
+      "locator": "n778",
+      "body_sha256": "732e095c1103b64fd0a0b8241c86efc507ac546e0bbf15c4e0e089b89f64e7b2",
+      "title": "27.2 в) · на автомагістралях і дорогах для автомобілів забороняється зупинка поза спеціальними місцями для стоянки",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-v-ruh-po-avtomagistraljah.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_2_v",
+      "source_context": "paragraph_2_v",
+      "source_text": "в) зупинка поза спеціальними місцями для стоянки, позначеними дорожніми знаками 5.42.1, 5.42.2, 5.42.3, 5.43  або 6.15",
+      "local_text": "в) зупинка поза спеціальними місцями для стоянки, позначеними дорожніми знаками 5.42.1, 5.42.2, 5.42.3, 5.43 або 6.15;",
+      "binding_candidates": [
+        "n778"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-v-ruh-po-avtomagistraljah.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/ae48b3682429b3c4a1579b19b3906213478bf88311c6923ba5e30ceb565166e7.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-v-ruh-po-avtomagistraljah.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-v-ruh-po-avtomagistraljah.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/ae48b3682429b3c4a1579b19b3906213478bf88311c6923ba5e30ceb565166e7.jpg",
+          "original_sha256": "ae48b3682429b3c4a1579b19b3906213478bf88311c6923ba5e30ceb565166e7",
+          "local_path": "database/generated/theory-illustrations/assets/ae48b3682429b3c4a1579b19b3906213478bf88311c6923ba5e30ceb565166e7.jpg",
+          "sha256": "ae48b3682429b3c4a1579b19b3906213478bf88311c6923ba5e30ceb565166e7",
+          "width": 1200,
+          "height": 480,
+          "bytes": 611515,
+          "served_bytes": 611515
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-v-ruh-po-avtomagistraljah.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/ae48b3682429b3c4a1579b19b3906213478bf88311c6923ba5e30ceb565166e7.jpg",
+      "original_sha256": "ae48b3682429b3c4a1579b19b3906213478bf88311c6923ba5e30ceb565166e7",
+      "sha256": "ae48b3682429b3c4a1579b19b3906213478bf88311c6923ba5e30ceb565166e7",
+      "width": 1200,
+      "height": 480,
+      "bytes": 611515,
+      "served_bytes": 611515,
+      "review_note": "Звичайна зупинка на узбіччі/краю поза спеціальним місцем заборонена; не випадок вимушеної зупинки.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-d028707e474948-n779",
+      "section": 27,
+      "point_code": "27.2 г)",
+      "locator": "n779",
+      "body_sha256": "9534d23878fb62eaf125b03ce97915a43c1db7a8a9d8209353b955a09625cf37",
+      "title": "27.2 г) · на автомагістралях і дорогах для автомобілів забороняється розворот і в’їзд у технологічні розриви розділювальної смуги",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-h-ruh-po-avtomagistraljah.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_2_h",
+      "source_context": "paragraph_2_h",
+      "source_text": "г) розворот і в’їзд у технологічні розриви розділювальної смуги;",
+      "local_text": "г) розворот і в'їзд у технологічні розриви розділювальної смуги;",
+      "binding_candidates": [
+        "n779"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-h-ruh-po-avtomagistraljah.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/46a98052f16b7732e78c7690805697eb9a5e83bb25fe191e22e4fc59e1fab7d3.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-h-ruh-po-avtomagistraljah.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-h-ruh-po-avtomagistraljah.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/46a98052f16b7732e78c7690805697eb9a5e83bb25fe191e22e4fc59e1fab7d3.jpg",
+          "original_sha256": "46a98052f16b7732e78c7690805697eb9a5e83bb25fe191e22e4fc59e1fab7d3",
+          "local_path": "database/generated/theory-illustrations/assets/46a98052f16b7732e78c7690805697eb9a5e83bb25fe191e22e4fc59e1fab7d3.jpg",
+          "sha256": "46a98052f16b7732e78c7690805697eb9a5e83bb25fe191e22e4fc59e1fab7d3",
+          "width": 1200,
+          "height": 480,
+          "bytes": 568043,
+          "served_bytes": 568043
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-h-ruh-po-avtomagistraljah.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/46a98052f16b7732e78c7690805697eb9a5e83bb25fe191e22e4fc59e1fab7d3.jpg",
+      "original_sha256": "46a98052f16b7732e78c7690805697eb9a5e83bb25fe191e22e4fc59e1fab7d3",
+      "sha256": "46a98052f16b7732e78c7690805697eb9a5e83bb25fe191e22e4fc59e1fab7d3",
+      "width": 1200,
+      "height": 480,
+      "bytes": 568043,
+      "served_bytes": 568043,
+      "review_note": "Розворот через технологічний розрив заборонений.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-52ab4cec95cc35-n780",
+      "section": 27,
+      "point_code": "27.2 ґ)",
+      "locator": "n780",
+      "body_sha256": "481335865a30835e90ee07cd56e9f28cf7d933b09388c48128b4956d93d5a722",
+      "title": "27.2 ґ) · на автомагістралях і дорогах для автомобілів забороняється рух заднім ходом",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-g-ruh-po-avtomagistraljah.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_2_g",
+      "source_context": "paragraph_2_g",
+      "source_text": "ґ) рух заднім ходом;",
+      "local_text": "ґ) рух заднім ходом;",
+      "binding_candidates": [
+        "n780"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-g-ruh-po-avtomagistraljah.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/9433f1d1964dee00f125e3cba8c6a16f406dd711609f649d507e6be06df93922.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-g-ruh-po-avtomagistraljah.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-g-ruh-po-avtomagistraljah.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/9433f1d1964dee00f125e3cba8c6a16f406dd711609f649d507e6be06df93922.jpg",
+          "original_sha256": "9433f1d1964dee00f125e3cba8c6a16f406dd711609f649d507e6be06df93922",
+          "local_path": "database/generated/theory-illustrations/assets/9433f1d1964dee00f125e3cba8c6a16f406dd711609f649d507e6be06df93922.jpg",
+          "sha256": "9433f1d1964dee00f125e3cba8c6a16f406dd711609f649d507e6be06df93922",
+          "width": 1200,
+          "height": 480,
+          "bytes": 689285,
+          "served_bytes": 689285
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-g-ruh-po-avtomagistraljah.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/9433f1d1964dee00f125e3cba8c6a16f406dd711609f649d507e6be06df93922.jpg",
+      "original_sha256": "9433f1d1964dee00f125e3cba8c6a16f406dd711609f649d507e6be06df93922",
+      "sha256": "9433f1d1964dee00f125e3cba8c6a16f406dd711609f649d507e6be06df93922",
+      "width": 1200,
+      "height": 480,
+      "bytes": 689285,
+      "served_bytes": 689285,
+      "review_note": "Рух заднім ходом заборонений.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-e464e4ede7a065-n781",
+      "section": 27,
+      "point_code": "27.2 д)",
+      "locator": "n781",
+      "body_sha256": "02fa941de74d54dec9249219d63a32a6ffee089ad0b0e25f534e0cf479faa1eb",
+      "title": "27.2 д) · на автомагістралях і дорогах для автомобілів забороняється рух навчальна їзда",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-d-zaboronjajetsja-navchannja-vodinnju-tz-u-zhytlovij-zoni.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_2_d",
+      "source_context": "paragraph_2_d",
+      "source_text": "д) навчальна їзда.",
+      "local_text": "д) навчальна їзда.",
+      "binding_candidates": [
+        "n781"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-d-zaboronjajetsja-navchannja-vodinnju-tz-u-zhytlovij-zoni.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/65cafb95aa838eb5c33cda1effdee43c8f0a021a137b90e697e140c07477211c.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-d-zaboronjajetsja-navchannja-vodinnju-tz-u-zhytlovij-zoni.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-d-zaboronjajetsja-navchannja-vodinnju-tz-u-zhytlovij-zoni.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/65cafb95aa838eb5c33cda1effdee43c8f0a021a137b90e697e140c07477211c.jpg",
+          "original_sha256": "65cafb95aa838eb5c33cda1effdee43c8f0a021a137b90e697e140c07477211c",
+          "local_path": "database/generated/theory-illustrations/assets/65cafb95aa838eb5c33cda1effdee43c8f0a021a137b90e697e140c07477211c.jpg",
+          "sha256": "65cafb95aa838eb5c33cda1effdee43c8f0a021a137b90e697e140c07477211c",
+          "width": 1200,
+          "height": 481,
+          "bytes": 618334,
+          "served_bytes": 618334
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-2-d-zaboronjajetsja-navchannja-vodinnju-tz-u-zhytlovij-zoni.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/65cafb95aa838eb5c33cda1effdee43c8f0a021a137b90e697e140c07477211c.jpg",
+      "original_sha256": "65cafb95aa838eb5c33cda1effdee43c8f0a021a137b90e697e140c07477211c",
+      "sha256": "65cafb95aa838eb5c33cda1effdee43c8f0a021a137b90e697e140c07477211c",
+      "width": 1200,
+      "height": 481,
+      "bytes": 618334,
+      "served_bytes": 618334,
+      "review_note": "Навчальна їзда заборонена на обох типах доріг.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-24355e92ee7c83-n782",
+      "section": 27,
+      "point_code": "27.3",
+      "locator": "n782",
+      "body_sha256": "cb74f4c6d057d50a5e34c98717bdf89b8ad514a2ac9beffe0a0b089bc0c48196",
+      "title": "27.3 · на автомагістралях забороняється рух механічних транспортних засобів, швидкість яких менше 40 км/год",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-3-ruh-po-avtomagistraljah1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "27.3. На автомагістралях, крім спеціально обладнаних для цього місць, забороняється рух механічних транс­портних засобів, швидкість яких за технічною характеристикою або їхнім станом менше 40 км/год, а також перегін та випасання тварин у смузі відведення дороги.",
+      "local_text": "27.3. На автомагістралях, крім спеціально обладнаних для цього місць, забороняється рух механічних транспортних засобів, швидкість яких за технічною характеристикою або їхнім станом менше 40 км/год, а також перегін та випасання тварин у смузі відведення дороги.",
+      "binding_candidates": [
+        "n782"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-3-ruh-po-avtomagistraljah1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/5a21eee1eccf1fac5d4c1eb077987293b2275fb6e3b09d7cecd36f942c0db608.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-3-ruh-po-avtomagistraljah1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-3-ruh-po-avtomagistraljah1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/5a21eee1eccf1fac5d4c1eb077987293b2275fb6e3b09d7cecd36f942c0db608.jpg",
+          "original_sha256": "5a21eee1eccf1fac5d4c1eb077987293b2275fb6e3b09d7cecd36f942c0db608",
+          "local_path": "database/generated/theory-illustrations/assets/5a21eee1eccf1fac5d4c1eb077987293b2275fb6e3b09d7cecd36f942c0db608.jpg",
+          "sha256": "5a21eee1eccf1fac5d4c1eb077987293b2275fb6e3b09d7cecd36f942c0db608",
+          "width": 1200,
+          "height": 480,
+          "bytes": 654428,
+          "served_bytes": 654428
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-3-ruh-po-avtomagistraljah1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/5a21eee1eccf1fac5d4c1eb077987293b2275fb6e3b09d7cecd36f942c0db608.jpg",
+      "original_sha256": "5a21eee1eccf1fac5d4c1eb077987293b2275fb6e3b09d7cecd36f942c0db608",
+      "sha256": "5a21eee1eccf1fac5d4c1eb077987293b2275fb6e3b09d7cecd36f942c0db608",
+      "width": 1200,
+      "height": 480,
+      "bytes": 654428,
+      "served_bytes": 654428,
+      "review_note": "Автомагістраль: не переганяти/випасати тварин, не рухатися ТЗ з технічною/фактичною здатністю менше 40 км/год.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-d50e96e1f65626-n782",
+      "section": 27,
+      "point_code": "27.3",
+      "locator": "n782",
+      "body_sha256": "cb74f4c6d057d50a5e34c98717bdf89b8ad514a2ac9beffe0a0b089bc0c48196",
+      "title": "27.3 · на автомагістралях забороняється рух механічних транспортних засобів, швидкість яких менше 40 км/год",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-3-ruh-po-avtomagistraljah2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "27.3. На автомагістралях, крім спеціально обладнаних для цього місць, забороняється рух механічних транс­портних засобів, швидкість яких за технічною характеристикою або їхнім станом менше 40 км/год, а також перегін та випасання тварин у смузі відведення дороги.",
+      "local_text": "27.3. На автомагістралях, крім спеціально обладнаних для цього місць, забороняється рух механічних транспортних засобів, швидкість яких за технічною характеристикою або їхнім станом менше 40 км/год, а також перегін та випасання тварин у смузі відведення дороги.",
+      "binding_candidates": [
+        "n782"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-3-ruh-po-avtomagistraljah2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/62a32ab59cf7e1ac7ab6a22411a4cae82a67029fabe3397a2878345ed6f9527e.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-3-ruh-po-avtomagistraljah2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-3-ruh-po-avtomagistraljah2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/62a32ab59cf7e1ac7ab6a22411a4cae82a67029fabe3397a2878345ed6f9527e.jpg",
+          "original_sha256": "62a32ab59cf7e1ac7ab6a22411a4cae82a67029fabe3397a2878345ed6f9527e",
+          "local_path": "database/generated/theory-illustrations/assets/62a32ab59cf7e1ac7ab6a22411a4cae82a67029fabe3397a2878345ed6f9527e.jpg",
+          "sha256": "62a32ab59cf7e1ac7ab6a22411a4cae82a67029fabe3397a2878345ed6f9527e",
+          "width": 1200,
+          "height": 480,
+          "bytes": 620175,
+          "served_bytes": 620175
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-3-ruh-po-avtomagistraljah2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/62a32ab59cf7e1ac7ab6a22411a4cae82a67029fabe3397a2878345ed6f9527e.jpg",
+      "original_sha256": "62a32ab59cf7e1ac7ab6a22411a4cae82a67029fabe3397a2878345ed6f9527e",
+      "sha256": "62a32ab59cf7e1ac7ab6a22411a4cae82a67029fabe3397a2878345ed6f9527e",
+      "width": 1200,
+      "height": 480,
+      "bytes": 620175,
+      "served_bytes": 620175,
+      "review_note": "Автомагістраль: не переганяти/випасати тварин, не рухатися ТЗ з технічною/фактичною здатністю менше 40 км/год.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-40f77246144f1c-n784",
+      "section": 27,
+      "point_code": "27.4",
+      "locator": "n783",
+      "body_sha256": "264ea9958f7460d6c930b3d150569396e8dea624115dd61ae6ee0ab2da917ed8",
+      "title": "27.4 · дозволяється переходити проїзну частину дороги для автомобілів у спеціально позначених місцях",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "27.4. На автомагістралях і дорогах для автомобілів пішоходи можуть переходити проїзну частину лише по підземних або надземних пішохідних переходах. Дозволяється переходити проїзну частину дороги для автомобілів у спеціально позначених місцях.",
+      "local_text": "27.4. На автомагістралях і дорогах для автомобілів пішоходи можуть переходити проїзну частину лише по підземних або надземних пішохідних переходах.",
+      "binding_candidates": [
+        "n783",
+        "n784"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/5bfade96f1af105399aeb55a03f2ce2f5490eec7f52d96ab69ecdf413cbad05e.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/5bfade96f1af105399aeb55a03f2ce2f5490eec7f52d96ab69ecdf413cbad05e.jpg",
+          "original_sha256": "5bfade96f1af105399aeb55a03f2ce2f5490eec7f52d96ab69ecdf413cbad05e",
+          "local_path": "database/generated/theory-illustrations/assets/5bfade96f1af105399aeb55a03f2ce2f5490eec7f52d96ab69ecdf413cbad05e.jpg",
+          "sha256": "5bfade96f1af105399aeb55a03f2ce2f5490eec7f52d96ab69ecdf413cbad05e",
+          "width": 1200,
+          "height": 480,
+          "bytes": 564605,
+          "served_bytes": 564605
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/5bfade96f1af105399aeb55a03f2ce2f5490eec7f52d96ab69ecdf413cbad05e.jpg",
+      "original_sha256": "5bfade96f1af105399aeb55a03f2ce2f5490eec7f52d96ab69ecdf413cbad05e",
+      "sha256": "5bfade96f1af105399aeb55a03f2ce2f5490eec7f52d96ab69ecdf413cbad05e",
+      "width": 1200,
+      "height": 480,
+      "bytes": 564605,
+      "served_bytes": 564605,
+      "review_note": "Підземний/надземний перехід, не довільне перетинання проїзної частини; перенесено до першого абзацу 27.4.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-cdba80c3cc427d-n784",
+      "section": 27,
+      "point_code": "27.4",
+      "locator": "n783",
+      "body_sha256": "264ea9958f7460d6c930b3d150569396e8dea624115dd61ae6ee0ab2da917ed8",
+      "title": "27.4 · дозволяється переходити проїзну частину дороги для автомобілів у спеціально позначених місцях",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "27.4. На автомагістралях і дорогах для автомобілів пішоходи можуть переходити проїзну частину лише по підземних або надземних пішохідних переходах. Дозволяється переходити проїзну частину дороги для автомобілів у спеціально позначених місцях.",
+      "local_text": "27.4. На автомагістралях і дорогах для автомобілів пішоходи можуть переходити проїзну частину лише по підземних або надземних пішохідних переходах.",
+      "binding_candidates": [
+        "n783",
+        "n784"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/619666ed2e648261b8720ce4c219ee211eea958c7442ba55ed7c12d1721bfd2e.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/619666ed2e648261b8720ce4c219ee211eea958c7442ba55ed7c12d1721bfd2e.jpg",
+          "original_sha256": "619666ed2e648261b8720ce4c219ee211eea958c7442ba55ed7c12d1721bfd2e",
+          "local_path": "database/generated/theory-illustrations/assets/619666ed2e648261b8720ce4c219ee211eea958c7442ba55ed7c12d1721bfd2e.jpg",
+          "sha256": "619666ed2e648261b8720ce4c219ee211eea958c7442ba55ed7c12d1721bfd2e",
+          "width": 1200,
+          "height": 480,
+          "bytes": 553525,
+          "served_bytes": 553525
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/619666ed2e648261b8720ce4c219ee211eea958c7442ba55ed7c12d1721bfd2e.jpg",
+      "original_sha256": "619666ed2e648261b8720ce4c219ee211eea958c7442ba55ed7c12d1721bfd2e",
+      "sha256": "619666ed2e648261b8720ce4c219ee211eea958c7442ba55ed7c12d1721bfd2e",
+      "width": 1200,
+      "height": 480,
+      "bytes": 553525,
+      "served_bytes": 553525,
+      "review_note": "Підземний/надземний перехід, не довільне перетинання проїзної частини; перенесено до першого абзацу 27.4.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-cc952b384c25c3-n784",
+      "section": 27,
+      "point_code": "27.4",
+      "locator": "n784",
+      "body_sha256": "844b7273aaab3c4f70cebab51c84c9ec9270bf7e5c06b6dfbf81040945d5e56e",
+      "title": "27.4 · дозволяється переходити проїзну частину дороги для автомобілів у спеціально позначених місцях",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah3.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "27.4. На автомагістралях і дорогах для автомобілів пішоходи можуть переходити проїзну частину лише по підземних або надземних пішохідних переходах. Дозволяється переходити проїзну частину дороги для автомобілів у спеціально позначених місцях.",
+      "local_text": "Дозволяється переходити проїзну частину дороги для автомобілів у спеціально позначених місцях.",
+      "binding_candidates": [
+        "n783",
+        "n784"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah3.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/8358a02de47f0dae08ca1b2c74712cd6b03265a83eccce1e81452acf2d65b6d7.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah3.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah3.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/8358a02de47f0dae08ca1b2c74712cd6b03265a83eccce1e81452acf2d65b6d7.jpg",
+          "original_sha256": "8358a02de47f0dae08ca1b2c74712cd6b03265a83eccce1e81452acf2d65b6d7",
+          "local_path": "database/generated/theory-illustrations/assets/8358a02de47f0dae08ca1b2c74712cd6b03265a83eccce1e81452acf2d65b6d7.jpg",
+          "sha256": "8358a02de47f0dae08ca1b2c74712cd6b03265a83eccce1e81452acf2d65b6d7",
+          "width": 1200,
+          "height": 480,
+          "bytes": 639655,
+          "served_bytes": 639655
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-4-ruh-po-avtomagistraljah3.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/8358a02de47f0dae08ca1b2c74712cd6b03265a83eccce1e81452acf2d65b6d7.jpg",
+      "original_sha256": "8358a02de47f0dae08ca1b2c74712cd6b03265a83eccce1e81452acf2d65b6d7",
+      "sha256": "8358a02de47f0dae08ca1b2c74712cd6b03265a83eccce1e81452acf2d65b6d7",
+      "width": 1200,
+      "height": 480,
+      "bytes": 639655,
+      "served_bytes": 639655,
+      "review_note": "Дорога для автомобілів: спеціально позначений наземний перехід дозволено, не автомагістраль.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s27-792b9066f0d503-n785",
+      "section": 27,
+      "point_code": "27.5",
+      "locator": "n785",
+      "body_sha256": "0b20195f36a62ec5a9af2404053639cdef02f375381839ef3585b4385b9cf691",
+      "title": "27.5 · ПДР: у разі вимушеної зупинки на проїзній частині",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-5-ruh-po-avtomagistraljah.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27#paragraph_5",
+      "source_context": "paragraph_5",
+      "source_text": "27.5. У разі вимушеної зупинки на проїзній частині автомагістралі або дороги для автомобілів водій повинен позначити транспортний засіб відповідно до вимог пунктів 9.9 , 9.10 , 9.11 цих Правил і вжити заходів для того, щоб прибрати його за межі проїзної частини праворуч.",
+      "local_text": "27.5. У разі вимушеної зупинки на проїзній частині автомагістралі або дороги для автомобілів водій повинен позначити транспортний засіб відповідно до вимог пунктів 9.9-9.11 цих Правил і вжити заходів для того, щоб прибрати його за межі проїзної частини праворуч.",
+      "binding_candidates": [
+        "n785"
+      ],
+      "text_match": "requires_review",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-5-ruh-po-avtomagistraljah.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/57f91be7e36084b2733b16321ad715296de07f457e96f2fa5475399d865c78fa.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-5-ruh-po-avtomagistraljah.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-5-ruh-po-avtomagistraljah.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/57f91be7e36084b2733b16321ad715296de07f457e96f2fa5475399d865c78fa.jpg",
+          "original_sha256": "57f91be7e36084b2733b16321ad715296de07f457e96f2fa5475399d865c78fa",
+          "local_path": "database/generated/theory-illustrations/assets/57f91be7e36084b2733b16321ad715296de07f457e96f2fa5475399d865c78fa.jpg",
+          "sha256": "57f91be7e36084b2733b16321ad715296de07f457e96f2fa5475399d865c78fa",
+          "width": 1200,
+          "height": 480,
+          "bytes": 559722,
+          "served_bytes": 559722
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_27/27-5-ruh-po-avtomagistraljah.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/57f91be7e36084b2733b16321ad715296de07f457e96f2fa5475399d865c78fa.jpg",
+      "original_sha256": "57f91be7e36084b2733b16321ad715296de07f457e96f2fa5475399d865c78fa",
+      "sha256": "57f91be7e36084b2733b16321ad715296de07f457e96f2fa5475399d865c78fa",
+      "width": 1200,
+      "height": 480,
+      "bytes": 559722,
+      "served_bytes": 559722,
+      "review_note": "Вимушена зупинка: позначити й прибрати праворуч; залишатися ліворуч заборонено. Перелік 9.9,9.10,9.11 рівнозначний локальному 9.9–9.11.",
+      "reviewed_at": "2026-11-14T16:56:51.459007+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T16:38:16.567336+00:00"
+}

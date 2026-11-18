@@ -1,0 +1,776 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 17,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17",
+  "page_sha256": "c38a03cec2277e041359f18e789e0d359427e158bc062c9360fea0340913cd41",
+  "items": [
+    {
+      "code": "gw-s17-701c9b56071566-n628",
+      "section": 17,
+      "point_code": "17.1",
+      "locator": "n628",
+      "body_sha256": "a29ceccd723161d3cf142c250b265b96d079606e59dfa4ddc9c4941396be41df",
+      "title": "17.1 · смуга для руху маршрутних ТЗ",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/punkt-1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 , забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів)  та велосипедистів) на цій смузі.",
+      "local_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів) та велосипедистів) на цій смузі.",
+      "binding_candidates": [
+        "n628"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/punkt-1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/47e02b859bf5a978b1a0b3fd5910d8ab21fb78b27d3e1ad5a5fc139040217b75.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/punkt-1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/punkt-1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/47e02b859bf5a978b1a0b3fd5910d8ab21fb78b27d3e1ad5a5fc139040217b75.jpg",
+          "original_sha256": "47e02b859bf5a978b1a0b3fd5910d8ab21fb78b27d3e1ad5a5fc139040217b75",
+          "local_path": "database/generated/theory-illustrations/assets/47e02b859bf5a978b1a0b3fd5910d8ab21fb78b27d3e1ad5a5fc139040217b75.jpg",
+          "sha256": "47e02b859bf5a978b1a0b3fd5910d8ab21fb78b27d3e1ad5a5fc139040217b75",
+          "width": 1200,
+          "height": 480,
+          "bytes": 484059,
+          "served_bytes": 484059
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/punkt-1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/47e02b859bf5a978b1a0b3fd5910d8ab21fb78b27d3e1ad5a5fc139040217b75.jpg",
+      "original_sha256": "47e02b859bf5a978b1a0b3fd5910d8ab21fb78b27d3e1ad5a5fc139040217b75",
+      "sha256": "47e02b859bf5a978b1a0b3fd5910d8ab21fb78b27d3e1ad5a5fc139040217b75",
+      "width": 1200,
+      "height": 480,
+      "bytes": 484059,
+      "served_bytes": 484059,
+      "review_note": "Смуга маршрутних ТЗ і заборона заїзду стороннього автомобіля; дозволені учасники розрізнені з урахуванням чинних винятків 17.1.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-6591861d09aaab-n628",
+      "section": 17,
+      "point_code": "17.1",
+      "locator": "n628",
+      "body_sha256": "a29ceccd723161d3cf142c250b265b96d079606e59dfa4ddc9c4941396be41df",
+      "title": "17.1 · 5.8 «Дорога із смугою для руху маршрутних транспортних засобів»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.8.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 , забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів)  та велосипедистів) на цій смузі.",
+      "local_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів) та велосипедистів) на цій смузі.",
+      "binding_candidates": [
+        "n628"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.8.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/db258168404e06a7165d3daa55982445593cfe02da751fe7f7d133827326829e.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.8.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.8.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-6591861d09aaab16dd1ec8df.svg",
+          "original_sha256": "b43393b435f8bbf22199d5acd584de5802b7cbddd6e7f51796cebf78a1a69c59",
+          "local_path": "database/generated/theory-illustrations/assets/db258168404e06a7165d3daa55982445593cfe02da751fe7f7d133827326829e.png",
+          "sha256": "db258168404e06a7165d3daa55982445593cfe02da751fe7f7d133827326829e",
+          "width": 124,
+          "height": 124,
+          "bytes": 2721,
+          "served_bytes": 1854
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.8.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-6591861d09aaab16dd1ec8df.svg",
+      "original_sha256": "b43393b435f8bbf22199d5acd584de5802b7cbddd6e7f51796cebf78a1a69c59",
+      "sha256": "db258168404e06a7165d3daa55982445593cfe02da751fe7f7d133827326829e",
+      "width": 124,
+      "height": 124,
+      "bytes": 2721,
+      "served_bytes": 1854,
+      "review_note": "5.8 і 5.11, прямо названі в 17.1.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-4a67c8493d6e84-n628",
+      "section": 17,
+      "point_code": "17.1",
+      "locator": "n628",
+      "body_sha256": "a29ceccd723161d3cf142c250b265b96d079606e59dfa4ddc9c4941396be41df",
+      "title": "17.1 · 5.11 «Смуга для руху маршрутних транспортних засобів»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.11.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 , забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів)  та велосипедистів) на цій смузі.",
+      "local_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів) та велосипедистів) на цій смузі.",
+      "binding_candidates": [
+        "n628"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.11.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/97121ca67a592723b625f6f1f4b841597123f922bfa6719b2f1f86b1b47b84d8.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.11.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.11.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-4a67c8493d6e848625295499.svg",
+          "original_sha256": "c34e7ebb1fd0500c5fead213e393cc765ad06d8b628415aaa280a77f403ce15b",
+          "local_path": "database/generated/theory-illustrations/assets/97121ca67a592723b625f6f1f4b841597123f922bfa6719b2f1f86b1b47b84d8.png",
+          "sha256": "97121ca67a592723b625f6f1f4b841597123f922bfa6719b2f1f86b1b47b84d8",
+          "width": 124,
+          "height": 124,
+          "bytes": 2489,
+          "served_bytes": 1680
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.11.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-4a67c8493d6e848625295499.svg",
+      "original_sha256": "c34e7ebb1fd0500c5fead213e393cc765ad06d8b628415aaa280a77f403ce15b",
+      "sha256": "97121ca67a592723b625f6f1f4b841597123f922bfa6719b2f1f86b1b47b84d8",
+      "width": 124,
+      "height": 124,
+      "bytes": 2489,
+      "served_bytes": 1680,
+      "review_note": "5.8 і 5.11, прямо названі в 17.1.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-88cf7ae9ea585b-n628",
+      "section": 17,
+      "point_code": "17.1",
+      "locator": "n628",
+      "body_sha256": "a29ceccd723161d3cf142c250b265b96d079606e59dfa4ddc9c4941396be41df",
+      "title": "17.1 · смуга для руху маршрутних ТЗ",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 , забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів)  та велосипедистів) на цій смузі.",
+      "local_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів) та велосипедистів) на цій смузі.",
+      "binding_candidates": [
+        "n628"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/7348ccc3abf621226d61430abae3d9a98dc1aa02a1be835feaa91a995cd29b0f.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/7348ccc3abf621226d61430abae3d9a98dc1aa02a1be835feaa91a995cd29b0f.jpg",
+          "original_sha256": "7348ccc3abf621226d61430abae3d9a98dc1aa02a1be835feaa91a995cd29b0f",
+          "local_path": "database/generated/theory-illustrations/assets/7348ccc3abf621226d61430abae3d9a98dc1aa02a1be835feaa91a995cd29b0f.jpg",
+          "sha256": "7348ccc3abf621226d61430abae3d9a98dc1aa02a1be835feaa91a995cd29b0f",
+          "width": 1200,
+          "height": 480,
+          "bytes": 591220,
+          "served_bytes": 591220
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/7348ccc3abf621226d61430abae3d9a98dc1aa02a1be835feaa91a995cd29b0f.jpg",
+      "original_sha256": "7348ccc3abf621226d61430abae3d9a98dc1aa02a1be835feaa91a995cd29b0f",
+      "sha256": "7348ccc3abf621226d61430abae3d9a98dc1aa02a1be835feaa91a995cd29b0f",
+      "width": 1200,
+      "height": 480,
+      "bytes": 591220,
+      "served_bytes": 591220,
+      "review_note": "Виділена смуга: заборонені маневри звичайних автомобілів, дозволений рух таксі/велосипеда/двоколісних за винятками; суцільну та зустрічний напрямок не перетинати довільно.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-1624ccea6955c9-n628",
+      "section": 17,
+      "point_code": "17.1",
+      "locator": "n628",
+      "body_sha256": "a29ceccd723161d3cf142c250b265b96d079606e59dfa4ddc9c4941396be41df",
+      "title": "17.1 · смуга для руху маршрутних ТЗ",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv3.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 , забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів)  та велосипедистів) на цій смузі.",
+      "local_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів) та велосипедистів) на цій смузі.",
+      "binding_candidates": [
+        "n628"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv3.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/10557dd986b2dcafddd6c175525deb61f908137b50fa180658346c95897a6902.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv3.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv3.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/10557dd986b2dcafddd6c175525deb61f908137b50fa180658346c95897a6902.jpg",
+          "original_sha256": "10557dd986b2dcafddd6c175525deb61f908137b50fa180658346c95897a6902",
+          "local_path": "database/generated/theory-illustrations/assets/10557dd986b2dcafddd6c175525deb61f908137b50fa180658346c95897a6902.jpg",
+          "sha256": "10557dd986b2dcafddd6c175525deb61f908137b50fa180658346c95897a6902",
+          "width": 1200,
+          "height": 480,
+          "bytes": 575268,
+          "served_bytes": 575268
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv3.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/10557dd986b2dcafddd6c175525deb61f908137b50fa180658346c95897a6902.jpg",
+      "original_sha256": "10557dd986b2dcafddd6c175525deb61f908137b50fa180658346c95897a6902",
+      "sha256": "10557dd986b2dcafddd6c175525deb61f908137b50fa180658346c95897a6902",
+      "width": 1200,
+      "height": 480,
+      "bytes": 575268,
+      "served_bytes": 575268,
+      "review_note": "Виділена смуга: заборонені маневри звичайних автомобілів, дозволений рух таксі/велосипеда/двоколісних за винятками; суцільну та зустрічний напрямок не перетинати довільно.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-9694dd3a7e0784-n628",
+      "section": 17,
+      "point_code": "17.1",
+      "locator": "n628",
+      "body_sha256": "a29ceccd723161d3cf142c250b265b96d079606e59dfa4ddc9c4941396be41df",
+      "title": "17.1 · смуга для руху маршрутних ТЗ",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv-4.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 , забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів)  та велосипедистів) на цій смузі.",
+      "local_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів) та велосипедистів) на цій смузі.",
+      "binding_candidates": [
+        "n628"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv-4.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/bf5ee756070644c9db4a5accc21b9c02722b901937f6b428378c3a1aea4c9f04.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv-4.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv-4.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/bf5ee756070644c9db4a5accc21b9c02722b901937f6b428378c3a1aea4c9f04.jpg",
+          "original_sha256": "bf5ee756070644c9db4a5accc21b9c02722b901937f6b428378c3a1aea4c9f04",
+          "local_path": "database/generated/theory-illustrations/assets/bf5ee756070644c9db4a5accc21b9c02722b901937f6b428378c3a1aea4c9f04.jpg",
+          "sha256": "bf5ee756070644c9db4a5accc21b9c02722b901937f6b428378c3a1aea4c9f04",
+          "width": 1200,
+          "height": 480,
+          "bytes": 102213,
+          "served_bytes": 102213
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv-4.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/bf5ee756070644c9db4a5accc21b9c02722b901937f6b428378c3a1aea4c9f04.jpg",
+      "original_sha256": "bf5ee756070644c9db4a5accc21b9c02722b901937f6b428378c3a1aea4c9f04",
+      "sha256": "bf5ee756070644c9db4a5accc21b9c02722b901937f6b428378c3a1aea4c9f04",
+      "width": 1200,
+      "height": 480,
+      "bytes": 102213,
+      "served_bytes": 102213,
+      "review_note": "Виділена смуга: заборонені маневри звичайних автомобілів, дозволений рух таксі/велосипеда/двоколісних за винятками; суцільну та зустрічний напрямок не перетинати довільно.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-a5d12ec8db989f-n628",
+      "section": 17,
+      "point_code": "17.1",
+      "locator": "n628",
+      "body_sha256": "a29ceccd723161d3cf142c250b265b96d079606e59dfa4ddc9c4941396be41df",
+      "title": "17.1 · смуга для руху маршрутних ТЗ",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv5.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 , забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів)  та велосипедистів) на цій смузі.",
+      "local_text": "17.1. На дорозі із смугою для маршрутних транспортних засобів, позначеній дорожнім знаком 5.8 або 5.11 забороняються рух і зупинка інших транспортних засобів (крім таксі, мопедів, мотоциклів (за винятком мотоциклів з боковим причепом, мотоколясок, триколісних транспортних засобів) та велосипедистів) на цій смузі.",
+      "binding_candidates": [
+        "n628"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv5.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/7011af9f80b6727273dca19d8f2e4f90e09adb6b5d22e21e2821d6fed226cfed.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv5.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv5.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/7011af9f80b6727273dca19d8f2e4f90e09adb6b5d22e21e2821d6fed226cfed.jpg",
+          "original_sha256": "7011af9f80b6727273dca19d8f2e4f90e09adb6b5d22e21e2821d6fed226cfed",
+          "local_path": "database/generated/theory-illustrations/assets/7011af9f80b6727273dca19d8f2e4f90e09adb6b5d22e21e2821d6fed226cfed.jpg",
+          "sha256": "7011af9f80b6727273dca19d8f2e4f90e09adb6b5d22e21e2821d6fed226cfed",
+          "width": 1200,
+          "height": 600,
+          "bytes": 770944,
+          "served_bytes": 770944
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-1-perevagy-marshrutnyh-transportnyh-zasobiv5.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/7011af9f80b6727273dca19d8f2e4f90e09adb6b5d22e21e2821d6fed226cfed.jpg",
+      "original_sha256": "7011af9f80b6727273dca19d8f2e4f90e09adb6b5d22e21e2821d6fed226cfed",
+      "sha256": "7011af9f80b6727273dca19d8f2e4f90e09adb6b5d22e21e2821d6fed226cfed",
+      "width": 1200,
+      "height": 600,
+      "bytes": 770944,
+      "served_bytes": 770944,
+      "review_note": "Виділена смуга: заборонені маневри звичайних автомобілів, дозволений рух таксі/велосипеда/двоколісних за винятками; суцільну та зустрічний напрямок не перетинати довільно.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-5e32adeb398c32-n629",
+      "section": 17,
+      "point_code": "17.2",
+      "locator": "n629",
+      "body_sha256": "29890c9e0e30a793f49e8404bc07ff20a6857222c2347be9b18a020489b26820",
+      "title": "17.2 · поворот через смугу для маршрутних ТЗ",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-2-perevagy-marshrutnyh-transportnyh-zasobiv1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_2",
+      "source_context": "paragraph_2",
+      "source_text": "17.2. Водій, який повертає праворуч на дорозі із смугою для маршрутних транспортних засобів, що відокремлена переривчастою лінією дорожньої розмітки, може виконувати поворот з цієї смуги. У таких місцях дозволяється також заїжджати на неї під час виїзду на дорогу і для посадки чи висадки пасажирів біля правого краю проїзної частини.",
+      "local_text": "17.2. Водій, який повертає праворуч на дорозі із смугою для маршрутних транспортних засобів, що відокремлена переривчастою лінією дорожньої розмітки, може виконувати поворот з цієї смуги. У таких місцях дозволяється також заїжджати на неї під час виїзду на дорогу і для посадки чи висадки пасажирів біля правого краю проїзної частини.",
+      "binding_candidates": [
+        "n629"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-2-perevagy-marshrutnyh-transportnyh-zasobiv1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/f15731a150d6799a38ca9b6b3e1f8f76e74d7692ad0ef28030f99ff0ef52877f.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-2-perevagy-marshrutnyh-transportnyh-zasobiv1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-2-perevagy-marshrutnyh-transportnyh-zasobiv1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/f15731a150d6799a38ca9b6b3e1f8f76e74d7692ad0ef28030f99ff0ef52877f.jpg",
+          "original_sha256": "f15731a150d6799a38ca9b6b3e1f8f76e74d7692ad0ef28030f99ff0ef52877f",
+          "local_path": "database/generated/theory-illustrations/assets/f15731a150d6799a38ca9b6b3e1f8f76e74d7692ad0ef28030f99ff0ef52877f.jpg",
+          "sha256": "f15731a150d6799a38ca9b6b3e1f8f76e74d7692ad0ef28030f99ff0ef52877f",
+          "width": 1200,
+          "height": 600,
+          "bytes": 706351,
+          "served_bytes": 706351
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-2-perevagy-marshrutnyh-transportnyh-zasobiv1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/f15731a150d6799a38ca9b6b3e1f8f76e74d7692ad0ef28030f99ff0ef52877f.jpg",
+      "original_sha256": "f15731a150d6799a38ca9b6b3e1f8f76e74d7692ad0ef28030f99ff0ef52877f",
+      "sha256": "f15731a150d6799a38ca9b6b3e1f8f76e74d7692ad0ef28030f99ff0ef52877f",
+      "width": 1200,
+      "height": 600,
+      "bytes": 706351,
+      "served_bytes": 706351,
+      "review_note": "Переривчаста межа дозволяє заїзд для повороту, виїзду на дорогу та посадки/висадки; розвантаження вантажівки цим винятком не дозволене.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-cd1d320339f038-n629",
+      "section": 17,
+      "point_code": "17.2",
+      "locator": "n629",
+      "body_sha256": "29890c9e0e30a793f49e8404bc07ff20a6857222c2347be9b18a020489b26820",
+      "title": "17.2 · поворот через смугу для маршрутних ТЗ",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-2-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_2",
+      "source_context": "paragraph_2",
+      "source_text": "17.2. Водій, який повертає праворуч на дорозі із смугою для маршрутних транспортних засобів, що відокремлена переривчастою лінією дорожньої розмітки, може виконувати поворот з цієї смуги. У таких місцях дозволяється також заїжджати на неї під час виїзду на дорогу і для посадки чи висадки пасажирів біля правого краю проїзної частини.",
+      "local_text": "17.2. Водій, який повертає праворуч на дорозі із смугою для маршрутних транспортних засобів, що відокремлена переривчастою лінією дорожньої розмітки, може виконувати поворот з цієї смуги. У таких місцях дозволяється також заїжджати на неї під час виїзду на дорогу і для посадки чи висадки пасажирів біля правого краю проїзної частини.",
+      "binding_candidates": [
+        "n629"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-2-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/b1430a65d9f9dffd54e7871c747884b13f7912f699f9f93baf2b186eca914ff8.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-2-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-2-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/b1430a65d9f9dffd54e7871c747884b13f7912f699f9f93baf2b186eca914ff8.jpg",
+          "original_sha256": "b1430a65d9f9dffd54e7871c747884b13f7912f699f9f93baf2b186eca914ff8",
+          "local_path": "database/generated/theory-illustrations/assets/b1430a65d9f9dffd54e7871c747884b13f7912f699f9f93baf2b186eca914ff8.jpg",
+          "sha256": "b1430a65d9f9dffd54e7871c747884b13f7912f699f9f93baf2b186eca914ff8",
+          "width": 1200,
+          "height": 480,
+          "bytes": 549004,
+          "served_bytes": 549004
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-2-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/b1430a65d9f9dffd54e7871c747884b13f7912f699f9f93baf2b186eca914ff8.jpg",
+      "original_sha256": "b1430a65d9f9dffd54e7871c747884b13f7912f699f9f93baf2b186eca914ff8",
+      "sha256": "b1430a65d9f9dffd54e7871c747884b13f7912f699f9f93baf2b186eca914ff8",
+      "width": 1200,
+      "height": 480,
+      "bytes": 549004,
+      "served_bytes": 549004,
+      "review_note": "Переривчаста межа дозволяє заїзд для повороту, виїзду на дорогу та посадки/висадки; розвантаження вантажівки цим винятком не дозволене.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-c278e1a33d56ea-n630",
+      "section": 17,
+      "point_code": "17.3",
+      "locator": "n630",
+      "body_sha256": "b0b10148811163c234f08290b832ee01e0c25b2a47ac3712f541a2e7fc20b035",
+      "title": "17.3 · перевага у трамвая",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-3-perevagy-marshrutnyh-transportnyh-zasobiv1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "17.3. Поза перехрестями, де трамвайні колії перетинають смугу руху нерейкових транспортних засобів, перевага надається трамваю (крім випадків виїзду трамвая з депо).",
+      "local_text": "17.3. Поза перехрестями, де трамвайні колії перетинають смугу руху нерейкових транспортних засобів, перевага надається трамваю (крім випадків виїзду трамвая з депо).",
+      "binding_candidates": [
+        "n630"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-3-perevagy-marshrutnyh-transportnyh-zasobiv1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/977157bd6440a1768e9cd5dcfe56de5f9992a896ab98e19d6e2d3eac4e30d982.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-3-perevagy-marshrutnyh-transportnyh-zasobiv1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-3-perevagy-marshrutnyh-transportnyh-zasobiv1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/977157bd6440a1768e9cd5dcfe56de5f9992a896ab98e19d6e2d3eac4e30d982.jpg",
+          "original_sha256": "977157bd6440a1768e9cd5dcfe56de5f9992a896ab98e19d6e2d3eac4e30d982",
+          "local_path": "database/generated/theory-illustrations/assets/977157bd6440a1768e9cd5dcfe56de5f9992a896ab98e19d6e2d3eac4e30d982.jpg",
+          "sha256": "977157bd6440a1768e9cd5dcfe56de5f9992a896ab98e19d6e2d3eac4e30d982",
+          "width": 1200,
+          "height": 600,
+          "bytes": 917259,
+          "served_bytes": 917259
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-3-perevagy-marshrutnyh-transportnyh-zasobiv1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/977157bd6440a1768e9cd5dcfe56de5f9992a896ab98e19d6e2d3eac4e30d982.jpg",
+      "original_sha256": "977157bd6440a1768e9cd5dcfe56de5f9992a896ab98e19d6e2d3eac4e30d982",
+      "sha256": "977157bd6440a1768e9cd5dcfe56de5f9992a896ab98e19d6e2d3eac4e30d982",
+      "width": 1200,
+      "height": 600,
+      "bytes": 917259,
+      "served_bytes": 917259,
+      "review_note": "Поза перехрестям трамвай має перевагу на перетині, крім виїзду з депо — окремо показано другий випадок.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-d5f2b99577f6e6-n630",
+      "section": 17,
+      "point_code": "17.3",
+      "locator": "n630",
+      "body_sha256": "b0b10148811163c234f08290b832ee01e0c25b2a47ac3712f541a2e7fc20b035",
+      "title": "17.3 · перевага у трамвая",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-3-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "17.3. Поза перехрестями, де трамвайні колії перетинають смугу руху нерейкових транспортних засобів, перевага надається трамваю (крім випадків виїзду трамвая з депо).",
+      "local_text": "17.3. Поза перехрестями, де трамвайні колії перетинають смугу руху нерейкових транспортних засобів, перевага надається трамваю (крім випадків виїзду трамвая з депо).",
+      "binding_candidates": [
+        "n630"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-3-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/6aaf7ebcaec2f9be677f160c4a2ff47d4693b6a53d73ed5af944b5e588457cda.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-3-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-3-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/6aaf7ebcaec2f9be677f160c4a2ff47d4693b6a53d73ed5af944b5e588457cda.jpg",
+          "original_sha256": "6aaf7ebcaec2f9be677f160c4a2ff47d4693b6a53d73ed5af944b5e588457cda",
+          "local_path": "database/generated/theory-illustrations/assets/6aaf7ebcaec2f9be677f160c4a2ff47d4693b6a53d73ed5af944b5e588457cda.jpg",
+          "sha256": "6aaf7ebcaec2f9be677f160c4a2ff47d4693b6a53d73ed5af944b5e588457cda",
+          "width": 1200,
+          "height": 516,
+          "bytes": 752935,
+          "served_bytes": 752935
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-3-perevagy-marshrutnyh-transportnyh-zasobiv2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/6aaf7ebcaec2f9be677f160c4a2ff47d4693b6a53d73ed5af944b5e588457cda.jpg",
+      "original_sha256": "6aaf7ebcaec2f9be677f160c4a2ff47d4693b6a53d73ed5af944b5e588457cda",
+      "sha256": "6aaf7ebcaec2f9be677f160c4a2ff47d4693b6a53d73ed5af944b5e588457cda",
+      "width": 1200,
+      "height": 516,
+      "bytes": 752935,
+      "served_bytes": 752935,
+      "review_note": "Поза перехрестям трамвай має перевагу на перетині, крім виїзду з депо — окремо показано другий випадок.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-595e17016fdfae-n631",
+      "section": 17,
+      "point_code": "17.4",
+      "locator": "n631",
+      "body_sha256": "aba518dad96aae293e1c072b3b64351250acc03a697b8eafff44e76dcb4882da",
+      "title": "17.4 · зменшити швидкість щоб дати маршрутному ТЗ почати рух",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-4-perevagy-marshrutnyh-transportnyh-zasobiv.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "17.4. У населених пунктах, наближаючись до автобуса, мікроавтобуса або тролейбуса, що розпочинає рух від позначеної зупинки, розташованої в заїзному «кармані», водії інших транспортних засобів зобов’язані зменшити швидкість, а в разі потреби зупинитися, щоб дати можливість маршрутному транспортному засобу розпочати рух.",
+      "local_text": "17.4. У населених пунктах, наближаючись до автобуса, мікроавтобуса або тролейбуса, що розпочинає рух від позначеної зупинки, розташованої в заїзному \"кармані\", водії інших транспортних засобів зобов'язані зменшити швидкість, а в разі потреби зупинитися, щоб дати можливість маршрутному транспортному засобу розпочати рух.",
+      "binding_candidates": [
+        "n631"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-4-perevagy-marshrutnyh-transportnyh-zasobiv.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/632cad5bea77639dcbd018e97b8804c9127058c4942bb257576eec4cc729ce72.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-4-perevagy-marshrutnyh-transportnyh-zasobiv.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-4-perevagy-marshrutnyh-transportnyh-zasobiv.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/632cad5bea77639dcbd018e97b8804c9127058c4942bb257576eec4cc729ce72.jpg",
+          "original_sha256": "632cad5bea77639dcbd018e97b8804c9127058c4942bb257576eec4cc729ce72",
+          "local_path": "database/generated/theory-illustrations/assets/632cad5bea77639dcbd018e97b8804c9127058c4942bb257576eec4cc729ce72.jpg",
+          "sha256": "632cad5bea77639dcbd018e97b8804c9127058c4942bb257576eec4cc729ce72",
+          "width": 1200,
+          "height": 480,
+          "bytes": 549407,
+          "served_bytes": 549407
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-4-perevagy-marshrutnyh-transportnyh-zasobiv.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/632cad5bea77639dcbd018e97b8804c9127058c4942bb257576eec4cc729ce72.jpg",
+      "original_sha256": "632cad5bea77639dcbd018e97b8804c9127058c4942bb257576eec4cc729ce72",
+      "sha256": "632cad5bea77639dcbd018e97b8804c9127058c4942bb257576eec4cc729ce72",
+      "width": 1200,
+      "height": 480,
+      "bytes": 549407,
+      "served_bytes": 549407,
+      "review_note": "У населеному пункті маршрутний автобус виїжджає з позначеної зупинки в кармані: дати можливість почати рух.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-f512c765ea7dac-n631",
+      "section": 17,
+      "point_code": "17.4",
+      "locator": "n631",
+      "body_sha256": "aba518dad96aae293e1c072b3b64351250acc03a697b8eafff44e76dcb4882da",
+      "title": "17.4 · Поза населеним пунктом: особлива вимога 17.4 не застосовується",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-4-perevaga-marshrutnyh-tz.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "17.4. У населених пунктах, наближаючись до автобуса, мікроавтобуса або тролейбуса, що розпочинає рух від позначеної зупинки, розташованої в заїзному «кармані», водії інших транспортних засобів зобов’язані зменшити швидкість, а в разі потреби зупинитися, щоб дати можливість маршрутному транспортному засобу розпочати рух.",
+      "local_text": "17.4. У населених пунктах, наближаючись до автобуса, мікроавтобуса або тролейбуса, що розпочинає рух від позначеної зупинки, розташованої в заїзному \"кармані\", водії інших транспортних засобів зобов'язані зменшити швидкість, а в разі потреби зупинитися, щоб дати можливість маршрутному транспортному засобу розпочати рух.",
+      "binding_candidates": [
+        "n631"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-4-perevaga-marshrutnyh-tz.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/672203d26f4eb6bfae9467f8fec35234f3512dc410888ae6101078af425846ed.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-4-perevaga-marshrutnyh-tz.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-4-perevaga-marshrutnyh-tz.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/672203d26f4eb6bfae9467f8fec35234f3512dc410888ae6101078af425846ed.jpg",
+          "original_sha256": "672203d26f4eb6bfae9467f8fec35234f3512dc410888ae6101078af425846ed",
+          "local_path": "database/generated/theory-illustrations/assets/672203d26f4eb6bfae9467f8fec35234f3512dc410888ae6101078af425846ed.jpg",
+          "sha256": "672203d26f4eb6bfae9467f8fec35234f3512dc410888ae6101078af425846ed",
+          "width": 1200,
+          "height": 600,
+          "bytes": 832972,
+          "served_bytes": 832972
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-4-perevaga-marshrutnyh-tz.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/672203d26f4eb6bfae9467f8fec35234f3512dc410888ae6101078af425846ed.jpg",
+      "original_sha256": "672203d26f4eb6bfae9467f8fec35234f3512dc410888ae6101078af425846ed",
+      "sha256": "672203d26f4eb6bfae9467f8fec35234f3512dc410888ae6101078af425846ed",
+      "width": 1200,
+      "height": 600,
+      "bytes": 832972,
+      "served_bytes": 832972,
+      "review_note": "Контрприклад межі застосування 17.4: за межами населеного пункту автобус при виїзді має керуватися загальними правилами.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-4cb520f61d180e-n632",
+      "section": 17,
+      "point_code": "17.5",
+      "locator": "n632",
+      "body_sha256": "6ca3d4f985acd97c4d6acec488ec50bdf15fdee4226814365ad8ecd7b559e7b4",
+      "title": "17.5 · дії водія маршрутного ТЗ",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-5-dii-vodija-marshrutnogo-tz2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_5",
+      "source_context": "paragraph_5",
+      "source_text": "17.5. Водії автобусів, мікроавтобусів і тролейбусів, які подали сигнал про намір розпочати рух від зупинки, повинні вжити заходів для запобігання дорожньо-транспортній пригоді.",
+      "local_text": "17.5. Водії автобусів, мікроавтобусів і тролейбусів, які подали сигнал про намір розпочати рух від зупинки, повинні вжити заходів для запобігання дорожньо-транспортній пригоді.",
+      "binding_candidates": [
+        "n632"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-5-dii-vodija-marshrutnogo-tz2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/d15079bfc69590107ec7faa0cd2409b480c44c0eeb60c553cacf077809dc4927.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-5-dii-vodija-marshrutnogo-tz2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-5-dii-vodija-marshrutnogo-tz2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/d15079bfc69590107ec7faa0cd2409b480c44c0eeb60c553cacf077809dc4927.jpg",
+          "original_sha256": "d15079bfc69590107ec7faa0cd2409b480c44c0eeb60c553cacf077809dc4927",
+          "local_path": "database/generated/theory-illustrations/assets/d15079bfc69590107ec7faa0cd2409b480c44c0eeb60c553cacf077809dc4927.jpg",
+          "sha256": "d15079bfc69590107ec7faa0cd2409b480c44c0eeb60c553cacf077809dc4927",
+          "width": 1200,
+          "height": 600,
+          "bytes": 697997,
+          "served_bytes": 697997
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-5-dii-vodija-marshrutnogo-tz2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/d15079bfc69590107ec7faa0cd2409b480c44c0eeb60c553cacf077809dc4927.jpg",
+      "original_sha256": "d15079bfc69590107ec7faa0cd2409b480c44c0eeb60c553cacf077809dc4927",
+      "sha256": "d15079bfc69590107ec7faa0cd2409b480c44c0eeb60c553cacf077809dc4927",
+      "width": 1200,
+      "height": 600,
+      "bytes": 697997,
+      "served_bytes": 697997,
+      "review_note": "Водій маршрутного ТЗ із сигналом не починає небезпечний виїзд перед автомобілем, який уже поруч; зобов'язаний запобігати ДТП.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s17-2c5392123770f5-n632",
+      "section": 17,
+      "point_code": "17.5",
+      "locator": "n632",
+      "body_sha256": "6ca3d4f985acd97c4d6acec488ec50bdf15fdee4226814365ad8ecd7b559e7b4",
+      "title": "17.5 · дії водія маршрутного ТЗ",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-5-dii-vodija-marshrutnogo-tz1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17#paragraph_5",
+      "source_context": "paragraph_5",
+      "source_text": "17.5. Водії автобусів, мікроавтобусів і тролейбусів, які подали сигнал про намір розпочати рух від зупинки, повинні вжити заходів для запобігання дорожньо-транспортній пригоді.",
+      "local_text": "17.5. Водії автобусів, мікроавтобусів і тролейбусів, які подали сигнал про намір розпочати рух від зупинки, повинні вжити заходів для запобігання дорожньо-транспортній пригоді.",
+      "binding_candidates": [
+        "n632"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-5-dii-vodija-marshrutnogo-tz1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/237d83950039d15e0b36c82ecc573902bac0b0c40af2e773eef84c3dd01e6dbe.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-5-dii-vodija-marshrutnogo-tz1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-5-dii-vodija-marshrutnogo-tz1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/237d83950039d15e0b36c82ecc573902bac0b0c40af2e773eef84c3dd01e6dbe.jpg",
+          "original_sha256": "237d83950039d15e0b36c82ecc573902bac0b0c40af2e773eef84c3dd01e6dbe",
+          "local_path": "database/generated/theory-illustrations/assets/237d83950039d15e0b36c82ecc573902bac0b0c40af2e773eef84c3dd01e6dbe.jpg",
+          "sha256": "237d83950039d15e0b36c82ecc573902bac0b0c40af2e773eef84c3dd01e6dbe",
+          "width": 1200,
+          "height": 600,
+          "bytes": 718226,
+          "served_bytes": 718226
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_17/17-5-dii-vodija-marshrutnogo-tz1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/237d83950039d15e0b36c82ecc573902bac0b0c40af2e773eef84c3dd01e6dbe.jpg",
+      "original_sha256": "237d83950039d15e0b36c82ecc573902bac0b0c40af2e773eef84c3dd01e6dbe",
+      "sha256": "237d83950039d15e0b36c82ecc573902bac0b0c40af2e773eef84c3dd01e6dbe",
+      "width": 1200,
+      "height": 600,
+      "bytes": 718226,
+      "served_bytes": 718226,
+      "review_note": "Водій маршрутного ТЗ із сигналом не починає небезпечний виїзд перед автомобілем, який уже поруч; зобов'язаний запобігати ДТП.",
+      "reviewed_at": "2026-11-14T16:56:45.705058+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T16:26:41.108975+00:00"
+}

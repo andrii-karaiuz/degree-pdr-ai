@@ -1,0 +1,62 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 29,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-29",
+  "page_sha256": "24598e230e14437b14f2202935066040da8d9a12716ea0ae01aac4483ec5524d",
+  "items": [
+    {
+      "code": "gw-s29-477d94a93f80e0-n798",
+      "section": 29,
+      "point_code": "29.1 а)",
+      "locator": "n798",
+      "body_sha256": "44ce9920e6f608b32a88e385592deedcb08a5455b30530d70374e7a936ac99ba",
+      "title": "29.1 а) · Приклади документів і розпізнавальних позначень для міжнародного руху",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_29/29-1_new.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-29#paragraph_1_a",
+      "source_context": "paragraph_1_a",
+      "source_text": "а) реєстраційні документи на транспортний засіб і посвідчення водія, що відповідають вимогам Конвенції про дорожній рух (Відень, 1968);",
+      "local_text": "а) реєстраційні документи на транспортний засіб і посвідчення водія, що відповідають вимогам Конвенції про дорожній рух (Відень, 1968);",
+      "binding_candidates": [
+        "n798"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_29/29-1_new.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/53da1584415e16da950952590501b76768acaaf6fb2a41039981cd2b9c53a581.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_29/29-1_new.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_29/29-1_new.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/53da1584415e16da950952590501b76768acaaf6fb2a41039981cd2b9c53a581.jpg",
+          "original_sha256": "53da1584415e16da950952590501b76768acaaf6fb2a41039981cd2b9c53a581",
+          "local_path": "database/generated/theory-illustrations/assets/53da1584415e16da950952590501b76768acaaf6fb2a41039981cd2b9c53a581.jpg",
+          "sha256": "53da1584415e16da950952590501b76768acaaf6fb2a41039981cd2b9c53a581",
+          "width": 1200,
+          "height": 1131,
+          "bytes": 1382638,
+          "served_bytes": 1382638
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_29/29-1_new.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/53da1584415e16da950952590501b76768acaaf6fb2a41039981cd2b9c53a581.jpg",
+      "original_sha256": "53da1584415e16da950952590501b76768acaaf6fb2a41039981cd2b9c53a581",
+      "sha256": "53da1584415e16da950952590501b76768acaaf6fb2a41039981cd2b9c53a581",
+      "width": 1200,
+      "height": 1131,
+      "bytes": 1382638,
+      "served_bytes": 1382638,
+      "review_note": "Ілюстративні зразки посвідчення, реєстраційного документа, номерів і позначення держави; не вичерпний перелік усіх чинних форм документів. Основна прив'язка 29.1 а), номерні позначення додатково пояснюють наступний підпункт.",
+      "reviewed_at": "2026-11-14T16:56:52.192347+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T16:39:31.344022+00:00"
+}

@@ -10,7 +10,7 @@ ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
 from backend.app.config import Settings
 from backend.tests.test_database_api import snapshot
 
-MUTABLE={'anonymous_profile','learning_run','learning_run_question','learning_attempt','learning_bookmark'}
+MUTABLE={'anonymous_profile','learning_run','learning_run_question','learning_attempt','learning_bookmark','exam_attempt','regulation_bookmark','regulation_progress','regulation_preference'}
 
 
 def run():
@@ -40,7 +40,7 @@ def run():
             page.get_by_role('navigation').get_by_role('button',name='Параметри',exact=True).click();page.get_by_role('button',name=re.compile('Вибір категорії')).click()
             for checkbox in page.get_by_role('checkbox').all():checkbox.uncheck()
             page.get_by_role('checkbox',name='Категорія '+code,exact=True).check();page.get_by_role('button',name='Зберегти вибір',exact=True).click()
-            expect(page.locator('.settings-category-row')).to_be_visible();page.get_by_role('navigation').get_by_role('button',name='Тести',exact=True).click();expect(page.locator('.topic-row')).to_have_count(45)
+            expect(page.locator('.settings-category-row')).to_be_visible();page.get_by_role('navigation').get_by_role('button',name='Тести',exact=True).click();expect(page.locator('.topic-row')).to_have_count(52)
         def home():
             if page.locator('[data-screen="settings"]').count():page.get_by_role('button',name='Назад',exact=True).click()
             if page.locator('[data-screen="topics"]').count():page.get_by_role('button',name='Назад',exact=True).click()
@@ -55,7 +55,7 @@ def run():
             expect(page.locator('.answer-feedback')).to_be_visible();assert response.value.json()['history_saved'] is True
             return response.value.json(),response.value.request.post_data_json
         try:
-            page.goto('http://127.0.0.1:5173/');expect(page.locator('.splash-screen')).to_have_count(0);expect(page.locator('.feature-count')).to_contain_text('41 тема')
+            page.goto('http://127.0.0.1:5173/');expect(page.locator('.splash-screen')).to_have_count(0);expect(page.locator('.feature-count')).to_contain_text('48 тем')
             cookie=next(c for c in context.cookies() if c['name']=='pdr_anonymous');assert cookie['httpOnly'] and cookie['sameSite']=='Strict' and cookie['expires']>time.time()+30000000
             cookie_before=cookie['value']  # Never written to the report or console.
             choose('B');open_topic();expect(page.get_by_role('progressbar')).to_have_attribute('aria-valuenow','0')

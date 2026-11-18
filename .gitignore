@@ -66,6 +66,9 @@ temp/
 /database/data/
 /database/raw/
 /database/generated/
+/database/local-media/
+/database/backups/
+/backups/
 pgdata/
 *.db
 *.sqlite
@@ -76,10 +79,23 @@ pgdata/
 *.dump
 *.backup
 *.sql.gz
+*.sql.bz2
+*.sql.xz
+
+# Browser test artifacts (keep source tests and brand assets)
+playwright-report/
+test-results/
+blob-report/
 
 # Official source documents and extracted bank exports stay local
 *.pdf
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
 bank.json
+!database/review-ui/ranking-selection/bank.json
 confirmed.json
 needs-review.json
 

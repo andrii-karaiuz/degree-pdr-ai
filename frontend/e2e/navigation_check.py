@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright,expect
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
 from backend.app.config import Settings
 from backend.tests.test_database_api import snapshot
-MUTABLE={'anonymous_profile','learning_run','learning_run_question','learning_attempt','learning_bookmark'}
+MUTABLE={'anonymous_profile','learning_run','learning_run_question','learning_attempt','learning_bookmark','exam_attempt','regulation_bookmark','regulation_progress','regulation_preference'}
 def bank_snapshot(conn):return {k:v for k,v in snapshot(conn).items() if k not in MUTABLE}
 
 
@@ -31,9 +31,9 @@ def run():
             page.get_by_role('button',name='Назад',exact=True).click();expect(page.locator('.format-list')).to_be_visible()
             page.get_by_role('button',name='За темами',exact=True).click();page.get_by_role('button',name='Перейти до вибору категорії',exact=True).click()
             expect(page.get_by_role('heading',name='Вибір категорії',exact=True)).to_be_visible()
-            page.get_by_role('button',name='Обрати всі',exact=True).click();page.get_by_role('button',name='Зберегти вибір',exact=True).click()
-            expect(page.locator('.topic-row')).to_have_count(65);screen('topics')
-            expect(page.get_by_role('progressbar')).to_have_count(65);expect(page.get_by_text('100%',exact=True)).to_have_count(0)
+            page.get_by_role('checkbox',name='Обрати всі категорії',exact=True).click();page.get_by_role('button',name='Зберегти вибір',exact=True).click()
+            expect(page.locator('.topic-row')).to_have_count(72);screen('topics')
+            expect(page.get_by_role('progressbar')).to_have_count(72);expect(page.get_by_text('100%',exact=True)).to_have_count(0)
             assert sum(int(t) for t in page.locator('.topic-count').all_text_contents() for t in [re.match(r'\d+',t)[0]])==2332
             checks.append('category_gate_and_all_65_topics_on_a_single_separate_screen')
 

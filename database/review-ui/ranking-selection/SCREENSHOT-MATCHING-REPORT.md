@@ -1,0 +1,142 @@
+# Розширене зіставлення скриншотів — 18.11.2026
+
+Архів: `C:\Study\Proga\karaiuz\скрин.rar`
+SHA-256: `c8cb80a50f7e8fdd17afccbafcf9d83eb0594ff7e5333a3668ff32e12f78cd3f`
+Файлів: 226, різних знімків: 125.
+
+Покрито позицій: 125 / 126. Відсутні: 99.
+Нові кандидати: 106; вже в основному списку: 19; уточнення: 1.
+
+Редакторських погоджень не створено; PostgreSQL не змінювався.
+
+| Позиція | Номер банку | Стан |
+|---:|---|---|
+| 1 | 16.2:88 | candidate |
+| 2 | 1:4 | candidate |
+| 3 | 11:35 | candidate |
+| 4 | 9:4 | candidate |
+| 5 | 9:12 | candidate |
+| 6 | 34:9 | candidate |
+| 7 | 15:3 | candidate |
+| 8 | 33:199 | candidate |
+| 9 | 35:10 | candidate |
+| 10 | 33:316 | already_main |
+| 11 | 37:26 | already_main |
+| 12 | 37:36 | candidate |
+| 13 | 31:11 | candidate |
+| 14 | 33:194 | candidate |
+| 15 | 33:173 | candidate |
+| 16 | 34:7 | candidate |
+| 17 | 34:12 | candidate |
+| 18 | 15:66 | candidate |
+| 19 | 21:8 | candidate |
+| 20 | 33:74 | already_main |
+| 21 | 12:4 | candidate |
+| 22 | 37:44 | candidate |
+| 23 | 33:294 | already_main |
+| 24 | 33:189 | candidate |
+| 25 | 9:16 | already_main |
+| 26 | 10:36 | candidate |
+| 27 | 8.1:68 | candidate |
+| 28 | 23:13 | candidate |
+| 29 | 33:80 | candidate |
+| 30 | 1:47 | candidate |
+| 31 | 1:17 | candidate |
+| 32 | 37:53 | already_main |
+| 33 | 36:2 | candidate |
+| 34 | 12:30 | already_main |
+| 35 | 17:8 | candidate |
+| 36 | 33:26 | candidate |
+| 37 | 33:9 | candidate |
+| 38 | 20:23 | already_main |
+| 39 | 35:15 | candidate |
+| 40 | 16.1:26 | candidate |
+| 41 | 16.2:44 | candidate |
+| 42 | 14:45 | already_main |
+| 43 | 8.1:35 | candidate |
+| 44 | 38:1 | candidate |
+| 45 | 9:42 | already_main |
+| 46 | 1:78 | candidate |
+| 47 | 33:317 | candidate |
+| 48 | 8.2:6 | candidate |
+| 49 | 34:24 | candidate |
+| 50 | 35:1 | candidate |
+| 51 | 19:18 | candidate |
+| 52 | 33:253 | candidate |
+| 53 | 19:14 | candidate |
+| 54 | 33:58 | candidate |
+| 55 | 15:31 | candidate |
+| 56 | 33:105 | candidate |
+| 57 | 33:101 | candidate |
+| 58 | 19:4 | candidate |
+| 59 | 37:23 | candidate |
+| 60 | 33:45 | already_main |
+| 61 | 11:11 | candidate |
+| 62 | 15:32 | candidate |
+| 63 | 37:19 | candidate |
+| 63 | 37:34 | candidate |
+| 64 | 33:141 | candidate |
+| 65 | 8.1:50 | candidate |
+| 66 | 36:1 | already_main |
+| 67 | 35:42 | candidate |
+| 68 | 12:22 | candidate |
+| 69 | 33:44 | already_main |
+| 70 | 45:11 | candidate |
+| 71 | 33:286 | candidate |
+| 72 | 36:7 | candidate |
+| 73 | 23:7 | candidate |
+| 74 | 35:95 | candidate |
+| 75 | 15:21 | candidate |
+| 76 | 23:2 | candidate |
+| 77 | 15:49 | candidate |
+| 78 | 33:209 | candidate |
+| 79 | 16.1:7 | candidate |
+| 80 | 11:12 | candidate |
+| 81 | 19:12 | candidate |
+| 82 | 37:58 | candidate |
+| 83 | 14:29 | candidate |
+| 84 | 12:31 | candidate |
+| 85 | 30:7 | candidate |
+| 86 | 33:43 | already_main |
+| 87 | 33:83 | candidate |
+| 88 | 10:21 | candidate |
+| 89 | 9:5 | candidate |
+| 90 | 12:29 | already_main |
+| 91 | 37:18 | candidate |
+| 92 | 33:119 | candidate |
+| 93 | 20:7 | candidate |
+| 94 | 15:47 | candidate |
+| 95 | 10:45 | candidate |
+| 96 | 19:3 | candidate |
+| 97 | 19:1 | candidate |
+| 98 | 15:95 | candidate |
+| 99 | — | missing_screenshot |
+| 100 | 33:186 | candidate |
+| 101 | 39:1 | candidate |
+| 102 | 31:15 | candidate |
+| 103 | 38:5 | already_main |
+| 104 | 33:192 | candidate |
+| 105 | 33:68 | already_main |
+| 106 | 33:325 | candidate |
+| 107 | 12:5 | needs_review |
+| 108 | 33:243 | candidate |
+| 109 | 15:50 | candidate |
+| 110 | 37:21 | candidate |
+| 111 | 35:26 | already_main |
+| 112 | 31:12 | candidate |
+| 113 | 33:28 | candidate |
+| 114 | 23:10 | already_main |
+| 115 | 10:22 | candidate |
+| 116 | 35:5 | candidate |
+| 117 | 11:17 | candidate |
+| 118 | 34:19 | candidate |
+| 119 | 34:33 | candidate |
+| 120 | 35:9 | candidate |
+| 121 | 35:29 | candidate |
+| 122 | 10:56 | candidate |
+| 123 | 35:91 | candidate |
+| 124 | 10:44 | candidate |
+| 125 | 3:2 | candidate |
+| 126 | 14:25 | candidate |
+
+Неоднозначні записи залишено в черзі. Відсутні позиції не заповнювалися припущеннями.

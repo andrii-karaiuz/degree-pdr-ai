@@ -1,0 +1,623 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 24,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24",
+  "page_sha256": "56ff164d6c89307d4c52fce05cbfcb9904fda394b558681316dac665affb893b",
+  "items": [
+    {
+      "code": "gw-s24-a7b018e2f09dab-n742",
+      "section": 24,
+      "point_code": "24.1",
+      "locator": "n742",
+      "body_sha256": "a289bc0453e54c0cde40f96974da8eceebd7b242acb7297b97ba58ab1e82df99",
+      "title": "24.1 · Медична придатність: потрібна дійсна довідка",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/pdd-ukraine-punkt-24-1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "24.1. Навчати водінню транспортного засобу дозволяється лише осіб, які не мають для цього медичних протипоказань, що підтверджується дійсною медичною довідкою встановленого зразка.",
+      "local_text": "24.1. Навчати водінню транспортного засобу дозволяється лише осіб, які не мають для цього медичних протипоказань, що підтверджується дійсною медичною довідкою встановленого зразка.",
+      "binding_candidates": [
+        "n742"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/pdd-ukraine-punkt-24-1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/cb95a84f4a43eecd5008e8b8fe923491dbbee1ca90ce9a5712942fad91ab12f3.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/pdd-ukraine-punkt-24-1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/pdd-ukraine-punkt-24-1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/cb95a84f4a43eecd5008e8b8fe923491dbbee1ca90ce9a5712942fad91ab12f3.jpg",
+          "original_sha256": "cb95a84f4a43eecd5008e8b8fe923491dbbee1ca90ce9a5712942fad91ab12f3",
+          "local_path": "database/generated/theory-illustrations/assets/cb95a84f4a43eecd5008e8b8fe923491dbbee1ca90ce9a5712942fad91ab12f3.jpg",
+          "sha256": "cb95a84f4a43eecd5008e8b8fe923491dbbee1ca90ce9a5712942fad91ab12f3",
+          "width": 1250,
+          "height": 907,
+          "bytes": 467805,
+          "served_bytes": 467805
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/pdd-ukraine-punkt-24-1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/cb95a84f4a43eecd5008e8b8fe923491dbbee1ca90ce9a5712942fad91ab12f3.jpg",
+      "original_sha256": "cb95a84f4a43eecd5008e8b8fe923491dbbee1ca90ce9a5712942fad91ab12f3",
+      "sha256": "cb95a84f4a43eecd5008e8b8fe923491dbbee1ca90ce9a5712942fad91ab12f3",
+      "width": 1250,
+      "height": 907,
+      "bytes": 467805,
+      "served_bytes": 467805,
+      "review_note": "Ілюстративний незаповнений бланк медичної довідки: нормативна вимога — дійсна довідка встановленого зразка.",
+      "reviewed_at": "2026-11-14T16:56:50.263078+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s24-f91d699eda2f3e-n744",
+      "section": 24,
+      "point_code": "24.2",
+      "locator": "n744",
+      "body_sha256": "cd2a8fa4329095e67375f40e6cabd5a9a5e0e2391c1b7b9893a41b6bad24c95c",
+      "title": "24.2 · вік осіб, які навчаються водінню",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-2-vik-osib.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24#paragraph_2",
+      "source_context": "paragraph_2",
+      "source_text": "24.2. Особам, котрі навчаються водінню автомобіля, повинно бути не менше 16 років, а мотоцикла чи мопеда – 14 років. Такі особи зобов’язані мати при собі документ, що засвідчує їхній вік.",
+      "local_text": "24.2. Особам, котрі навчаються водінню автомобіля, повинно бути не менше 16 років, а мотоцикла чи мопеда - 14 років. Такі особи зобов'язані мати при собі документ, що засвідчує їхній вік.",
+      "binding_candidates": [
+        "n744"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-2-vik-osib.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/cebe25027a5fc78294fce54b7e7c1604cc17cbc6625cfddc31903992bccd5677.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-2-vik-osib.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-2-vik-osib.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/cebe25027a5fc78294fce54b7e7c1604cc17cbc6625cfddc31903992bccd5677.jpg",
+          "original_sha256": "cebe25027a5fc78294fce54b7e7c1604cc17cbc6625cfddc31903992bccd5677",
+          "local_path": "database/generated/theory-illustrations/assets/cebe25027a5fc78294fce54b7e7c1604cc17cbc6625cfddc31903992bccd5677.jpg",
+          "sha256": "cebe25027a5fc78294fce54b7e7c1604cc17cbc6625cfddc31903992bccd5677",
+          "width": 1200,
+          "height": 646,
+          "bytes": 447741,
+          "served_bytes": 447741
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-2-vik-osib.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/cebe25027a5fc78294fce54b7e7c1604cc17cbc6625cfddc31903992bccd5677.jpg",
+      "original_sha256": "cebe25027a5fc78294fce54b7e7c1604cc17cbc6625cfddc31903992bccd5677",
+      "sha256": "cebe25027a5fc78294fce54b7e7c1604cc17cbc6625cfddc31903992bccd5677",
+      "width": 1200,
+      "height": 646,
+      "bytes": 447741,
+      "served_bytes": 447741,
+      "review_note": "Початок навчання автомобілю з 16, мотоциклу/мопеду з 14 років, не вік отримання права керування.",
+      "reviewed_at": "2026-11-14T16:56:50.263078+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s24-22dc5a8206aeeb-n747",
+      "section": 24,
+      "point_code": "24.4",
+      "locator": "n747",
+      "body_sha256": "8b7463b144b437b59de9c596f3d439e4f73da8348a565e7373c64b98d14c0d79",
+      "title": "24.4 · навчання водінню ТЗ повинно проводитися на закритих майданчиках",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-4-navchannja-vodinnju-tz1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "24.4. Початкове навчання водінню транспортного засобу повинно проводитися на закритих майданчиках, автодромах або у місцях, де відсутні інші учасники дорожнього руху.",
+      "local_text": "24.4. Початкове навчання водінню транспортного засобу повинно проводитися на закритих майданчиках, автодромах або у місцях, де відсутні інші учасники дорожнього руху.",
+      "binding_candidates": [
+        "n747"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-4-navchannja-vodinnju-tz1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/3ecf86854d48bbd153085063cc33fcbdbf57914936f238a58b4d140b0f1ceb0b.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-4-navchannja-vodinnju-tz1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-4-navchannja-vodinnju-tz1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/3ecf86854d48bbd153085063cc33fcbdbf57914936f238a58b4d140b0f1ceb0b.jpg",
+          "original_sha256": "3ecf86854d48bbd153085063cc33fcbdbf57914936f238a58b4d140b0f1ceb0b",
+          "local_path": "database/generated/theory-illustrations/assets/3ecf86854d48bbd153085063cc33fcbdbf57914936f238a58b4d140b0f1ceb0b.jpg",
+          "sha256": "3ecf86854d48bbd153085063cc33fcbdbf57914936f238a58b4d140b0f1ceb0b",
+          "width": 1200,
+          "height": 240,
+          "bytes": 309048,
+          "served_bytes": 309048
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-4-navchannja-vodinnju-tz1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/3ecf86854d48bbd153085063cc33fcbdbf57914936f238a58b4d140b0f1ceb0b.jpg",
+      "original_sha256": "3ecf86854d48bbd153085063cc33fcbdbf57914936f238a58b4d140b0f1ceb0b",
+      "sha256": "3ecf86854d48bbd153085063cc33fcbdbf57914936f238a58b4d140b0f1ceb0b",
+      "width": 1200,
+      "height": 240,
+      "bytes": 309048,
+      "served_bytes": 309048,
+      "review_note": "Початкове навчання на закритому автодромі без стороннього руху.",
+      "reviewed_at": "2026-11-14T16:56:50.263078+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s24-9d3db533fc3cb0-n747",
+      "section": 24,
+      "point_code": "24.4",
+      "locator": "n747",
+      "body_sha256": "8b7463b144b437b59de9c596f3d439e4f73da8348a565e7373c64b98d14c0d79",
+      "title": "24.4 · навчання водінню ТЗ повинно проводитися на закритих майданчиках",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-4-navchannja-vodinnju-tz2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "24.4. Початкове навчання водінню транспортного засобу повинно проводитися на закритих майданчиках, автодромах або у місцях, де відсутні інші учасники дорожнього руху.",
+      "local_text": "24.4. Початкове навчання водінню транспортного засобу повинно проводитися на закритих майданчиках, автодромах або у місцях, де відсутні інші учасники дорожнього руху.",
+      "binding_candidates": [
+        "n747"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-4-navchannja-vodinnju-tz2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/095e821af67708b8fd57c57f247c28389abc09046f7bbd9d6efed08d3985397a.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-4-navchannja-vodinnju-tz2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-4-navchannja-vodinnju-tz2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/095e821af67708b8fd57c57f247c28389abc09046f7bbd9d6efed08d3985397a.jpg",
+          "original_sha256": "095e821af67708b8fd57c57f247c28389abc09046f7bbd9d6efed08d3985397a",
+          "local_path": "database/generated/theory-illustrations/assets/095e821af67708b8fd57c57f247c28389abc09046f7bbd9d6efed08d3985397a.jpg",
+          "sha256": "095e821af67708b8fd57c57f247c28389abc09046f7bbd9d6efed08d3985397a",
+          "width": 1200,
+          "height": 240,
+          "bytes": 325622,
+          "served_bytes": 325622
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-4-navchannja-vodinnju-tz2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/095e821af67708b8fd57c57f247c28389abc09046f7bbd9d6efed08d3985397a.jpg",
+      "original_sha256": "095e821af67708b8fd57c57f247c28389abc09046f7bbd9d6efed08d3985397a",
+      "sha256": "095e821af67708b8fd57c57f247c28389abc09046f7bbd9d6efed08d3985397a",
+      "width": 1200,
+      "height": 240,
+      "bytes": 325622,
+      "served_bytes": 325622,
+      "review_note": "Початкове навчання на закритому автодромі без стороннього руху.",
+      "reviewed_at": "2026-11-14T16:56:50.263078+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s24-6445b547e602d3-n748",
+      "section": 24,
+      "point_code": "24.5",
+      "locator": "n748",
+      "body_sha256": "e01a7bfb0e6fdbce638a0ea518d4814447761f46af26f1de2ef25e57d119dc4b",
+      "title": "24.5 · навчальна їзда на дорогах дозволяється тільки в присутності спеціаліста з підготовки водіїв",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-5-pidgotovka-vodiiv.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24#paragraph_5",
+      "source_context": "paragraph_5",
+      "source_text": "24.5. Навчальна їзда на дорогах дозволяється тільки в присутності спеціаліста з підготовки водіїв і за достатніх початкових навичок водіння у того, хто навчається.",
+      "local_text": "24.5. Навчальна їзда на дорогах дозволяється тільки в присутності спеціаліста з підготовки водіїв і за достатніх початкових навичок водіння у того, хто навчається.",
+      "binding_candidates": [
+        "n748"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-5-pidgotovka-vodiiv.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/9c49b5971a6f87d2d519801462e26331edaf513c75c034b37815acc49bfe63da.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-5-pidgotovka-vodiiv.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-5-pidgotovka-vodiiv.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/9c49b5971a6f87d2d519801462e26331edaf513c75c034b37815acc49bfe63da.jpg",
+          "original_sha256": "9c49b5971a6f87d2d519801462e26331edaf513c75c034b37815acc49bfe63da",
+          "local_path": "database/generated/theory-illustrations/assets/9c49b5971a6f87d2d519801462e26331edaf513c75c034b37815acc49bfe63da.jpg",
+          "sha256": "9c49b5971a6f87d2d519801462e26331edaf513c75c034b37815acc49bfe63da",
+          "width": 1200,
+          "height": 480,
+          "bytes": 481464,
+          "served_bytes": 481464
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-5-pidgotovka-vodiiv.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/9c49b5971a6f87d2d519801462e26331edaf513c75c034b37815acc49bfe63da.jpg",
+      "original_sha256": "9c49b5971a6f87d2d519801462e26331edaf513c75c034b37815acc49bfe63da",
+      "sha256": "9c49b5971a6f87d2d519801462e26331edaf513c75c034b37815acc49bfe63da",
+      "width": 1200,
+      "height": 480,
+      "bytes": 481464,
+      "served_bytes": 481464,
+      "review_note": "Навчальна їзда зі спеціалістом і початковими навичками учня.",
+      "reviewed_at": "2026-11-14T16:56:50.263078+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s24-b0a06cc5f3c851-n752",
+      "section": 24,
+      "point_code": "24.8",
+      "locator": "n752",
+      "body_sha256": "348217e8eb44bc3617ca82789bf708b2ca72cc70abed45c1a2c88bb59e8577c7",
+      "title": "24.8 · Навчальний транспортний засіб",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-8-navchalnyj-tz.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24#paragraph_8",
+      "source_context": "paragraph_8",
+      "source_text": "24.8. Транспортні засоби (за винятком мотоциклів, мопедів та квадроциклів), на яких проводиться навчання, повинні мати розпізнавальні знаки «Навчальний транспортний засіб» відповідно до вимог підпункту «к» пункту 30.3 цих Правил. Транспортні засоби (за винятком автобусів), які використовуються для навчання, також повинні бути обладнані додатковими педалями зчеплення (у разі коли конструкція транспортного засобу передбачає педаль зчеплення), акселератора (у разі коли конструкція транспортного засобу допускає можливість обладнання такою педаллю) і гальмування, дзеркалом або дзеркалами заднього виду для спеціаліста з підготовки водіїв.",
+      "local_text": "24.8. Транспортні засоби (за винятком мотоциклів, мопедів та квадроциклів), на яких проводиться навчання, повинні мати розпізнавальні знаки \"Навчальний транспортний засіб\" відповідно до вимог підпункту \"к\" пункту 30.3 цих Правил. Транспортні засоби (за винятком автобусів), які використовуються для навчання, також повинні бути обладнані додатковими педалями зчеплення (у разі коли конструкція транспортного засобу передбачає педаль зчеплення), акселератора (у разі коли конструкція транспортного засобу допускає можливість обладнання такою педаллю) і гальмування, дзеркалом або дзеркалами заднього виду для спеціаліста з підготовки водіїв.",
+      "binding_candidates": [
+        "n752"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-8-navchalnyj-tz.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/7cb65e50dedb67617a7e1355265b9458fd7b7e6f3aa1c823593353341a068e0a.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-8-navchalnyj-tz.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-8-navchalnyj-tz.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/7cb65e50dedb67617a7e1355265b9458fd7b7e6f3aa1c823593353341a068e0a.jpg",
+          "original_sha256": "7cb65e50dedb67617a7e1355265b9458fd7b7e6f3aa1c823593353341a068e0a",
+          "local_path": "database/generated/theory-illustrations/assets/7cb65e50dedb67617a7e1355265b9458fd7b7e6f3aa1c823593353341a068e0a.jpg",
+          "sha256": "7cb65e50dedb67617a7e1355265b9458fd7b7e6f3aa1c823593353341a068e0a",
+          "width": 1200,
+          "height": 1328,
+          "bytes": 860359,
+          "served_bytes": 860359
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-8-navchalnyj-tz.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/7cb65e50dedb67617a7e1355265b9458fd7b7e6f3aa1c823593353341a068e0a.jpg",
+      "original_sha256": "7cb65e50dedb67617a7e1355265b9458fd7b7e6f3aa1c823593353341a068e0a",
+      "sha256": "7cb65e50dedb67617a7e1355265b9458fd7b7e6f3aa1c823593353341a068e0a",
+      "width": 1200,
+      "height": 1328,
+      "bytes": 860359,
+      "served_bytes": 860359,
+      "review_note": "Навчальні знаки й додаткові органи керування/дзеркало спеціаліста; нормативні винятки та конструктивні умови залишаються у тексті.",
+      "reviewed_at": "2026-11-14T16:56:50.263078+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s24-d1fb89505ecfe5-n752",
+      "section": 24,
+      "point_code": "24.8",
+      "locator": "n752",
+      "body_sha256": "348217e8eb44bc3617ca82789bf708b2ca72cc70abed45c1a2c88bb59e8577c7",
+      "title": "24.8 · Навчальний транспортний засіб",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-8-navchalna-izda2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24#paragraph_8",
+      "source_context": "paragraph_8",
+      "source_text": "24.8. Транспортні засоби (за винятком мотоциклів, мопедів та квадроциклів), на яких проводиться навчання, повинні мати розпізнавальні знаки «Навчальний транспортний засіб» відповідно до вимог підпункту «к» пункту 30.3 цих Правил. Транспортні засоби (за винятком автобусів), які використовуються для навчання, також повинні бути обладнані додатковими педалями зчеплення (у разі коли конструкція транспортного засобу передбачає педаль зчеплення), акселератора (у разі коли конструкція транспортного засобу допускає можливість обладнання такою педаллю) і гальмування, дзеркалом або дзеркалами заднього виду для спеціаліста з підготовки водіїв.",
+      "local_text": "24.8. Транспортні засоби (за винятком мотоциклів, мопедів та квадроциклів), на яких проводиться навчання, повинні мати розпізнавальні знаки \"Навчальний транспортний засіб\" відповідно до вимог підпункту \"к\" пункту 30.3 цих Правил. Транспортні засоби (за винятком автобусів), які використовуються для навчання, також повинні бути обладнані додатковими педалями зчеплення (у разі коли конструкція транспортного засобу передбачає педаль зчеплення), акселератора (у разі коли конструкція транспортного засобу допускає можливість обладнання такою педаллю) і гальмування, дзеркалом або дзеркалами заднього виду для спеціаліста з підготовки водіїв.",
+      "binding_candidates": [
+        "n752"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-8-navchalna-izda2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/f794669ff4d579dbe64459beba25a0d682b5344e914b30b03fb6ae35dc3ab594.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-8-navchalna-izda2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-8-navchalna-izda2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/f794669ff4d579dbe64459beba25a0d682b5344e914b30b03fb6ae35dc3ab594.jpg",
+          "original_sha256": "f794669ff4d579dbe64459beba25a0d682b5344e914b30b03fb6ae35dc3ab594",
+          "local_path": "database/generated/theory-illustrations/assets/f794669ff4d579dbe64459beba25a0d682b5344e914b30b03fb6ae35dc3ab594.jpg",
+          "sha256": "f794669ff4d579dbe64459beba25a0d682b5344e914b30b03fb6ae35dc3ab594",
+          "width": 1200,
+          "height": 720,
+          "bytes": 496764,
+          "served_bytes": 496764
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-8-navchalna-izda2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/f794669ff4d579dbe64459beba25a0d682b5344e914b30b03fb6ae35dc3ab594.jpg",
+      "original_sha256": "f794669ff4d579dbe64459beba25a0d682b5344e914b30b03fb6ae35dc3ab594",
+      "sha256": "f794669ff4d579dbe64459beba25a0d682b5344e914b30b03fb6ae35dc3ab594",
+      "width": 1200,
+      "height": 720,
+      "bytes": 496764,
+      "served_bytes": 496764,
+      "review_note": "Навчальні знаки й додаткові органи керування/дзеркало спеціаліста; нормативні винятки та конструктивні умови залишаються у тексті.",
+      "reviewed_at": "2026-11-14T16:56:50.263078+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s24-9452c4b556011d-n754",
+      "section": 24,
+      "point_code": "24.9",
+      "locator": "n754",
+      "body_sha256": "22b3343f121b8cb31c1e1a2de8f9805f5b69f2083b0d5313baf0f1dee05f225e",
+      "title": "24.9 · 5.1 «Автомагістраль»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.1.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24#paragraph_9",
+      "source_context": "paragraph_9",
+      "source_text": "24.9. Забороняється навчання водінню транспортних засобів у житловій зоні, на дорогах для автомобілів та на автомагістралях.",
+      "local_text": "24.9. Забороняється навчання водінню транспортних засобів у житловій зоні, на дорогах для автомобілів та на автомагістралях.",
+      "binding_candidates": [
+        "n754"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.1.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/section-1/assets/statutory-sign-5.1.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.1.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.1.svg",
+          "original_path": "database/generated/theory-illustrations/section-1/assets/statutory-sign-5.1.png",
+          "original_sha256": "a838c9ec2f56156f7dec8fa7b1767cb96335f2e7f50e6090eb2a76f91ccea9b0",
+          "local_path": "database/generated/theory-illustrations/section-1/assets/statutory-sign-5.1.png",
+          "sha256": "a838c9ec2f56156f7dec8fa7b1767cb96335f2e7f50e6090eb2a76f91ccea9b0",
+          "width": 84,
+          "height": 126,
+          "bytes": 1837,
+          "served_bytes": 1837
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.1.svg",
+      "original_path": "database/generated/theory-illustrations/section-1/assets/statutory-sign-5.1.png",
+      "original_sha256": "a838c9ec2f56156f7dec8fa7b1767cb96335f2e7f50e6090eb2a76f91ccea9b0",
+      "sha256": "a838c9ec2f56156f7dec8fa7b1767cb96335f2e7f50e6090eb2a76f91ccea9b0",
+      "width": 84,
+      "height": 126,
+      "bytes": 1837,
+      "served_bytes": 1837,
+      "review_note": "Автомагістраль, дорога для автомобілів і житлова зона — ділянки заборони навчання за 24.9.",
+      "reviewed_at": "2026-11-14T16:56:50.263078+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s24-37e3109e8ddd49-n754",
+      "section": 24,
+      "point_code": "24.9",
+      "locator": "n754",
+      "body_sha256": "22b3343f121b8cb31c1e1a2de8f9805f5b69f2083b0d5313baf0f1dee05f225e",
+      "title": "24.9 · .3 «Дорога для автомобілів»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.3.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24#paragraph_9",
+      "source_context": "paragraph_9",
+      "source_text": "24.9. Забороняється навчання водінню транспортних засобів у житловій зоні, на дорогах для автомобілів та на автомагістралях.",
+      "local_text": "24.9. Забороняється навчання водінню транспортних засобів у житловій зоні, на дорогах для автомобілів та на автомагістралях.",
+      "binding_candidates": [
+        "n754"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.3.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/8e5783f9d59111afa6adc8cfb66b9a4af1a40f3c51f40ee6a19af84917982d84.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.3.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.3.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-37e3109e8ddd49a5c195ccc9.svg",
+          "original_sha256": "9f6c84bb7c95c5ee387c83d3e8c5b021f6840a06e6b0e5ff4758c8e7d19aa90b",
+          "local_path": "database/generated/theory-illustrations/assets/8e5783f9d59111afa6adc8cfb66b9a4af1a40f3c51f40ee6a19af84917982d84.png",
+          "sha256": "8e5783f9d59111afa6adc8cfb66b9a4af1a40f3c51f40ee6a19af84917982d84",
+          "width": 84,
+          "height": 126,
+          "bytes": 2126,
+          "served_bytes": 1410
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.3.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-37e3109e8ddd49a5c195ccc9.svg",
+      "original_sha256": "9f6c84bb7c95c5ee387c83d3e8c5b021f6840a06e6b0e5ff4758c8e7d19aa90b",
+      "sha256": "8e5783f9d59111afa6adc8cfb66b9a4af1a40f3c51f40ee6a19af84917982d84",
+      "width": 84,
+      "height": 126,
+      "bytes": 2126,
+      "served_bytes": 1410,
+      "review_note": "Автомагістраль, дорога для автомобілів і житлова зона — ділянки заборони навчання за 24.9.",
+      "reviewed_at": "2026-11-14T16:56:50.263078+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s24-ba98a5f54afb30-n754",
+      "section": 24,
+      "point_code": "24.9",
+      "locator": "n754",
+      "body_sha256": "22b3343f121b8cb31c1e1a2de8f9805f5b69f2083b0d5313baf0f1dee05f225e",
+      "title": "24.9 · 5.34 «Житлова зона»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.34.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24#paragraph_9",
+      "source_context": "paragraph_9",
+      "source_text": "24.9. Забороняється навчання водінню транспортних засобів у житловій зоні, на дорогах для автомобілів та на автомагістралях.",
+      "local_text": "24.9. Забороняється навчання водінню транспортних засобів у житловій зоні, на дорогах для автомобілів та на автомагістралях.",
+      "binding_candidates": [
+        "n754"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.34.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/section-1/assets/statutory-sign-5.34.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.34.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.34.svg",
+          "original_path": "database/generated/theory-illustrations/section-1/assets/statutory-sign-5.34.png",
+          "original_sha256": "994e4527306bc7f4a634f0ab4732e8af7f607f14e82cb03a9916a7b0203521e2",
+          "local_path": "database/generated/theory-illustrations/section-1/assets/statutory-sign-5.34.png",
+          "sha256": "994e4527306bc7f4a634f0ab4732e8af7f607f14e82cb03a9916a7b0203521e2",
+          "width": 83,
+          "height": 126,
+          "bytes": 1917,
+          "served_bytes": 1917
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/5.34.svg",
+      "original_path": "database/generated/theory-illustrations/section-1/assets/statutory-sign-5.34.png",
+      "original_sha256": "994e4527306bc7f4a634f0ab4732e8af7f607f14e82cb03a9916a7b0203521e2",
+      "sha256": "994e4527306bc7f4a634f0ab4732e8af7f607f14e82cb03a9916a7b0203521e2",
+      "width": 83,
+      "height": 126,
+      "bytes": 1917,
+      "served_bytes": 1917,
+      "review_note": "Автомагістраль, дорога для автомобілів і житлова зона — ділянки заборони навчання за 24.9.",
+      "reviewed_at": "2026-11-14T16:56:50.263078+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s24-687f462ee986cf-n754",
+      "section": 24,
+      "point_code": "24.9",
+      "locator": "n754",
+      "body_sha256": "22b3343f121b8cb31c1e1a2de8f9805f5b69f2083b0d5313baf0f1dee05f225e",
+      "title": "24.9 · забороняється навчання водінню транспортних засобів у житловій зоні",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-9-zaboronjajetsjanavchannjavodinnju-tz-u-zhytlovij-zoni1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24#paragraph_9",
+      "source_context": "paragraph_9",
+      "source_text": "24.9. Забороняється навчання водінню транспортних засобів у житловій зоні, на дорогах для автомобілів та на автомагістралях.",
+      "local_text": "24.9. Забороняється навчання водінню транспортних засобів у житловій зоні, на дорогах для автомобілів та на автомагістралях.",
+      "binding_candidates": [
+        "n754"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-9-zaboronjajetsjanavchannjavodinnju-tz-u-zhytlovij-zoni1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/8f83eb9254c611ca5f05447e9f7360a3824c5d718cb8bcb77493ce0dc710ebc2.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-9-zaboronjajetsjanavchannjavodinnju-tz-u-zhytlovij-zoni1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-9-zaboronjajetsjanavchannjavodinnju-tz-u-zhytlovij-zoni1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/8f83eb9254c611ca5f05447e9f7360a3824c5d718cb8bcb77493ce0dc710ebc2.jpg",
+          "original_sha256": "8f83eb9254c611ca5f05447e9f7360a3824c5d718cb8bcb77493ce0dc710ebc2",
+          "local_path": "database/generated/theory-illustrations/assets/8f83eb9254c611ca5f05447e9f7360a3824c5d718cb8bcb77493ce0dc710ebc2.jpg",
+          "sha256": "8f83eb9254c611ca5f05447e9f7360a3824c5d718cb8bcb77493ce0dc710ebc2",
+          "width": 1200,
+          "height": 481,
+          "bytes": 616159,
+          "served_bytes": 616159
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-9-zaboronjajetsjanavchannjavodinnju-tz-u-zhytlovij-zoni1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/8f83eb9254c611ca5f05447e9f7360a3824c5d718cb8bcb77493ce0dc710ebc2.jpg",
+      "original_sha256": "8f83eb9254c611ca5f05447e9f7360a3824c5d718cb8bcb77493ce0dc710ebc2",
+      "sha256": "8f83eb9254c611ca5f05447e9f7360a3824c5d718cb8bcb77493ce0dc710ebc2",
+      "width": 1200,
+      "height": 481,
+      "bytes": 616159,
+      "served_bytes": 616159,
+      "review_note": "Приклади заборони навчальної їзди в житловій зоні й на дорогах для автомобілів/автомагістралях.",
+      "reviewed_at": "2026-11-14T16:56:50.263078+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s24-375a32d1a242ce-n754",
+      "section": 24,
+      "point_code": "24.9",
+      "locator": "n754",
+      "body_sha256": "22b3343f121b8cb31c1e1a2de8f9805f5b69f2083b0d5313baf0f1dee05f225e",
+      "title": "24.9 · забороняється навчання водінню транспортних засобів у житловій зоні",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-9-zaboronjajetsjanavchannjavodinnju-tz-u-zhytlovij-zoni2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24#paragraph_9",
+      "source_context": "paragraph_9",
+      "source_text": "24.9. Забороняється навчання водінню транспортних засобів у житловій зоні, на дорогах для автомобілів та на автомагістралях.",
+      "local_text": "24.9. Забороняється навчання водінню транспортних засобів у житловій зоні, на дорогах для автомобілів та на автомагістралях.",
+      "binding_candidates": [
+        "n754"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-9-zaboronjajetsjanavchannjavodinnju-tz-u-zhytlovij-zoni2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/e3cdadbfd22511b755f4f20d8a0ef4651e0fd29c0e7a02ece9125a966e1eb4d5.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-9-zaboronjajetsjanavchannjavodinnju-tz-u-zhytlovij-zoni2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-9-zaboronjajetsjanavchannjavodinnju-tz-u-zhytlovij-zoni2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/e3cdadbfd22511b755f4f20d8a0ef4651e0fd29c0e7a02ece9125a966e1eb4d5.jpg",
+          "original_sha256": "e3cdadbfd22511b755f4f20d8a0ef4651e0fd29c0e7a02ece9125a966e1eb4d5",
+          "local_path": "database/generated/theory-illustrations/assets/e3cdadbfd22511b755f4f20d8a0ef4651e0fd29c0e7a02ece9125a966e1eb4d5.jpg",
+          "sha256": "e3cdadbfd22511b755f4f20d8a0ef4651e0fd29c0e7a02ece9125a966e1eb4d5",
+          "width": 1200,
+          "height": 481,
+          "bytes": 559197,
+          "served_bytes": 559197
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_24/24-9-zaboronjajetsjanavchannjavodinnju-tz-u-zhytlovij-zoni2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/e3cdadbfd22511b755f4f20d8a0ef4651e0fd29c0e7a02ece9125a966e1eb4d5.jpg",
+      "original_sha256": "e3cdadbfd22511b755f4f20d8a0ef4651e0fd29c0e7a02ece9125a966e1eb4d5",
+      "sha256": "e3cdadbfd22511b755f4f20d8a0ef4651e0fd29c0e7a02ece9125a966e1eb4d5",
+      "width": 1200,
+      "height": 481,
+      "bytes": 559197,
+      "served_bytes": 559197,
+      "review_note": "Приклади заборони навчальної їзди в житловій зоні й на дорогах для автомобілів/автомагістралях.",
+      "reviewed_at": "2026-11-14T16:56:50.263078+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T16:34:35.074776+00:00"
+}

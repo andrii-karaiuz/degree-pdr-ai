@@ -1,0 +1,1031 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 14,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14",
+  "page_sha256": "f6d883a686a4560d8f7797d9dc61af4f03ce54b3053541ead542320eb9114d6a",
+  "items": [
+    {
+      "code": "gw-s14-b8a33ef72754a9-n546",
+      "section": 14,
+      "point_code": "14.2 а)",
+      "locator": "n546",
+      "body_sha256": "7bbcd085ff04e1936da1b4badd73de0ed646c58bf30ba7acb2dca940ad620075",
+      "title": "14.2 а) · перед початком обгону",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-a-obgin.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_2_a",
+      "source_context": "paragraph_2_a",
+      "source_text": "а) жоден з водіїв транспортних засобів, які рухаються за ним і яким може бути створено перешкоду, не розпочав обгону;",
+      "local_text": "а) жоден з водіїв транспортних засобів, які рухаються за ним і яким може бути створено перешкоду, не розпочав обгону;",
+      "binding_candidates": [
+        "n546"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-a-obgin.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/ce8ea42f6150e20a7b9a07cd46f737b2b2abbb966b7b08ef4052a06fb7446913.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-a-obgin.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-a-obgin.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/ce8ea42f6150e20a7b9a07cd46f737b2b2abbb966b7b08ef4052a06fb7446913.jpg",
+          "original_sha256": "ce8ea42f6150e20a7b9a07cd46f737b2b2abbb966b7b08ef4052a06fb7446913",
+          "local_path": "database/generated/theory-illustrations/assets/ce8ea42f6150e20a7b9a07cd46f737b2b2abbb966b7b08ef4052a06fb7446913.jpg",
+          "sha256": "ce8ea42f6150e20a7b9a07cd46f737b2b2abbb966b7b08ef4052a06fb7446913",
+          "width": 1200,
+          "height": 481,
+          "bytes": 651040,
+          "served_bytes": 651040
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-a-obgin.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/ce8ea42f6150e20a7b9a07cd46f737b2b2abbb966b7b08ef4052a06fb7446913.jpg",
+      "original_sha256": "ce8ea42f6150e20a7b9a07cd46f737b2b2abbb966b7b08ef4052a06fb7446913",
+      "sha256": "ce8ea42f6150e20a7b9a07cd46f737b2b2abbb966b7b08ef4052a06fb7446913",
+      "width": 1200,
+      "height": 481,
+      "bytes": 651040,
+      "served_bytes": 651040,
+      "review_note": "Автомобіль позаду вже обганяє: починати свій обгін не можна.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-274869af22dcad-n547",
+      "section": 14,
+      "point_code": "14.2 б)",
+      "locator": "n547",
+      "body_sha256": "ae9f3acb70e02990326f758cb6b5e9bf428899ad1c5554d0d05bafdf0ea702ec",
+      "title": "14.2 б) · перед початком обгону",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-b-obgin.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_2_b",
+      "source_context": "paragraph_2_b",
+      "source_text": "б) водій транспортного засобу, який рухається попереду по тій самій смузі, не подав сигналу про намір повороту (перестроювання) ліворуч;",
+      "local_text": "б) водій транспортного засобу, який рухається попереду по тій самій смузі, не подав сигналу про намір повороту (перестроювання) ліворуч;",
+      "binding_candidates": [
+        "n547"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-b-obgin.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/2f172658633ae7a204252f59449103e71fd30d9aa7b537c529d4c75f63fb7a49.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-b-obgin.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-b-obgin.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/2f172658633ae7a204252f59449103e71fd30d9aa7b537c529d4c75f63fb7a49.jpg",
+          "original_sha256": "2f172658633ae7a204252f59449103e71fd30d9aa7b537c529d4c75f63fb7a49",
+          "local_path": "database/generated/theory-illustrations/assets/2f172658633ae7a204252f59449103e71fd30d9aa7b537c529d4c75f63fb7a49.jpg",
+          "sha256": "2f172658633ae7a204252f59449103e71fd30d9aa7b537c529d4c75f63fb7a49",
+          "width": 1200,
+          "height": 481,
+          "bytes": 715372,
+          "served_bytes": 715372
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-b-obgin.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/2f172658633ae7a204252f59449103e71fd30d9aa7b537c529d4c75f63fb7a49.jpg",
+      "original_sha256": "2f172658633ae7a204252f59449103e71fd30d9aa7b537c529d4c75f63fb7a49",
+      "sha256": "2f172658633ae7a204252f59449103e71fd30d9aa7b537c529d4c75f63fb7a49",
+      "width": 1200,
+      "height": 481,
+      "bytes": 715372,
+      "served_bytes": 715372,
+      "review_note": "Попередній ТЗ подав лівий сигнал: починати обгін не можна.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-76df8e1be11a69-n548",
+      "section": 14,
+      "point_code": "14.2 в)",
+      "locator": "n548",
+      "body_sha256": "e36f987ed447f32938a3f367c517aac37fef190a40ec5795572cd94975524ea5",
+      "title": "14.2 в) · перед початком обгону",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-v-obgin.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_2_v",
+      "source_context": "paragraph_2_v",
+      "source_text": "в) смуга зустрічного руху, на яку він буде виїжджати, вільна від транспортних засобів на достатній для обгону відстані;",
+      "local_text": "в) смуга зустрічного руху, на яку він буде виїжджати, вільна від транспортних засобів на достатній для обгону відстані;",
+      "binding_candidates": [
+        "n548"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-v-obgin.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/6f5abcdf528fc06313a419434026b0ed3ef716cec06763a3addd894cd97f66e3.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-v-obgin.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-v-obgin.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/6f5abcdf528fc06313a419434026b0ed3ef716cec06763a3addd894cd97f66e3.jpg",
+          "original_sha256": "6f5abcdf528fc06313a419434026b0ed3ef716cec06763a3addd894cd97f66e3",
+          "local_path": "database/generated/theory-illustrations/assets/6f5abcdf528fc06313a419434026b0ed3ef716cec06763a3addd894cd97f66e3.jpg",
+          "sha256": "6f5abcdf528fc06313a419434026b0ed3ef716cec06763a3addd894cd97f66e3",
+          "width": 1200,
+          "height": 481,
+          "bytes": 628523,
+          "served_bytes": 628523
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-v-obgin.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/6f5abcdf528fc06313a419434026b0ed3ef716cec06763a3addd894cd97f66e3.jpg",
+      "original_sha256": "6f5abcdf528fc06313a419434026b0ed3ef716cec06763a3addd894cd97f66e3",
+      "sha256": "6f5abcdf528fc06313a419434026b0ed3ef716cec06763a3addd894cd97f66e3",
+      "width": 1200,
+      "height": 481,
+      "bytes": 628523,
+      "served_bytes": 628523,
+      "review_note": "Зустрічний автомобіль не залишає достатньої вільної відстані.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-300b1aa6a53292-n549",
+      "section": 14,
+      "point_code": "14.2 г)",
+      "locator": "n549",
+      "body_sha256": "9b35c8a4514b3f4f168aeb76c663cbe7e27c2f4915328307597230f6bdcb41ef",
+      "title": "14.2 г) · перед початком обгону",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-h-pered-pochatkom-obgonu.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_2_h",
+      "source_context": "paragraph_2_h",
+      "source_text": "г) після обгону зможе, не створюючи перешкоди транспортному засобу, якого він обганяє, повернутися на займану смугу.",
+      "local_text": "г) після обгону зможе, не створюючи перешкоди транспортному засобу, якого він обганяє, повернутися на займану смугу.",
+      "binding_candidates": [
+        "n549"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-h-pered-pochatkom-obgonu.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/1b9e6f374a01f0bb49d5df03c4545490fe7b23faf2eae0c3904f316b3513e0b4.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-h-pered-pochatkom-obgonu.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-h-pered-pochatkom-obgonu.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/1b9e6f374a01f0bb49d5df03c4545490fe7b23faf2eae0c3904f316b3513e0b4.jpg",
+          "original_sha256": "1b9e6f374a01f0bb49d5df03c4545490fe7b23faf2eae0c3904f316b3513e0b4",
+          "local_path": "database/generated/theory-illustrations/assets/1b9e6f374a01f0bb49d5df03c4545490fe7b23faf2eae0c3904f316b3513e0b4.jpg",
+          "sha256": "1b9e6f374a01f0bb49d5df03c4545490fe7b23faf2eae0c3904f316b3513e0b4",
+          "width": 1200,
+          "height": 480,
+          "bytes": 838968,
+          "served_bytes": 838968
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-2-h-pered-pochatkom-obgonu.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/1b9e6f374a01f0bb49d5df03c4545490fe7b23faf2eae0c3904f316b3513e0b4.jpg",
+      "original_sha256": "1b9e6f374a01f0bb49d5df03c4545490fe7b23faf2eae0c3904f316b3513e0b4",
+      "sha256": "1b9e6f374a01f0bb49d5df03c4545490fe7b23faf2eae0c3904f316b3513e0b4",
+      "width": 1200,
+      "height": 480,
+      "bytes": 838968,
+      "served_bytes": 838968,
+      "review_note": "Повернення після обгону не повинно підрізати автомобіль, якого обганяють.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-c27af12080e57a-n550",
+      "section": 14,
+      "point_code": "14.3",
+      "locator": "n550",
+      "body_sha256": "d638231e057666455be96780ca7911591a9b3ea91cb9ee90074904335bd615e2",
+      "title": "14.3 · забороняється перешкоджати обгону шляхом підвищення швидкості",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-3-obgin.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "14.3. Водієві транспортного засобу, якого обганяють, забороняється перешкоджати обгону шляхом підвищення швидкості руху або іншими діями.",
+      "local_text": "14.3. Водієві транспортного засобу, якого обганяють, забороняється перешкоджати обгону шляхом підвищення швидкості руху або іншими діями.",
+      "binding_candidates": [
+        "n550"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-3-obgin.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/1575aeb1c3d36b1c0ffe83a54a87bae997e49240d1686564f183c38e856e688a.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-3-obgin.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-3-obgin.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/1575aeb1c3d36b1c0ffe83a54a87bae997e49240d1686564f183c38e856e688a.jpg",
+          "original_sha256": "1575aeb1c3d36b1c0ffe83a54a87bae997e49240d1686564f183c38e856e688a",
+          "local_path": "database/generated/theory-illustrations/assets/1575aeb1c3d36b1c0ffe83a54a87bae997e49240d1686564f183c38e856e688a.jpg",
+          "sha256": "1575aeb1c3d36b1c0ffe83a54a87bae997e49240d1686564f183c38e856e688a",
+          "width": 1200,
+          "height": 481,
+          "bytes": 585599,
+          "served_bytes": 585599
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-3-obgin.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/1575aeb1c3d36b1c0ffe83a54a87bae997e49240d1686564f183c38e856e688a.jpg",
+      "original_sha256": "1575aeb1c3d36b1c0ffe83a54a87bae997e49240d1686564f183c38e856e688a",
+      "sha256": "1575aeb1c3d36b1c0ffe83a54a87bae997e49240d1686564f183c38e856e688a",
+      "width": 1200,
+      "height": 481,
+      "bytes": 585599,
+      "served_bytes": 585599,
+      "review_note": "Той, кого обганяють, не прискорюється й не перешкоджає маневру.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-d97aeab8b8b445-n551",
+      "section": 14,
+      "point_code": "14.4",
+      "locator": "n551",
+      "body_sha256": "01cc536aeef27eaff581163e009a6157f1a7dbe18edb7aacb24ee7e1d098cca9",
+      "title": "14.4 · зупинитися на узбіччі і пропустити ТЗ",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-4-obgin.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "14.4. Якщо на дорозі за межами населеного пункту дорожня обстановка не дозволяє зробити обгін сільськогосподарської техніки, ширина якої перевищує 2,6 м, тихохідного або великогабаритного транспортного засобу, його водій повинен рухатися якомога правіше, а у разі потреби – зупинитися на узбіччі і пропустити транспортні засоби, що рухаються за ним.",
+      "local_text": "14.4. Якщо на дорозі за межами населеного пункту дорожня обстановка не дозволяє зробити обгін сільськогосподарської техніки, ширина якої перевищує 2,6 м, тихохідного або великогабаритного транспортного засобу, його водій повинен рухатися якомога правіше, а у разі потреби - зупинитися на узбіччі і пропустити транспортні засоби, що рухаються за ним.",
+      "binding_candidates": [
+        "n551"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-4-obgin.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/1d4a0a2b1dd4c7b82aafe09397b1889717d6dd30f7af1a6fe55f7b08b0aa3349.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-4-obgin.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-4-obgin.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/1d4a0a2b1dd4c7b82aafe09397b1889717d6dd30f7af1a6fe55f7b08b0aa3349.jpg",
+          "original_sha256": "1d4a0a2b1dd4c7b82aafe09397b1889717d6dd30f7af1a6fe55f7b08b0aa3349",
+          "local_path": "database/generated/theory-illustrations/assets/1d4a0a2b1dd4c7b82aafe09397b1889717d6dd30f7af1a6fe55f7b08b0aa3349.jpg",
+          "sha256": "1d4a0a2b1dd4c7b82aafe09397b1889717d6dd30f7af1a6fe55f7b08b0aa3349",
+          "width": 1200,
+          "height": 481,
+          "bytes": 649519,
+          "served_bytes": 649519
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-4-obgin.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/1d4a0a2b1dd4c7b82aafe09397b1889717d6dd30f7af1a6fe55f7b08b0aa3349.jpg",
+      "original_sha256": "1d4a0a2b1dd4c7b82aafe09397b1889717d6dd30f7af1a6fe55f7b08b0aa3349",
+      "sha256": "1d4a0a2b1dd4c7b82aafe09397b1889717d6dd30f7af1a6fe55f7b08b0aa3349",
+      "width": 1200,
+      "height": 481,
+      "bytes": 649519,
+      "served_bytes": 649519,
+      "review_note": "Габаритна/тихохідна техніка за неможливого обгону рухається правіше і за потреби пропускає потік.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-6e8e4befbbcf70-n552",
+      "section": 14,
+      "point_code": "14.5",
+      "locator": "n552",
+      "body_sha256": "9eafdb52be3cf7dabbbdd17ada409b9eed145a3295333de781339d4b5f34e121",
+      "title": "14.5 · водій може залишитися на смузі зустрічного руху",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-5-obgin.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_5",
+      "source_context": "paragraph_5",
+      "source_text": "14.5. Водій транспортного засобу, який виконує обгін, може залишитися на смузі зустрічного руху, якщо після повернення на раніше займану смугу йому доведеться знову розпочати обгін, за умови, що він не створить небезпеки зустрічним транспортним засобам, а також не перешкоджатиме транспортним засобам, які рухаються за ним з більш високою швидкістю.",
+      "local_text": "14.5. Водій транспортного засобу, який виконує обгін, може залишитися на смузі зустрічного руху, якщо після повернення на раніше займану смугу йому доведеться знову розпочати обгін, за умови, що він не створить небезпеки зустрічним транспортним засобам, а також не перешкоджатиме транспортним засобам, які рухаються за ним з більш високою швидкістю.",
+      "binding_candidates": [
+        "n552"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-5-obgin.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/b2956b2c2e4d27ccfde2f7bb1c3ab377e2a066886f48c8747208794b635850b5.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-5-obgin.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-5-obgin.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/b2956b2c2e4d27ccfde2f7bb1c3ab377e2a066886f48c8747208794b635850b5.jpg",
+          "original_sha256": "b2956b2c2e4d27ccfde2f7bb1c3ab377e2a066886f48c8747208794b635850b5",
+          "local_path": "database/generated/theory-illustrations/assets/b2956b2c2e4d27ccfde2f7bb1c3ab377e2a066886f48c8747208794b635850b5.jpg",
+          "sha256": "b2956b2c2e4d27ccfde2f7bb1c3ab377e2a066886f48c8747208794b635850b5",
+          "width": 1200,
+          "height": 481,
+          "bytes": 586540,
+          "served_bytes": 586540
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-5-obgin.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/b2956b2c2e4d27ccfde2f7bb1c3ab377e2a066886f48c8747208794b635850b5.jpg",
+      "original_sha256": "b2956b2c2e4d27ccfde2f7bb1c3ab377e2a066886f48c8747208794b635850b5",
+      "sha256": "b2956b2c2e4d27ccfde2f7bb1c3ab377e2a066886f48c8747208794b635850b5",
+      "width": 1200,
+      "height": 481,
+      "bytes": 586540,
+      "served_bytes": 586540,
+      "review_note": "Продовження обгону кількох ТЗ лише без небезпеки зустрічному та перешкод швидшим позаду.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-e180aa72d53159-n554",
+      "section": 14,
+      "point_code": "14.6 а)",
+      "locator": "n554",
+      "body_sha256": "fc984cbdc6d94a15bfa85962b78f2338eb8efbdd0f3c27ce274e321fee327ba9",
+      "title": "14.6 а) · обгін заборонений на перехресті",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-a-obgin.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_a",
+      "source_context": "paragraph_6_a",
+      "source_text": "а) на перехресті;",
+      "local_text": "а) на перехресті;",
+      "binding_candidates": [
+        "n554"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-a-obgin.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/4be223f70cc461be749462be6dd5d0ee0758b8ab15c5c6e64e86ad237992667e.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-a-obgin.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-a-obgin.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/4be223f70cc461be749462be6dd5d0ee0758b8ab15c5c6e64e86ad237992667e.jpg",
+          "original_sha256": "4be223f70cc461be749462be6dd5d0ee0758b8ab15c5c6e64e86ad237992667e",
+          "local_path": "database/generated/theory-illustrations/assets/4be223f70cc461be749462be6dd5d0ee0758b8ab15c5c6e64e86ad237992667e.jpg",
+          "sha256": "4be223f70cc461be749462be6dd5d0ee0758b8ab15c5c6e64e86ad237992667e",
+          "width": 1200,
+          "height": 481,
+          "bytes": 630785,
+          "served_bytes": 630785
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-a-obgin.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/4be223f70cc461be749462be6dd5d0ee0758b8ab15c5c6e64e86ad237992667e.jpg",
+      "original_sha256": "4be223f70cc461be749462be6dd5d0ee0758b8ab15c5c6e64e86ad237992667e",
+      "sha256": "4be223f70cc461be749462be6dd5d0ee0758b8ab15c5c6e64e86ad237992667e",
+      "width": 1200,
+      "height": 481,
+      "bytes": 630785,
+      "served_bytes": 630785,
+      "review_note": "Червона траєкторія: обгін на перехресті заборонено.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-9916e06fd02f92-n556",
+      "section": 14,
+      "point_code": "14.6 б)",
+      "locator": "n556",
+      "body_sha256": "56deed559f1a4d49729c120fe90bd6b5a5aba66129d3e9dc446500ff04b7fba5",
+      "title": "14.6 б) · обгін заборонений на залізничних переїздах",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-b-obgin-zaboroneno.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_b",
+      "source_context": "paragraph_6_b",
+      "source_text": "б) на залізничних переїздах і ближче ніж за 100 м перед ними;",
+      "local_text": "б) на залізничних переїздах і ближче ніж за 100 м перед ними;",
+      "binding_candidates": [
+        "n556"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-b-obgin-zaboroneno.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/e81f43630b123c687d6d5cb44c793008a2821d1fec48dd9358dd4c256df74e61.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-b-obgin-zaboroneno.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-b-obgin-zaboroneno.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/e81f43630b123c687d6d5cb44c793008a2821d1fec48dd9358dd4c256df74e61.jpg",
+          "original_sha256": "e81f43630b123c687d6d5cb44c793008a2821d1fec48dd9358dd4c256df74e61",
+          "local_path": "database/generated/theory-illustrations/assets/e81f43630b123c687d6d5cb44c793008a2821d1fec48dd9358dd4c256df74e61.jpg",
+          "sha256": "e81f43630b123c687d6d5cb44c793008a2821d1fec48dd9358dd4c256df74e61",
+          "width": 1200,
+          "height": 780,
+          "bytes": 1406180,
+          "served_bytes": 1406180
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-b-obgin-zaboroneno.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/e81f43630b123c687d6d5cb44c793008a2821d1fec48dd9358dd4c256df74e61.jpg",
+      "original_sha256": "e81f43630b123c687d6d5cb44c793008a2821d1fec48dd9358dd4c256df74e61",
+      "sha256": "e81f43630b123c687d6d5cb44c793008a2821d1fec48dd9358dd4c256df74e61",
+      "width": 1200,
+      "height": 780,
+      "bytes": 1406180,
+      "served_bytes": 1406180,
+      "review_note": "Заборона на переїзді та протягом 100 м перед ним; позначено передню межу, не після переїзду.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-9571a38ccebfde-n557",
+      "section": 14,
+      "point_code": "14.6 в)",
+      "locator": "n557",
+      "body_sha256": "98d34d80725fbcf341a1bf18b0a449c915e59e39f953ebe856f4f83b752e6ab5",
+      "title": "14.6 в) · обгін заборонений ближче, ніж за 50 м перед пішохідним переходом в населеному пункті",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-v-obgin-zaboroneno1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_v",
+      "source_context": "paragraph_6_v",
+      "source_text": "в) ближче ніж за 50 м перед пішохідним переходом у населеному пункті і 100 м – поза населеним пунктом;",
+      "local_text": "в) ближче ніж за 50 м перед пішохідним переходом у населеному пункті і 100 м - поза населеним пунктом;",
+      "binding_candidates": [
+        "n557"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-v-obgin-zaboroneno1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/777605384e927175fe221950daa6600140cc4601d80872d826558928b5eca924.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-v-obgin-zaboroneno1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-v-obgin-zaboroneno1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/777605384e927175fe221950daa6600140cc4601d80872d826558928b5eca924.jpg",
+          "original_sha256": "777605384e927175fe221950daa6600140cc4601d80872d826558928b5eca924",
+          "local_path": "database/generated/theory-illustrations/assets/777605384e927175fe221950daa6600140cc4601d80872d826558928b5eca924.jpg",
+          "sha256": "777605384e927175fe221950daa6600140cc4601d80872d826558928b5eca924",
+          "width": 1200,
+          "height": 600,
+          "bytes": 936153,
+          "served_bytes": 936153
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-v-obgin-zaboroneno1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/777605384e927175fe221950daa6600140cc4601d80872d826558928b5eca924.jpg",
+      "original_sha256": "777605384e927175fe221950daa6600140cc4601d80872d826558928b5eca924",
+      "sha256": "777605384e927175fe221950daa6600140cc4601d80872d826558928b5eca924",
+      "width": 1200,
+      "height": 600,
+      "bytes": 936153,
+      "served_bytes": 936153,
+      "review_note": "Перед переходом 50 м у населеному пункті й 100 м поза ним.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-c2c8f28ae17167-n557",
+      "section": 14,
+      "point_code": "14.6 в)",
+      "locator": "n557",
+      "body_sha256": "98d34d80725fbcf341a1bf18b0a449c915e59e39f953ebe856f4f83b752e6ab5",
+      "title": "14.6 в) · обгін заборонений ближче, ніж за 50 м перед пішохідним переходом в населеному пункті",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-v-obgin-zaboroneno2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_v",
+      "source_context": "paragraph_6_v",
+      "source_text": "в) ближче ніж за 50 м перед пішохідним переходом у населеному пункті і 100 м – поза населеним пунктом;",
+      "local_text": "в) ближче ніж за 50 м перед пішохідним переходом у населеному пункті і 100 м - поза населеним пунктом;",
+      "binding_candidates": [
+        "n557"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-v-obgin-zaboroneno2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/62b118887d077623b697567e39adf1f879134cbdf72e83636e882758b61fe18d.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-v-obgin-zaboroneno2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-v-obgin-zaboroneno2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/62b118887d077623b697567e39adf1f879134cbdf72e83636e882758b61fe18d.jpg",
+          "original_sha256": "62b118887d077623b697567e39adf1f879134cbdf72e83636e882758b61fe18d",
+          "local_path": "database/generated/theory-illustrations/assets/62b118887d077623b697567e39adf1f879134cbdf72e83636e882758b61fe18d.jpg",
+          "sha256": "62b118887d077623b697567e39adf1f879134cbdf72e83636e882758b61fe18d",
+          "width": 1200,
+          "height": 600,
+          "bytes": 1010199,
+          "served_bytes": 1010199
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-v-obgin-zaboroneno2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/62b118887d077623b697567e39adf1f879134cbdf72e83636e882758b61fe18d.jpg",
+      "original_sha256": "62b118887d077623b697567e39adf1f879134cbdf72e83636e882758b61fe18d",
+      "sha256": "62b118887d077623b697567e39adf1f879134cbdf72e83636e882758b61fe18d",
+      "width": 1200,
+      "height": 600,
+      "bytes": 1010199,
+      "served_bytes": 1010199,
+      "review_note": "Перед переходом 50 м у населеному пункті й 100 м поза ним.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-32e9bb2dcdbcc0-n558",
+      "section": 14,
+      "point_code": "14.6 г)",
+      "locator": "n558",
+      "body_sha256": "7651c88be75661877bfd09a24ca927ee9abe4e9bf065827448456b26d5876794",
+      "title": "14.6 г) · обгін заборонено у кінці підйому, на мостах, естакадах, шляхопроводах, крутих поворотах",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_h",
+      "source_context": "paragraph_6_h",
+      "source_text": "г) у кінці підйому, на мостах, естакадах, шляхопроводах, крутих поворотах та інших ділянках доріг з обмеженою оглядовістю чи в умовах недостатньої видимості;",
+      "local_text": "г) у кінці підйому, на мостах, естакадах, шляхопроводах, крутих поворотах та інших ділянках доріг з обмеженою оглядовістю чи в умовах недостатньої видимості;",
+      "binding_candidates": [
+        "n558"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/726622e2978aac7072e6c732d324bcad1a5add3302c5e8d322f9443a56bce9fc.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/726622e2978aac7072e6c732d324bcad1a5add3302c5e8d322f9443a56bce9fc.jpg",
+          "original_sha256": "726622e2978aac7072e6c732d324bcad1a5add3302c5e8d322f9443a56bce9fc",
+          "local_path": "database/generated/theory-illustrations/assets/726622e2978aac7072e6c732d324bcad1a5add3302c5e8d322f9443a56bce9fc.jpg",
+          "sha256": "726622e2978aac7072e6c732d324bcad1a5add3302c5e8d322f9443a56bce9fc",
+          "width": 1200,
+          "height": 720,
+          "bytes": 1110625,
+          "served_bytes": 1110625
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/726622e2978aac7072e6c732d324bcad1a5add3302c5e8d322f9443a56bce9fc.jpg",
+      "original_sha256": "726622e2978aac7072e6c732d324bcad1a5add3302c5e8d322f9443a56bce9fc",
+      "sha256": "726622e2978aac7072e6c732d324bcad1a5add3302c5e8d322f9443a56bce9fc",
+      "width": 1200,
+      "height": 720,
+      "bytes": 1110625,
+      "served_bytes": 1110625,
+      "review_note": "Заборона наприкінці підйому, на мосту, крутому повороті та за недостатньої видимості.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-8db09603851c18-n558",
+      "section": 14,
+      "point_code": "14.6 г)",
+      "locator": "n558",
+      "body_sha256": "7651c88be75661877bfd09a24ca927ee9abe4e9bf065827448456b26d5876794",
+      "title": "14.6 г) · обгін заборонено у кінці підйому, на мостах, естакадах, шляхопроводах, крутих поворотах",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_h",
+      "source_context": "paragraph_6_h",
+      "source_text": "г) у кінці підйому, на мостах, естакадах, шляхопроводах, крутих поворотах та інших ділянках доріг з обмеженою оглядовістю чи в умовах недостатньої видимості;",
+      "local_text": "г) у кінці підйому, на мостах, естакадах, шляхопроводах, крутих поворотах та інших ділянках доріг з обмеженою оглядовістю чи в умовах недостатньої видимості;",
+      "binding_candidates": [
+        "n558"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/8d373dc78a7979a070df0e502c79f3c05011711b6f25f5d05942add5787edad8.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/8d373dc78a7979a070df0e502c79f3c05011711b6f25f5d05942add5787edad8.jpg",
+          "original_sha256": "8d373dc78a7979a070df0e502c79f3c05011711b6f25f5d05942add5787edad8",
+          "local_path": "database/generated/theory-illustrations/assets/8d373dc78a7979a070df0e502c79f3c05011711b6f25f5d05942add5787edad8.jpg",
+          "sha256": "8d373dc78a7979a070df0e502c79f3c05011711b6f25f5d05942add5787edad8",
+          "width": 1200,
+          "height": 481,
+          "bytes": 586219,
+          "served_bytes": 586219
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/8d373dc78a7979a070df0e502c79f3c05011711b6f25f5d05942add5787edad8.jpg",
+      "original_sha256": "8d373dc78a7979a070df0e502c79f3c05011711b6f25f5d05942add5787edad8",
+      "sha256": "8d373dc78a7979a070df0e502c79f3c05011711b6f25f5d05942add5787edad8",
+      "width": 1200,
+      "height": 481,
+      "bytes": 586219,
+      "served_bytes": 586219,
+      "review_note": "Заборона наприкінці підйому, на мосту, крутому повороті та за недостатньої видимості.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-ea147a7ae7cd14-n558",
+      "section": 14,
+      "point_code": "14.6 г)",
+      "locator": "n558",
+      "body_sha256": "7651c88be75661877bfd09a24ca927ee9abe4e9bf065827448456b26d5876794",
+      "title": "14.6 г) · обгін заборонено у кінці підйому, на мостах, естакадах, шляхопроводах, крутих поворотах",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin3.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_h",
+      "source_context": "paragraph_6_h",
+      "source_text": "г) у кінці підйому, на мостах, естакадах, шляхопроводах, крутих поворотах та інших ділянках доріг з обмеженою оглядовістю чи в умовах недостатньої видимості;",
+      "local_text": "г) у кінці підйому, на мостах, естакадах, шляхопроводах, крутих поворотах та інших ділянках доріг з обмеженою оглядовістю чи в умовах недостатньої видимості;",
+      "binding_candidates": [
+        "n558"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin3.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/7e4635f8556370c1a60f664e3e7244a55336dadfec76110b5290763f4453b670.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin3.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin3.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/7e4635f8556370c1a60f664e3e7244a55336dadfec76110b5290763f4453b670.jpg",
+          "original_sha256": "7e4635f8556370c1a60f664e3e7244a55336dadfec76110b5290763f4453b670",
+          "local_path": "database/generated/theory-illustrations/assets/7e4635f8556370c1a60f664e3e7244a55336dadfec76110b5290763f4453b670.jpg",
+          "sha256": "7e4635f8556370c1a60f664e3e7244a55336dadfec76110b5290763f4453b670",
+          "width": 1200,
+          "height": 481,
+          "bytes": 755148,
+          "served_bytes": 755148
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin3.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/7e4635f8556370c1a60f664e3e7244a55336dadfec76110b5290763f4453b670.jpg",
+      "original_sha256": "7e4635f8556370c1a60f664e3e7244a55336dadfec76110b5290763f4453b670",
+      "sha256": "7e4635f8556370c1a60f664e3e7244a55336dadfec76110b5290763f4453b670",
+      "width": 1200,
+      "height": 481,
+      "bytes": 755148,
+      "served_bytes": 755148,
+      "review_note": "Заборона наприкінці підйому, на мосту, крутому повороті та за недостатньої видимості.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-b89dca3b0803b1-n558",
+      "section": 14,
+      "point_code": "14.6 г)",
+      "locator": "n558",
+      "body_sha256": "7651c88be75661877bfd09a24ca927ee9abe4e9bf065827448456b26d5876794",
+      "title": "14.6 г) · обгін заборонено у кінці підйому, на мостах, естакадах, шляхопроводах, крутих поворотах",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin-zaboroneno.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_h",
+      "source_context": "paragraph_6_h",
+      "source_text": "г) у кінці підйому, на мостах, естакадах, шляхопроводах, крутих поворотах та інших ділянках доріг з обмеженою оглядовістю чи в умовах недостатньої видимості;",
+      "local_text": "г) у кінці підйому, на мостах, естакадах, шляхопроводах, крутих поворотах та інших ділянках доріг з обмеженою оглядовістю чи в умовах недостатньої видимості;",
+      "binding_candidates": [
+        "n558"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin-zaboroneno.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/3d216a9a58cd4078ae12109e227edec44edb0490a129829ecdaa45f1d2e20eb3.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin-zaboroneno.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin-zaboroneno.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/3d216a9a58cd4078ae12109e227edec44edb0490a129829ecdaa45f1d2e20eb3.jpg",
+          "original_sha256": "3d216a9a58cd4078ae12109e227edec44edb0490a129829ecdaa45f1d2e20eb3",
+          "local_path": "database/generated/theory-illustrations/assets/3d216a9a58cd4078ae12109e227edec44edb0490a129829ecdaa45f1d2e20eb3.jpg",
+          "sha256": "3d216a9a58cd4078ae12109e227edec44edb0490a129829ecdaa45f1d2e20eb3",
+          "width": 1200,
+          "height": 480,
+          "bytes": 304423,
+          "served_bytes": 304423
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-h-obgin-zaboroneno.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/3d216a9a58cd4078ae12109e227edec44edb0490a129829ecdaa45f1d2e20eb3.jpg",
+      "original_sha256": "3d216a9a58cd4078ae12109e227edec44edb0490a129829ecdaa45f1d2e20eb3",
+      "sha256": "3d216a9a58cd4078ae12109e227edec44edb0490a129829ecdaa45f1d2e20eb3",
+      "width": 1200,
+      "height": 480,
+      "bytes": 304423,
+      "served_bytes": 304423,
+      "review_note": "Заборона наприкінці підйому, на мосту, крутому повороті та за недостатньої видимості.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-58a4406794c860-n559",
+      "section": 14,
+      "point_code": "14.6 ґ)",
+      "locator": "n559",
+      "body_sha256": "1ff943f366091e12b47f5566c66bce5d3393ab009f1b5f79a9de336da54da337",
+      "title": "14.6 ґ) · обгін транспортного засобу, який здійснює обгін заборонений",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/pdd-ukraine-punkt-14-6-7_new.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_g",
+      "source_context": "paragraph_6_g",
+      "source_text": "ґ) транспортного засобу, який здійснює обгін або об’їзд;",
+      "local_text": "ґ) транспортного засобу, який здійснює обгін або об'їзд;",
+      "binding_candidates": [
+        "n559"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/pdd-ukraine-punkt-14-6-7_new.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/aaab970f8d37e7fb1d1fc115edc8d41034d3798418bf0016613f3c42621ea1eb.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/pdd-ukraine-punkt-14-6-7_new.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/pdd-ukraine-punkt-14-6-7_new.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/aaab970f8d37e7fb1d1fc115edc8d41034d3798418bf0016613f3c42621ea1eb.jpg",
+          "original_sha256": "aaab970f8d37e7fb1d1fc115edc8d41034d3798418bf0016613f3c42621ea1eb",
+          "local_path": "database/generated/theory-illustrations/assets/aaab970f8d37e7fb1d1fc115edc8d41034d3798418bf0016613f3c42621ea1eb.jpg",
+          "sha256": "aaab970f8d37e7fb1d1fc115edc8d41034d3798418bf0016613f3c42621ea1eb",
+          "width": 1200,
+          "height": 600,
+          "bytes": 781281,
+          "served_bytes": 781281
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/pdd-ukraine-punkt-14-6-7_new.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/aaab970f8d37e7fb1d1fc115edc8d41034d3798418bf0016613f3c42621ea1eb.jpg",
+      "original_sha256": "aaab970f8d37e7fb1d1fc115edc8d41034d3798418bf0016613f3c42621ea1eb",
+      "sha256": "aaab970f8d37e7fb1d1fc115edc8d41034d3798418bf0016613f3c42621ea1eb",
+      "width": 1200,
+      "height": 600,
+      "bytes": 781281,
+      "served_bytes": 781281,
+      "review_note": "Не обганяти автомобіль, який сам виконує обгін/об'їзд.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-12f3a9e300bb8e-n560",
+      "section": 14,
+      "point_code": "14.6 д)",
+      "locator": "n560",
+      "body_sha256": "5999b46877d79cde1b28b3479176a00380c92588db992449a4bbe8769dd1f345",
+      "title": "14.6 д) · обгін заборонений в тунелях",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-d-obgin-zaboroneno.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_d",
+      "source_context": "paragraph_6_d",
+      "source_text": "д) у тунелях;",
+      "local_text": "д) у тунелях;",
+      "binding_candidates": [
+        "n560"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-d-obgin-zaboroneno.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/70335dc10c8b39cc31c970786cdbcd6da231d29cdd2231acb056bfe32ba19e30.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-d-obgin-zaboroneno.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-d-obgin-zaboroneno.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/70335dc10c8b39cc31c970786cdbcd6da231d29cdd2231acb056bfe32ba19e30.jpg",
+          "original_sha256": "70335dc10c8b39cc31c970786cdbcd6da231d29cdd2231acb056bfe32ba19e30",
+          "local_path": "database/generated/theory-illustrations/assets/70335dc10c8b39cc31c970786cdbcd6da231d29cdd2231acb056bfe32ba19e30.jpg",
+          "sha256": "70335dc10c8b39cc31c970786cdbcd6da231d29cdd2231acb056bfe32ba19e30",
+          "width": 1200,
+          "height": 720,
+          "bytes": 757605,
+          "served_bytes": 757605
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-d-obgin-zaboroneno.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/70335dc10c8b39cc31c970786cdbcd6da231d29cdd2231acb056bfe32ba19e30.jpg",
+      "original_sha256": "70335dc10c8b39cc31c970786cdbcd6da231d29cdd2231acb056bfe32ba19e30",
+      "sha256": "70335dc10c8b39cc31c970786cdbcd6da231d29cdd2231acb056bfe32ba19e30",
+      "width": 1200,
+      "height": 720,
+      "bytes": 757605,
+      "served_bytes": 757605,
+      "review_note": "Обгін у тунелі заборонений.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-db1616cdf0f763-n561",
+      "section": 14,
+      "point_code": "14.6 е)",
+      "locator": "n561",
+      "body_sha256": "547b4baad6fc318c5a452e118fe026e19d48924221099ec8f5e6f212ad1f1da5",
+      "title": "14.6 е) · обгін заборонений на дорогах, що мають дві і більше смуги",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-e-obgin-zaboroneno.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_e",
+      "source_context": "paragraph_6_e",
+      "source_text": "е) на дорогах, що мають дві і більше смуги для руху в одному напрямку;",
+      "local_text": "е) на дорогах, що мають дві і більше смуги для руху в одному напрямку;",
+      "binding_candidates": [
+        "n561"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-e-obgin-zaboroneno.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/cfaba14d81afaf95feeec48e85eaa170c8d7e60ab7ab2f05d606cb2d25aa3439.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-e-obgin-zaboroneno.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-e-obgin-zaboroneno.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/cfaba14d81afaf95feeec48e85eaa170c8d7e60ab7ab2f05d606cb2d25aa3439.jpg",
+          "original_sha256": "cfaba14d81afaf95feeec48e85eaa170c8d7e60ab7ab2f05d606cb2d25aa3439",
+          "local_path": "database/generated/theory-illustrations/assets/cfaba14d81afaf95feeec48e85eaa170c8d7e60ab7ab2f05d606cb2d25aa3439.jpg",
+          "sha256": "cfaba14d81afaf95feeec48e85eaa170c8d7e60ab7ab2f05d606cb2d25aa3439",
+          "width": 1200,
+          "height": 600,
+          "bytes": 734610,
+          "served_bytes": 734610
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-e-obgin-zaboroneno.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/cfaba14d81afaf95feeec48e85eaa170c8d7e60ab7ab2f05d606cb2d25aa3439.jpg",
+      "original_sha256": "cfaba14d81afaf95feeec48e85eaa170c8d7e60ab7ab2f05d606cb2d25aa3439",
+      "sha256": "cfaba14d81afaf95feeec48e85eaa170c8d7e60ab7ab2f05d606cb2d25aa3439",
+      "width": 1200,
+      "height": 600,
+      "bytes": 734610,
+      "served_bytes": 734610,
+      "review_note": "Дві смуги попутного руху: виїзд на зустрічний бік для обгону заборонено.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-79d21b692ebc20-n562",
+      "section": 14,
+      "point_code": "14.6 є)",
+      "locator": "n562",
+      "body_sha256": "72d29435d9f4ba5b6308dc97e47949a7e47f81d10cbafe14ab4356ef6feba5b7",
+      "title": "14.6 є) · обгін колони транспортних засобів заборонений",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-je-obgin-zaboroneno1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_je",
+      "source_context": "paragraph_6_je",
+      "source_text": "є) колони транспортних засобів, позаду якої рухається транспортний засіб з увімкненим проблисковим маячком (крім оранжевого).",
+      "local_text": "є) колони транспортних засобів, позаду якої рухається транспортний засіб з увімкненим проблисковим маячком (крім оранжевого).",
+      "binding_candidates": [
+        "n562"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-je-obgin-zaboroneno1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/64149612f1a4ec38e3586ae35f118d8b6d07a870633d9b451b705a2656bf8311.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-je-obgin-zaboroneno1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-je-obgin-zaboroneno1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/64149612f1a4ec38e3586ae35f118d8b6d07a870633d9b451b705a2656bf8311.jpg",
+          "original_sha256": "64149612f1a4ec38e3586ae35f118d8b6d07a870633d9b451b705a2656bf8311",
+          "local_path": "database/generated/theory-illustrations/assets/64149612f1a4ec38e3586ae35f118d8b6d07a870633d9b451b705a2656bf8311.jpg",
+          "sha256": "64149612f1a4ec38e3586ae35f118d8b6d07a870633d9b451b705a2656bf8311",
+          "width": 1200,
+          "height": 480,
+          "bytes": 597010,
+          "served_bytes": 597010
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-je-obgin-zaboroneno1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/64149612f1a4ec38e3586ae35f118d8b6d07a870633d9b451b705a2656bf8311.jpg",
+      "original_sha256": "64149612f1a4ec38e3586ae35f118d8b6d07a870633d9b451b705a2656bf8311",
+      "sha256": "64149612f1a4ec38e3586ae35f118d8b6d07a870633d9b451b705a2656bf8311",
+      "width": 1200,
+      "height": 480,
+      "bytes": 597010,
+      "served_bytes": 597010,
+      "review_note": "Супроводжувана колона з маячком позаду; оранжевий маячок показаний окремо як виняток, не загальна заборона обгону.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s14-39b47cefd38694-n562",
+      "section": 14,
+      "point_code": "14.6 є)",
+      "locator": "n562",
+      "body_sha256": "72d29435d9f4ba5b6308dc97e47949a7e47f81d10cbafe14ab4356ef6feba5b7",
+      "title": "14.6 є) · обгін колони транспортних засобів заборонений",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-je-obgin-zaboroneno2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14#paragraph_6_je",
+      "source_context": "paragraph_6_je",
+      "source_text": "є) колони транспортних засобів, позаду якої рухається транспортний засіб з увімкненим проблисковим маячком (крім оранжевого).",
+      "local_text": "є) колони транспортних засобів, позаду якої рухається транспортний засіб з увімкненим проблисковим маячком (крім оранжевого).",
+      "binding_candidates": [
+        "n562"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-je-obgin-zaboroneno2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/4ee286f728e3fde5e35d02402ec61450f465f27099dd1ca2aef68e14988f1dd2.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-je-obgin-zaboroneno2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-je-obgin-zaboroneno2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/4ee286f728e3fde5e35d02402ec61450f465f27099dd1ca2aef68e14988f1dd2.jpg",
+          "original_sha256": "4ee286f728e3fde5e35d02402ec61450f465f27099dd1ca2aef68e14988f1dd2",
+          "local_path": "database/generated/theory-illustrations/assets/4ee286f728e3fde5e35d02402ec61450f465f27099dd1ca2aef68e14988f1dd2.jpg",
+          "sha256": "4ee286f728e3fde5e35d02402ec61450f465f27099dd1ca2aef68e14988f1dd2",
+          "width": 1200,
+          "height": 480,
+          "bytes": 582370,
+          "served_bytes": 582370
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_14/14-6-je-obgin-zaboroneno2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/4ee286f728e3fde5e35d02402ec61450f465f27099dd1ca2aef68e14988f1dd2.jpg",
+      "original_sha256": "4ee286f728e3fde5e35d02402ec61450f465f27099dd1ca2aef68e14988f1dd2",
+      "sha256": "4ee286f728e3fde5e35d02402ec61450f465f27099dd1ca2aef68e14988f1dd2",
+      "width": 1200,
+      "height": 480,
+      "bytes": 582370,
+      "served_bytes": 582370,
+      "review_note": "Супроводжувана колона з маячком позаду; оранжевий маячок показаний окремо як виняток, не загальна заборона обгону.",
+      "reviewed_at": "2026-11-14T16:56:42.288455+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T16:23:31.024096+00:00"
+}

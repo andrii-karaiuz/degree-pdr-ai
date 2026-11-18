@@ -1,0 +1,33 @@
+/* Additive appearance preferences. No logos or image pixels are transformed. */
+:root{--app-text-scale:1;--app-surface:#fff;--app-hover:#fff7f8}
+:root[data-text-size=small]{--app-text-scale:.9}
+:root[data-text-size=large]{--app-text-scale:1.16}
+.question-card h2{font-size:calc(21px * var(--app-text-scale))}
+.answer-option .option-text{font-size:calc(14px * var(--app-text-scale))}
+.topic-title{font-size:calc(14px * var(--app-text-scale))}
+.test-settings-screen p,.question-collection p,.exam-intro p,.exam-rules li{font-size:calc(14px * var(--app-text-scale))}
+:root[data-theme=dark]{color-scheme:dark;color:#eeedf1;background:#14151a;--app-surface:#202128;--app-hover:#2b222a;--border:#3a3b46;--muted:#b0aebc}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])){background:#14151a;color:#eeedf1}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.app-header,.bottom-nav,.format-row,.topic-row,.settings-topic-summary,.question-filter,.question-card,.progress-card,.collection-question,.collection-heading,.search-field,.settings-category-row,.category-choice,.category-required-card,.result-card,.exam-rules,.exam-history,.confirm-dialog,.error-notice,.empty-state,.rule-block,.theory-reader-tools,.rule-illustration-open,.illustration-dialog,.illustration-toolbar button){background:var(--app-surface);color:#eeedf1;border-color:var(--border)}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .app-header{border-bottom-color:#d62839}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .header-logo{background:#fff;border-radius:6px}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.header-brand-subtitle,.header-credit,.lead,.eyebrow,.settings-footnote,.developer-credit,.category-note,.format-description,.format-copy small,.formats-footnote,.back-link,.muted,.topic-count,.topic-count small,.question-source,.question-filter p,.question-filter small,.progress-card strong,.progress-card>div:first-child,.topic-statistics,.topic-progress-label,.option-number,.quiz-counter,.result-footnote,.theory-muted,.theory-source){color:var(--muted)}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.format-title,.topic-title,.settings-category-row strong,.category-code,.question-quantity label,.quiz-heading h1,.results-page h1){color:#eeedf1}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(input,select){color:#eeedf1;background:var(--app-surface);border-color:var(--border)}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.button.secondary,.quantity-presets button,.question-filter label,.answer-option,.carousel-number,.rule-illustration-sources){background:var(--app-surface);color:#eeedf1;border-color:var(--border)}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.format-row:hover,.topic-row:hover,.category-choice:hover){background:var(--app-hover)}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.bottom-tab.active .tab-icon,.category-choice.selected,.quantity-presets button.selected,.quantity-presets button[aria-pressed=true]){background:#46232e;color:#ffb2bf;border-color:#a74356}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .bottom-tab{color:#b0aebc}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .bottom-tab.active{color:#ff9bab}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .answer-option.correct,[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .answer-feedback.success,[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .carousel-number.correct{background:#163c2c;color:#b9f5d4;border-color:#438f68}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .answer-option.incorrect,[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .answer-feedback.failure,[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .carousel-number.wrong{background:#49232c;color:#ffd0d8;border-color:#b34960}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .carousel-number.current{background:#d62839;color:#fff;border-color:#d62839}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .button.danger{background:#49232c;color:#ffd0d8;border-color:#b34960}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .error-notice{background:#3b2b20;color:#ffd8ae;border-color:#715039}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .settings-success{background:#163c2c;color:#b9f5d4;border-color:#438f68}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .result-ring>div{background:var(--app-surface)}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .theory-blocks{color:#eeedf1}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .rule-table{background:var(--app-surface)}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .rule-illustration-open img,[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .question-images figure{background:white}
+/* Keep the existing Theory presentation unchanged in this task. */
+[data-theme=dark] .app-shell:has([data-screen^="theory"]){color-scheme:light;background:#f5f5f7;color:#28282e;--border:#e9e9ed;--muted:#77777f;--app-text-scale:1}

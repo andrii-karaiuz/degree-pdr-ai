@@ -148,7 +148,7 @@ def run(apply,out):
     out.mkdir(parents=True,exist_ok=False);bundle_path=local_path(BUNDLE);source_hash=sha(bundle_path)
     current=refresh_bundle(read(bundle_path));write_json(out/'preflight.json',{'bundle_sha256':current['bundle_sha256'],'source_bank_sha256':current['input_bank_sha256'],'source_images_and_evidence_checked':True})
     migrations=sorted((ROOT/'database/migrations').glob('*.sql'))
-    require([p.name for p in migrations]==['001_initial.sql','002_review_staging.sql','003_quality_acceptance.sql','004_category_scope.sql','005_external_practice.sql','006_learning_history.sql'],'Unexpected migration chain')
+    require([p.name for p in migrations]==['001_initial.sql','002_review_staging.sql','003_quality_acceptance.sql','004_category_scope.sql','005_external_practice.sql','006_learning_history.sql','007_random_runs.sql','008_analytics_origin.sql','009_exam_attempts.sql','010_study_subtopics.sql','011_theory.sql','012_transcript_candidates.sql','013_theory_review_guards.sql','014_theory_illustrations.sql','015_search_preferences.sql'],'Unexpected migration chain')
     for p in migrations:parse_sql(p.read_text(encoding='utf-8'))
     db=ProjectPostgres();identity=db.identity()
     with db.connect() as conn:

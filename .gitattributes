@@ -1,0 +1,6 @@
+# Migration checksums must remain identical across Windows and Unix checkouts.
+database/migrations/*.sql text eol=lf
+# Preserve checksums of approved exports and runtime media on every platform.
+*.json -text
+*.svg -text
+database/generated/** -text

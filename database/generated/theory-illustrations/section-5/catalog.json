@@ -1,0 +1,725 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 5,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5",
+  "page_sha256": "483c29f4972f871cabf23d09f95f04f9c9f9e3efb60ee80678e3713bb696ebd4",
+  "items": [
+    {
+      "code": "gw-s5-8a4ffb4f8c4eb8-n271",
+      "section": 5,
+      "point_code": "5.1",
+      "locator": "n271",
+      "body_sha256": "0f6fd6e6763832bc966202b16724b52bd102ed854651a910f159455991d77987",
+      "title": "5.1 · посадка (висадка) пасажирів",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "5.1. Посадку (висадку) дозволяється здійснювати пасажирам після зупинки транспортного засобу лише з посадкового майданчика, а в разі відсутності такого майданчика – з тротуару чи узбіччя, а якщо це неможливо, то з крайньої смуги проїзної частини (але не з боку суміжної смуги для руху), за умови, що це буде безпечно та не створить перешкод іншим учасникам руху.",
+      "local_text": "5.1. Посадку (висадку) дозволяється здійснювати пасажирам після зупинки транспортного засобу лише з посадкового майданчика, а в разі відсутності такого майданчика - з тротуару чи узбіччя, а якщо це неможливо, то з крайньої смуги проїзної частини (але не з боку суміжної смуги для руху), за умови, що це буде безпечно та не створить перешкод іншим учасникам руху.",
+      "binding_candidates": [
+        "n271"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/f30f1bfcec225d3035a6900e30936509e349583b72a2f69088503b7470e406ae.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/f30f1bfcec225d3035a6900e30936509e349583b72a2f69088503b7470e406ae.jpg",
+          "original_sha256": "f30f1bfcec225d3035a6900e30936509e349583b72a2f69088503b7470e406ae",
+          "local_path": "database/generated/theory-illustrations/assets/f30f1bfcec225d3035a6900e30936509e349583b72a2f69088503b7470e406ae.jpg",
+          "sha256": "f30f1bfcec225d3035a6900e30936509e349583b72a2f69088503b7470e406ae",
+          "width": 1200,
+          "height": 481,
+          "bytes": 560098,
+          "served_bytes": 560098
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/f30f1bfcec225d3035a6900e30936509e349583b72a2f69088503b7470e406ae.jpg",
+      "original_sha256": "f30f1bfcec225d3035a6900e30936509e349583b72a2f69088503b7470e406ae",
+      "sha256": "f30f1bfcec225d3035a6900e30936509e349583b72a2f69088503b7470e406ae",
+      "width": 1200,
+      "height": 481,
+      "bytes": 560098,
+      "served_bytes": 560098,
+      "review_note": "Посадка й висадка після зупинки з майданчика, тротуару, узбіччя або безпечного боку крайньої смуги. Вихід у суміжну смугу перекреслено.",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-34eafc2e8d0c33-n271",
+      "section": 5,
+      "point_code": "5.1",
+      "locator": "n271",
+      "body_sha256": "0f6fd6e6763832bc966202b16724b52bd102ed854651a910f159455991d77987",
+      "title": "5.1 · посадка (висадка) пасажирів",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "5.1. Посадку (висадку) дозволяється здійснювати пасажирам після зупинки транспортного засобу лише з посадкового майданчика, а в разі відсутності такого майданчика – з тротуару чи узбіччя, а якщо це неможливо, то з крайньої смуги проїзної частини (але не з боку суміжної смуги для руху), за умови, що це буде безпечно та не створить перешкод іншим учасникам руху.",
+      "local_text": "5.1. Посадку (висадку) дозволяється здійснювати пасажирам після зупинки транспортного засобу лише з посадкового майданчика, а в разі відсутності такого майданчика - з тротуару чи узбіччя, а якщо це неможливо, то з крайньої смуги проїзної частини (але не з боку суміжної смуги для руху), за умови, що це буде безпечно та не створить перешкод іншим учасникам руху.",
+      "binding_candidates": [
+        "n271"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/21d94b442b54774afbaceef415da2bf863254dd216189738aa30928b2be8065e.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/21d94b442b54774afbaceef415da2bf863254dd216189738aa30928b2be8065e.jpg",
+          "original_sha256": "21d94b442b54774afbaceef415da2bf863254dd216189738aa30928b2be8065e",
+          "local_path": "database/generated/theory-illustrations/assets/21d94b442b54774afbaceef415da2bf863254dd216189738aa30928b2be8065e.jpg",
+          "sha256": "21d94b442b54774afbaceef415da2bf863254dd216189738aa30928b2be8065e",
+          "width": 1200,
+          "height": 481,
+          "bytes": 462307,
+          "served_bytes": 462307
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/21d94b442b54774afbaceef415da2bf863254dd216189738aa30928b2be8065e.jpg",
+      "original_sha256": "21d94b442b54774afbaceef415da2bf863254dd216189738aa30928b2be8065e",
+      "sha256": "21d94b442b54774afbaceef415da2bf863254dd216189738aa30928b2be8065e",
+      "width": 1200,
+      "height": 481,
+      "bytes": 462307,
+      "served_bytes": 462307,
+      "review_note": "Посадка й висадка після зупинки з майданчика, тротуару, узбіччя або безпечного боку крайньої смуги. Вихід у суміжну смугу перекреслено.",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-3bcb2b2c1f64fc-n271",
+      "section": 5,
+      "point_code": "5.1",
+      "locator": "n271",
+      "body_sha256": "0f6fd6e6763832bc966202b16724b52bd102ed854651a910f159455991d77987",
+      "title": "5.1 · посадка (висадка) пасажирів",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-3.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "5.1. Посадку (висадку) дозволяється здійснювати пасажирам після зупинки транспортного засобу лише з посадкового майданчика, а в разі відсутності такого майданчика – з тротуару чи узбіччя, а якщо це неможливо, то з крайньої смуги проїзної частини (але не з боку суміжної смуги для руху), за умови, що це буде безпечно та не створить перешкод іншим учасникам руху.",
+      "local_text": "5.1. Посадку (висадку) дозволяється здійснювати пасажирам після зупинки транспортного засобу лише з посадкового майданчика, а в разі відсутності такого майданчика - з тротуару чи узбіччя, а якщо це неможливо, то з крайньої смуги проїзної частини (але не з боку суміжної смуги для руху), за умови, що це буде безпечно та не створить перешкод іншим учасникам руху.",
+      "binding_candidates": [
+        "n271"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-3.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/f1df884586aa306a2e62bf99996812e5c1a7173a9c9312e8a647d66183017929.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-3.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-3.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/f1df884586aa306a2e62bf99996812e5c1a7173a9c9312e8a647d66183017929.jpg",
+          "original_sha256": "f1df884586aa306a2e62bf99996812e5c1a7173a9c9312e8a647d66183017929",
+          "local_path": "database/generated/theory-illustrations/assets/f1df884586aa306a2e62bf99996812e5c1a7173a9c9312e8a647d66183017929.jpg",
+          "sha256": "f1df884586aa306a2e62bf99996812e5c1a7173a9c9312e8a647d66183017929",
+          "width": 1200,
+          "height": 481,
+          "bytes": 612461,
+          "served_bytes": 612461
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-3.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/f1df884586aa306a2e62bf99996812e5c1a7173a9c9312e8a647d66183017929.jpg",
+      "original_sha256": "f1df884586aa306a2e62bf99996812e5c1a7173a9c9312e8a647d66183017929",
+      "sha256": "f1df884586aa306a2e62bf99996812e5c1a7173a9c9312e8a647d66183017929",
+      "width": 1200,
+      "height": 481,
+      "bytes": 612461,
+      "served_bytes": 612461,
+      "review_note": "Посадка й висадка після зупинки з майданчика, тротуару, узбіччя або безпечного боку крайньої смуги. Вихід у суміжну смугу перекреслено.",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-87b579387358b2-n271",
+      "section": 5,
+      "point_code": "5.1",
+      "locator": "n271",
+      "body_sha256": "0f6fd6e6763832bc966202b16724b52bd102ed854651a910f159455991d77987",
+      "title": "5.1 · посадка (висадка) пасажирів",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-4.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "5.1. Посадку (висадку) дозволяється здійснювати пасажирам після зупинки транспортного засобу лише з посадкового майданчика, а в разі відсутності такого майданчика – з тротуару чи узбіччя, а якщо це неможливо, то з крайньої смуги проїзної частини (але не з боку суміжної смуги для руху), за умови, що це буде безпечно та не створить перешкод іншим учасникам руху.",
+      "local_text": "5.1. Посадку (висадку) дозволяється здійснювати пасажирам після зупинки транспортного засобу лише з посадкового майданчика, а в разі відсутності такого майданчика - з тротуару чи узбіччя, а якщо це неможливо, то з крайньої смуги проїзної частини (але не з боку суміжної смуги для руху), за умови, що це буде безпечно та не створить перешкод іншим учасникам руху.",
+      "binding_candidates": [
+        "n271"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-4.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/144bcd505795ca99bb297066c0d2a4e4dbaf3eee8a2055714344b35b2a565e08.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-4.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-4.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/144bcd505795ca99bb297066c0d2a4e4dbaf3eee8a2055714344b35b2a565e08.jpg",
+          "original_sha256": "144bcd505795ca99bb297066c0d2a4e4dbaf3eee8a2055714344b35b2a565e08",
+          "local_path": "database/generated/theory-illustrations/assets/144bcd505795ca99bb297066c0d2a4e4dbaf3eee8a2055714344b35b2a565e08.jpg",
+          "sha256": "144bcd505795ca99bb297066c0d2a4e4dbaf3eee8a2055714344b35b2a565e08",
+          "width": 1200,
+          "height": 481,
+          "bytes": 490584,
+          "served_bytes": 490584
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-1-posadka-vysadka-pasazhyriv-4.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/144bcd505795ca99bb297066c0d2a4e4dbaf3eee8a2055714344b35b2a565e08.jpg",
+      "original_sha256": "144bcd505795ca99bb297066c0d2a4e4dbaf3eee8a2055714344b35b2a565e08",
+      "sha256": "144bcd505795ca99bb297066c0d2a4e4dbaf3eee8a2055714344b35b2a565e08",
+      "width": 1200,
+      "height": 481,
+      "bytes": 490584,
+      "served_bytes": 490584,
+      "review_note": "Посадка й висадка після зупинки з майданчика, тротуару, узбіччя або безпечного боку крайньої смуги. Вихід у суміжну смугу перекреслено.",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-ce514741a7dcf8-n273",
+      "section": 5,
+      "point_code": "5.2 а)",
+      "locator": "n273",
+      "body_sha256": "57ae320ef741032dd7803581de80e25b87aed09d6207ae0e6b112959f3685096",
+      "title": "5.2 а) · права пасажирів",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-a-obovjazky-pasazhyriv.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_2_a",
+      "source_context": "paragraph_2_a",
+      "source_text": "а) сидіти або стояти (якщо це передбачено конструкцією транспортного засобу) в призначених для цього місцях, тримаючись за поручень або інше пристосування;",
+      "local_text": "а) сидіти або стояти (якщо це передбачено конструкцією транспортного засобу) в призначених для цього місцях, тримаючись за поручень або інше пристосування;",
+      "binding_candidates": [
+        "n273"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-a-obovjazky-pasazhyriv.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/ea988f8ea3f315ae55457ae4421a67c42404fd1de6124056e0fb1a426a0a81ea.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-a-obovjazky-pasazhyriv.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-a-obovjazky-pasazhyriv.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/ea988f8ea3f315ae55457ae4421a67c42404fd1de6124056e0fb1a426a0a81ea.jpg",
+          "original_sha256": "ea988f8ea3f315ae55457ae4421a67c42404fd1de6124056e0fb1a426a0a81ea",
+          "local_path": "database/generated/theory-illustrations/assets/ea988f8ea3f315ae55457ae4421a67c42404fd1de6124056e0fb1a426a0a81ea.jpg",
+          "sha256": "ea988f8ea3f315ae55457ae4421a67c42404fd1de6124056e0fb1a426a0a81ea",
+          "width": 1200,
+          "height": 601,
+          "bytes": 655184,
+          "served_bytes": 655184
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-a-obovjazky-pasazhyriv.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/ea988f8ea3f315ae55457ae4421a67c42404fd1de6124056e0fb1a426a0a81ea.jpg",
+      "original_sha256": "ea988f8ea3f315ae55457ae4421a67c42404fd1de6124056e0fb1a426a0a81ea",
+      "sha256": "ea988f8ea3f315ae55457ae4421a67c42404fd1de6124056e0fb1a426a0a81ea",
+      "width": 1200,
+      "height": 601,
+      "bytes": 655184,
+      "served_bytes": 655184,
+      "review_note": "Пасажири автобуса користуються призначеними місцями й поручнями; 5.2 а).",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-167d94b6693124-n274",
+      "section": 5,
+      "point_code": "5.2 б)",
+      "locator": "n274",
+      "body_sha256": "0e18a5bd5080feec67782f66e427612368ffc25c85ce37e772fc3daa2614e606",
+      "title": "5.2 б) · ремені безпеки пасажирів",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-b-obovjazky-pasazhyriv.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_2_b",
+      "source_context": "paragraph_2_b",
+      "source_text": "б) під час пересування на транспортному засобі, користуватися засобами пасивної безпеки (підголовниками, ременями безпеки, де їх установка передбачена конструкцією) (крім пасажирів з інвалідністю, фізіологічні особливості яких унеможливлюють користування ременями безпеки), а на мотоциклі і мопеді - в застебнутому мотошоломі;",
+      "local_text": "б) під час пересування на транспортному засобі, користуватися засобами пасивної безпеки (підголовниками, ременями безпеки, де їх установка передбачена конструкцією) (крім пасажирів з інвалідністю, фізіологічні особливості яких унеможливлюють користування ременями безпеки), а на мотоциклі і мопеді - в застебнутому мотошоломі;",
+      "binding_candidates": [
+        "n274"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-b-obovjazky-pasazhyriv.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/a5deceefe583fd6b2cd31ecfdbc0d99d25de6c889a5c28ce897cb62d3600fe6b.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-b-obovjazky-pasazhyriv.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-b-obovjazky-pasazhyriv.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/a5deceefe583fd6b2cd31ecfdbc0d99d25de6c889a5c28ce897cb62d3600fe6b.jpg",
+          "original_sha256": "a5deceefe583fd6b2cd31ecfdbc0d99d25de6c889a5c28ce897cb62d3600fe6b",
+          "local_path": "database/generated/theory-illustrations/assets/a5deceefe583fd6b2cd31ecfdbc0d99d25de6c889a5c28ce897cb62d3600fe6b.jpg",
+          "sha256": "a5deceefe583fd6b2cd31ecfdbc0d99d25de6c889a5c28ce897cb62d3600fe6b",
+          "width": 1200,
+          "height": 481,
+          "bytes": 470710,
+          "served_bytes": 470710
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-b-obovjazky-pasazhyriv.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/a5deceefe583fd6b2cd31ecfdbc0d99d25de6c889a5c28ce897cb62d3600fe6b.jpg",
+      "original_sha256": "a5deceefe583fd6b2cd31ecfdbc0d99d25de6c889a5c28ce897cb62d3600fe6b",
+      "sha256": "a5deceefe583fd6b2cd31ecfdbc0d99d25de6c889a5c28ce897cb62d3600fe6b",
+      "width": 1200,
+      "height": 481,
+      "bytes": 470710,
+      "served_bytes": 470710,
+      "review_note": "Ремінь безпеки в автомобілі та застебнуті мотошоломи на мотоциклі; 5.2 б). Неправдивого загального винятку для інвалідності схема не містить.",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-499fe3ec255852-n276",
+      "section": 5,
+      "point_code": "5.2 в)",
+      "locator": "n276",
+      "body_sha256": "51c5128398ab8bc742fe8ae31a77473093f9a2ece3bef962a485e61a64a54e86",
+      "title": "5.2 в) · не забруднювати проїзну частину",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-v-obovjazky-pasazhyriv.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_2_v",
+      "source_context": "paragraph_2_v",
+      "source_text": "в) не забруднювати проїзну частину та смугу відведення автомобільних доріг;",
+      "local_text": "в) не забруднювати проїзну частину та смугу відведення автомобільних доріг;",
+      "binding_candidates": [
+        "n276"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-v-obovjazky-pasazhyriv.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/802b1bd413f3db730b10c37187e1b5bf548069a00c0df6bad3c5ded206156c79.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-v-obovjazky-pasazhyriv.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-v-obovjazky-pasazhyriv.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/802b1bd413f3db730b10c37187e1b5bf548069a00c0df6bad3c5ded206156c79.jpg",
+          "original_sha256": "802b1bd413f3db730b10c37187e1b5bf548069a00c0df6bad3c5ded206156c79",
+          "local_path": "database/generated/theory-illustrations/assets/802b1bd413f3db730b10c37187e1b5bf548069a00c0df6bad3c5ded206156c79.jpg",
+          "sha256": "802b1bd413f3db730b10c37187e1b5bf548069a00c0df6bad3c5ded206156c79",
+          "width": 1200,
+          "height": 481,
+          "bytes": 694907,
+          "served_bytes": 694907
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-v-obovjazky-pasazhyriv.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/802b1bd413f3db730b10c37187e1b5bf548069a00c0df6bad3c5ded206156c79.jpg",
+      "original_sha256": "802b1bd413f3db730b10c37187e1b5bf548069a00c0df6bad3c5ded206156c79",
+      "sha256": "802b1bd413f3db730b10c37187e1b5bf548069a00c0df6bad3c5ded206156c79",
+      "width": 1200,
+      "height": 481,
+      "bytes": 694907,
+      "served_bytes": 694907,
+      "review_note": "Заборона забруднювати дорогу та створювати загрозу, зокрема затуляти водію очі; точні 5.2 в), г).",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-e75262e7bce48e-n278",
+      "section": 5,
+      "point_code": "5.2 г)",
+      "locator": "n278",
+      "body_sha256": "cca7436a2c70911f2238950542f29504e285605977229f86ab21d3b8fd7a7023",
+      "title": "5.2 г) · не створювати своїми діями загрози безпеці дорожнього руху",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-h-obovjazky-pasazhyriv.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_2_h",
+      "source_context": "paragraph_2_h",
+      "source_text": "г) не створювати своїми діями загрози безпеці дорожнього руху;",
+      "local_text": "г) не створювати своїми діями загрози безпеці дорожнього руху;",
+      "binding_candidates": [
+        "n278"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-h-obovjazky-pasazhyriv.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/dca77e82fe48e3519a4218ee4ed1ada901e902985bf2b7e0ace1a0a429472507.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-h-obovjazky-pasazhyriv.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-h-obovjazky-pasazhyriv.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/dca77e82fe48e3519a4218ee4ed1ada901e902985bf2b7e0ace1a0a429472507.jpg",
+          "original_sha256": "dca77e82fe48e3519a4218ee4ed1ada901e902985bf2b7e0ace1a0a429472507",
+          "local_path": "database/generated/theory-illustrations/assets/dca77e82fe48e3519a4218ee4ed1ada901e902985bf2b7e0ace1a0a429472507.jpg",
+          "sha256": "dca77e82fe48e3519a4218ee4ed1ada901e902985bf2b7e0ace1a0a429472507",
+          "width": 1200,
+          "height": 481,
+          "bytes": 398871,
+          "served_bytes": 398871
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-2-h-obovjazky-pasazhyriv.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/dca77e82fe48e3519a4218ee4ed1ada901e902985bf2b7e0ace1a0a429472507.jpg",
+      "original_sha256": "dca77e82fe48e3519a4218ee4ed1ada901e902985bf2b7e0ace1a0a429472507",
+      "sha256": "dca77e82fe48e3519a4218ee4ed1ada901e902985bf2b7e0ace1a0a429472507",
+      "width": 1200,
+      "height": 481,
+      "bytes": 398871,
+      "served_bytes": 398871,
+      "review_note": "Заборона забруднювати дорогу та створювати загрозу, зокрема затуляти водію очі; точні 5.2 в), г).",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-33ef1d6e3050dd-n281",
+      "section": 5,
+      "point_code": "5.3 а)",
+      "locator": "n281",
+      "body_sha256": "3cfac3a4d5b1fbe4532d4c681d572aab722aa67b7e363a901260c0e629d928a8",
+      "title": "5.3 а) · пасажирам забороняється під час руху відвертати увагу водія",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-a-pasazhyram-zaboronjajetsja.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_3_a",
+      "source_context": "paragraph_3_a",
+      "source_text": "а) під час руху відвертати увагу водія від керування транспортним засобом та заважати йому в цьому;",
+      "local_text": "а) під час руху відвертати увагу водія від керування транспортним засобом та заважати йому в цьому;",
+      "binding_candidates": [
+        "n281"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-a-pasazhyram-zaboronjajetsja.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/edf12e5b34e492436ccb23ef52eb8990619922f999362236aed16e13caa21dd6.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-a-pasazhyram-zaboronjajetsja.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-a-pasazhyram-zaboronjajetsja.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/edf12e5b34e492436ccb23ef52eb8990619922f999362236aed16e13caa21dd6.jpg",
+          "original_sha256": "edf12e5b34e492436ccb23ef52eb8990619922f999362236aed16e13caa21dd6",
+          "local_path": "database/generated/theory-illustrations/assets/edf12e5b34e492436ccb23ef52eb8990619922f999362236aed16e13caa21dd6.jpg",
+          "sha256": "edf12e5b34e492436ccb23ef52eb8990619922f999362236aed16e13caa21dd6",
+          "width": 1200,
+          "height": 481,
+          "bytes": 368709,
+          "served_bytes": 368709
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-a-pasazhyram-zaboronjajetsja.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/edf12e5b34e492436ccb23ef52eb8990619922f999362236aed16e13caa21dd6.jpg",
+      "original_sha256": "edf12e5b34e492436ccb23ef52eb8990619922f999362236aed16e13caa21dd6",
+      "sha256": "edf12e5b34e492436ccb23ef52eb8990619922f999362236aed16e13caa21dd6",
+      "width": 1200,
+      "height": 481,
+      "bytes": 368709,
+      "served_bytes": 368709,
+      "review_note": "Заборона відволікати водія під час руху; 5.3 а).",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-0796ffd953326c-n282",
+      "section": 5,
+      "point_code": "5.3 б)",
+      "locator": "n282",
+      "body_sha256": "4298db26edf84e62c29e8421e74ac7f4df3a48dabad09ffee53f067e49de8aba",
+      "title": "5.3 б) · пасажирам забороняється відчиняти двері транспортного засобу, не переконавшись, що він зупинився біля тротуару",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-b-pasazhyram-zaboronjajetsja.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_3_b",
+      "source_context": "paragraph_3_b",
+      "source_text": "б) відчиняти двері транспортного засобу, не переконавшись, що він зупинився біля тротуару, посадкового майданчика, краю проїзної частини чи на узбіччі;",
+      "local_text": "б) відчиняти двері транспортного засобу, не переконавшись, що він зупинився біля тротуару, посадкового майданчика, краю проїзної частини чи на узбіччі;",
+      "binding_candidates": [
+        "n282"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-b-pasazhyram-zaboronjajetsja.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/67bd2037b882e7b3538fc1cc4104f7c6d3999833241c96f4fc37fbf16d8cade6.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-b-pasazhyram-zaboronjajetsja.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-b-pasazhyram-zaboronjajetsja.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/67bd2037b882e7b3538fc1cc4104f7c6d3999833241c96f4fc37fbf16d8cade6.jpg",
+          "original_sha256": "67bd2037b882e7b3538fc1cc4104f7c6d3999833241c96f4fc37fbf16d8cade6",
+          "local_path": "database/generated/theory-illustrations/assets/67bd2037b882e7b3538fc1cc4104f7c6d3999833241c96f4fc37fbf16d8cade6.jpg",
+          "sha256": "67bd2037b882e7b3538fc1cc4104f7c6d3999833241c96f4fc37fbf16d8cade6",
+          "width": 1200,
+          "height": 481,
+          "bytes": 471229,
+          "served_bytes": 471229
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-b-pasazhyram-zaboronjajetsja.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/67bd2037b882e7b3538fc1cc4104f7c6d3999833241c96f4fc37fbf16d8cade6.jpg",
+      "original_sha256": "67bd2037b882e7b3538fc1cc4104f7c6d3999833241c96f4fc37fbf16d8cade6",
+      "sha256": "67bd2037b882e7b3538fc1cc4104f7c6d3999833241c96f4fc37fbf16d8cade6",
+      "width": 1200,
+      "height": 481,
+      "bytes": 471229,
+      "served_bytes": 471229,
+      "review_note": "Відчинення дверей автомобіля, що рухається, перекреслено; 5.3 б).",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-80f552e37ad1dc-n283",
+      "section": 5,
+      "point_code": "5.3 в)",
+      "locator": "n283",
+      "body_sha256": "0e914092699d1ef3f5ba1a62e8a6cf08735018049d9203b02d05c1d19ccb3412",
+      "title": "5.3 в) · пасажирам забороняється",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-v-pasazhyram-zaboronjajetsja-1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_3_v",
+      "source_context": "paragraph_3_v",
+      "source_text": "в) перешкоджати зачиненню дверей та використовувати для їзди підніжки і виступи транспортних засобів;",
+      "local_text": "в) перешкоджати зачиненню дверей та використовувати для їзди підніжки і виступи транспортних засобів;",
+      "binding_candidates": [
+        "n283"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-v-pasazhyram-zaboronjajetsja-1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/7dbd310a5e2a75e49383913ca107e975895d122cda7a7b5c008927ed11120596.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-v-pasazhyram-zaboronjajetsja-1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-v-pasazhyram-zaboronjajetsja-1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/7dbd310a5e2a75e49383913ca107e975895d122cda7a7b5c008927ed11120596.jpg",
+          "original_sha256": "7dbd310a5e2a75e49383913ca107e975895d122cda7a7b5c008927ed11120596",
+          "local_path": "database/generated/theory-illustrations/assets/7dbd310a5e2a75e49383913ca107e975895d122cda7a7b5c008927ed11120596.jpg",
+          "sha256": "7dbd310a5e2a75e49383913ca107e975895d122cda7a7b5c008927ed11120596",
+          "width": 1200,
+          "height": 481,
+          "bytes": 543057,
+          "served_bytes": 543057
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-v-pasazhyram-zaboronjajetsja-1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/7dbd310a5e2a75e49383913ca107e975895d122cda7a7b5c008927ed11120596.jpg",
+      "original_sha256": "7dbd310a5e2a75e49383913ca107e975895d122cda7a7b5c008927ed11120596",
+      "sha256": "7dbd310a5e2a75e49383913ca107e975895d122cda7a7b5c008927ed11120596",
+      "width": 1200,
+      "height": 481,
+      "bytes": 543057,
+      "served_bytes": 543057,
+      "review_note": "Заборона перешкоджати зачиненню дверей і їхати на підніжках/виступах; усі такі особи перекреслені.",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-7b33fb1d331817-n283",
+      "section": 5,
+      "point_code": "5.3 в)",
+      "locator": "n283",
+      "body_sha256": "0e914092699d1ef3f5ba1a62e8a6cf08735018049d9203b02d05c1d19ccb3412",
+      "title": "5.3 в) · пасажирам забороняється",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-v-pasazhyram-zaboronjajetsja-2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_3_v",
+      "source_context": "paragraph_3_v",
+      "source_text": "в) перешкоджати зачиненню дверей та використовувати для їзди підніжки і виступи транспортних засобів;",
+      "local_text": "в) перешкоджати зачиненню дверей та використовувати для їзди підніжки і виступи транспортних засобів;",
+      "binding_candidates": [
+        "n283"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-v-pasazhyram-zaboronjajetsja-2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/42021615a971e1a61947718e5effaac38580c79ae9c041e21113d37382ef94f2.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-v-pasazhyram-zaboronjajetsja-2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-v-pasazhyram-zaboronjajetsja-2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/42021615a971e1a61947718e5effaac38580c79ae9c041e21113d37382ef94f2.jpg",
+          "original_sha256": "42021615a971e1a61947718e5effaac38580c79ae9c041e21113d37382ef94f2",
+          "local_path": "database/generated/theory-illustrations/assets/42021615a971e1a61947718e5effaac38580c79ae9c041e21113d37382ef94f2.jpg",
+          "sha256": "42021615a971e1a61947718e5effaac38580c79ae9c041e21113d37382ef94f2",
+          "width": 1200,
+          "height": 481,
+          "bytes": 511725,
+          "served_bytes": 511725
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-v-pasazhyram-zaboronjajetsja-2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/42021615a971e1a61947718e5effaac38580c79ae9c041e21113d37382ef94f2.jpg",
+      "original_sha256": "42021615a971e1a61947718e5effaac38580c79ae9c041e21113d37382ef94f2",
+      "sha256": "42021615a971e1a61947718e5effaac38580c79ae9c041e21113d37382ef94f2",
+      "width": 1200,
+      "height": 481,
+      "bytes": 511725,
+      "served_bytes": 511725,
+      "review_note": "Заборона перешкоджати зачиненню дверей і їхати на підніжках/виступах; усі такі особи перекреслені.",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-cd00d29a5fb718-n284",
+      "section": 5,
+      "point_code": "5.3 г)",
+      "locator": "n284",
+      "body_sha256": "5362a2ec40242d0c2b1a29ae59f5ea7265a35003a27199f65336237940aad97a",
+      "title": "5.3 г) · пасажирам забороняється",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-h-pasazhyram-zaboronjajetsja.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_3_h",
+      "source_context": "paragraph_3_h",
+      "source_text": "г) під час руху стояти в кузові вантажного автомобіля, сидіти на бортах або в не обладнаному для сидіння місці.",
+      "local_text": "г) під час руху стояти в кузові вантажного автомобіля, сидіти на бортах або в не обладнаному для сидіння місці.",
+      "binding_candidates": [
+        "n284"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-h-pasazhyram-zaboronjajetsja.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/e574933bc8efce423118e55aa960af01f945d3c0ac89d7657e11e848b929cded.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-h-pasazhyram-zaboronjajetsja.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-h-pasazhyram-zaboronjajetsja.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/e574933bc8efce423118e55aa960af01f945d3c0ac89d7657e11e848b929cded.jpg",
+          "original_sha256": "e574933bc8efce423118e55aa960af01f945d3c0ac89d7657e11e848b929cded",
+          "local_path": "database/generated/theory-illustrations/assets/e574933bc8efce423118e55aa960af01f945d3c0ac89d7657e11e848b929cded.jpg",
+          "sha256": "e574933bc8efce423118e55aa960af01f945d3c0ac89d7657e11e848b929cded",
+          "width": 1200,
+          "height": 601,
+          "bytes": 696134,
+          "served_bytes": 696134
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-3-h-pasazhyram-zaboronjajetsja.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/e574933bc8efce423118e55aa960af01f945d3c0ac89d7657e11e848b929cded.jpg",
+      "original_sha256": "e574933bc8efce423118e55aa960af01f945d3c0ac89d7657e11e848b929cded",
+      "sha256": "e574933bc8efce423118e55aa960af01f945d3c0ac89d7657e11e848b929cded",
+      "width": 1200,
+      "height": 601,
+      "bytes": 696134,
+      "served_bytes": 696134,
+      "review_note": "Перекреслено стояння в кузові, сидіння на бортах та вантажі; належне сидіння не перекреслено; 5.3 г).",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s5-355f99b66d6724-n285",
+      "section": 5,
+      "point_code": "5.4",
+      "locator": "n285",
+      "body_sha256": "521a69c1d14b3998a83c653f33dae0583e90a0598b38bbd800a98fdab8df65ec",
+      "title": "5.4 · у разі ДТП пасажир причетного до пригоди ТЗ повинен надати можливу допомогу потерпілим",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-4-u-razi-dorozhno-transportnoi-prygody.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "5.4. У разі дорожньо-транспортної пригоди пасажир причетного до пригоди транспортного засобу повинен надати можливу допомогу потерпілим, повідомити про пригоду орган чи уповноважений підрозділ Національної поліції і перебувати на місці до прибуття поліцейських.",
+      "local_text": "5.4. У разі дорожньо-транспортної пригоди пасажир причетного до пригоди транспортного засобу повинен надати можливу допомогу потерпілим, повідомити про пригоду орган чи уповноважений підрозділ Національної поліції і перебувати на місці до прибуття поліцейських.",
+      "binding_candidates": [
+        "n285"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-4-u-razi-dorozhno-transportnoi-prygody.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/ae862e2f5ce6d0172257e314936a33845810a9abaab7714dff242d19aa154ae3.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-4-u-razi-dorozhno-transportnoi-prygody.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-4-u-razi-dorozhno-transportnoi-prygody.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/ae862e2f5ce6d0172257e314936a33845810a9abaab7714dff242d19aa154ae3.jpg",
+          "original_sha256": "ae862e2f5ce6d0172257e314936a33845810a9abaab7714dff242d19aa154ae3",
+          "local_path": "database/generated/theory-illustrations/assets/ae862e2f5ce6d0172257e314936a33845810a9abaab7714dff242d19aa154ae3.jpg",
+          "sha256": "ae862e2f5ce6d0172257e314936a33845810a9abaab7714dff242d19aa154ae3",
+          "width": 1200,
+          "height": 481,
+          "bytes": 442778,
+          "served_bytes": 442778
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel5/5-4-u-razi-dorozhno-transportnoi-prygody.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/ae862e2f5ce6d0172257e314936a33845810a9abaab7714dff242d19aa154ae3.jpg",
+      "original_sha256": "ae862e2f5ce6d0172257e314936a33845810a9abaab7714dff242d19aa154ae3",
+      "sha256": "ae862e2f5ce6d0172257e314936a33845810a9abaab7714dff242d19aa154ae3",
+      "width": 1200,
+      "height": 481,
+      "bytes": 442778,
+      "served_bytes": 442778,
+      "review_note": "Надання пасажиром можливої допомоги потерпілим у ДТП; 5.4, без заміни нормативного переліку обов’язків.",
+      "reviewed_at": "2026-11-14T15:50:36.988593+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T15:50:08.324194+00:00"
+}

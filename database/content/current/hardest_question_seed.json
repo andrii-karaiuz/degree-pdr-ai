@@ -1,0 +1,4562 @@
+[
+  {
+    "question_id": 1034,
+    "initial_rank": 68,
+    "initial_score": 35,
+    "question_sha256": "7200aa10a8d3841d7ca2474d1c6979d803b9e2903a9d7d59e296c9903bb7073c",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0044.jpg",
+        "images": [
+          {
+            "sha256": "a4f82eadeb021dfeea518a4aa9d959212d6eec2da565a47ad1b5e311fcc6dbbb",
+            "local_path": "database/generated/full-bank/sections/section-30/assets/30-5-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "У разі перевезення небезпечного вантажу.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Коли вантаж виступає за габарити транспортного засобу на відстань більшу, ніж це передбачено Правилами дорожнього руху.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "Під час перевезення великовагового вантажу.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1, 2 і 3.",
+            "ordinal": 4,
+            "is_correct": false
+          }
+        ],
+        "source_key": "30:5",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 1034,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "782b139922742fc5aec25655391e7141e0479c8d1da49bdd7793615f8f2350c3",
+        "initial_rank": 68,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 35,
+        "question_text": "У яких випадках на транспортних засобах встановлюється такий розпізнавальний знак?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 1125,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "7200aa10a8d3841d7ca2474d1c6979d803b9e2903a9d7d59e296c9903bb7073c",
+        "first_appearance_bracket": [
+          1095,
+          1125
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.862083+02:00"
+  },
+  {
+    "question_id": 1382,
+    "initial_rank": 4,
+    "initial_score": 116,
+    "question_sha256": "3af0d490829bf57abb7501edea0b2bc953a08c24d6022a78adadd80e55fa2c1b",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0042.jpg",
+        "images": [
+          {
+            "sha256": "779e319a09583ec53a622e2dd73efbffab0946a0784c696999d55dde5fad59bc",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-316-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Усім автомобілям і тракторам із причепами.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Вантажним автомобілям і тракторам із причепами будь-якого типу.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Транспортним засобам, які виконують буксирування механічних транспортних засобів.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 3.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 2 і 3.",
+            "ordinal": 5,
+            "is_correct": true
+          }
+        ],
+        "source_key": "33:316",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1382,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "0dbb41d76240d65d24d7021b4f0679e80102518d41c94b8e14d049e9e2f78a3d",
+        "initial_rank": 4,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 116,
+        "question_text": "Яким транспортним засобам заборонено рух у зоні дії даного дорожнього знака?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 1215,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "3af0d490829bf57abb7501edea0b2bc953a08c24d6022a78adadd80e55fa2c1b",
+        "first_appearance_bracket": [
+          1185,
+          1215
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.786927+02:00"
+  },
+  {
+    "question_id": 1109,
+    "initial_rank": 5,
+    "initial_score": 115,
+    "question_sha256": "07d1b5d4e1620dd8592a6cc58bd85c6eea506300a54a66032c4e70116aa9049e",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0046.jpg",
+        "images": [
+          {
+            "sha256": "10e79041ad02c8a2a21991c885796a761ef80ebc4330e706dd43cedc42d46136",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-43-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "На таксі, що здійснюють посадку або висадку пасажирів (розвантаження чи завантаження вантажу).",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "На транспортні засоби, що рухаються за встановленими маршрутами.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "На водіїв з інвалідністю, що керують мотоколяскою або автомобілем, позначеними розпізнавальним знаком «Водій з інвалідністю».",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 2.",
+            "ordinal": 4,
+            "is_correct": true
+          },
+          {
+            "body": "Відповіді 1, 2 і 3.",
+            "ordinal": 5,
+            "is_correct": false
+          }
+        ],
+        "source_key": "33:43",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1109,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "c894cbb11cc1a223ace54f33911dff15a6b69849c8592b6dbc1a98d0d36ef425",
+        "initial_rank": 5,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 115,
+        "question_text": "На кого (які транспортні засоби) не поширюється дія зображеного дорожнього знака?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 1365,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "07d1b5d4e1620dd8592a6cc58bd85c6eea506300a54a66032c4e70116aa9049e",
+        "first_appearance_bracket": [
+          1335,
+          1365
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.789143+02:00"
+  },
+  {
+    "question_id": 585,
+    "initial_rank": 69,
+    "initial_score": 34,
+    "question_sha256": "baec41dd889d6780689091333aba738f2f42feceb75e3d2c61a75c1f3b1d73b2",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0056.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "У тому, щоб водій транспортного засобу, якого обганяють, зрозумів Ваші дії.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "У тому, що після обгону зможе, не створюючи перешкоди транспортному засобу, якого обігнав, повернутися на раніше займану смугу.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "Відповіді 1 і 2.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "14:41",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 585,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "30134014aae7aec2ad2df5faf1976938a22d39bdf733b9f4d5f5bb30eaef7f91",
+        "initial_rank": 69,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 34,
+        "question_text": "У чому з переліченого повинен переконатися водій перед тим, як почати обгін:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 1605,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "baec41dd889d6780689091333aba738f2f42feceb75e3d2c61a75c1f3b1d73b2",
+        "first_appearance_bracket": [
+          1575,
+          1605
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.863071+02:00"
+  },
+  {
+    "question_id": 660,
+    "initial_rank": 6,
+    "initial_score": 114,
+    "question_sha256": "5c803d19bd2870836297dd60c1598bbc0fe475503e40c11a6e2383e3b198a183",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0067.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Біля правого краю проїзної частини чи на узбіччі.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Тільки на узбіччі.",
+            "ordinal": 2,
+            "is_correct": true
+          }
+        ],
+        "source_key": "15:60",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 660,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "42c102336a0aa1328aed87e295235504544ba4da3a1a7dcedb966fac5abfdf7d",
+        "initial_rank": 6,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 114,
+        "question_text": "У якому місці дороги водій повинен поставити транспортний засіб на зупинку або стоянку за наявності узбіччя, придатного для зупинки або стоянки?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 1995,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "5c803d19bd2870836297dd60c1598bbc0fe475503e40c11a6e2383e3b198a183",
+        "first_appearance_bracket": [
+          1965,
+          1995
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.791817+02:00"
+  },
+  {
+    "question_id": 1386,
+    "initial_rank": 7,
+    "initial_score": 112,
+    "question_sha256": "d8d0a61bfb313160db858bb017fc990cc3157b246776920b284356b1dd28e58c",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0074.jpg",
+        "images": [
+          {
+            "sha256": "e2f709f8c31709bde8f45fde255a2ed5ffb9c27e94cd4e5ef9d8fef7017b8f93",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-320-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Мотоцикли та мопеди.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Мотоцикли, мопеди і велосипеди з підвісними двигунами.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Мопеди.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Мопеди і велосипеди з підвісними двигунами.",
+            "ordinal": 4,
+            "is_correct": true
+          },
+          {
+            "body": "Мопеди і велосипеди.",
+            "ordinal": 5,
+            "is_correct": false
+          }
+        ],
+        "source_key": "33:320",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1386,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "b83eec5d4451179fe145d7060b9a7b9a0a0bb29c644b2a3794bd383e1089b6bd",
+        "initial_rank": 7,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 112,
+        "question_text": "Дія зображеного дорожнього знака поширюється на:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 2115,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "d8d0a61bfb313160db858bb017fc990cc3157b246776920b284356b1dd28e58c",
+        "first_appearance_bracket": [
+          2085,
+          2115
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.794388+02:00"
+  },
+  {
+    "question_id": 1390,
+    "initial_rank": 8,
+    "initial_score": 111,
+    "question_sha256": "878dd6e936da428492b4c15cca07287cf35375af1fa6d190657b336a1e4cb452",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0080.jpg",
+        "images": [
+          {
+            "sha256": "632fc3261c2fabb33eedf151739ed344a6f21ecb11d1d381ef980c386d32d0ff",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-324-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Тільки Б.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Б і Г.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "А і В.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "А, В і Г.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "У всіх напрямках.",
+            "ordinal": 5,
+            "is_correct": false
+          }
+        ],
+        "source_key": "33:324",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1390,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "34094340fbc8f2eb0ea24d3909dee2bc395b958353b82227a3dd4242aee2176e",
+        "initial_rank": 8,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 111,
+        "question_text": "У якому напрямку дозволено рух трактора в даній ситуації?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 2385,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "878dd6e936da428492b4c15cca07287cf35375af1fa6d190657b336a1e4cb452",
+        "first_appearance_bracket": [
+          2355,
+          2385
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.796617+02:00"
+  },
+  {
+    "question_id": 26,
+    "initial_rank": 9,
+    "initial_score": 110,
+    "question_sha256": "d22226b19730d6bae232abfd0442e25121970879f5781b89f86366dfadb90bed",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0088.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Вимога до учасника дорожнього руху не продовжувати або не відновлювати рух, якщо це може примусити інших учасників дорожнього руху, які мають перевагу, змінити напрямок руху або швидкість.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Вимога до учасника дорожнього руху не здійснювати будь-яких маневрів (за винятком вимоги звільнити займану смугу руху), якщо це може примусити інших учасників дорожнього руху, які мають перевагу, змінити напрямок руху або швидкість.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Відповідь 1 і 2.",
+            "ordinal": 3,
+            "is_correct": true
+          }
+        ],
+        "source_key": "1:6",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 26,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "719d8901ca7d73686b9e648e6f93913adf814a0db69ba2fdef90ab5d6654771d",
+        "initial_rank": 9,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 110,
+        "question_text": "Що означає вимога дати дорогу?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 2445,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "d22226b19730d6bae232abfd0442e25121970879f5781b89f86366dfadb90bed",
+        "first_appearance_bracket": [
+          2415,
+          2445
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.799111+02:00"
+  },
+  {
+    "question_id": 1702,
+    "initial_rank": 10,
+    "initial_score": 109,
+    "question_sha256": "d1f79707177deaaaae3d4d396f052f14f0bc4bc2542356c46917c113eaa4b1b4",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0094.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Переключитися на ближнє світло фар у момент, коли автомобілі порівнялися, рухаючись сусідніми смугами руху.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Відразу переключитися на ближнє світло, як тільки водій наступного за ним автомобіля почав виїжджати на зустрічну смугу руху.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Включити світло фар, як тільки автомобіль, що обганяє, виявився попереду, та рухатися з ввімкненими габаритними вогнями до моменту, поки автомобіль, що рухається попереду, не віддалився на значну відстань.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "38:5",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1702,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "0605ede3eac425aa7accf4c922a2c8fcd986bad68ae5371e4c67a02f6b64cb77",
+        "initial_rank": 10,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 109,
+        "question_text": "Як повинен діяти водій автомобіля, який обганяють, що рухається з дальнім світлом фар у темний час доби?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 2685,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "d1f79707177deaaaae3d4d396f052f14f0bc4bc2542356c46917c113eaa4b1b4",
+        "first_appearance_bracket": [
+          2655,
+          2685
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.801821+02:00"
+  },
+  {
+    "question_id": 1160,
+    "initial_rank": 70,
+    "initial_score": 33,
+    "question_sha256": "19a3f6d43067668e8df243961b6211f106cf1bf2243c17a7e4a66705fa8330ee",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0093.jpg",
+        "images": [
+          {
+            "sha256": "98334abbf66fa0068ab7ce1f17d6c433b6bd203be397d087f725f4ec8e97c4ee",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-94-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Зі знаком 1.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Зі знаком 2.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Зі знаком 3.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "З знаками 1 і 2.",
+            "ordinal": 4,
+            "is_correct": true
+          }
+        ],
+        "source_key": "33:94",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 1160,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "15e21c93c96418826ce2c66735fe7c8130d147a70ca743bfc0357031bc0e3cdd",
+        "initial_rank": 70,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 33,
+        "question_text": "З яким дорожнім знаком встановлюється зображена табличка?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 2775,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "19a3f6d43067668e8df243961b6211f106cf1bf2243c17a7e4a66705fa8330ee",
+        "first_appearance_bracket": [
+          2745,
+          2775
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.864044+02:00"
+  },
+  {
+    "question_id": 244,
+    "initial_rank": 11,
+    "initial_score": 107,
+    "question_sha256": "4c2719e27713e3b4022e8a3c334977da57f6291525458b83d8dae1ed34d01a08",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0096.jpg",
+        "images": [
+          {
+            "sha256": "a624196fda40af6ebbc678324c63876ff5ca93b5f92b4895bcb7c97847339b95",
+            "local_path": "database/generated/full-bank/sections/section-8.1/assets/8.1-20-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Усім транспортним засобам.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Трамваю і білому автомобілю.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Трамваю і синьому автомобілю.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Білому і синьому автомобілям.",
+            "ordinal": 4,
+            "is_correct": true
+          }
+        ],
+        "source_key": "8.1:20",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 244,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "abbebc8085c7162af65eaf0dc097a64e070670982971d876909dabff01fdb7fe",
+        "initial_rank": 11,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 107,
+        "question_text": "Яким транспортним засобам дозволено рух на даний жест регулювальника?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 2865,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "4c2719e27713e3b4022e8a3c334977da57f6291525458b83d8dae1ed34d01a08",
+        "first_appearance_bracket": [
+          2835,
+          2865
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.804151+02:00"
+  },
+  {
+    "question_id": 195,
+    "initial_rank": 71,
+    "initial_score": 31,
+    "question_sha256": "71091f04853753b00ea4336c419dc9f8fde806cd36f74a2026829e3a62d221f7",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0100.jpg",
+        "images": [
+          {
+            "sha256": "47bca6f2363ed67d38fc5d19d330f6676887ff882ab80075157c60e967479816",
+            "local_path": "database/generated/sections-4-6/verified/section-6/assets/6-1-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Не має.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Має.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Має перевагу, якщо автомобіль наближається зліва.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "6:1",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 195,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "f7f0694e6022885eb8270c8b4e8a766e95af7281381146c5f3bd1b37e31cc896",
+        "initial_rank": 71,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 31,
+        "question_text": "Чи має перевагу в русі велосипедист, якщо велосипедна доріжка перетинає дорогу поза перехрестям?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 2985,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "71091f04853753b00ea4336c419dc9f8fde806cd36f74a2026829e3a62d221f7",
+        "first_appearance_bracket": [
+          2955,
+          2985
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.864941+02:00"
+  },
+  {
+    "question_id": 250,
+    "initial_rank": 12,
+    "initial_score": 106,
+    "question_sha256": "ab7a86b8dd640f4a1f4e910a67495bb49e838e7b81e2502bf7ffc667f0c59dcd",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0107.jpg",
+        "images": [
+          {
+            "sha256": "ecdc4e48f58319798891d94be16ae7ca5cf057eb9c2ac7269220da52c72f9131",
+            "local_path": "database/generated/full-bank/sections/section-8.1/assets/8.1-26-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Заборонено.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Дозволено прямо.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Дозволено праворуч.",
+            "ordinal": 3,
+            "is_correct": true
+          },
+          {
+            "body": "Дозволено праворуч і прямо.",
+            "ordinal": 4,
+            "is_correct": false
+          }
+        ],
+        "source_key": "8.1:26",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 250,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "14beeee7b7f58829cced316583ba40ecc43136b35c1f2f584efe8ff8dfd604e6",
+        "initial_rank": 12,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 106,
+        "question_text": "Чи дозволено Вам рух у даній ситуації?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 3015,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "ab7a86b8dd640f4a1f4e910a67495bb49e838e7b81e2502bf7ffc667f0c59dcd",
+        "first_appearance_bracket": [
+          2985,
+          3015
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.805325+02:00"
+  },
+  {
+    "question_id": 159,
+    "initial_rank": 72,
+    "initial_score": 30,
+    "question_sha256": "03ad45d76aa80df2311c88167622671ee9e1807fced57191caa3216d4a8bc0e4",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0105.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Коли це пов'язано із забезпеченням безпеки дорожнього руху.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "У разі наближення транспортного засобу з увімкненими проблисковими маячками червоного або синього кольору.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Коли пішохід не встиг завершити перехід проїзної частини дороги одного напрямку під час сигналу світлофора, що дозволяє перехід і перебуває на острівці безпеки або лінії, що розділяє транспортні потоки протилежних напрямків, а у разі їх відсутності - на середині проїзної частини.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1, 2 і 3.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 3.",
+            "ordinal": 5,
+            "is_correct": true
+          }
+        ],
+        "source_key": "4:7",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 159,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "e8fcb3766b9865dce435002b80c3d9a30449992642e37fb3619deb11c3c951ec",
+        "initial_rank": 72,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 30,
+        "question_text": "Коли пішоходу дозволяється затримуватися і зупинятися на проїзній частині?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 3045,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "03ad45d76aa80df2311c88167622671ee9e1807fced57191caa3216d4a8bc0e4",
+        "first_appearance_bracket": [
+          3015,
+          3045
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.865886+02:00"
+  },
+  {
+    "question_id": 1111,
+    "initial_rank": 73,
+    "initial_score": 29,
+    "question_sha256": "df677aa2623ea551469cee260b62298c0f86e0069f5baa621ab2924bb58d7648",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0106.jpg",
+        "images": [
+          {
+            "sha256": "9bfbf58c9b02a33f3d96cb3735a8f47db07f3d535e05740187675259e9cdb7ae",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-45-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "У місці В або Г.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "У місці А, В або Г.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "У місці Б або В.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "У місці А або Г.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "У будь-якому місці.",
+            "ordinal": 5,
+            "is_correct": true
+          }
+        ],
+        "source_key": "33:45",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 1111,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "8cc493671c7422782797842c72222a2885807adaa375e2103acc349435b4bcb4",
+        "initial_rank": 73,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 29,
+        "question_text": "У якому з місць Ви можете виконати зупинку в зображеній ситуації?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 3165,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "df677aa2623ea551469cee260b62298c0f86e0069f5baa621ab2924bb58d7648",
+        "first_appearance_bracket": [
+          3135,
+          3165
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.866840+02:00"
+  },
+  {
+    "question_id": 1640,
+    "initial_rank": 13,
+    "initial_score": 105,
+    "question_sha256": "2ec6050b0c6cda6eecbc2c43097bd7301d6324411b14b4cdd4455a89c171ea5f",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0110.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Зупинка масивної кровотечі – відновлення прохідності дихальних шляхів – забезпечення адекватного дихання.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Відновлення прохідності дихальних шляхів - зупинка масивна кровотечі –– забезпечення адекватного дихання.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Забезпечення адекватного дихання - відновлення прохідності дихальних шляхів - зупинка масивна кровотечі.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "37:3",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1640,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "35cdf36cce551fee3507ff293931c1c49158720fc4568b96f662056a6c68b924",
+        "initial_rank": 13,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 105,
+        "question_text": "В якій послідовності слід надавати допомогу постраждалому:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 3255,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "2ec6050b0c6cda6eecbc2c43097bd7301d6324411b14b4cdd4455a89c171ea5f",
+        "first_appearance_bracket": [
+          3225,
+          3255
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.806346+02:00"
+  },
+  {
+    "question_id": 160,
+    "initial_rank": 14,
+    "initial_score": 104,
+    "question_sha256": "349d8af802ac60b61cfb3d52f74dd311353e0b8e0875982c9abb6c42a8985515",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0112.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "У будь-якому місці, якщо в зоні видимості немає переходу або перехрестя.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "На пішохідних переходах, у тому числі підземних і надземних.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "У разі відсутності пішохідних переходів – на перехрестях рухаючись лініями тротуарів або узбіч.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 2 і 3",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1, 2 і 3.",
+            "ordinal": 5,
+            "is_correct": false
+          }
+        ],
+        "source_key": "4:8",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 160,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "efd7db343b6b1d7f32f03550d6d554c51f8f602cab2b089d4094d89ad7c8be4c",
+        "initial_rank": 14,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 104,
+        "question_text": "Де пішоходам дозволено переходити дорогу, якщо є розділювальна смуга або дорога має чотири і більше смуг для руху в обох напрямках, а також у місцях, де встановлено огородження:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 3345,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "349d8af802ac60b61cfb3d52f74dd311353e0b8e0875982c9abb6c42a8985515",
+        "first_appearance_bracket": [
+          3315,
+          3345
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.807320+02:00"
+  },
+  {
+    "question_id": 23,
+    "initial_rank": 15,
+    "initial_score": 102,
+    "question_sha256": "a2892b27fd8cac03495cbf5e30e3dc26554b86973a9782b5aea536a400ddc434",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0119.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "По тротуару.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "По трамвайній колії.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "По проїзній частині.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 2 та 3.",
+            "ordinal": 4,
+            "is_correct": true
+          }
+        ],
+        "source_key": "1:3",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 23,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "9157a5b9a869c69f92f07a04213643ec1faa63298fc2fbe5b6df31cd484322c7",
+        "initial_rank": 15,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 102,
+        "question_text": "По якому з наведених елементів дороги дозволено рух нерейкових транспортних засобів?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 3555,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "a2892b27fd8cac03495cbf5e30e3dc26554b86973a9782b5aea536a400ddc434",
+        "first_appearance_bracket": [
+          3525,
+          3555
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.808299+02:00"
+  },
+  {
+    "question_id": 519,
+    "initial_rank": 16,
+    "initial_score": 101,
+    "question_sha256": "19d670b2744ac2df752cff1dc7dd6e933a9b859e6b1b4a9ef508b0b496e10c50",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0123.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "У разі створення умов, що дають можливість рухатися з більш високою швидкістю, за узгодженим рішенням уповноваженого підрозділу Національної поліції та власників доріг або органів, яким передано право на утримання таких доріг.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "У разі встановлення відповідних дорожніх знаків.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 2.",
+            "ordinal": 3,
+            "is_correct": true
+          }
+        ],
+        "source_key": "12:29",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 519,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "71a4fb09505bb3b98cbbf8e8fae1a9195916e1105511acf7ca348979d262d668",
+        "initial_rank": 16,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 101,
+        "question_text": "У якому випадку максимальна дозволена швидкість руху на дорозі в населеному пункті може бути збільшена?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 3615,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "19d670b2744ac2df752cff1dc7dd6e933a9b859e6b1b4a9ef508b0b496e10c50",
+        "first_appearance_bracket": [
+          3585,
+          3615
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.809211+02:00"
+  },
+  {
+    "question_id": 1402,
+    "initial_rank": 65,
+    "initial_score": 39,
+    "question_sha256": "d06dc1632b0af0cb2270d4ab88b076d77856d1f6ff538d5258b51b11c44bb9fd",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0014.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "150 – 200 м.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "100 – 300 м.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "150 – 300 м.",
+            "ordinal": 3,
+            "is_correct": true
+          },
+          {
+            "body": "50 – 100 м.",
+            "ordinal": 4,
+            "is_correct": false
+          }
+        ],
+        "source_key": "33:336",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 1402,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "5fdb9be1b069fca29551fedfbae183de6683390d41f963b1513c8a4c24d98b42",
+        "initial_rank": 65,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 39,
+        "question_text": "Попереджувальні знаки встановлюють до початку небезпечної ділянки поза населеними пунктами на відстані:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 405,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "d06dc1632b0af0cb2270d4ab88b076d77856d1f6ff538d5258b51b11c44bb9fd",
+        "first_appearance_bracket": [
+          375,
+          405
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.859336+02:00"
+  },
+  {
+    "question_id": 1657,
+    "initial_rank": 17,
+    "initial_score": 100,
+    "question_sha256": "e474ce19c4f0642c29c756717dd49f0df7ff6213538ee8000e3e926aaa926f9b",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0129.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Винести пацієнта на свіже повітря, зігріти, зробити штучне дихання.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Промити шлунок великою кількістю рідини.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Винести пацієнта на свіже повітря і дати йому гарячого чаю.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "37:20",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1657,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "78003105cd90d813b0d1c26fa9099a751fadc45e2c1d3078414a5831a41bea0a",
+        "initial_rank": 17,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 100,
+        "question_text": "Як надати домедичну допомогу в разі отруєння випарами бензину?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 3855,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "e474ce19c4f0642c29c756717dd49f0df7ff6213538ee8000e3e926aaa926f9b",
+        "first_appearance_bracket": [
+          3825,
+          3855
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.810188+02:00"
+  },
+  {
+    "question_id": 682,
+    "initial_rank": 18,
+    "initial_score": 98,
+    "question_sha256": "17ad9998ccb4d0974bcab2e99cd8efb697b7c8a2c12f998c6d5fa7eafa9fd545",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0133.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "На дорогах, що мають по одній смузі для руху в кожному напрямку, без трамвайних колій посередині і не розділених суцільною розміткою.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "На дорозі з одностороннім рухом.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "На всіх дорогах, що мають по одній смузі для руху в кожному напрямку.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 2.",
+            "ordinal": 4,
+            "is_correct": true
+          },
+          {
+            "body": "Відповіді 1, 2 і 3.",
+            "ordinal": 5,
+            "is_correct": false
+          }
+        ],
+        "source_key": "15:82",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 682,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "4d20a2e64ebc6ca0151618d9edebbd4edc51b610578930df96b9130e1177db4c",
+        "initial_rank": 18,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 98,
+        "question_text": "На яких дорогах населених пунктів водієві легкового автомобіля дозволено поставити свій транспортний засіб біля лівого краю проїзної частини?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 3915,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "17ad9998ccb4d0974bcab2e99cd8efb697b7c8a2c12f998c6d5fa7eafa9fd545",
+        "first_appearance_bracket": [
+          3885,
+          3915
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.811785+02:00"
+  },
+  {
+    "question_id": 962,
+    "initial_rank": 19,
+    "initial_score": 97,
+    "question_sha256": "5705248c4b74f29f186330c1b6725062a059ec47acc1c334a0ee617f7983f9a3",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0135.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Тільки на гнучкому зчепленні.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Тільки на жорсткому зчепленні.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "На жорсткому зчепленні або способом часткового навантаження.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Лише способом часткового навантаження.",
+            "ordinal": 4,
+            "is_correct": true
+          }
+        ],
+        "source_key": "23:10",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 962,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "be92fb217455294a51d0838d4f20978d12fd6861519b4c97d2350b4a25c7e062",
+        "initial_rank": 19,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 97,
+        "question_text": "Яким способом необхідно буксирувати транспортний засіб із рульовим керуванням, що не діє?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4035,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "5705248c4b74f29f186330c1b6725062a059ec47acc1c334a0ee617f7983f9a3",
+        "first_appearance_bracket": [
+          4005,
+          4035
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.812744+02:00"
+  },
+  {
+    "question_id": 1663,
+    "initial_rank": 1,
+    "initial_score": 120,
+    "question_sha256": "080b47a3668c33ace55112c9b6693a98ce5ca3a87a775d21a0d7e8f57e52cd1d",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0016.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Обличчя і груди хворого змочити холодною водою, дати йому понюхати ватку, змочену нашатирним спиртом.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Забезпечити доступ повітря до хворого, дати йому таблетку нітрогліцерину (валідолу) під язик.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "Виконати дії, зазначені у відповідях 1 і 2.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "37:26",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1663,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "e10975103b0e0330f89191ffa99475af67132d4e18e80a3a3a083a8de00bc4d7",
+        "initial_rank": 1,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 120,
+        "question_text": "Як надати домедичну допомогу при стенокардії (біль у серці) в дорозі?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 435,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "080b47a3668c33ace55112c9b6693a98ce5ca3a87a775d21a0d7e8f57e52cd1d",
+        "first_appearance_bracket": [
+          405,
+          435
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.778685+02:00"
+  },
+  {
+    "question_id": 977,
+    "initial_rank": 66,
+    "initial_score": 38,
+    "question_sha256": "78ff17574357933673fbc2a23c889a0caf9c0d830a43a7954f19725fc7897f8e",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0015.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Наявність мінімальних навичок водіння.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Досягнення 18-річного віку.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Відсутність медичних протипоказань, що підтверджується дійсною медичною довідкою встановленого зразка.",
+            "ordinal": 3,
+            "is_correct": true
+          },
+          {
+            "body": "Відповіді 1, 2 і 3.",
+            "ordinal": 4,
+            "is_correct": false
+          }
+        ],
+        "source_key": "24:5",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 977,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "666b0b88a52e4f8a5ccb09295e50751038acf8e038a2e599c920fe2f2eceb9d5",
+        "initial_rank": 66,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 38,
+        "question_text": "Обов’язковою умовою, за якої дозволено навчатися водінню транспортного засобу, є:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 435,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "78ff17574357933673fbc2a23c889a0caf9c0d830a43a7954f19725fc7897f8e",
+        "first_appearance_bracket": [
+          405,
+          435
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.860211+02:00"
+  },
+  {
+    "question_id": 1438,
+    "initial_rank": 20,
+    "initial_score": 96,
+    "question_sha256": "97c6c5e6eec0564bd98aa570d2e76cfd54a8f8a1f7e23587ae9b6b8dbb234443",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0137.jpg",
+        "images": [
+          {
+            "sha256": "17b3c35a213171606d11a5ecefa0ce55218a9cbc61d9e083e576910f4562fa29",
+            "local_path": "database/generated/full-bank/sections/section-34/assets/34-15-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Дозволено.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Дозволено тільки із заїздом на тротуар.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Дозволено, якщо не буде створено перешкод маршрутним транспортним засобам.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Заборонено.",
+            "ordinal": 4,
+            "is_correct": false
+          }
+        ],
+        "source_key": "34:15",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1438,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "accb5cdffa5070e79aa3ee2d1f0179eaf0a94a78d0dcfd86a30960ac8f2d4d8f",
+        "initial_rank": 20,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 96,
+        "question_text": "Чи дозволено Вам зупинку в зазначеному місці для висадки пасажира?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4095,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "97c6c5e6eec0564bd98aa570d2e76cfd54a8f8a1f7e23587ae9b6b8dbb234443",
+        "first_appearance_bracket": [
+          4065,
+          4095
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.813805+02:00"
+  },
+  {
+    "question_id": 1668,
+    "initial_rank": 74,
+    "initial_score": 28,
+    "question_sha256": "367f5aeff064a4cf97c3d7adf21583e1da515f4c1d361d3664f028bbf2de1a1d",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0137.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Накладанням пов’язки, що тисне.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "За допомогою кровоспинного джгута.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Як правило, зупиняється самостійно.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "37:31",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 1668,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "4f11ee91cfea53189a1fec5174da52b7d7259b9bfc053476994d652815a47581",
+        "initial_rank": 74,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 28,
+        "question_text": "Зупинка венозної кровотечі як правило проводиться:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4095,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "367f5aeff064a4cf97c3d7adf21583e1da515f4c1d361d3664f028bbf2de1a1d",
+        "first_appearance_bracket": [
+          4065,
+          4095
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.867732+02:00"
+  },
+  {
+    "question_id": 54,
+    "initial_rank": 75,
+    "initial_score": 26,
+    "question_sha256": "1fb16afec366950508da009e92e013c845b6f9872a28b508713672f38d38495c",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0138.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Так, вважається.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Ні, не вважається.",
+            "ordinal": 2,
+            "is_correct": true
+          }
+        ],
+        "source_key": "1:34",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 54,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "a2647555ab9008d5c9e1bcae3af48b7f85edfdd18e852b1cfb32008ea33bb88e",
+        "initial_rank": 75,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 26,
+        "question_text": "Чи вважається тротуар елементом проїзної частини?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4125,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "1fb16afec366950508da009e92e013c845b6f9872a28b508713672f38d38495c",
+        "first_appearance_bracket": [
+          4095,
+          4125
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.868850+02:00"
+  },
+  {
+    "question_id": 1134,
+    "initial_rank": 21,
+    "initial_score": 95,
+    "question_sha256": "c5f90ea8ef888d79a550d1c4ccc7d143c2ea9d707024d733f15218433ef019f4",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0139.jpg",
+        "images": [
+          {
+            "sha256": "f11fce8109cc7002b248bb32474dc0074e29d00de2091487cecc58f016648d81",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-68-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "У напрямку А або Б.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "У напрямку А, Б або В.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "У напрямку А, Б, В або Г.",
+            "ordinal": 3,
+            "is_correct": true
+          },
+          {
+            "body": "У напрямку Б, В або Г.",
+            "ordinal": 4,
+            "is_correct": false
+          }
+        ],
+        "source_key": "33:68",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1134,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "e8b651705daf3034e00d20569d653aa47c60b72aaec4bd9790fe2729e18c1670",
+        "initial_rank": 21,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 95,
+        "question_text": "У якому з напрямків Вам дозволено рух у зображеній ситуації?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4155,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "c5f90ea8ef888d79a550d1c4ccc7d143c2ea9d707024d733f15218433ef019f4",
+        "first_appearance_bracket": [
+          4125,
+          4155
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.814970+02:00"
+  },
+  {
+    "question_id": 44,
+    "initial_rank": 76,
+    "initial_score": 25,
+    "question_sha256": "bf8c2921d0e527e22737f26a5bcfd53ed0d061cdca6248b0090d53ebe7fb4ec7",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0142.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Транспортних засобів.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Пішоходів і тварин.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Транспортних засобів і пішоходів.",
+            "ordinal": 3,
+            "is_correct": true
+          },
+          {
+            "body": "Варіант 1 та 2.",
+            "ordinal": 4,
+            "is_correct": false
+          }
+        ],
+        "source_key": "1:24",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 44,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "88d3b5a24b5d0fd35caff5efd18e41ee2229a709c194174413dab3109513d5ec",
+        "initial_rank": 76,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 25,
+        "question_text": "Автомобільна дорога призначена для руху:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4215,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "bf8c2921d0e527e22737f26a5bcfd53ed0d061cdca6248b0090d53ebe7fb4ec7",
+        "first_appearance_bracket": [
+          4185,
+          4215
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.870082+02:00"
+  },
+  {
+    "question_id": 987,
+    "initial_rank": 22,
+    "initial_score": 93,
+    "question_sha256": "2c7d8bfedcbad0a7fda38aecbdf8aa8753d533688bbc5cd539f4af3dfc83b457",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0145.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "На кожному транспортному засобі спереду і ззаду встановлюють розпізнавальний знак «Колона».",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "На кожному транспортному засобі вмикається ближнє світло фар.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "На кожному транспортному засобі вмикаються денні ходові вогні або ближнє світло фар.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 2.",
+            "ordinal": 4,
+            "is_correct": true
+          },
+          {
+            "body": "Відповіді 1 і 3.",
+            "ordinal": 5,
+            "is_correct": false
+          }
+        ],
+        "source_key": "25:1",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 987,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "5b871a0714efbd8efd4d5b3bd341d44c8094ca58ebb498fb6594ecf68eac19aa",
+        "initial_rank": 22,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 93,
+        "question_text": "Як позначають транспортні засоби, що рухаються в колоні, якщо їх не супроводжують оперативні транспортні засоби?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4305,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "2c7d8bfedcbad0a7fda38aecbdf8aa8753d533688bbc5cd539f4af3dfc83b457",
+        "first_appearance_bracket": [
+          4275,
+          4305
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.816108+02:00"
+  },
+  {
+    "question_id": 1360,
+    "initial_rank": 77,
+    "initial_score": 24,
+    "question_sha256": "bfe1c03c86bebd9ac148674f8b91627030b51b1f8dbcd3074dc0aa794e796a97",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0145.jpg",
+        "images": [
+          {
+            "sha256": "289ca96390ea97b212f5638d09031964e23ee1a9025867b61db9d6ac984b16e2",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-294-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Знак 1.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Знак 2.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Знак 3.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Усі зображені дорожні знаки.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Знаки 1 і 2.",
+            "ordinal": 5,
+            "is_correct": false
+          }
+        ],
+        "source_key": "33:294",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 1360,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "5245121ab9c148f0ac30ddfd57951806b7a8871b78a9ac8255cb8013f73996dd",
+        "initial_rank": 77,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 24,
+        "question_text": "Вимога якого із зображених знаків зобов'язує водія транспортного засобу обов'язково зупинитися на нерегульованому перехресті або залізничному переїзді?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4305,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "bfe1c03c86bebd9ac148674f8b91627030b51b1f8dbcd3074dc0aa794e796a97",
+        "first_appearance_bracket": [
+          4275,
+          4305
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.870995+02:00"
+  },
+  {
+    "question_id": 1338,
+    "initial_rank": 23,
+    "initial_score": 92,
+    "question_sha256": "016b5c52e7604175a6cd05ce890362c6851de972384be1150b17460a6f1bfe4f",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0152.jpg",
+        "images": [
+          {
+            "sha256": "72e4f5fc04efb623c0a63c121946f451da539b29afbe68d4a43c8b972b985d23",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-272-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "На ділянку дороги від місця встановлення до найближчого перехрестя за ним.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "На перехрещення проїзних частин та інші місця, перед якими встановлено один із цих знаків.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "У населених пунктах, де немає перехресть, – до кінця населеного пункту.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 3.",
+            "ordinal": 4,
+            "is_correct": false
+          }
+        ],
+        "source_key": "33:272",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1338,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "721aeb775c9c224aa9b3b55d827d0c968b862fcb919280f28a7f3ce96173555f",
+        "initial_rank": 23,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 92,
+        "question_text": "Дія зображених дорожніх знаків поширюється:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4365,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "016b5c52e7604175a6cd05ce890362c6851de972384be1150b17460a6f1bfe4f",
+        "first_appearance_bracket": [
+          4335,
+          4365
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.817069+02:00"
+  },
+  {
+    "question_id": 1484,
+    "initial_rank": 78,
+    "initial_score": 23,
+    "question_sha256": "e2b515d4389a1896f6dc07825b0c726a74dc2b2fd087b7843dff9baf72ed8cee",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0153.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Відстань, пройдена транспортним засобом з моменту виявлення водієм небезпеки до повної зупинки.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Відстань, пройдена транспортним засобом з моменту початку спрацьовування гальмівного приводу до повної зупинки.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Відстань, що відповідає гальмівному шляху, визначеному технічною характеристикою даного транспортного засобу.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "35:26",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 1484,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "771c4fa794e6fe4721dc019db3e88b83c308b4940db980620f943ec652ebf9b5",
+        "initial_rank": 78,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 23,
+        "question_text": "Що мається на увазі під зупинним шляхом?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4575,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "e2b515d4389a1896f6dc07825b0c726a74dc2b2fd087b7843dff9baf72ed8cee",
+        "first_appearance_bracket": [
+          4545,
+          4575
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.871918+02:00"
+  },
+  {
+    "question_id": 58,
+    "initial_rank": 24,
+    "initial_score": 91,
+    "question_sha256": "1e61071f00abdd0f869d688bc035e5d6655e7991e102560d49e7c6a4924c5d49",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0154.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку. Однакове формулювання, але точний набір і порядок варіантів кадру відповідає 1:38.",
+        "options": [
+          {
+            "body": "Рейкових транспортних засобів.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Нерейкових транспортних засобів.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "Відповіді 1 і 2.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "1:38",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 58,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "fbc4cb2b44fbda03324e38279d6a0698114ba4773b8ee0c038497a0eb7be2786",
+        "initial_rank": 24,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 91,
+        "question_text": "Для руху яких транспортних засобів призначена проїзна частина?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4605,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "1e61071f00abdd0f869d688bc035e5d6655e7991e102560d49e7c6a4924c5d49",
+        "first_appearance_bracket": [
+          4575,
+          4605
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.818002+02:00"
+  },
+  {
+    "question_id": 487,
+    "initial_rank": 25,
+    "initial_score": 90,
+    "question_sha256": "36a0f0a47694dfb597e4e732d48a444c0f474db2ad3f3afc6197a5541a068852",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0158.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Для повороту ліворуч або розвороту.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Якщо праві смуги зайняті, а також для зупинки або стоянки на лівому боці дороги з одностороннім рухом поза населеними пунктами, якщо це не суперечить правилам зупинки (стоянки).",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Якщо праві смуги зайняті, а також для зупинки або стоянки на лівому боці дороги з одностороннім рухом у населених пунктах, якщо це не суперечить правилам зупинки (стоянки).",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 2.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 3.",
+            "ordinal": 5,
+            "is_correct": true
+          }
+        ],
+        "source_key": "11:36",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 487,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "f316d455a3466a52ee61fbb79fc6e9b46a84b5f5a6b5db33a6993cc899ada7e9",
+        "initial_rank": 25,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 90,
+        "question_text": "Коли дозволено виїжджати на крайню ліву смугу на дорогах, що мають дві смуги і більше для руху в одному напрямку?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4725,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "36a0f0a47694dfb597e4e732d48a444c0f474db2ad3f3afc6197a5541a068852",
+        "first_appearance_bracket": [
+          4695,
+          4725
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.819002+02:00"
+  },
+  {
+    "question_id": 21,
+    "initial_rank": 79,
+    "initial_score": 21,
+    "question_sha256": "48d216633fb41d9f9702eb2582fc8a87e2319a999bb27a27038e54e707f48d99",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0160.jpg",
+        "images": [
+          {
+            "sha256": "c4fcf8f9826c99cfe92017c537f4b7ae3220a51cb46da430fea491265e36b197",
+            "local_path": "database/generated/section-1/assets/1-1-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Спеціально виділеним вимощенням трамвайної лінії.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Дорожньої розміткою.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді, зазначені в пунктах 1 та 2.",
+            "ordinal": 3,
+            "is_correct": true
+          }
+        ],
+        "source_key": "1:1",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 21,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "5288da7fc18b2288c3a4487578b359bbd875e77725783f52db80535fc5d03cc3",
+        "initial_rank": 79,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 21,
+        "question_text": "Трамвайна колія – елемент дороги, призначений для руху рейкових транспортних засобів, який обмежується по ширині:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4785,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "48d216633fb41d9f9702eb2582fc8a87e2319a999bb27a27038e54e707f48d99",
+        "first_appearance_bracket": [
+          4755,
+          4785
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.872819+02:00"
+  },
+  {
+    "question_id": 424,
+    "initial_rank": 26,
+    "initial_score": 88,
+    "question_sha256": "13ee90970c580d2d1440bd1deb6b9923bfb3ac8f7719b5f69c892d303f2a5e14",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0166.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "На перехрестях.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "На ділянках доріг з обмеженою оглядовістю чи недостатньою видимістю.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Під шляхопроводами та естакадами.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1, 2 і 3.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 2.",
+            "ordinal": 5,
+            "is_correct": true
+          }
+        ],
+        "source_key": "10:49",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 424,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "93b39dc8af982dd4eeaaf8a0c430d656ca12041f982134226ae998e7d304a35e",
+        "initial_rank": 26,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 88,
+        "question_text": "У яких місцях заборонено рух заднім ходом?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 4875,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "13ee90970c580d2d1440bd1deb6b9923bfb3ac8f7719b5f69c892d303f2a5e14",
+        "first_appearance_bracket": [
+          4845,
+          4875
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.820115+02:00"
+  },
+  {
+    "question_id": 886,
+    "initial_rank": 2,
+    "initial_score": 119,
+    "question_sha256": "8091d11a561696757856207d8ceb20a6f3aa323babbb34c05510d58c1ae42f62",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0021.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Задній протитуманний ліхтар та аварійна світлова сигналізація.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Габаритні ліхтарі та аварійна світлова сигналізація.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "Аварійна світлова сигналізація.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "19:16",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 886,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "6b27ee755cd3df983fd8b7df3f95d1982de3334e28a31594da482c7669b2d0de",
+        "initial_rank": 2,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 119,
+        "question_text": "Які зовнішні світлові пристрої повинні бути обов'язково ввімкнені під час руху на транспортному засобі, що буксирується, у темний час доби і в умовах недостатньої видимості?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 525,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "8091d11a561696757856207d8ceb20a6f3aa323babbb34c05510d58c1ae42f62",
+        "first_appearance_bracket": [
+          495,
+          525
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.782010+02:00"
+  },
+  {
+    "question_id": 1157,
+    "initial_rank": 27,
+    "initial_score": 87,
+    "question_sha256": "2c7af349824ca3ae9a0d90178741b218ff8dc784c8ee2831dc071af1c49b5eec",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0170.jpg",
+        "images": [
+          {
+            "sha256": "399bbb044750038967173fe9a5908eac7838190e11c904ffc54871084ce1f01f",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-91-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "На всі вантажні автомобілі.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "На вантажні автомобілі, в тому числі з причепами, дозволеною максимальною масою до 3,5 т.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "На вантажні автомобілі, в тому числі з причепами, дозволеною максимальною масою понад 3,5 т.",
+            "ordinal": 3,
+            "is_correct": true
+          },
+          {
+            "body": "На вантажні автомобілі, що перевозять небезпечні вантажі.",
+            "ordinal": 4,
+            "is_correct": false
+          }
+        ],
+        "source_key": "33:91",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1157,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "8c1ff248c30015236956acfb86062777018b195718b23dcac3eb457d47910f81",
+        "initial_rank": 27,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 87,
+        "question_text": "Дія зображеної таблички поширюється:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 5085,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "2c7af349824ca3ae9a0d90178741b218ff8dc784c8ee2831dc071af1c49b5eec",
+        "first_appearance_bracket": [
+          5055,
+          5085
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.821152+02:00"
+  },
+  {
+    "question_id": 357,
+    "initial_rank": 28,
+    "initial_score": 86,
+    "question_sha256": "1a832a13b5541d64a277a81c28a0e00eb6ecaa33774e969bcb48d3d4238b954f",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0174.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Сигнал подається круговим обертанням правої або лівої руки, витягнутої вбік.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Сигнал подається лівою або правою рукою, піднятою вгору.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "Сигнал подається круговим обертанням правої або лівої руки, піднятою вгору.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "9:42",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 357,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "2a84358dd2f2ec286c3f8a0f66f8bd9322bde42d06397b46c56bc2e4d296f631",
+        "initial_rank": 28,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 86,
+        "question_text": "Які сигнали повинен подавати водій у разі відсутності або несправності сигналів гальмування?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 5205,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "1a832a13b5541d64a277a81c28a0e00eb6ecaa33774e969bcb48d3d4238b954f",
+        "first_appearance_bracket": [
+          5175,
+          5205
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.822089+02:00"
+  },
+  {
+    "question_id": 354,
+    "initial_rank": 29,
+    "initial_score": 85,
+    "question_sha256": "bb46cc2570e2ad971996a06dc2e9a3924c92a2a762b087317c965c1f55fc43db",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0177.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Безпосередньо перед початком виконання маневру.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Відразу після завершення маневру.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Під час виконання маневру.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "9:39",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 354,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "e6eb7a4cfc593d66f564bad7fbb309a39814e2478693415fa9146efd652135b6",
+        "initial_rank": 29,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 85,
+        "question_text": "Коли водієві необхідно припинити подавання сигналу рукою?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 5235,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "bb46cc2570e2ad971996a06dc2e9a3924c92a2a762b087317c965c1f55fc43db",
+        "first_appearance_bracket": [
+          5205,
+          5235
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.823005+02:00"
+  },
+  {
+    "question_id": 142,
+    "initial_rank": 80,
+    "initial_score": 20,
+    "question_sha256": "60bed16dd8b70798e74965470398e33af2326aec65c9cbed7226897a302bf359",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0176.jpg",
+        "images": [
+          {
+            "sha256": "09af5f37aedd50cb2eafffca042e579c08252425fcda5fd51d20d069366c2c7d",
+            "local_path": "database/generated/sections-2-3/verified/section-3/assets/3-6-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Зупинитися біля правого краю проїзної частини (на правому узбіччі).",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Звільнити займану смугу руху.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Дати йому дорогу і забезпечити безперешкодний проїзд зазначеного транспортного засобу.",
+            "ordinal": 3,
+            "is_correct": true
+          }
+        ],
+        "source_key": "3:6",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 142,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "951233d8ba39c7bbd462b78f96586d26b850f9519552838a8be9e8e363972906",
+        "initial_rank": 80,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 20,
+        "question_text": "Як вчинити водієві транспортного засобу, до якого ззаду наближається автомобіль з увімкненим проблисковим маячком синього кольору та (або) звуковим сигналом?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 5265,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "60bed16dd8b70798e74965470398e33af2326aec65c9cbed7226897a302bf359",
+        "first_appearance_bracket": [
+          5235,
+          5265
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.873755+02:00"
+  },
+  {
+    "question_id": 50,
+    "initial_rank": 30,
+    "initial_score": 83,
+    "question_sha256": "50931a49583a30b672ff78b202cb1d3103ff474d18cff9d0436d3db9570b02a6",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0178.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Особам, які рухаються із швидкістю пішохода в кріслах колісних.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Особам, які везуть візок, якщо немає тротуару або пішохідної доріжки.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Велосипедистам.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Пішоходам.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Усім переліченим учасникам дорожнього руху.",
+            "ordinal": 5,
+            "is_correct": true
+          }
+        ],
+        "source_key": "1:30",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 50,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "518df9269ea04266e4edd51ef0dcc37a95f4d72c3a3d758b34234a7a91235903",
+        "initial_rank": 30,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 83,
+        "question_text": "Велосипедною доріжкою дозволяється рух:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 5325,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "50931a49583a30b672ff78b202cb1d3103ff474d18cff9d0436d3db9570b02a6",
+        "first_appearance_bracket": [
+          5295,
+          5325
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.823916+02:00"
+  },
+  {
+    "question_id": 1140,
+    "initial_rank": 31,
+    "initial_score": 82,
+    "question_sha256": "7af9da7b9e39d19c2d3e141f1426c4976dcef792f7964863d0a5159b7f2890e4",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0186.jpg",
+        "images": [
+          {
+            "sha256": "a88226cdd803e10588bf6f8e2ecd944bb73eae00e811c7a9d2ee5113a0ce6aa5",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-74-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "У напрямку Б.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "У напрямках А і Б.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "У напрямку Б, В або Г.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "У напрямках В і Г.",
+            "ordinal": 4,
+            "is_correct": false
+          }
+        ],
+        "source_key": "33:74",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1140,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "c4013c49a288d16bc5fb813b66140fb8e39fc354f7bbb12f48cb930106e19ab8",
+        "initial_rank": 31,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 82,
+        "question_text": "У якому напрямку водієві зеленого автомобіля дозволено рух у зображеній ситуації?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 5565,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "7af9da7b9e39d19c2d3e141f1426c4976dcef792f7964863d0a5159b7f2890e4",
+        "first_appearance_bracket": [
+          5535,
+          5565
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.825083+02:00"
+  },
+  {
+    "question_id": 144,
+    "initial_rank": 32,
+    "initial_score": 81,
+    "question_sha256": "403b73eeccd6659459f47542143bef0ae638931cf5ec54048fb2271d804dd095",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0193.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Заборонено.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Дозволено.",
+            "ordinal": 2,
+            "is_correct": true
+          }
+        ],
+        "source_key": "3:8",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 144,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "30d6e21eafa0b6fe05aab4b89f09c8908493b2c8a7903da90d428726a30a3314",
+        "initial_rank": 32,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 81,
+        "question_text": "Чи дозволено Вам виконати обгін одиночного транспортного засобу, що рухається з увімкненим синім проблисковим маячком?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 5775,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "403b73eeccd6659459f47542143bef0ae638931cf5ec54048fb2271d804dd095",
+        "first_appearance_bracket": [
+          5745,
+          5775
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.826079+02:00"
+  },
+  {
+    "question_id": 1179,
+    "initial_rank": 33,
+    "initial_score": 79,
+    "question_sha256": "fc2c598f78782e534505b97643523916b4e9cce5bf4cb02077c05aa51d544534",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0205.jpg",
+        "images": [
+          {
+            "sha256": "dcb269869797852dba4049c1be64493b1a2aabef2be39abd05b657ec8015d21f",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-113-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Встановлюються перед перехрестями.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Інформують про кількість смуг попутного напрямку.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Інформують про кількість смуг на проїзній частині.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Вказують дозволений рух по смугах.",
+            "ordinal": 4,
+            "is_correct": true
+          }
+        ],
+        "source_key": "33:113",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1179,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "ae45129fa73d23aeef7710f9d12ab805d170c5f53e6d94ec7a6b8450fd138d31",
+        "initial_rank": 33,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 79,
+        "question_text": "Що спільного у цих двох дорожніх знаків?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 6045,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "fc2c598f78782e534505b97643523916b4e9cce5bf4cb02077c05aa51d544534",
+        "first_appearance_bracket": [
+          6015,
+          6045
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.827100+02:00"
+  },
+  {
+    "question_id": 1690,
+    "initial_rank": 67,
+    "initial_score": 36,
+    "question_sha256": "6fcbf1bceb2d5dde7803c83255dad789f561ecb855c858c9b05f6ff24dffb8f0",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/ALSfH0pr2dI/frame-0025.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Збільшити тиск кровоспинного джгута та/або накласти ще один кровоспинний джгут вище від першого.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Затиснути рану руками і тримати до приїзду бригади екстреної (швидкої) медичної допомоги або виконати тампонування рани.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Обидва варіанти правильні.",
+            "ordinal": 3,
+            "is_correct": true
+          }
+        ],
+        "source_key": "37:53",
+        "source_url": "https://www.youtube.com/watch?v=ALSfH0pr2dI",
+        "youtube_id": "ALSfH0pr2dI",
+        "question_id": 1690,
+        "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+        "frame_sha256": "88b29a1ba7c5d5140fcffd6784425755179e4157b425611e5410d3d348141cb8",
+        "initial_rank": 67,
+        "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+        "initial_score": 36,
+        "question_text": "Що слід зробити, якщо після накладання кровоспинного джгута кровотеча з рани на кінцівці постраждалого не спинилася?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 645,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "6fcbf1bceb2d5dde7803c83255dad789f561ecb855c858c9b05f6ff24dffb8f0",
+        "first_appearance_bracket": [
+          615,
+          645
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.861168+02:00"
+  },
+  {
+    "question_id": 145,
+    "initial_rank": 34,
+    "initial_score": 78,
+    "question_sha256": "b3a80f3edc6cf65a7cc1f5cf6abdf764f9f6202c970399355a74300926866a2d",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0208.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Синій проблисковий маячок.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Синій і зелений проблискові маячки.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Зелений проблисковий маячок.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 2 і 3.",
+            "ordinal": 4,
+            "is_correct": true
+          },
+          {
+            "body": "Відповіді 1, 2 і 3.",
+            "ordinal": 5,
+            "is_correct": false
+          }
+        ],
+        "source_key": "3:9",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 145,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "43daf8c1784364c2aad1dd10917cb7c0c93816cfd9b708981fc8982936ac7e21",
+        "initial_rank": 34,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 78,
+        "question_text": "Який проблисковий маячок повинен бути увімкнений на транспортному засобі, що замикає колону, якщо на транспортному засобі, що рухається попереду колони, увімкнено проблискові маячки червоного та синього кольору?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 6225,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "b3a80f3edc6cf65a7cc1f5cf6abdf764f9f6202c970399355a74300926866a2d",
+        "first_appearance_bracket": [
+          6195,
+          6225
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.828047+02:00"
+  },
+  {
+    "question_id": 992,
+    "initial_rank": 35,
+    "initial_score": 77,
+    "question_sha256": "6a0e595f7dbd10e6a4761585d27cc9a5e474717ff3bcdcc8f113c854c5d9e150",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0212.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Протитуманні фари.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Ближнє світло фар.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Аварійна світлова сигналізація.",
+            "ordinal": 3,
+            "is_correct": true
+          },
+          {
+            "body": "Проблискові маячки оранжевого кольору.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 3 і 4.",
+            "ordinal": 5,
+            "is_correct": false
+          }
+        ],
+        "source_key": "25:6",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 992,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "44b7ef3c0dfa0a89d1697f0a45fb3ba01366d6e9732f783235fe4d3622dbd47e",
+        "initial_rank": 35,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 77,
+        "question_text": "Під час зупинки колони на дорозі на всіх транспортних засобах колони вмикаються:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 6345,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "6a0e595f7dbd10e6a4761585d27cc9a5e474717ff3bcdcc8f113c854c5d9e150",
+        "first_appearance_bracket": [
+          6315,
+          6345
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.829164+02:00"
+  },
+  {
+    "question_id": 68,
+    "initial_rank": 36,
+    "initial_score": 76,
+    "question_sha256": "d428ec467ede91727536fe7761f431230a44b6266bfad55225de47e98d83be12",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0214.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Геометричними параметрами дороги.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Придорожніми інженерними спорудами, насадженнями та іншими об’єктами, а також транспортними засобами.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Погоднимиявищами, такими як дощ, снігопад, туман і тощо",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1, 2.",
+            "ordinal": 4,
+            "is_correct": true
+          }
+        ],
+        "source_key": "1:48",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 68,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "83161322ca485712ead1d89386321a28ccba6320289674761974f99e33e0e19e",
+        "initial_rank": 36,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 76,
+        "question_text": "Обмежена оглядовість – це видимість дороги в напрямку руху, яка обмежена:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 6405,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "d428ec467ede91727536fe7761f431230a44b6266bfad55225de47e98d83be12",
+        "first_appearance_bracket": [
+          6375,
+          6405
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.830121+02:00"
+  },
+  {
+    "question_id": 1376,
+    "initial_rank": 37,
+    "initial_score": 74,
+    "question_sha256": "d25159367ee22d33a9fddfd966e288a7221b486a9f01d17450a196215342feb7",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0216.jpg",
+        "images": [
+          {
+            "sha256": "339b7b7c33aeaf69bf87d30dbadc920cb6a3890a20543b2122b5411301cce17b",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-310-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Знак 1.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Знак 2.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Обидва знаки.",
+            "ordinal": 3,
+            "is_correct": true
+          }
+        ],
+        "source_key": "33:310",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1376,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "037710f21458c29947dcc8c91b369035a6d9ff31a2c0600d2498ea1330560a81",
+        "initial_rank": 37,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 74,
+        "question_text": "Який із зображених знаків зобов'язує дати дорогу транспортним засобам, що рухаються по дорозі, яка перетинається, на нерегульованих перехрестях?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 6465,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "d25159367ee22d33a9fddfd966e288a7221b486a9f01d17450a196215342feb7",
+        "first_appearance_bracket": [
+          6435,
+          6465
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.831377+02:00"
+  },
+  {
+    "question_id": 1483,
+    "initial_rank": 38,
+    "initial_score": 73,
+    "question_sha256": "d05a88022e4e35bc35a58bab3bcc3710b69a894aa64072213d240a8e442cf446",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0222.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Більшою, ніж насправді.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Меншою, ніж насправді.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Такою, що відповідає дійсності.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "35:25",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1483,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "fec03e739a0cd1e00c1b6388643404d53a767296cab7577a6a74a660daf9d5c8",
+        "initial_rank": 38,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 73,
+        "question_text": "Під час руху в умовах туману відстань до предметів видається:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 6615,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "d05a88022e4e35bc35a58bab3bcc3710b69a894aa64072213d240a8e442cf446",
+        "first_appearance_bracket": [
+          6585,
+          6615
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.832404+02:00"
+  },
+  {
+    "question_id": 520,
+    "initial_rank": 39,
+    "initial_score": 72,
+    "question_sha256": "8aa6ada6db311da6b851c4ef84e523535da7df23a7b7a390a8f7a8c13e013e5e",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0224.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "За умови встановлення відповідних дорожніх знаків.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "За узгодженим рішенням власників доріг або органів, яким передано право на утримання таких доріг, у разі створення умов, що дають можливість рухатися з більш високою швидкістю.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 2.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "12:30",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 520,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "8edb7299afb621286cc6d062f9f656417087447620880a08219a7e8ab7b3a9a4",
+        "initial_rank": 39,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 72,
+        "question_text": "За яких умов дозволена максимальна швидкість руху на дорозі може бути збільшена?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 6705,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "8aa6ada6db311da6b851c4ef84e523535da7df23a7b7a390a8f7a8c13e013e5e",
+        "first_appearance_bracket": [
+          6675,
+          6705
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.833296+02:00"
+  },
+  {
+    "question_id": 1694,
+    "initial_rank": 40,
+    "initial_score": 71,
+    "question_sha256": "9b33b28dd86fbebc3a68dd5b83ebf2e74b56af35bc3debc84f0f7681c2ec95c4",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0228.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Обмежити рухи постраждалого в ділянці шийного відділу хребта.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Вкрити постраждалого термопокривалом / ковдрою.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Здійснювати фіксацію шийного відділу хребта за допомогою шийного коміра.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "37:57",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1694,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "9f2559f4cc7a9f10ef6b9a9653a193696fd9eddc2490b370b9e0b3239bdf16c6",
+        "initial_rank": 40,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 71,
+        "question_text": "Що потрібно насамперед зробити під час надання домедичної допомоги постраждалому в ДТП у разі підозри в нього травми голови до приїзду бригади екстреної (швидкої) медичної допомоги?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 6765,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "9b33b28dd86fbebc3a68dd5b83ebf2e74b56af35bc3debc84f0f7681c2ec95c4",
+        "first_appearance_bracket": [
+          6735,
+          6765
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.834235+02:00"
+  },
+  {
+    "question_id": 64,
+    "initial_rank": 41,
+    "initial_score": 69,
+    "question_sha256": "6e0f95beaf2361c2b3d3373a9e2271a7f105816e91a9ca0c035408bbb6d9d249",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0231.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Маса спорядженого транспортного засобу з вантажем, водієм і пасажирами, що встановлена технічною характеристикою транспортного засобу як максимально допустима.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Вага транспортного засобу з вантажем, водієм і пасажирами, встановлена технічною характеристикою на даний транспортний засіб підприємством-виробником, яка не повинна перевищувати 3500 кг.",
+            "ordinal": 2,
+            "is_correct": false
+          }
+        ],
+        "source_key": "1:44",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 64,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "8d18d5d5703119ac19e0d99e8ab37020881cdce95307d0dfa706fd500b7bbb03",
+        "initial_rank": 41,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 69,
+        "question_text": "Дозволеною максимальною масою вважається:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 6915,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "6e0f95beaf2361c2b3d3373a9e2271a7f105816e91a9ca0c035408bbb6d9d249",
+        "first_appearance_bracket": [
+          6885,
+          6915
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.835168+02:00"
+  },
+  {
+    "question_id": 1004,
+    "initial_rank": 42,
+    "initial_score": 68,
+    "question_sha256": "fc15ae1fa9325b5426ac1aeb5a95ba9805f602dfb07552cfd2a96bac5fbe1c29",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0232.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Тільки по тротуарах.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "По тротуарах і по проїжджій частині.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "По тротуарах і по проїжджій частині в разі відсутності тротуарів.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "26:10",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1004,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "1e6189f83c919de4a086588f882348b1a1d37cafa54ea3469cea304d1db70a8c",
+        "initial_rank": 42,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 68,
+        "question_text": "Де дозволено рухатися пішоходам у житлових і пішохідних зонах?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 6945,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "fc15ae1fa9325b5426ac1aeb5a95ba9805f602dfb07552cfd2a96bac5fbe1c29",
+        "first_appearance_bracket": [
+          6915,
+          6945
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.836065+02:00"
+  },
+  {
+    "question_id": 988,
+    "initial_rank": 43,
+    "initial_score": 67,
+    "question_sha256": "8efff08360860e187a1ac950a241167ff251699117a650cfd7bbf7a44beb1f06",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0234.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "На кожному транспортному засобі в обов'язковому порядку встановлюється розпізнавальний знак «Колона».",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "На кожному транспортному засобі вмикається ближнє світло фар.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "На кожному транспортному засобі вмикаються денні ходові вогні або ближнє світло фар.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 2.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 3.",
+            "ordinal": 5,
+            "is_correct": false
+          }
+        ],
+        "source_key": "25:2",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 988,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "d9d8ce66a8ad8d699ca5f787d55aa10bedfb64b180e8a6b7fb35da02dcd015a1",
+        "initial_rank": 43,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 67,
+        "question_text": "Як позначають транспортні засоби, що рухаються в колоні, яку супроводжують оперативні транспортні засоби з увімкненими червоним, синім і червоним, зеленим або синім і зеленим проблисковими маячками та (або) спеціальними звуковими сигналами?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7005,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "8efff08360860e187a1ac950a241167ff251699117a650cfd7bbf7a44beb1f06",
+        "first_appearance_bracket": [
+          6975,
+          7005
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.836959+02:00"
+  },
+  {
+    "question_id": 1630,
+    "initial_rank": 44,
+    "initial_score": 66,
+    "question_sha256": "60d1e9ba17246e78f81faaf6f4b0fadcccb103208045528ad5e62551114d8a80",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0236.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Тільки суд.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Тільки вищестоящий орган (вища посадова особа) щодо органу, який застосував ці заходи.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Органи, зазначені у відповідях 1 і 2.",
+            "ordinal": 3,
+            "is_correct": true
+          }
+        ],
+        "source_key": "36:1",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1630,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "1cac964591f53621c3010e43d54ce194cb644175daf40358c4a11c20ad606d6c",
+        "initial_rank": 44,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 66,
+        "question_text": "Який орган має право розглядати оскарження адміністративного затримання, особистого огляду, огляду речей, огляду, а також вилучення речей і документів, у тому числі посвідчення водія?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7065,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "60d1e9ba17246e78f81faaf6f4b0fadcccb103208045528ad5e62551114d8a80",
+        "first_appearance_bracket": [
+          7035,
+          7065
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.837999+02:00"
+  },
+  {
+    "question_id": 331,
+    "initial_rank": 45,
+    "initial_score": 64,
+    "question_sha256": "d1dbd19fdb06d6b636180a39422fa4311c7beb340405aed223fd5308b9bb1a16",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0239.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Встановити знак аварійної зупинки або миготливий червоний ліхтар на відстані від транспортного засобу, встановленій Правилами дорожнього руху.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Увімкнути габаритні ліхтарі разом з аварійною сигналізацією.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Увімкнути аварійну сигналізацію.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 2.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 3.",
+            "ordinal": 5,
+            "is_correct": true
+          }
+        ],
+        "source_key": "9:16",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 331,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "baa95c8d0178816510f5ed3a81856300c43fc572baa2837454ea8b53bb7a677a",
+        "initial_rank": 45,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 64,
+        "question_text": "Як водій повинен позначити транспортний засіб під час вимушеної зупинки в місці з обмеженою оглядовістю (менше ніж 100 м в одному напрямку)?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7095,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "d1dbd19fdb06d6b636180a39422fa4311c7beb340405aed223fd5308b9bb1a16",
+        "first_appearance_bracket": [
+          7065,
+          7095
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.839182+02:00"
+  },
+  {
+    "question_id": 991,
+    "initial_rank": 46,
+    "initial_score": 63,
+    "question_sha256": "547af7667b92f03e626c2f36276aa2afe9a81c1ab5b4eb7d153c1e4cc5451109",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0248.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Рухатися лише в один ряд якнайближче до правого краю проїзної частини.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Рухатися зі швидкістю не більше ніж 50 км/год.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Повинна бути розділена на групи до п'яти транспортних засобів у кожній, дистанція між групами повинна бути достатньою для виконання обгону.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1, 2 і 3.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 3.",
+            "ordinal": 5,
+            "is_correct": true
+          }
+        ],
+        "source_key": "25:5",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 991,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "142899e9ee539ba17d8b6929e99fe74e589d0306e815f180bb1a67caa02372e1",
+        "initial_rank": 46,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 63,
+        "question_text": "Як повинна рухатися колона, яку не супроводжують оперативні транспортні засоби, щоб не створювати перешкод транспортним засобам, що обганяють?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7215,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "547af7667b92f03e626c2f36276aa2afe9a81c1ab5b4eb7d153c1e4cc5451109",
+        "first_appearance_bracket": [
+          7185,
+          7215
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.840268+02:00"
+  },
+  {
+    "question_id": 222,
+    "initial_rank": 47,
+    "initial_score": 62,
+    "question_sha256": "2876c895d79cedef89dd5f731bda6bb0fc879ec7ff4f1652f2abff5520ccb2d3",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0250.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Дозволено в разі достатньої кількості погоничів, але не менш ніж трьох.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Заборонено.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "Дозволено по дорогах без покриття.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "7:6",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 222,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "17fe5e0f6adb04df052283653f59a6e03dc7c5e3c2b85ebe456b42550c372446",
+        "initial_rank": 47,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 62,
+        "question_text": "Чи дозволено переганяти стадо тварин по дорозі в темну пору доби?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7485,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "2876c895d79cedef89dd5f731bda6bb0fc879ec7ff4f1652f2abff5520ccb2d3",
+        "first_appearance_bracket": [
+          7455,
+          7485
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.841189+02:00"
+  },
+  {
+    "question_id": 152,
+    "initial_rank": 48,
+    "initial_score": 61,
+    "question_sha256": "c098fed95ef159b99dfa08f4f325b3b2c7c1806c0aece613d5ea9dd3fecd42f7",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0251.jpg",
+        "images": [
+          {
+            "sha256": "f1d168543c38a6bc39474c455a2d7a3f63eec4dc190f67cc86847c945eb76549",
+            "local_path": "database/generated/sections-2-3/verified/section-3/assets/3-16-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Так.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Ні.",
+            "ordinal": 2,
+            "is_correct": true
+          }
+        ],
+        "source_key": "3:16",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 152,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "af6e3277c251200a0ce5a73017c7c7522b7d95ac56cd6afe57712865737ae329",
+        "initial_rank": 48,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 61,
+        "question_text": "Чи надає перевагу в русі ввімкнення проблискового маячка оранжевого кольору на транспортних засобах дорожньо-експлуатаційної служби під час виконання роботи?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7515,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "c098fed95ef159b99dfa08f4f325b3b2c7c1806c0aece613d5ea9dd3fecd42f7",
+        "first_appearance_bracket": [
+          7485,
+          7515
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.842119+02:00"
+  },
+  {
+    "question_id": 1405,
+    "initial_rank": 49,
+    "initial_score": 59,
+    "question_sha256": "ce1393c1766a2d3c97b9b50ea5542adbf72091a73ae590cbc324ebe261b8cca3",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0252.jpg",
+        "images": [
+          {
+            "sha256": "900da304b4e28d36a03d70eb46e68adba9a52bf51f23c7d6fbd95d682ad9340d",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-339-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Діагональний пішохідний перехід.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Підземний пішохідний перехід.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Пішохідну доріжку.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "33:339",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1405,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "d1f6a5e9ea5b57e6e1bb060761e4c643fa98c4eb67d61011d98734d0c34e4794",
+        "initial_rank": 49,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 59,
+        "question_text": "Вказаний дорожній знак позначає:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7545,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "ce1393c1766a2d3c97b9b50ea5542adbf72091a73ae590cbc324ebe261b8cca3",
+        "first_appearance_bracket": [
+          7515,
+          7545
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.843103+02:00"
+  },
+  {
+    "question_id": 1449,
+    "initial_rank": 50,
+    "initial_score": 58,
+    "question_sha256": "d8e1d103c40f7bde9beac884e6998b05e4d14fcb50e556e615b2d7b5383f7552",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0253.jpg",
+        "images": [
+          {
+            "sha256": "6c28f14ed801449dc2e98f3e2372a19ac20241c4a57d563a759996d743921a7a",
+            "local_path": "database/generated/full-bank/sections/section-34/assets/34-26-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Дозволено, якщо швидкість вантажного автомобіля менш ніж 30 км/год.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Дозволено, якщо при цьому не буде створено перешкод руху маршрутних транспортних засобів.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Заборонено.",
+            "ordinal": 3,
+            "is_correct": true
+          }
+        ],
+        "source_key": "34:26",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1449,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "67ffae7f1df989e58ac453cf7cf2d4a38db43db235a71c5f9db8501e18f618a0",
+        "initial_rank": 50,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 58,
+        "question_text": "Чи дозволено Вам у легковому автомобілі продовжити рух по правій смузі?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7575,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "d8e1d103c40f7bde9beac884e6998b05e4d14fcb50e556e615b2d7b5383f7552",
+        "first_appearance_bracket": [
+          7545,
+          7575
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.844139+02:00"
+  },
+  {
+    "question_id": 356,
+    "initial_rank": 51,
+    "initial_score": 57,
+    "question_sha256": "a6903d2fbcfc5feabcfc2fcbcf2503ebcf0f474437c84233668751635d06412c",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0254.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Не менше ніж за 150–300 м.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Не менше ніж за 50–100 м.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Не менше ніж за 150–200 м.",
+            "ordinal": 3,
+            "is_correct": true
+          }
+        ],
+        "source_key": "9:41",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 356,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "f32a434e7d5ddbc255fab494331db1d9e1ecf6868ffe86461dd12d8e836c34d6",
+        "initial_rank": 51,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 57,
+        "question_text": "На якій відстані до початку маневру подається сигнал покажчиками повороту або рукою поза населеним пунктом?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7605,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "a6903d2fbcfc5feabcfc2fcbcf2503ebcf0f474437c84233668751635d06412c",
+        "first_appearance_bracket": [
+          7575,
+          7605
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.845044+02:00"
+  },
+  {
+    "question_id": 445,
+    "initial_rank": 52,
+    "initial_score": 55,
+    "question_sha256": "d5dd4acd3a7406b7c52096c105f3b9de2cfce46fe17db8025022518a714edef9",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0255.jpg",
+        "images": [
+          {
+            "sha256": "cf84a850d712cba605ac23a0bd145efa61ab4f4babe9a088f2a7a90c09f076c2",
+            "local_path": "database/generated/full-bank/sections/section-10/assets/10-70-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Якщо поруч немає транспортних засобів.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Якщо тунель добре освітлений, а його ширина дозволяє розвернутись швидко та безпечно.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Розворот у тунелі заборонений.",
+            "ordinal": 3,
+            "is_correct": true
+          }
+        ],
+        "source_key": "10:70",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 445,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "84e4038c80037489ccb72afd4a54f0033c4effd26b50a08b59929e773329ead1",
+        "initial_rank": 52,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 55,
+        "question_text": "У якому випадку дозволено виконати розворот під час руху тунелем?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7635,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "d5dd4acd3a7406b7c52096c105f3b9de2cfce46fe17db8025022518a714edef9",
+        "first_appearance_bracket": [
+          7605,
+          7635
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.845968+02:00"
+  },
+  {
+    "question_id": 589,
+    "initial_rank": 53,
+    "initial_score": 54,
+    "question_sha256": "df4f1d0eb99678e9dbb6d2ea02af4fd35348e04ce6359706fb00da9cf0a49789",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0256.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Дозволено, якщо видимість у напрямку руху понад 300 м.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Заборонено.",
+            "ordinal": 2,
+            "is_correct": false
+          }
+        ],
+        "source_key": "14:45",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 589,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "9864f64e2196ebe573988e61e3f96c541f7ec4f2a9d3d2f0def06be61e6ff768",
+        "initial_rank": 53,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 54,
+        "question_text": "Чи дозволено водієві виконати обгін під час руху в умовах туману?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7665,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "df4f1d0eb99678e9dbb6d2ea02af4fd35348e04ce6359706fb00da9cf0a49789",
+        "first_appearance_bracket": [
+          7635,
+          7665
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.847093+02:00"
+  },
+  {
+    "question_id": 661,
+    "initial_rank": 54,
+    "initial_score": 53,
+    "question_sha256": "1a8bfbcbdf6832106d15b6f621de966f09f234c629b653146eff035825d76089",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0258.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "У місцях, де транспортний засіб, що стоїть, унеможливить рух інших транспортних засобів.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "У місцях, де транспортний засіб, що стоїть, створить перешкоду для руху пішоходів.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "На газонах.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 2.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1, 2 і 3.",
+            "ordinal": 5,
+            "is_correct": true
+          }
+        ],
+        "source_key": "15:61",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 661,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "c69fc17abc56cd0130c026c3f1b86c5ef99b79dfa6101d81e46d4079baf0cff6",
+        "initial_rank": 54,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 53,
+        "question_text": "У яких місцях заборонено стоянку транспортних засобів?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7725,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "1a8bfbcbdf6832106d15b6f621de966f09f234c629b653146eff035825d76089",
+        "first_appearance_bracket": [
+          7695,
+          7725
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.848231+02:00"
+  },
+  {
+    "question_id": 258,
+    "initial_rank": 55,
+    "initial_score": 52,
+    "question_sha256": "5b9a3cd065c398d7864c7190f9196c219c4fb7a8b24a1d3ce36788a5e74314d7",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0260.jpg",
+        "images": [
+          {
+            "sha256": "202bea3dfa972ded1675a824fb0706630f2bc3d58cd9ec470da97294e95e7e06",
+            "local_path": "database/generated/full-bank/sections/section-8.1/assets/8.1-34-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Ліворуч.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Прямо або праворуч.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Прямо або ліворуч.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Прямо, праворуч або ліворуч.",
+            "ordinal": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Прямо, праворуч, ліворуч або у зворотному напрямку.",
+            "ordinal": 5,
+            "is_correct": true
+          }
+        ],
+        "source_key": "8.1:34",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 258,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "9f051842c9325becc1cd4749e207f1ab791a048748ab9b25687096c4c6d45624",
+        "initial_rank": 55,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 52,
+        "question_text": "У якому напрямку Ви можете продовжити рух на даний сигнал регулювальника?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7785,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "5b9a3cd065c398d7864c7190f9196c219c4fb7a8b24a1d3ce36788a5e74314d7",
+        "first_appearance_bracket": [
+          7755,
+          7785
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.849265+02:00"
+  },
+  {
+    "question_id": 926,
+    "initial_rank": 56,
+    "initial_score": 50,
+    "question_sha256": "fe99096def19e73a1220e6092854fd7b4f188820db44cc5b105bb72b3594dfc5",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0263.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Серія сигналів, що складається з одного довгого і трьох коротких сигналів.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Серія сигналів, що складається з трьох довгих і одного короткого сигналу.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Серія сигналів, що складається з двох довгих і трьох коротких сигналів.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "20:23",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 926,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "c111353f45932a8804aaa5178e68164581a1fe793a2333e19db64a895189e426",
+        "initial_rank": 56,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 50,
+        "question_text": "Що є звуковим сигналом загальної тривоги на залізничних переїздах?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7875,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "fe99096def19e73a1220e6092854fd7b4f188820db44cc5b105bb72b3594dfc5",
+        "first_appearance_bracket": [
+          7845,
+          7875
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.850230+02:00"
+  },
+  {
+    "question_id": 953,
+    "initial_rank": 57,
+    "initial_score": 49,
+    "question_sha256": "b0f3736513665b82fc78fc323ac4eb2cd381c9aa37fd4d828ebe6ffa461e2b4b",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0264.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "При дотриманні максимальної швидкості руху в 40 км/год.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "За умови, що фактична маса буксируваного транспортного засобу не перевищує половини фактичної маси транспортного засобу, що буксирує.",
+            "ordinal": 2,
+            "is_correct": true
+          }
+        ],
+        "source_key": "23:1",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 953,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "d27f89bff2b29f46a59dbd8a2263109542d62a90dc50c1164cf72ef7635a98cf",
+        "initial_rank": 57,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 49,
+        "question_text": "При дотриманні яких умов дозволяється буксирування транспортного засобу з несправною гальмовою системою на жорсткому зчепленні?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7905,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "b0f3736513665b82fc78fc323ac4eb2cd381c9aa37fd4d828ebe6ffa461e2b4b",
+        "first_appearance_bracket": [
+          7875,
+          7905
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.851320+02:00"
+  },
+  {
+    "question_id": 1664,
+    "initial_rank": 58,
+    "initial_score": 48,
+    "question_sha256": "b1c59fee165bda845be8a6d1b59beec04849897f339d1d4b77d98f2c9a7e77a3",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0266.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Перев'язати місце перелому.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Зафіксувати кінцівку за допомогою шини або предмета, що замінює її.",
+            "ordinal": 2,
+            "is_correct": true
+          },
+          {
+            "body": "Вкласти кінцівку в будь-якому зручному для потерпілого положенні.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "37:27",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1664,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "1a59dfb90490a076cc3e6133d93a120ac49a528fedc66d3448fc5b4dedcbeb1f",
+        "initial_rank": 58,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 48,
+        "question_text": "У разі перелому кінцівки слід:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7965,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "b1c59fee165bda845be8a6d1b59beec04849897f339d1d4b77d98f2c9a7e77a3",
+        "first_appearance_bracket": [
+          7935,
+          7965
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.852395+02:00"
+  },
+  {
+    "question_id": 1716,
+    "initial_rank": 59,
+    "initial_score": 47,
+    "question_sha256": "4790f367e691749032f52f2a1350e99d52f2ebea7c9c6a83d35c04067f92a46a",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0267.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Це вирішують поліцейські.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Винуватець ДТП.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Потерпілий в ДТП.",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Будь-хто з водіїв транспортних засобів — учасників ДТП.",
+            "ordinal": 4,
+            "is_correct": true
+          }
+        ],
+        "source_key": "39:5",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1716,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "7828deef1b085ca864146ce6c58fe32e0cc4ed66d6ff207baeb7f24fd684134f",
+        "initial_rank": 59,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 47,
+        "question_text": "Хто з водіїв, учасників ДТП, заповнює пункт «Транспортний засіб А» при оформленні спільного повідомлення про дорожньо-транспортну пригоду (Європротоколу)?)",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 7995,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "4790f367e691749032f52f2a1350e99d52f2ebea7c9c6a83d35c04067f92a46a",
+        "first_appearance_bracket": [
+          7965,
+          7995
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.853507+02:00"
+  },
+  {
+    "question_id": 1327,
+    "initial_rank": 60,
+    "initial_score": 45,
+    "question_sha256": "b7382b21f1c3901014f13c56348339c0ecef104ee1678d6a78fca9901cff9e8d",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0268.jpg",
+        "images": [
+          {
+            "sha256": "8d8afd66a412c6b747a5d81aa77c0fcdd3c9041357e30badb9daccba82e4e495",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-261-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Знак 1.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Знак 2.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Знак 3.",
+            "ordinal": 3,
+            "is_correct": true
+          },
+          {
+            "body": "Знаки 2 і 3.",
+            "ordinal": 4,
+            "is_correct": false
+          }
+        ],
+        "source_key": "33:261",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1327,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "7ca7b9c9f9c6a4056f8d790df093d6e5541c374e7efd3496905bda1653253668",
+        "initial_rank": 60,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 45,
+        "question_text": "Який із зображених дорожніх знаків забороняє розворот?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 8025,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "b7382b21f1c3901014f13c56348339c0ecef104ee1678d6a78fca9901cff9e8d",
+        "first_appearance_bracket": [
+          7995,
+          8025
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.854556+02:00"
+  },
+  {
+    "question_id": 1709,
+    "initial_rank": 61,
+    "initial_score": 44,
+    "question_sha256": "66c33a221878c7fa340c84b186db025e44d4a978baced8fd2c9223b585b6441a",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0270.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Звужується.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "Розширюється.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Не змінюється.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "38:12",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1709,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "37d164bb6158d214628b63be9034e84c42b6e87e4d2d065541e0697f2cb078c0",
+        "initial_rank": 61,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 44,
+        "question_text": "Чи змінюється поле зору водія при збільшенні швидкості руху?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 8085,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "66c33a221878c7fa340c84b186db025e44d4a978baced8fd2c9223b585b6441a",
+        "first_appearance_bracket": [
+          8055,
+          8085
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.855497+02:00"
+  },
+  {
+    "question_id": 92,
+    "initial_rank": 62,
+    "initial_score": 43,
+    "question_sha256": "c41b251b3c606207ef9b2626a48df408fea88a8efb11ee989bb61e469d73e60f",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0271.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Пішоходів через дорогу.",
+            "ordinal": 1,
+            "is_correct": true
+          },
+          {
+            "body": "На велосипедах.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Варіант 1 і 2.",
+            "ordinal": 3,
+            "is_correct": false
+          }
+        ],
+        "source_key": "1:72",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 92,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "77a7488a4b89da2d3444b786e775ebaf055df215dbc93a7d95bf8d1045e77df4",
+        "initial_rank": 62,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 43,
+        "question_text": "Пішохідний перехід призначений для руху:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 8115,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "c41b251b3c606207ef9b2626a48df408fea88a8efb11ee989bb61e469d73e60f",
+        "first_appearance_bracket": [
+          8085,
+          8115
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.856528+02:00"
+  },
+  {
+    "question_id": 1047,
+    "initial_rank": 63,
+    "initial_score": 42,
+    "question_sha256": "70d2e2e399a459a242136c56ecd6ace02c33cf5fedc77d734befff4fb98203ad",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0273.jpg",
+        "images": [],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Продовжити намічену поїздку з особливою обережністю.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Припинити подальший рух.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Спробувати усунути несправність на місці, а якщо це неможливо, то слідувати до місця стоянки або ремонту, ввімкнувши аварійну світлову сигналізацію або встановивши ззаду на транспортному засобі знак аварійної зупинки.",
+            "ordinal": 3,
+            "is_correct": true
+          }
+        ],
+        "source_key": "31:4",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1047,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "951a02d093adc4db88286dd7ff0681f37de1cb4309978994abc276232510e375",
+        "initial_rank": 63,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 42,
+        "question_text": "Як ви повинні вчинити, якщо під час руху відмовив спідометр?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 8145,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "70d2e2e399a459a242136c56ecd6ace02c33cf5fedc77d734befff4fb98203ad",
+        "first_appearance_bracket": [
+          8115,
+          8145
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.857471+02:00"
+  },
+  {
+    "question_id": 1577,
+    "initial_rank": 64,
+    "initial_score": 40,
+    "question_sha256": "bf77f7de9b483816b8776bc12cde09eecad6f2dd5afb6f86dbc0a477278c58e9",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0274.jpg",
+        "images": [
+          {
+            "sha256": "c2dfe991f8d9aa0ecd1ebeeaea927af8d9a1899e22b82f3669b6ff9edd15da51",
+            "local_path": "database/generated/full-bank/sections/section-35/assets/35-119-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "Розпочинаєте рух.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Не розпочнете рух.",
+            "ordinal": 2,
+            "is_correct": true
+          }
+        ],
+        "source_key": "35:119",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1577,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "b4440a005368fc42fa6bdb42c186b6d0d03e93415d6c9f880388c26c7e35b59e",
+        "initial_rank": 64,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 40,
+        "question_text": "Сідаючи в автомобіль, Ви раптом відчули запаморочення та сильну втому. Дорога до місця призначення займе не більше 10 хв. Ви:",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 8205,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "bf77f7de9b483816b8776bc12cde09eecad6f2dd5afb6f86dbc0a477278c58e9",
+        "first_appearance_bracket": [
+          8175,
+          8205
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.858415+02:00"
+  },
+  {
+    "question_id": 1110,
+    "initial_rank": 3,
+    "initial_score": 117,
+    "question_sha256": "1a96dd3a8a29f4ab828cbf8b4400a393fb8939cf23aa75ec57361d45cbbe797f",
+    "evidence": {
+      "record": {
+        "frame": "database/local-media/hardest-questions/-CiGBr0obCI/frame-0038.jpg",
+        "images": [
+          {
+            "sha256": "c3efe5b9dbf23da23ae8b2deb34e4916791d28f1b482277348ddeb24c5e60199",
+            "local_path": "database/generated/full-bank/sections/section-33/assets/33-44-1.png"
+          }
+        ],
+        "reason": "Зіставлено формулювання, усі видимі варіанти та наявність/зміст оригінальної ілюстрації; перестановка варіантів у відео не змінює ключ банку.",
+        "options": [
+          {
+            "body": "На таксі з увімкненим таксометром.",
+            "ordinal": 1,
+            "is_correct": false
+          },
+          {
+            "body": "На автомобілі, що належать громадянам, які проживають у зоні дії знака.",
+            "ordinal": 2,
+            "is_correct": false
+          },
+          {
+            "body": "На водії з інвалідністю, що керують мотоколясками або автомобілями, позначеними розпізнавальним знаком «Водій з інвалідністю».",
+            "ordinal": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Відповіді 1 і 3.",
+            "ordinal": 4,
+            "is_correct": true
+          },
+          {
+            "body": "Відповіді 1, 2 і 3.",
+            "ordinal": 5,
+            "is_correct": false
+          }
+        ],
+        "source_key": "33:44",
+        "source_url": "https://www.youtube.com/watch?v=-CiGBr0obCI",
+        "youtube_id": "-CiGBr0obCI",
+        "question_id": 1110,
+        "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+        "frame_sha256": "d15a888f2d718b71896555312028f0df73fbc7902587b52818139ed4cbaa46e9",
+        "initial_rank": 3,
+        "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+        "initial_score": 117,
+        "question_text": "На кого (які транспортні засоби) не поширюється дія зображеного дорожнього знака?",
+        "review_method": "codex_visual_text_options_image_review",
+        "review_status": "verified",
+        "start_seconds": 1005,
+        "timestamp_kind": "verified_visible_frame",
+        "question_sha256": "1a96dd3a8a29f4ab828cbf8b4400a393fb8939cf23aa75ec57361d45cbbe797f",
+        "first_appearance_bracket": [
+          975,
+          1005
+        ],
+        "independent_expert_review": false
+      },
+      "selection_sha256": "fdfa43e6fdb479daf381aca521a222e9fc07f7eb932885c3ea8844bc0be87125"
+    },
+    "imported_at": "2026-11-18T10:45:08.784560+02:00"
+  }
+]

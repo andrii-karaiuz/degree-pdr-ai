@@ -1,0 +1,521 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 28,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-28",
+  "page_sha256": "0e9dcc62384a4588a9edf3e059a8af65dd782ba3b2091761ac9c1300e499cc4a",
+  "items": [
+    {
+      "code": "gw-s28-24f1723181eb16-n788",
+      "section": 28,
+      "point_code": "28",
+      "locator": "n787",
+      "body_sha256": "353c133483b6d0ffb0170a194a67df3fefa9d2bd79d957fe0e7611f25e26c05c",
+      "title": "28 · 1.6 «Крутий підйом»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.6.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-28#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "28.1. На гірських дорогах і крутих спусках, де зустрічний роз’їзд утруднено, водій транспортного засобу, що рухається на спуск, повинен дати дорогу транспортним засобам, що рухаються вгору.",
+      "local_text": "__________ * Вимоги цього розділу стосуються ділянок доріг, що позначені знаками 1.6 і 1.7.",
+      "binding_candidates": [
+        "n788"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.6.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/3f1672d9101dbd477b45cdaf8b17cd38b235b363f13e9baa2fa3a6f6e0fa1191.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.6.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.6.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-24f1723181eb16f7b0e1b0e2.svg",
+          "original_sha256": "2991aea71ba586da4f59910381a831aa9df37b3c9a0aaeb2b86bc3e14a08a5a5",
+          "local_path": "database/generated/theory-illustrations/assets/3f1672d9101dbd477b45cdaf8b17cd38b235b363f13e9baa2fa3a6f6e0fa1191.png",
+          "sha256": "3f1672d9101dbd477b45cdaf8b17cd38b235b363f13e9baa2fa3a6f6e0fa1191",
+          "width": 124,
+          "height": 111,
+          "bytes": 3653,
+          "served_bytes": 2551
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.6.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-24f1723181eb16f7b0e1b0e2.svg",
+      "original_sha256": "2991aea71ba586da4f59910381a831aa9df37b3c9a0aaeb2b86bc3e14a08a5a5",
+      "sha256": "3f1672d9101dbd477b45cdaf8b17cd38b235b363f13e9baa2fa3a6f6e0fa1191",
+      "width": 124,
+      "height": 111,
+      "bytes": 3653,
+      "served_bytes": 2551,
+      "review_note": "1.6/1.7 визначають сферу вимог розділу, прив'язано до нормативної примітки.",
+      "reviewed_at": "2026-11-14T16:56:51.840264+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s28-49faeb3e75d726-n788",
+      "section": 28,
+      "point_code": "28",
+      "locator": "n787",
+      "body_sha256": "353c133483b6d0ffb0170a194a67df3fefa9d2bd79d957fe0e7611f25e26c05c",
+      "title": "28 · 1.7 «Крутий спуск»",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.7.svg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-28#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "28.1. На гірських дорогах і крутих спусках, де зустрічний роз’їзд утруднено, водій транспортного засобу, що рухається на спуск, повинен дати дорогу транспортним засобам, що рухаються вгору.",
+      "local_text": "__________ * Вимоги цього розділу стосуються ділянок доріг, що позначені знаками 1.6 і 1.7.",
+      "binding_candidates": [
+        "n788"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.7.svg"
+      ],
+      "status": "approved",
+      "copyright_holder": "Нормативні дорожні знаки України · джерело Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/1300069b9e71290aaa09e7a071cec0d12a1622445b2e645f994a429e13d5f7bf.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.7.svg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.7.svg",
+          "original_path": "database/generated/theory-illustrations/assets/source-49faeb3e75d7265950c11c55.svg",
+          "original_sha256": "e5ecdbf563afc57492bff9396ecdf718df4cd194f7ea96db60fea831f0bd8401",
+          "local_path": "database/generated/theory-illustrations/assets/1300069b9e71290aaa09e7a071cec0d12a1622445b2e645f994a429e13d5f7bf.png",
+          "sha256": "1300069b9e71290aaa09e7a071cec0d12a1622445b2e645f994a429e13d5f7bf",
+          "width": 124,
+          "height": 111,
+          "bytes": 3609,
+          "served_bytes": 2520
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/znaki/1.7.svg",
+      "original_path": "database/generated/theory-illustrations/assets/source-49faeb3e75d7265950c11c55.svg",
+      "original_sha256": "e5ecdbf563afc57492bff9396ecdf718df4cd194f7ea96db60fea831f0bd8401",
+      "sha256": "1300069b9e71290aaa09e7a071cec0d12a1622445b2e645f994a429e13d5f7bf",
+      "width": 124,
+      "height": 111,
+      "bytes": 3609,
+      "served_bytes": 2520,
+      "review_note": "1.6/1.7 визначають сферу вимог розділу, прив'язано до нормативної примітки.",
+      "reviewed_at": "2026-11-14T16:56:51.840264+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s28-9598ee4bb7905c-n788",
+      "section": 28,
+      "point_code": "28.1",
+      "locator": "n788",
+      "body_sha256": "47fdc77fd59554dec0689103acbcc50493e0bd904219c5f94d9879c168541f71",
+      "title": "28.1 · рух по гірських дорогах",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-1-ruh-po-girskyh-dorogah1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-28#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "28.1. На гірських дорогах і крутих спусках, де зустрічний роз’їзд утруднено, водій транспортного засобу, що рухається на спуск, повинен дати дорогу транспортним засобам, що рухаються вгору.",
+      "local_text": "28.1. На гірських дорогах і крутих спусках, де зустрічний роз'їзд утруднено, водій транспортного засобу, що рухається на спуск, повинен дати дорогу транспортним засобам, що рухаються вгору.",
+      "binding_candidates": [
+        "n788"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-1-ruh-po-girskyh-dorogah1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/d95dc3f92cad48a9ffb30877fa38ec1d0849f125acb7885df0f22f4191c9d7bd.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-1-ruh-po-girskyh-dorogah1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-1-ruh-po-girskyh-dorogah1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/5625349a4929614a6efada75bbd2daf5cd892eb9b3cf86b02b7318d5976ab66f.jpg",
+          "original_sha256": "5625349a4929614a6efada75bbd2daf5cd892eb9b3cf86b02b7318d5976ab66f",
+          "local_path": "database/generated/theory-illustrations/assets/d95dc3f92cad48a9ffb30877fa38ec1d0849f125acb7885df0f22f4191c9d7bd.jpg",
+          "sha256": "d95dc3f92cad48a9ffb30877fa38ec1d0849f125acb7885df0f22f4191c9d7bd",
+          "width": 1200,
+          "height": 601,
+          "bytes": 851168,
+          "served_bytes": 851160
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-1-ruh-po-girskyh-dorogah1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/5625349a4929614a6efada75bbd2daf5cd892eb9b3cf86b02b7318d5976ab66f.jpg",
+      "original_sha256": "5625349a4929614a6efada75bbd2daf5cd892eb9b3cf86b02b7318d5976ab66f",
+      "sha256": "d95dc3f92cad48a9ffb30877fa38ec1d0849f125acb7885df0f22f4191c9d7bd",
+      "width": 1200,
+      "height": 601,
+      "bytes": 851168,
+      "served_bytes": 851160,
+      "review_note": "Утруднений зустрічний роз'їзд: водій на спуску поступається тому, хто їде вгору.",
+      "reviewed_at": "2026-11-14T16:56:51.840264+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s28-bc6231558f5170-n788",
+      "section": 28,
+      "point_code": "28.1",
+      "locator": "n788",
+      "body_sha256": "47fdc77fd59554dec0689103acbcc50493e0bd904219c5f94d9879c168541f71",
+      "title": "28.1 · рух по гірських дорогах",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-1-ruh-po-girskyh-dorogah2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-28#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "28.1. На гірських дорогах і крутих спусках, де зустрічний роз’їзд утруднено, водій транспортного засобу, що рухається на спуск, повинен дати дорогу транспортним засобам, що рухаються вгору.",
+      "local_text": "28.1. На гірських дорогах і крутих спусках, де зустрічний роз'їзд утруднено, водій транспортного засобу, що рухається на спуск, повинен дати дорогу транспортним засобам, що рухаються вгору.",
+      "binding_candidates": [
+        "n788"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-1-ruh-po-girskyh-dorogah2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/3967aa794b7982fd999c402fe030a6d7906d9d113652718a6984c29b2a8862ed.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-1-ruh-po-girskyh-dorogah2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-1-ruh-po-girskyh-dorogah2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/f7a42b9466f849556d3116637bfcb6ca3aa45d5bf82059d0d3315ef93b26de31.jpg",
+          "original_sha256": "f7a42b9466f849556d3116637bfcb6ca3aa45d5bf82059d0d3315ef93b26de31",
+          "local_path": "database/generated/theory-illustrations/assets/3967aa794b7982fd999c402fe030a6d7906d9d113652718a6984c29b2a8862ed.jpg",
+          "sha256": "3967aa794b7982fd999c402fe030a6d7906d9d113652718a6984c29b2a8862ed",
+          "width": 1200,
+          "height": 481,
+          "bytes": 582604,
+          "served_bytes": 582588
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-1-ruh-po-girskyh-dorogah2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/f7a42b9466f849556d3116637bfcb6ca3aa45d5bf82059d0d3315ef93b26de31.jpg",
+      "original_sha256": "f7a42b9466f849556d3116637bfcb6ca3aa45d5bf82059d0d3315ef93b26de31",
+      "sha256": "3967aa794b7982fd999c402fe030a6d7906d9d113652718a6984c29b2a8862ed",
+      "width": 1200,
+      "height": 481,
+      "bytes": 582604,
+      "served_bytes": 582588,
+      "review_note": "Утруднений зустрічний роз'їзд: водій на спуску поступається тому, хто їде вгору.",
+      "reviewed_at": "2026-11-14T16:56:51.840264+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s28-9c698f06ee4344-n791",
+      "section": 28,
+      "point_code": "28.2 б)",
+      "locator": "n791",
+      "body_sha256": "760c77e3e2f20ee8e999ac143c239e312189cfdec0cd38ceb02babe4839fb5eb",
+      "title": "28.2 б) · противідкатний упор",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/upor.png",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-28#paragraph_2_b",
+      "source_context": "paragraph_2_b",
+      "source_text": "б) під час зупинки або стоянки на підйомах і спусках користуватися противідкотними упорами.",
+      "local_text": "б) під час зупинки або стоянки на підйомах і спусках користуватися противідкотними упорами.",
+      "binding_candidates": [
+        "n791"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/upor.png"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/ec2048d25afb9cbb0761ed40ca9a88596b1537db10d7b19478970ff21d0f2eee.png",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/upor.png",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/upor.png",
+          "original_path": "database/generated/theory-illustrations/assets/ec2048d25afb9cbb0761ed40ca9a88596b1537db10d7b19478970ff21d0f2eee.png",
+          "original_sha256": "ec2048d25afb9cbb0761ed40ca9a88596b1537db10d7b19478970ff21d0f2eee",
+          "local_path": "database/generated/theory-illustrations/assets/ec2048d25afb9cbb0761ed40ca9a88596b1537db10d7b19478970ff21d0f2eee.png",
+          "sha256": "ec2048d25afb9cbb0761ed40ca9a88596b1537db10d7b19478970ff21d0f2eee",
+          "width": 100,
+          "height": 100,
+          "bytes": 9755,
+          "served_bytes": 9755
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-rus1/znaki/upor.png",
+      "original_path": "database/generated/theory-illustrations/assets/ec2048d25afb9cbb0761ed40ca9a88596b1537db10d7b19478970ff21d0f2eee.png",
+      "original_sha256": "ec2048d25afb9cbb0761ed40ca9a88596b1537db10d7b19478970ff21d0f2eee",
+      "sha256": "ec2048d25afb9cbb0761ed40ca9a88596b1537db10d7b19478970ff21d0f2eee",
+      "width": 100,
+      "height": 100,
+      "bytes": 9755,
+      "served_bytes": 9755,
+      "review_note": "Противідкотні упори для автобуса/вантажівки понад 3,5 т/трактора на ухилі.",
+      "reviewed_at": "2026-11-14T16:56:51.840264+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s28-26830e9abd6523-n791",
+      "section": 28,
+      "point_code": "28.2 б)",
+      "locator": "n791",
+      "body_sha256": "760c77e3e2f20ee8e999ac143c239e312189cfdec0cd38ceb02babe4839fb5eb",
+      "title": "28.2 б) · рух по гірських дорогах",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-2-b-ruh-po-girskyh-dorogah1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-28#paragraph_2_b",
+      "source_context": "paragraph_2_b",
+      "source_text": "б) під час зупинки або стоянки на підйомах і спусках користуватися противідкотними упорами.",
+      "local_text": "б) під час зупинки або стоянки на підйомах і спусках користуватися противідкотними упорами.",
+      "binding_candidates": [
+        "n791"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-2-b-ruh-po-girskyh-dorogah1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/7814baa71cd058a639137578e225356469064f6f97cd7c9d953e39a9ec49aa35.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-2-b-ruh-po-girskyh-dorogah1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-2-b-ruh-po-girskyh-dorogah1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/7814baa71cd058a639137578e225356469064f6f97cd7c9d953e39a9ec49aa35.jpg",
+          "original_sha256": "7814baa71cd058a639137578e225356469064f6f97cd7c9d953e39a9ec49aa35",
+          "local_path": "database/generated/theory-illustrations/assets/7814baa71cd058a639137578e225356469064f6f97cd7c9d953e39a9ec49aa35.jpg",
+          "sha256": "7814baa71cd058a639137578e225356469064f6f97cd7c9d953e39a9ec49aa35",
+          "width": 1200,
+          "height": 481,
+          "bytes": 610811,
+          "served_bytes": 610811
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-2-b-ruh-po-girskyh-dorogah1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/7814baa71cd058a639137578e225356469064f6f97cd7c9d953e39a9ec49aa35.jpg",
+      "original_sha256": "7814baa71cd058a639137578e225356469064f6f97cd7c9d953e39a9ec49aa35",
+      "sha256": "7814baa71cd058a639137578e225356469064f6f97cd7c9d953e39a9ec49aa35",
+      "width": 1200,
+      "height": 481,
+      "bytes": 610811,
+      "served_bytes": 610811,
+      "review_note": "Противідкотні упори для автобуса/вантажівки понад 3,5 т/трактора на ухилі.",
+      "reviewed_at": "2026-11-14T16:56:51.840264+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s28-05078b9713589a-n791",
+      "section": 28,
+      "point_code": "28.2 б)",
+      "locator": "n791",
+      "body_sha256": "760c77e3e2f20ee8e999ac143c239e312189cfdec0cd38ceb02babe4839fb5eb",
+      "title": "28.2 б) · рух по гірських дорогах",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-2-b-ruh-po-girskyh-dorogah2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-28#paragraph_2_b",
+      "source_context": "paragraph_2_b",
+      "source_text": "б) під час зупинки або стоянки на підйомах і спусках користуватися противідкотними упорами.",
+      "local_text": "б) під час зупинки або стоянки на підйомах і спусках користуватися противідкотними упорами.",
+      "binding_candidates": [
+        "n791"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-2-b-ruh-po-girskyh-dorogah2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/2e1962e1c6cd86516f5d731ba5132e60a912621805b2a883ad9a6abedfcf270e.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-2-b-ruh-po-girskyh-dorogah2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-2-b-ruh-po-girskyh-dorogah2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/2e1962e1c6cd86516f5d731ba5132e60a912621805b2a883ad9a6abedfcf270e.jpg",
+          "original_sha256": "2e1962e1c6cd86516f5d731ba5132e60a912621805b2a883ad9a6abedfcf270e",
+          "local_path": "database/generated/theory-illustrations/assets/2e1962e1c6cd86516f5d731ba5132e60a912621805b2a883ad9a6abedfcf270e.jpg",
+          "sha256": "2e1962e1c6cd86516f5d731ba5132e60a912621805b2a883ad9a6abedfcf270e",
+          "width": 1200,
+          "height": 481,
+          "bytes": 492732,
+          "served_bytes": 492732
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-2-b-ruh-po-girskyh-dorogah2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/2e1962e1c6cd86516f5d731ba5132e60a912621805b2a883ad9a6abedfcf270e.jpg",
+      "original_sha256": "2e1962e1c6cd86516f5d731ba5132e60a912621805b2a883ad9a6abedfcf270e",
+      "sha256": "2e1962e1c6cd86516f5d731ba5132e60a912621805b2a883ad9a6abedfcf270e",
+      "width": 1200,
+      "height": 481,
+      "bytes": 492732,
+      "served_bytes": 492732,
+      "review_note": "Противідкотні упори для автобуса/вантажівки понад 3,5 т/трактора на ухилі.",
+      "reviewed_at": "2026-11-14T16:56:51.840264+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s28-af1521629d54b7-n793",
+      "section": 28,
+      "point_code": "28.3 а)",
+      "locator": "n793",
+      "body_sha256": "272c3f30e3b4d78b317994e891f41cd948722f69216223d3a64bb58a161873c6",
+      "title": "28.3 а) · на гірських дорогах заборонено рухатися з непрацюючим двигуном",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-a-ruh-po-girskyh-dorogah.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-28#paragraph_3_a",
+      "source_context": "paragraph_3_a",
+      "source_text": "а) рухатися з непрацюючим двигуном та вимкненими зчепленням або передачею;",
+      "local_text": "а) рухатися з непрацюючим двигуном та вимкненими зчепленням або передачею;",
+      "binding_candidates": [
+        "n793"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-a-ruh-po-girskyh-dorogah.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/359499874fe30b326c90532701e4a76db296ebf89a9955d3708137be5e374eaa.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-a-ruh-po-girskyh-dorogah.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-a-ruh-po-girskyh-dorogah.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/359499874fe30b326c90532701e4a76db296ebf89a9955d3708137be5e374eaa.jpg",
+          "original_sha256": "359499874fe30b326c90532701e4a76db296ebf89a9955d3708137be5e374eaa",
+          "local_path": "database/generated/theory-illustrations/assets/359499874fe30b326c90532701e4a76db296ebf89a9955d3708137be5e374eaa.jpg",
+          "sha256": "359499874fe30b326c90532701e4a76db296ebf89a9955d3708137be5e374eaa",
+          "width": 1200,
+          "height": 360,
+          "bytes": 314772,
+          "served_bytes": 314772
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-a-ruh-po-girskyh-dorogah.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/359499874fe30b326c90532701e4a76db296ebf89a9955d3708137be5e374eaa.jpg",
+      "original_sha256": "359499874fe30b326c90532701e4a76db296ebf89a9955d3708137be5e374eaa",
+      "sha256": "359499874fe30b326c90532701e4a76db296ebf89a9955d3708137be5e374eaa",
+      "width": 1200,
+      "height": 360,
+      "bytes": 314772,
+      "served_bytes": 314772,
+      "review_note": "Не рухатися з непрацюючим двигуном і вимкненим зчепленням/передачею на гірській дорозі.",
+      "reviewed_at": "2026-11-14T16:56:51.840264+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s28-5821adea31751b-n794",
+      "section": 28,
+      "point_code": "28.3 б)",
+      "locator": "n794",
+      "body_sha256": "85dbd25dd03dbcb807a0b554fc33bf5b99f36ed962c3c9095c0376a5fec9b143",
+      "title": "28.3 б) · буксирування на гнучкому зчепленні",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-b-ruh-po-girskyh-dorogah.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-28#paragraph_3_b",
+      "source_context": "paragraph_3_b",
+      "source_text": "б) буксирування на гнучкому зчепленні;",
+      "local_text": "б) буксирування на гнучкому зчепленні;",
+      "binding_candidates": [
+        "n794"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-b-ruh-po-girskyh-dorogah.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/609d12b9f1315c11dc216fb19b80804a47511d4fd7033f3162cbf738639369ae.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-b-ruh-po-girskyh-dorogah.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-b-ruh-po-girskyh-dorogah.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/609d12b9f1315c11dc216fb19b80804a47511d4fd7033f3162cbf738639369ae.jpg",
+          "original_sha256": "609d12b9f1315c11dc216fb19b80804a47511d4fd7033f3162cbf738639369ae",
+          "local_path": "database/generated/theory-illustrations/assets/609d12b9f1315c11dc216fb19b80804a47511d4fd7033f3162cbf738639369ae.jpg",
+          "sha256": "609d12b9f1315c11dc216fb19b80804a47511d4fd7033f3162cbf738639369ae",
+          "width": 1200,
+          "height": 481,
+          "bytes": 671372,
+          "served_bytes": 671372
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-b-ruh-po-girskyh-dorogah.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/609d12b9f1315c11dc216fb19b80804a47511d4fd7033f3162cbf738639369ae.jpg",
+      "original_sha256": "609d12b9f1315c11dc216fb19b80804a47511d4fd7033f3162cbf738639369ae",
+      "sha256": "609d12b9f1315c11dc216fb19b80804a47511d4fd7033f3162cbf738639369ae",
+      "width": 1200,
+      "height": 481,
+      "bytes": 671372,
+      "served_bytes": 671372,
+      "review_note": "Гнучке зчеплення в горах заборонено; жорстке окремо не перекреслено.",
+      "reviewed_at": "2026-11-14T16:56:51.840264+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s28-6237f72551edfa-n795",
+      "section": 28,
+      "point_code": "28.3 в)",
+      "locator": "n795",
+      "body_sha256": "9b07cb06b1f6c757b91e35a6da57e5995139a928cb4f0ecf9264e289e7743fb4",
+      "title": "28.3 в) · 28.3 в)",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-v-ruh-po-girskyh-dorogah.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-28#paragraph_3_v",
+      "source_context": "paragraph_3_v",
+      "source_text": "в) будь-яке буксирування під час ожеледиці.",
+      "local_text": "в) будь-яке буксирування під час ожеледиці.",
+      "binding_candidates": [
+        "n795"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-v-ruh-po-girskyh-dorogah.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/46d28a6a8ad8556e07f38c2446a8b03feb03eb6f3230eb1c82e8e0907be8c620.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-v-ruh-po-girskyh-dorogah.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-v-ruh-po-girskyh-dorogah.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/46d28a6a8ad8556e07f38c2446a8b03feb03eb6f3230eb1c82e8e0907be8c620.jpg",
+          "original_sha256": "46d28a6a8ad8556e07f38c2446a8b03feb03eb6f3230eb1c82e8e0907be8c620",
+          "local_path": "database/generated/theory-illustrations/assets/46d28a6a8ad8556e07f38c2446a8b03feb03eb6f3230eb1c82e8e0907be8c620.jpg",
+          "sha256": "46d28a6a8ad8556e07f38c2446a8b03feb03eb6f3230eb1c82e8e0907be8c620",
+          "width": 1200,
+          "height": 481,
+          "bytes": 642367,
+          "served_bytes": 642367
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_28/28-3-v-ruh-po-girskyh-dorogah.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/46d28a6a8ad8556e07f38c2446a8b03feb03eb6f3230eb1c82e8e0907be8c620.jpg",
+      "original_sha256": "46d28a6a8ad8556e07f38c2446a8b03feb03eb6f3230eb1c82e8e0907be8c620",
+      "sha256": "46d28a6a8ad8556e07f38c2446a8b03feb03eb6f3230eb1c82e8e0907be8c620",
+      "width": 1200,
+      "height": 481,
+      "bytes": 642367,
+      "served_bytes": 642367,
+      "review_note": "Під час ожеледиці в горах заборонене будь-яке буксирування, включно з жорстким.",
+      "reviewed_at": "2026-11-14T16:56:51.840264+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T16:38:59.140993+00:00"
+}

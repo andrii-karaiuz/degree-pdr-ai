@@ -1,6 +1,6 @@
 from contextlib import asynccontextmanager
 from typing import Annotated
-import logging,math
+import asyncio,logging,math
 from uuid import UUID
 import psycopg
 from psycopg.rows import dict_row
@@ -8,7 +8,7 @@ from psycopg_pool import ConnectionPool,PoolTimeout,TooManyRequests
 from fastapi import FastAPI,Depends,HTTPException,Path,Query,Request,Header
 from fastapi.responses import JSONResponse,Response
 from .config import Settings
-from .models import Topic,QuestionPage,AnswerRequest,AnswerResult,Health,CategorySummary,RunRequest,SelectionFilter
+from .models import Topic,QuestionPage,AnswerRequest,AnswerResult,Health,CategorySummary,RunRequest,SelectionFilter,ExamStartRequest
 from .categories import VehicleCategory,category_codes
 from .modes import TestMode
 from .repository import PostgresRepository,QuestionNotFound,TopicNotFound
@@ -16,6 +16,11 @@ from .media import ImageStore,ImageUnavailable
 from .answers import evaluate,InvalidOption,NoopHistory
 from .learning import LearningStore,LearningConflict,RunNotFound
 from .identity import bootstrap,resolve_profile,authorize_write
+from .difficulty import DifficultyRanking
+from .exams import ExamStore
+from .exam_state import ExamClosed
+from .theory import theory_router
+from .preferences import preferences_router
 
 log=logging.getLogger(__name__)
 
@@ -43,6 +48,13 @@ def create_app(settings=None,repository=None,history=None):
     @asynccontextmanager
     async def lifespan(app):
         pool=None;learning_pool=None
+        expiry_stop=asyncio.Event();expiry_task=None
+        async def expire_exams(learning_store):
+            while not expiry_stop.is_set():
+                try:await asyncio.to_thread(ExamStore(learning_store).expire_due)
+                except (psycopg.Error,PoolTimeout,TooManyRequests,RuntimeError) as exc:log.warning('Exam expiry check failed (%s)',type(exc).__name__)
+                try:await asyncio.wait_for(expiry_stop.wait(),timeout=2)
+                except TimeoutError:pass
         if repository is None:
             pool=ConnectionPool(kwargs={**settings.connection_kwargs(),'row_factory':dict_row,'autocommit':True},
                 min_size=0,max_size=settings.pool_size,timeout=5,max_waiting=16,open=False,
@@ -56,9 +68,12 @@ def create_app(settings=None,repository=None,history=None):
         if repository is None and history is None:
             learning_pool=ConnectionPool(kwargs={**settings.connection_kwargs(write=True),'row_factory':dict_row,'autocommit':True},
                 min_size=0,max_size=settings.pool_size,timeout=5,max_waiting=16,open=False,check=ConnectionPool.check_connection)
-            learning_pool.open(wait=False);app.state.learning=LearningStore(learning_pool,app.state.repository,settings.edition)
+            learning_pool.open(wait=False);app.state.learning=LearningStore(learning_pool,app.state.repository,settings.edition,settings.analytics_origin)
+            expiry_task=asyncio.create_task(expire_exams(app.state.learning))
         try:yield
         finally:
+            expiry_stop.set()
+            if expiry_task is not None:await expiry_task
             if pool is not None:pool.close()
             if learning_pool is not None:learning_pool.close()
 
@@ -68,7 +83,9 @@ def create_app(settings=None,repository=None,history=None):
     @app.middleware('http')
     async def response_headers(request,call_next):
         response=await call_next(request)
-        response.headers['Cache-Control']='no-store';response.headers['X-Content-Type-Options']='nosniff'
+        if not (request.url.path.startswith('/api/theory/illustrations/') and response.status_code in (200,304)):
+            response.headers['Cache-Control']='no-store'
+        response.headers['X-Content-Type-Options']='nosniff'
         return response
 
     async def unavailable(request,exc):
@@ -81,6 +98,7 @@ def create_app(settings=None,repository=None,history=None):
     async def not_found(request,exc):return JSONResponse(status_code=404,content={'detail':'Запис не знайдено'})
     async def invalid_option(request,exc):return JSONResponse(status_code=422,content={'detail':'Варіант відсутній у цьому запитанні'})
     app.add_exception_handler(LearningConflict,conflict)
+    app.add_exception_handler(ExamClosed,conflict)
     for error in [RunNotFound,QuestionNotFound]:app.add_exception_handler(error,not_found)
     app.add_exception_handler(InvalidOption,invalid_option)
 
@@ -94,6 +112,11 @@ def create_app(settings=None,repository=None,history=None):
     def writer(request:Request,csrf_token:Annotated[str|None,Header(alias='X-CSRF-Token')]=None,store=Depends(learning)):
         return authorize_write(request,store,settings)['id']
 
+    app.include_router(theory_router(profile,writer,learning))
+    from .explanations import explanation_router
+    app.include_router(explanation_router(profile,learning))
+    app.include_router(preferences_router(profile,writer,learning,selected_categories))
+
     @app.get('/api/session',tags=['Історія'])
     def session(request:Request,response:Response,store=Depends(learning)):
         return bootstrap(request,response,store,settings)
@@ -101,6 +124,44 @@ def create_app(settings=None,repository=None,history=None):
     @app.get('/api/me/topics',tags=['Історія'])
     def personal_topics(categories=Depends(selected_categories),mode:TestMode=TestMode.practice,identity=Depends(profile),store=Depends(learning)):
         return store.topics(identity,categories,mode)
+
+    @app.get('/api/difficult-questions',tags=['Тести'])
+    def difficult_questions(request:Request,categories=Depends(selected_categories),identity=Depends(profile),store=Depends(learning),
+            view:Annotated[str,Query(pattern='^(current|historical)$')]='current',
+            sort:Annotated[str,Query(pattern='^(score|errors|attempts|initial)$')]='score'):
+        payload=DifficultyRanking(store.pool,store.repository,store.edition).questions(categories,identity,view,sort)
+        payload['items']=public_images(request,payload['items']);return payload
+
+    @app.get('/api/editorial-questions',tags=['Тести'])
+    def editorial_questions(request:Request,categories=Depends(selected_categories),identity=Depends(profile),store=Depends(learning),
+            sort:Annotated[str,Query(pattern='^(score|errors|attempts|initial)$')]='score'):
+        payload=DifficultyRanking(store.pool,store.repository,store.edition).questions(categories,identity,sort=sort,collection='author')
+        payload['items']=public_images(request,payload['items']);return payload
+
+    def exam_images(request,payload):
+        if payload is not None:payload['questions']=public_images(request,payload['questions'])
+        return payload
+
+    @app.get('/api/exams/options',tags=['Іспит'])
+    def exam_options(identity=Depends(profile),store=Depends(learning)):return ExamStore(store).options()
+
+    @app.get('/api/exams/current',tags=['Іспит'])
+    def current_exam(request:Request,identity=Depends(profile),store=Depends(learning)):return exam_images(request,ExamStore(store).current(identity))
+
+    @app.get('/api/exams/history',tags=['Іспит'])
+    def exam_history(identity=Depends(profile),store=Depends(learning)):return ExamStore(store).history(identity)
+
+    @app.post('/api/exams',tags=['Іспит'])
+    def start_exam(submission:ExamStartRequest,request:Request,identity=Depends(writer),store=Depends(learning)):
+        return exam_images(request,ExamStore(store).start(identity,submission))
+
+    @app.get('/api/exams/{exam_id}',tags=['Іспит'])
+    def read_exam(exam_id:UUID,request:Request,identity=Depends(profile),store=Depends(learning)):
+        return exam_images(request,ExamStore(store).get(identity,exam_id))
+
+    @app.post('/api/exams/{exam_id}/finish',tags=['Іспит'])
+    def finish_exam(exam_id:UUID,request:Request,identity=Depends(writer),store=Depends(learning)):
+        return exam_images(request,ExamStore(store).get(identity,exam_id,finish=True))
 
     @app.get('/api/me/questions',tags=['Історія'])
     def personal_questions(request:Request,selection_filter:SelectionFilter=SelectionFilter.all,
@@ -115,8 +176,8 @@ def create_app(settings=None,repository=None,history=None):
         run=store.create_run(identity,submission);run['questions']=public_images(request,run['questions']);return run
 
     @app.get('/api/runs/{run_id}',tags=['Історія'])
-    def get_run(run_id:UUID,request:Request,identity=Depends(profile),store=Depends(learning)):
-        run=store.run(identity,run_id);run['questions']=public_images(request,run['questions']);return run
+    def get_run(run_id:UUID,request:Request,page:Annotated[int,Query(ge=1,le=100000)]=1,page_size:Annotated[int,Query(ge=1,le=50)]=20,identity=Depends(profile),store=Depends(learning)):
+        run=store.run(identity,run_id,page,page_size);run['questions']=public_images(request,run['questions']);return run
 
     @app.post('/api/runs/{run_id}/finish',tags=['Історія'])
     def finish_run(run_id:UUID,identity=Depends(writer),store=Depends(learning)):return store.finish(identity,run_id)
@@ -162,7 +223,7 @@ def create_app(settings=None,repository=None,history=None):
             q['images']=links
         return {'items':items,'total':total,'page':page,'page_size':page_size,'total_pages':math.ceil(total/page_size)}
 
-    @app.post('/api/answers',response_model=AnswerResult,tags=['Тести'])
+    @app.post('/api/answers',response_model=AnswerResult,response_model_exclude_none=True,tags=['Тести'])
     def answer(submission:AnswerRequest,request:Request,mode:TestMode=TestMode.practice,
         csrf_token:Annotated[str|None,Header(alias='X-CSRF-Token')]=None,categories=Depends(selected_categories),repo=Depends(get_repository)):
         if request.app.state.learning is not None:

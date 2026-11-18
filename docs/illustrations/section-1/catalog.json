@@ -1,0 +1,1578 @@
+{
+  "schema_version": 1,
+  "section": 1,
+  "edition_date": "2026-10-14",
+  "source_url": "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF/print",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "reference_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-1",
+  "reference_use": "Лише аналіз навчальної мети; чужі графічні активи, композиції та коментарі не використовуються.",
+  "items": [
+    {
+      "code": "ch01-01",
+      "title": "Правосторонній рух",
+      "section": 1,
+      "priority": "P1",
+      "view": "Зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Пряма вертикальна дорога, по одній смузі кожного напрямку. Праворуч автомобіль рухається вгору, ліворуч — униз.",
+      "labels": [
+        "Правосторонній рух",
+        "Напрямок руху"
+      ],
+      "arrows_and_legend": "Дві стрілки вперед у відповідних смугах; жодних поворотів.",
+      "accuracy_checks": "Не змішувати правий бік аркуша з правим боком відносно напрямку автомобіля.",
+      "references": [
+        {
+          "locator": "n19",
+          "clause": "1.2",
+          "body_sha256": "6187389e9fcbf8c8e30e691e5b11feef6c84c794789a9c8afd15ee0047130ea4"
+        }
+      ],
+      "primary_locator": "n19",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-01. Title/subject: Правосторонній рух.\nView: Зверху.\nScene: Пряма вертикальна дорога, по одній смузі кожного напрямку. Праворуч автомобіль рухається вгору, ліворуч — униз.\nExact Ukrainian text to render: \"Правосторонній рух\", \"Напрямок руху\".\nArrows, labels and legend: Дві стрілки вперед у відповідних смугах; жодних поворотів.\nNormative accuracy constraints: Не змішувати правий бік аркуша з правим боком відносно напрямку автомобіля.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-02",
+      "title": "Елементи та межі дороги",
+      "section": 1,
+      "priority": "P1",
+      "view": "Ізометричний зріз",
+      "diagram_type": "навчальна схема",
+      "scene": "Два окремі приклади: міська дорога з тротуарами та заміська з узбіччями. Показати ширину дороги, проїзну частину і прилеглі елементи.",
+      "labels": [
+        "Дорога",
+        "Проїзна частина",
+        "Тротуар",
+        "Узбіччя",
+        "Газон"
+      ],
+      "arrows_and_legend": "Різні вкладені дужки для дороги і проїзної частини; виноски до елементів.",
+      "accuracy_checks": "Межа дороги — зовнішній край тротуару або смуги відводу, а не край асфальту. Не видавати весь зелений простір за газон.",
+      "references": [
+        {
+          "locator": "n1288",
+          "clause": "1.10",
+          "body_sha256": "a2db00cd1866fa9dbb187bbbbbc61ca3c290689b35787345aca3768b0aca3797"
+        },
+        {
+          "locator": "n1352",
+          "clause": "1.10",
+          "body_sha256": "f39214c106a0818b86211ed07ba190d2e0b608f2a0101433484daad6d6f7ba25"
+        },
+        {
+          "locator": "n1324",
+          "clause": "1.10",
+          "body_sha256": "128faa7a47ac1ee19f76a540f3970a579eb40c167714a8f69ddeddb4fec631af"
+        },
+        {
+          "locator": "n1361",
+          "clause": "1.10",
+          "body_sha256": "16370ab1d5e5bc2432909af03b0886c2b9f0c5da90b4dab625b1229f7af96e3c"
+        },
+        {
+          "locator": "n1363",
+          "clause": "1.10",
+          "body_sha256": "3b92b03142ca973ea503ebdd40a43f0b9247a0962ce0320e18d99e4545c0304d"
+        },
+        {
+          "locator": "n1305",
+          "clause": "1.10",
+          "body_sha256": "fcf3efcdced7347ece57734f606bbca22832f0a9d054fca38cd87ec082a5bbee"
+        }
+      ],
+      "primary_locator": "n1288",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-02. Title/subject: Елементи та межі дороги.\nView: Ізометричний зріз.\nScene: Два окремі приклади: міська дорога з тротуарами та заміська з узбіччями. Показати ширину дороги, проїзну частину і прилеглі елементи.\nExact Ukrainian text to render: \"Дорога\", \"Проїзна частина\", \"Тротуар\", \"Узбіччя\", \"Газон\".\nArrows, labels and legend: Різні вкладені дужки для дороги і проїзної частини; виноски до елементів.\nNormative accuracy constraints: Межа дороги — зовнішній край тротуару або смуги відводу, а не край асфальту. Не видавати весь зелений простір за газон.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-03",
+      "title": "Проїзна частина та смуги руху",
+      "section": 1,
+      "priority": "P1",
+      "view": "Строго зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Одна вертикальна проїзна частина з двома зустрічними смугами; біла переривчаста осьова та білі крайові лінії. Правий автомобіль угору, лівий униз.",
+      "labels": [
+        "Проїзна частина",
+        "Смуга руху",
+        "Одна проїзна частина",
+        "Дві смуги руху"
+      ],
+      "arrows_and_legend": "Дужка на всю ширину проїзної частини і окрема виноска до однієї смуги; дві стрілки напрямків.",
+      "accuracy_checks": "Дві смуги не означають дві проїзні частини. Не додавати жовту осьову. Числову ширину на пілоті не показувати; визначення смуги містить мінімум 2,75 м.",
+      "references": [
+        {
+          "locator": "n1352",
+          "clause": "1.10",
+          "body_sha256": "f39214c106a0818b86211ed07ba190d2e0b608f2a0101433484daad6d6f7ba25"
+        },
+        {
+          "locator": "n1356",
+          "clause": "1.10",
+          "body_sha256": "868d7b1444b194e9c56bd9183011437aa5a0b66a0b594edf60ec58af7345da4d"
+        },
+        {
+          "locator": "n19",
+          "clause": "1.2",
+          "body_sha256": "6187389e9fcbf8c8e30e691e5b11feef6c84c794789a9c8afd15ee0047130ea4"
+        }
+      ],
+      "primary_locator": "n1352",
+      "pilot": true,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-03. Title/subject: Проїзна частина та смуги руху.\nView: Строго зверху.\nScene: Одна вертикальна проїзна частина з двома зустрічними смугами; біла переривчаста осьова та білі крайові лінії. Правий автомобіль угору, лівий униз.\nExact Ukrainian text to render: \"Проїзна частина\", \"Смуга руху\", \"Одна проїзна частина\", \"Дві смуги руху\".\nArrows, labels and legend: Дужка на всю ширину проїзної частини і окрема виноска до однієї смуги; дві стрілки напрямків.\nNormative accuracy constraints: Дві смуги не означають дві проїзні частини. Не додавати жовту осьову. Числову ширину на пілоті не показувати; визначення смуги містить мінімум 2,75 м.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-04",
+      "title": "Розділювальна смуга",
+      "section": 1,
+      "priority": "P1",
+      "view": "Строго зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Дві окремі вертикальні проїзні частини, між ними фізична зелена розділювальна смуга. Потік ліворуч униз, праворуч угору.",
+      "labels": [
+        "Дві проїзні частини",
+        "Проїзна частина 1",
+        "Проїзна частина 2",
+        "Розділювальна смуга"
+      ],
+      "arrows_and_legend": "Виноска точно в зелену середину, дві короткі стрілки потоків.",
+      "accuracy_checks": "Не називати будь-яку таку дорогу автомагістраллю. Не стверджувати абсолютну заборону пішоходів: на розміщеному тут тротуарі вони можуть рухатися.",
+      "references": [
+        {
+          "locator": "n1355",
+          "clause": "1.10",
+          "body_sha256": "1daafca267b5e14d543edb2b0b5f88fbb8a9fef168946c47c34fe0f3b7e74cef"
+        },
+        {
+          "locator": "n1352",
+          "clause": "1.10",
+          "body_sha256": "f39214c106a0818b86211ed07ba190d2e0b608f2a0101433484daad6d6f7ba25"
+        },
+        {
+          "locator": "n19",
+          "clause": "1.2",
+          "body_sha256": "6187389e9fcbf8c8e30e691e5b11feef6c84c794789a9c8afd15ee0047130ea4"
+        }
+      ],
+      "primary_locator": "n1355",
+      "pilot": true,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-04. Title/subject: Розділювальна смуга.\nView: Строго зверху.\nScene: Дві окремі вертикальні проїзні частини, між ними фізична зелена розділювальна смуга. Потік ліворуч униз, праворуч угору.\nExact Ukrainian text to render: \"Дві проїзні частини\", \"Проїзна частина 1\", \"Проїзна частина 2\", \"Розділювальна смуга\".\nArrows, labels and legend: Виноска точно в зелену середину, дві короткі стрілки потоків.\nNormative accuracy constraints: Не називати будь-яку таку дорогу автомагістраллю. Не стверджувати абсолютну заборону пішоходів: на розміщеному тут тротуарі вони можуть рухатися.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-05",
+      "title": "Тротуар і узбіччя",
+      "section": 1,
+      "priority": "P1",
+      "view": "Два ізометричні поперечні зрізи",
+      "diagram_type": "навчальна схема",
+      "scene": "Дві незалежні сцени одна над одною. Угорі міський тротуар із прикладом бордюру. Унизу заміське гравійне узбіччя в одному рівні з покриттям проїзної частини.",
+      "labels": [
+        "Тротуар",
+        "Приклад з бордюром",
+        "Проїзна частина",
+        "Узбіччя",
+        "Один рівень"
+      ],
+      "arrows_and_legend": "Виноски на конкретні поверхні. Горизонтальна напрямна однакового рівня нижнього зрізу.",
+      "accuracy_checks": "Бордюр — приклад, не обов’язкова ознака будь-якого тротуару. Узбіччя безпосередньо прилягає до зовнішнього краю та лежить на одному рівні; не креслити сходинку.",
+      "references": [
+        {
+          "locator": "n1361",
+          "clause": "1.10",
+          "body_sha256": "16370ab1d5e5bc2432909af03b0886c2b9f0c5da90b4dab625b1229f7af96e3c"
+        },
+        {
+          "locator": "n1363",
+          "clause": "1.10",
+          "body_sha256": "3b92b03142ca973ea503ebdd40a43f0b9247a0962ce0320e18d99e4545c0304d"
+        },
+        {
+          "locator": "n1324",
+          "clause": "1.10",
+          "body_sha256": "128faa7a47ac1ee19f76a540f3970a579eb40c167714a8f69ddeddb4fec631af"
+        }
+      ],
+      "primary_locator": "n1361",
+      "pilot": true,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-05. Title/subject: Тротуар і узбіччя.\nView: Два ізометричні поперечні зрізи.\nScene: Дві незалежні сцени одна над одною. Угорі міський тротуар із прикладом бордюру. Унизу заміське гравійне узбіччя в одному рівні з покриттям проїзної частини.\nExact Ukrainian text to render: \"Тротуар\", \"Приклад з бордюром\", \"Проїзна частина\", \"Узбіччя\", \"Один рівень\".\nArrows, labels and legend: Виноски на конкретні поверхні. Горизонтальна напрямна однакового рівня нижнього зрізу.\nNormative accuracy constraints: Бордюр — приклад, не обов’язкова ознака будь-якого тротуару. Узбіччя безпосередньо прилягає до зовнішнього краю та лежить на одному рівні; не креслити сходинку.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-06",
+      "title": "Смуги з розміткою та без неї",
+      "section": 1,
+      "priority": "P1",
+      "view": "Дві схеми зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Порівняти достатньо широку проїзну частину з позначеними смугами та аналогічну без розмітки.",
+      "labels": [
+        "Смуга руху",
+        "З розміткою",
+        "Без розмітки"
+      ],
+      "arrows_and_legend": "Напівпрозорі навчальні контури, окрема легенда що вони не є розміткою.",
+      "accuracy_checks": "Відсутність ліній не означає відсутності смуг. Не виводити кількість з довільної масштабної ширини; мінімум за визначенням 2,75 м.",
+      "references": [
+        {
+          "locator": "n1356",
+          "clause": "1.10",
+          "body_sha256": "868d7b1444b194e9c56bd9183011437aa5a0b66a0b594edf60ec58af7345da4d"
+        }
+      ],
+      "primary_locator": "n1356",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-06. Title/subject: Смуги з розміткою та без неї.\nView: Дві схеми зверху.\nScene: Порівняти достатньо широку проїзну частину з позначеними смугами та аналогічну без розмітки.\nExact Ukrainian text to render: \"Смуга руху\", \"З розміткою\", \"Без розмітки\".\nArrows, labels and legend: Напівпрозорі навчальні контури, окрема легенда що вони не є розміткою.\nNormative accuracy constraints: Відсутність ліній не означає відсутності смуг. Не виводити кількість з довільної масштабної ширини; мінімум за визначенням 2,75 м.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-07",
+      "title": "Край проїзної частини та крайнє положення",
+      "section": 1,
+      "priority": "P1",
+      "view": "Зверху, збільшений фрагмент",
+      "diagram_type": "навчальна схема",
+      "scene": "Показати зовнішній край і автомобіль у крайньому положенні; місця для проїзду іншого, навіть двоколісного ТЗ, з цього боку немає.",
+      "labels": [
+        "Край проїзної частини",
+        "Крайнє положення"
+      ],
+      "arrows_and_legend": "Тонка виноска на край і штрихований проміжок без числової норми.",
+      "accuracy_checks": "Не плутати край із центром бордюру. Не проголошувати дозволеність конкретного маневру.",
+      "references": [
+        {
+          "locator": "n1324",
+          "clause": "1.10",
+          "body_sha256": "128faa7a47ac1ee19f76a540f3970a579eb40c167714a8f69ddeddb4fec631af"
+        },
+        {
+          "locator": "n1325",
+          "clause": "1.10",
+          "body_sha256": "4dbd9bd86e64b433b64eeb0dc63ea0af9000e444bfc260d8bc8265e9f5184976"
+        }
+      ],
+      "primary_locator": "n1324",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-07. Title/subject: Край проїзної частини та крайнє положення.\nView: Зверху, збільшений фрагмент.\nScene: Показати зовнішній край і автомобіль у крайньому положенні; місця для проїзду іншого, навіть двоколісного ТЗ, з цього боку немає.\nExact Ukrainian text to render: \"Край проїзної частини\", \"Крайнє положення\".\nArrows, labels and legend: Тонка виноска на край і штрихований проміжок без числової норми.\nNormative accuracy constraints: Не плутати край із центром бордюру. Не проголошувати дозволеність конкретного маневру.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-08",
+      "title": "Велосипедна доріжка та велосипедна смуга",
+      "section": 1,
+      "priority": "P1",
+      "view": "Дві панелі зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Доріжка поза проїзною частиною; смуга всередині проїзної частини. Знаки та розмітку додавати лише після окремої звірки офіційного додатка.",
+      "labels": [
+        "Велосипедна доріжка",
+        "Велосипедна смуга"
+      ],
+      "arrows_and_legend": "Контури проїзної частини, виноски; у специфікації знаки 4.14 та 5.88, для доріжки 1.36.",
+      "accuracy_checks": "Не малювати знаки з пам’яті. Не видавати будь-яку кольорову поверхню за офіційне позначення.",
+      "references": [
+        {
+          "locator": "n1298",
+          "clause": "1.10",
+          "body_sha256": "563356a2f0004a963757cba213f76707956e6e30545265ab84d431fcc5aa656f"
+        },
+        {
+          "locator": "n1950",
+          "clause": "1.10",
+          "body_sha256": "b5599cb59161ef578d39680df96a4992b57a842b85e9dfc2d8d922b2b443119f"
+        }
+      ],
+      "primary_locator": "n1298",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-08. Title/subject: Велосипедна доріжка та велосипедна смуга.\nView: Дві панелі зверху.\nScene: Доріжка поза проїзною частиною; смуга всередині проїзної частини. Знаки та розмітку додавати лише після окремої звірки офіційного додатка.\nExact Ukrainian text to render: \"Велосипедна доріжка\", \"Велосипедна смуга\".\nArrows, labels and legend: Контури проїзної частини, виноски; у специфікації знаки 4.14 та 5.88, для доріжки 1.36.\nNormative accuracy constraints: Не малювати знаки з пам’яті. Не видавати будь-яку кольорову поверхню за офіційне позначення.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-09",
+      "title": "Велосипедний переїзд",
+      "section": 1,
+      "priority": "P1",
+      "view": "Зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Ділянка перетину велосипедного маршруту і проїзної частини з перевіреною розміткою 1.15.",
+      "labels": [
+        "Велосипедний переїзд"
+      ],
+      "arrows_and_legend": "Виноска до всієї зони переїзду; без траєкторій пріоритету.",
+      "accuracy_checks": "Наявність переїзду сама по собі не встановлює перевагу; точну розмітку звірити з додатком.",
+      "references": [
+        {
+          "locator": "n1951",
+          "clause": "1.10",
+          "body_sha256": "9aeb24b04aa53d2eac0e9a2bb4bacf7897f7534aaf2f269ba520f0e8708da3e5"
+        }
+      ],
+      "primary_locator": "n1951",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-09. Title/subject: Велосипедний переїзд.\nView: Зверху.\nScene: Ділянка перетину велосипедного маршруту і проїзної частини з перевіреною розміткою 1.15.\nExact Ukrainian text to render: \"Велосипедний переїзд\".\nArrows, labels and legend: Виноска до всієї зони переїзду; без траєкторій пріоритету.\nNormative accuracy constraints: Наявність переїзду сама по собі не встановлює перевагу; точну розмітку звірити з додатком.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-10",
+      "title": "Трамвайна колія як елемент дороги",
+      "section": 1,
+      "priority": "P2",
+      "view": "Зверху та невеликий зріз",
+      "diagram_type": "навчальна схема",
+      "scene": "Колія в одному рівні та відокремлена колія як два приклади.",
+      "labels": [
+        "Трамвайна колія",
+        "Рейковий транспортний засіб"
+      ],
+      "arrows_and_legend": "Виноски на рейки і межі колії.",
+      "accuracy_checks": "Не робити абсолютної заборони руху нерейкових ТЗ: застосування регулює розділ 11.",
+      "references": [
+        {
+          "locator": "n1360",
+          "clause": "1.10",
+          "body_sha256": "c9a840f46784d811d0d91c1d428e9bcd23ad21fdccebb9d31f0384c253ebb927"
+        },
+        {
+          "locator": "n1354",
+          "clause": "1.10",
+          "body_sha256": "7670c526a78d0dbf2c257be634190cf60626c79160799702688b10b7a9368ada"
+        }
+      ],
+      "primary_locator": "n1360",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-10. Title/subject: Трамвайна колія як елемент дороги.\nView: Зверху та невеликий зріз.\nScene: Колія в одному рівні та відокремлена колія як два приклади.\nExact Ukrainian text to render: \"Трамвайна колія\", \"Рейковий транспортний засіб\".\nArrows, labels and legend: Виноски на рейки і межі колії.\nNormative accuracy constraints: Не робити абсолютної заборони руху нерейкових ТЗ: застосування регулює розділ 11.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-11",
+      "title": "Точні межі перехрестя",
+      "section": 1,
+      "priority": "P1",
+      "view": "Строго зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Оригінальне Т-подібне перехрестя з чіткими початками заокруглень країв проїзних частин.",
+      "labels": [
+        "Перехрестя",
+        "Початок заокруглення",
+        "Уявна межа"
+      ],
+      "arrows_and_legend": "Точки початку заокруглень і пунктирні уявні лінії між ними; легенда кольору.",
+      "accuracy_checks": "Не обмежувати перехрестя довільним прямокутником по осях доріг; кожну точку геометрично перевірити.",
+      "references": [
+        {
+          "locator": "n1345",
+          "clause": "1.10",
+          "body_sha256": "0f1654d6c34b41efa88ea30532fbb3e275aa5d523be797286dd9b6b11ab66d9c"
+        }
+      ],
+      "primary_locator": "n1345",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-11. Title/subject: Точні межі перехрестя.\nView: Строго зверху.\nScene: Оригінальне Т-подібне перехрестя з чіткими початками заокруглень країв проїзних частин.\nExact Ukrainian text to render: \"Перехрестя\", \"Початок заокруглення\", \"Уявна межа\".\nArrows, labels and legend: Точки початку заокруглень і пунктирні уявні лінії між ними; легенда кольору.\nNormative accuracy constraints: Не обмежувати перехрестя довільним прямокутником по осях доріг; кожну точку геометрично перевірити.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-12",
+      "title": "Перехрестя та виїзд із прилеглої території",
+      "section": 1,
+      "priority": "P1",
+      "view": "Порівняння зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Окремо перетин доріг і виїзд з двору/паркінгу, який не призначений для наскрізного руху.",
+      "labels": [
+        "Перехрестя",
+        "Виїзд із прилеглої території"
+      ],
+      "arrows_and_legend": "Виноски на зони, а не стрілки першочергового проїзду.",
+      "accuracy_checks": "Виїзд з прилеглої території не є перехрестям; не класифікувати лише за шириною або виглядом покриття.",
+      "references": [
+        {
+          "locator": "n1345",
+          "clause": "1.10",
+          "body_sha256": "0f1654d6c34b41efa88ea30532fbb3e275aa5d523be797286dd9b6b11ab66d9c"
+        },
+        {
+          "locator": "n1350",
+          "clause": "1.10",
+          "body_sha256": "06c1158e6888f22dd53dd20d7bdbd874469de93d0827423beaddcc93b9c3b7ba"
+        }
+      ],
+      "primary_locator": "n1345",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-12. Title/subject: Перехрестя та виїзд із прилеглої території.\nView: Порівняння зверху.\nScene: Окремо перетин доріг і виїзд з двору/паркінгу, який не призначений для наскрізного руху.\nExact Ukrainian text to render: \"Перехрестя\", \"Виїзд із прилеглої території\".\nArrows, labels and legend: Виноски на зони, а не стрілки першочергового проїзду.\nNormative accuracy constraints: Виїзд з прилеглої території не є перехрестям; не класифікувати лише за шириною або виглядом покриття.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-13",
+      "title": "Перетин доріг на різних рівнях",
+      "section": 1,
+      "priority": "P2",
+      "view": "Ізометрія",
+      "diagram_type": "навчальна схема",
+      "scene": "Одна дорога проходить над іншою, транспортні потоки не перетинаються на одному рівні.",
+      "labels": [
+        "Різні рівні",
+        "Не перехрестя"
+      ],
+      "arrows_and_legend": "Стрілки висоти без числових габаритів.",
+      "accuracy_checks": "Не зображати приховане фактичне з’єднання на одному рівні.",
+      "references": [
+        {
+          "locator": "n1345",
+          "clause": "1.10",
+          "body_sha256": "0f1654d6c34b41efa88ea30532fbb3e275aa5d523be797286dd9b6b11ab66d9c"
+        },
+        {
+          "locator": "n1365",
+          "clause": "1.10",
+          "body_sha256": "d52a144c4af68047076dd984bee0e0c990504491dd6d320d1e91fa9e22fece27"
+        }
+      ],
+      "primary_locator": "n1345",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-13. Title/subject: Перетин доріг на різних рівнях.\nView: Ізометрія.\nScene: Одна дорога проходить над іншою, транспортні потоки не перетинаються на одному рівні.\nExact Ukrainian text to render: \"Різні рівні\", \"Не перехрестя\".\nArrows, labels and legend: Стрілки висоти без числових габаритів.\nNormative accuracy constraints: Не зображати приховане фактичне з’єднання на одному рівні.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-14",
+      "title": "Міст, естакада і шляхопровід",
+      "section": 1,
+      "priority": "P2",
+      "view": "Три ізометричні мініатюри",
+      "diagram_type": "навчальна схема",
+      "scene": "Міст над водою; естакада для руху піднятою ділянкою без з’їздів; шляхопровід над дорогою із можливістю з’їзду.",
+      "labels": [
+        "Міст",
+        "Естакада",
+        "Шляхопровід"
+      ],
+      "arrows_and_legend": "Виноски на перешкоди та з’їзд у відповідному прикладі.",
+      "accuracy_checks": "Зберегти визначення естакади без з’їздів і шляхопроводу з можливістю з’їзду; не видавати архітектурний вигляд за єдину класифікацію.",
+      "references": [
+        {
+          "locator": "n1331",
+          "clause": "1.10",
+          "body_sha256": "2c8afcd10ed1978e81ef57a1a0aa72f5ff2466efc1aeb0d25c8658074bd79d14"
+        },
+        {
+          "locator": "n1316",
+          "clause": "1.10",
+          "body_sha256": "a13a10e4f0d6e9772476f8faf2010905fd95fa30858e87ad2fab84cd37c5d75c"
+        },
+        {
+          "locator": "n1365",
+          "clause": "1.10",
+          "body_sha256": "d52a144c4af68047076dd984bee0e0c990504491dd6d320d1e91fa9e22fece27"
+        }
+      ],
+      "primary_locator": "n1331",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-14. Title/subject: Міст, естакада і шляхопровід.\nView: Три ізометричні мініатюри.\nScene: Міст над водою; естакада для руху піднятою ділянкою без з’їздів; шляхопровід над дорогою із можливістю з’їзду.\nExact Ukrainian text to render: \"Міст\", \"Естакада\", \"Шляхопровід\".\nArrows, labels and legend: Виноски на перешкоди та з’їзд у відповідному прикладі.\nNormative accuracy constraints: Зберегти визначення естакади без з’їздів і шляхопроводу з можливістю з’їзду; не видавати архітектурний вигляд за єдину класифікацію.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-15",
+      "title": "Залізничний переїзд і шляхопровід",
+      "section": 1,
+      "priority": "P2",
+      "view": "Дві ізометричні сцени",
+      "diagram_type": "навчальна схема",
+      "scene": "Залізниця перетинає дорогу в одному рівні та, окремо, дорога проходить над нею.",
+      "labels": [
+        "Залізничний переїзд",
+        "Різні рівні"
+      ],
+      "arrows_and_legend": "Позначення рівня поверхонь без вигаданих світлофорів і сигналів.",
+      "accuracy_checks": "Переїзд визначається одним рівнем, а не самою наявністю шлагбаума.",
+      "references": [
+        {
+          "locator": "n1319",
+          "clause": "1.10",
+          "body_sha256": "5e5a41fe7068f5103cb185dc7c975678ecb132ae7bb9cffbab1692e018075208"
+        },
+        {
+          "locator": "n1365",
+          "clause": "1.10",
+          "body_sha256": "d52a144c4af68047076dd984bee0e0c990504491dd6d320d1e91fa9e22fece27"
+        }
+      ],
+      "primary_locator": "n1319",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-15. Title/subject: Залізничний переїзд і шляхопровід.\nView: Дві ізометричні сцени.\nScene: Залізниця перетинає дорогу в одному рівні та, окремо, дорога проходить над нею.\nExact Ukrainian text to render: \"Залізничний переїзд\", \"Різні рівні\".\nArrows, labels and legend: Позначення рівня поверхонь без вигаданих світлофорів і сигналів.\nNormative accuracy constraints: Переїзд визначається одним рівнем, а не самою наявністю шлагбаума.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-16",
+      "title": "Пішохідний перехід та острівець безпеки",
+      "section": 1,
+      "priority": "P1",
+      "view": "Зверху з двома малими врізками",
+      "diagram_type": "навчальна схема",
+      "scene": "Наземний перехід з підвищеним острівцем; врізки надземного та підземного переходів.",
+      "labels": [
+        "Пішохідний перехід",
+        "Острівець безпеки"
+      ],
+      "arrows_and_legend": "Виноски до повних меж переходу та острівця; без сигналів, що дозволяють рух.",
+      "accuracy_checks": "Регульованість залежить від працюючих світлофорів/регулювальника, а не лише їх фізичної присутності. Розмітку і знаки звірити окремо.",
+      "references": [
+        {
+          "locator": "n1347",
+          "clause": "1.10",
+          "body_sha256": "18fda56f31917359e04f053daa66b8fa57a39be8526c06379fac546122ad3f3e"
+        },
+        {
+          "locator": "n1340",
+          "clause": "1.10",
+          "body_sha256": "eab9f2a4394a4291bceab7239dabab0097a2b404a19068718d89ed8b739a8125"
+        },
+        {
+          "locator": "n1348",
+          "clause": "1.10",
+          "body_sha256": "6ec3167805ceeddf4956416ab7d1c8b919b36f016acf51b0fc23239160ea354e"
+        }
+      ],
+      "primary_locator": "n1347",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-16. Title/subject: Пішохідний перехід та острівець безпеки.\nView: Зверху з двома малими врізками.\nScene: Наземний перехід з підвищеним острівцем; врізки надземного та підземного переходів.\nExact Ukrainian text to render: \"Пішохідний перехід\", \"Острівець безпеки\".\nArrows, labels and legend: Виноски до повних меж переходу та острівця; без сигналів, що дозволяють рух.\nNormative accuracy constraints: Регульованість залежить від працюючих світлофорів/регулювальника, а не лише їх фізичної присутності. Розмітку і знаки звірити окремо.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-17",
+      "title": "Пішохідна доріжка і житлова зона",
+      "section": 1,
+      "priority": "P2",
+      "view": "Дві незалежні ізометричні картки",
+      "diagram_type": "навчальна схема",
+      "scene": "Окрема пішохідна доріжка з покриттям і, незалежно, двір як приклад житлової зони.",
+      "labels": [
+        "Пішохідна доріжка",
+        "Житлова зона"
+      ],
+      "arrows_and_legend": "Виноски; знаки 4.16 та 5.34 лише після графічної перевірки.",
+      "accuracy_checks": "Не прирівнювати ці поняття і не вводити швидкісні норми з інших розділів.",
+      "references": [
+        {
+          "locator": "n1349",
+          "clause": "1.10",
+          "body_sha256": "a7fe3b6f29b48efc1cbb6b2322220f14b9947cb29d853a01a3c6b4a088949d67"
+        },
+        {
+          "locator": "n1317",
+          "clause": "1.10",
+          "body_sha256": "d39bea28b645dd8f6e7b241a6bc5076ae8e049696b33c5ce4b9d3bfd0e4c9f13"
+        }
+      ],
+      "primary_locator": "n1349",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-17. Title/subject: Пішохідна доріжка і житлова зона.\nView: Дві незалежні ізометричні картки.\nScene: Окрема пішохідна доріжка з покриттям і, незалежно, двір як приклад житлової зони.\nExact Ukrainian text to render: \"Пішохідна доріжка\", \"Житлова зона\".\nArrows, labels and legend: Виноски; знаки 4.16 та 5.34 лише після графічної перевірки.\nNormative accuracy constraints: Не прирівнювати ці поняття і не вводити швидкісні норми з інших розділів.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-18",
+      "title": "Безпечна дистанція та інтервал",
+      "section": 1,
+      "priority": "P1",
+      "view": "Зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Два послідовні автомобілі в одній смузі та збоку третій об’єкт.",
+      "labels": [
+        "Дистанція",
+        "Інтервал"
+      ],
+      "arrows_and_legend": "Поздовжня двобічна стрілка між автомобілями; поперечна між найближчими боковими краями.",
+      "accuracy_checks": "Відстані вимірюються між відповідними габаритами; не давати універсальну безпечну величину в метрах.",
+      "references": [
+        {
+          "locator": "n1291",
+          "clause": "1.10",
+          "body_sha256": "fb840b6c43f50dcf88040a63eb52972368d832cda61842c3e0401c7fd49fe400"
+        },
+        {
+          "locator": "n1292",
+          "clause": "1.10",
+          "body_sha256": "9c0869d4e0272514be92a22f4d33cb0cfb22e221ad70a1166caec911fec6e831"
+        }
+      ],
+      "primary_locator": "n1291",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-18. Title/subject: Безпечна дистанція та інтервал.\nView: Зверху.\nScene: Два послідовні автомобілі в одній смузі та збоку третій об’єкт.\nExact Ukrainian text to render: \"Дистанція\", \"Інтервал\".\nArrows, labels and legend: Поздовжня двобічна стрілка між автомобілями; поперечна між найближчими боковими краями.\nNormative accuracy constraints: Відстані вимірюються між відповідними габаритами; не давати універсальну безпечну величину в метрах.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-19",
+      "title": "Гальмовий шлях",
+      "section": 1,
+      "priority": "P1",
+      "view": "Бічний профіль",
+      "diagram_type": "навчальна схема",
+      "scene": "Послідовність: натискання на педаль гальма — гальмування — повна зупинка.",
+      "labels": [
+        "Натискання на гальмо",
+        "Гальмовий шлях",
+        "Повна зупинка"
+      ],
+      "arrows_and_legend": "Дужка виключно від початку впливу на орган керування гальмом до зупинки.",
+      "accuracy_checks": "Не включати реакцію водія до гальмового шляху; не вигадувати довжину або гарантовану траєкторію.",
+      "references": [
+        {
+          "locator": "n1306",
+          "clause": "1.10",
+          "body_sha256": "09d018801f6a092407ca3d5a0f689e6d6780f5d9a4330d8b1154a53e5ede911c"
+        }
+      ],
+      "primary_locator": "n1306",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-19. Title/subject: Гальмовий шлях.\nView: Бічний профіль.\nScene: Послідовність: натискання на педаль гальма — гальмування — повна зупинка.\nExact Ukrainian text to render: \"Натискання на гальмо\", \"Гальмовий шлях\", \"Повна зупинка\".\nArrows, labels and legend: Дужка виключно від початку впливу на орган керування гальмом до зупинки.\nNormative accuracy constraints: Не включати реакцію водія до гальмового шляху; не вигадувати довжину або гарантовану траєкторію.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-20",
+      "title": "Оглядовість та видимість у напрямку руху",
+      "section": 1,
+      "priority": "P1",
+      "view": "План із врізкою від водія",
+      "diagram_type": "навчальна схема",
+      "scene": "Позначити можливість бачити оточення з місця водія та окрему дальність розрізнення меж дороги/учасників попереду.",
+      "labels": [
+        "Оглядовість",
+        "Видимість у напрямку руху"
+      ],
+      "arrows_and_legend": "Сектор огляду та поздовжня стрілка дальності з різними умовними позначеннями.",
+      "accuracy_checks": "Не змішувати оглядовість із освітленістю або гостротою зору.",
+      "references": [
+        {
+          "locator": "n1339",
+          "clause": "1.10",
+          "body_sha256": "2df321a829f058b33bc9ee9cb49db280651844710f8aa5e8297ec6fad1f01725"
+        },
+        {
+          "locator": "n1299",
+          "clause": "1.10",
+          "body_sha256": "6abdfe37386f7be5af56de7f55ab90ba7b7071ced023be9f132d2757ba0a3422"
+        }
+      ],
+      "primary_locator": "n1339",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-20. Title/subject: Оглядовість та видимість у напрямку руху.\nView: План із врізкою від водія.\nScene: Позначити можливість бачити оточення з місця водія та окрему дальність розрізнення меж дороги/учасників попереду.\nExact Ukrainian text to render: \"Оглядовість\", \"Видимість у напрямку руху\".\nArrows, labels and legend: Сектор огляду та поздовжня стрілка дальності з різними умовними позначеннями.\nNormative accuracy constraints: Не змішувати оглядовість із освітленістю або гостротою зору.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-21",
+      "title": "Недостатня видимість, обмежена оглядовість, засліплення",
+      "section": 1,
+      "priority": "P1",
+      "view": "Три окремі панелі",
+      "diagram_type": "навчальна схема",
+      "scene": "Туман з видимістю менше 300 м; будівля закриває огляд; світло спричиняє засліплення водія.",
+      "labels": [
+        "Недостатня видимість",
+        "Обмежена оглядовість",
+        "Засліплення"
+      ],
+      "arrows_and_legend": "Сектор перекриття і стрілка світла; для першої панелі лише перевірена межа «менше 300 м».",
+      "accuracy_checks": "Не називати будь-яку ніч недостатньою видимістю і не підміняти фізичну перешкоду туманом.",
+      "references": [
+        {
+          "locator": "n1336",
+          "clause": "1.10",
+          "body_sha256": "6464ecfdb08e180392ade67626bc1333c102ccbfb5950448a5c5c121e87188dd"
+        },
+        {
+          "locator": "n1338",
+          "clause": "1.10",
+          "body_sha256": "a74c0221f273f1795482e865e34085400a9bc55fe4b74348040802f2cf346fdd"
+        },
+        {
+          "locator": "n1320",
+          "clause": "1.10",
+          "body_sha256": "84ac7f946f540cbf88bb3f55979e274a044e250b862b582ef6ccd6c48c4e65cd"
+        }
+      ],
+      "primary_locator": "n1336",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-21. Title/subject: Недостатня видимість, обмежена оглядовість, засліплення.\nView: Три окремі панелі.\nScene: Туман з видимістю менше 300 м; будівля закриває огляд; світло спричиняє засліплення водія.\nExact Ukrainian text to render: \"Недостатня видимість\", \"Обмежена оглядовість\", \"Засліплення\".\nArrows, labels and legend: Сектор перекриття і стрілка світла; для першої панелі лише перевірена межа «менше 300 м».\nNormative accuracy constraints: Не називати будь-яку ніч недостатньою видимістю і не підміняти фізичну перешкоду туманом.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-22",
+      "title": "Темна пора доби і сутінки",
+      "section": 1,
+      "priority": "P2",
+      "view": "Часова інфографіка",
+      "diagram_type": "навчальна схема",
+      "scene": "Часова дуга від заходу до сходу сонця; сутінки показати окремим станом видимості.",
+      "labels": [
+        "Захід сонця",
+        "Темна пора доби",
+        "Схід сонця"
+      ],
+      "arrows_and_legend": "Єдина стрілка часу без вигаданих годин.",
+      "accuracy_checks": "Темна пора не має сталих годин за календарем; сутінки можуть створювати недостатню видимість.",
+      "references": [
+        {
+          "locator": "n1358",
+          "clause": "1.10",
+          "body_sha256": "45d4a3e9c18311db6f74c1e27a3b6c4e1c3091696cacfc171bcfe6a77166b7d7"
+        },
+        {
+          "locator": "n1336",
+          "clause": "1.10",
+          "body_sha256": "6464ecfdb08e180392ade67626bc1333c102ccbfb5950448a5c5c121e87188dd"
+        }
+      ],
+      "primary_locator": "n1358",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-22. Title/subject: Темна пора доби і сутінки.\nView: Часова інфографіка.\nScene: Часова дуга від заходу до сходу сонця; сутінки показати окремим станом видимості.\nExact Ukrainian text to render: \"Захід сонця\", \"Темна пора доби\", \"Схід сонця\".\nArrows, labels and legend: Єдина стрілка часу без вигаданих годин.\nNormative accuracy constraints: Темна пора не має сталих годин за календарем; сутінки можуть створювати недостатню видимість.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-23",
+      "title": "Перешкода та небезпека для руху",
+      "section": 1,
+      "priority": "P1",
+      "view": "Дві схеми зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Нерухомий предмет у своїй смузі — перешкода; автомобіль назустріч у цій смузі — небезпека.",
+      "labels": [
+        "Перешкода для руху",
+        "Небезпека для руху"
+      ],
+      "arrows_and_legend": "Виноски та стрілка зустрічного напрямку; без рекомендації об’їзду.",
+      "accuracy_checks": "Зустрічний ТЗ прямо виключено з визначення перешкоди; не вказувати безпечний маневр без аналізу ситуації.",
+      "references": [
+        {
+          "locator": "n1344",
+          "clause": "1.10",
+          "body_sha256": "50c85c1565a20e129451aaad690d96683b7f254a64f83b1f2d55ad5df842cda5"
+        },
+        {
+          "locator": "n1335",
+          "clause": "1.10",
+          "body_sha256": "616d83504f99bc8698194a7820c892b7ccbdbbce690507d750908d19ef64c92f"
+        },
+        {
+          "locator": "n22",
+          "clause": "1.5",
+          "body_sha256": "bab69bf29b96f52ba82e3e6a9687b7233ff4fdaa2afd72b0a4af9f90d4e16f8e"
+        },
+        {
+          "locator": "n23",
+          "clause": "1.10",
+          "body_sha256": "cc764de2a2061f2fad1e2a802e78d6f15574bc08a1f2826f2747b1eeea259dd7"
+        }
+      ],
+      "primary_locator": "n1344",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-23. Title/subject: Перешкода та небезпека для руху.\nView: Дві схеми зверху.\nScene: Нерухомий предмет у своїй смузі — перешкода; автомобіль назустріч у цій смузі — небезпека.\nExact Ukrainian text to render: \"Перешкода для руху\", \"Небезпека для руху\".\nArrows, labels and legend: Виноски та стрілка зустрічного напрямку; без рекомендації об’їзду.\nNormative accuracy constraints: Зустрічний ТЗ прямо виключено з визначення перешкоди; не вказувати безпечний маневр без аналізу ситуації.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-24",
+      "title": "Випередження та обгін",
+      "section": 1,
+      "priority": "P1",
+      "view": "Дві схеми зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Перша сцена: випередження сусідньою попутною смугою. Друга: випередження з виїздом на зустрічну.",
+      "labels": [
+        "Випередження",
+        "Обгін",
+        "Зустрічний напрямок"
+      ],
+      "arrows_and_legend": "Дві чітко різні траєкторії з легендою навчального характеру.",
+      "accuracy_checks": "Визначення маневру не доводить його дозволеність у конкретному місці; не використовувати суцільну лінію для показаного виїзду.",
+      "references": [
+        {
+          "locator": "n1301",
+          "clause": "1.10",
+          "body_sha256": "25007249a4c056bc9ece36f6be27d8f2a72817c9608f71a1745d6d61adf94728"
+        },
+        {
+          "locator": "n1337",
+          "clause": "1.10",
+          "body_sha256": "6a4eaecf23fbc85ff3ed06e24998b6e6e45b26b733425cd3abc5466b3a9a1200"
+        }
+      ],
+      "primary_locator": "n1301",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-24. Title/subject: Випередження та обгін.\nView: Дві схеми зверху.\nScene: Перша сцена: випередження сусідньою попутною смугою. Друга: випередження з виїздом на зустрічну.\nExact Ukrainian text to render: \"Випередження\", \"Обгін\", \"Зустрічний напрямок\".\nArrows, labels and legend: Дві чітко різні траєкторії з легендою навчального характеру.\nNormative accuracy constraints: Визначення маневру не доводить його дозволеність у конкретному місці; не використовувати суцільну лінію для показаного виїзду.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-25",
+      "title": "Види маневрування",
+      "section": 1,
+      "priority": "P2",
+      "view": "Малі схеми зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Початок руху, перестроювання, поворот, розворот і задній хід як розділені піктограми.",
+      "labels": [
+        "Початок руху",
+        "Перестроювання",
+        "Поворот",
+        "Розворот",
+        "Задній хід"
+      ],
+      "arrows_and_legend": "По одній траєкторії на піктограму.",
+      "accuracy_checks": "Це класифікація маневрів, а не дозвіл виконувати їх у будь-якому місці.",
+      "references": [
+        {
+          "locator": "n1327",
+          "clause": "1.10",
+          "body_sha256": "d44ca4a1ad7e6fe2e46754ed4fa452c8cd9a3dc64f65364e03ed050479a0870c"
+        }
+      ],
+      "primary_locator": "n1327",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-25. Title/subject: Види маневрування.\nView: Малі схеми зверху.\nScene: Початок руху, перестроювання, поворот, розворот і задній хід як розділені піктограми.\nExact Ukrainian text to render: \"Початок руху\", \"Перестроювання\", \"Поворот\", \"Розворот\", \"Задній хід\".\nArrows, labels and legend: По одній траєкторії на піктограму.\nNormative accuracy constraints: Це класифікація маневрів, а не дозвіл виконувати їх у будь-якому місці.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-26",
+      "title": "Зупинка, стоянка та вимушена зупинка",
+      "section": 1,
+      "priority": "P1",
+      "view": "Три сюжетні картки",
+      "diagram_type": "навчальна схема",
+      "scene": "Коротка зупинка; тривале завантаження як виняток із правила 5 хвилин; несправний автомобіль як приклад вимушеної зупинки.",
+      "labels": [
+        "Зупинка",
+        "Стоянка",
+        "Вимушена зупинка",
+        "Посадка або завантаження — виняток"
+      ],
+      "arrows_and_legend": "Піктограми часу/вантажу/несправності, а не дорожні заборонні знаки.",
+      "accuracy_checks": "Понад 5 хвилин не завжди стоянка: зберегти винятки визначення. Не вигадувати правила розміщення аварійного знака.",
+      "references": [
+        {
+          "locator": "n1321",
+          "clause": "1.10",
+          "body_sha256": "12e8af147d129b6f2fc4c8e9493595aa6fac75f83ed567242ec08cc6af9868a3"
+        },
+        {
+          "locator": "n1357",
+          "clause": "1.10",
+          "body_sha256": "29f6612145d99e4d440c543fa8bcbd92fc3fddacdf8d698c621c0310e4e577e3"
+        },
+        {
+          "locator": "n1300",
+          "clause": "1.10",
+          "body_sha256": "554773091a540d4638b04580af748263cf10310445b5db7012fa1df717d93ad8"
+        }
+      ],
+      "primary_locator": "n1321",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-26. Title/subject: Зупинка, стоянка та вимушена зупинка.\nView: Три сюжетні картки.\nScene: Коротка зупинка; тривале завантаження як виняток із правила 5 хвилин; несправний автомобіль як приклад вимушеної зупинки.\nExact Ukrainian text to render: \"Зупинка\", \"Стоянка\", \"Вимушена зупинка\", \"Посадка або завантаження — виняток\".\nArrows, labels and legend: Піктограми часу/вантажу/несправності, а не дорожні заборонні знаки.\nNormative accuracy constraints: Понад 5 хвилин не завжди стоянка: зберегти винятки визначення. Не вигадувати правила розміщення аварійного знака.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-27",
+      "title": "Головна дорога: покриття та коротка вставка",
+      "section": 1,
+      "priority": "P1",
+      "view": "Два плани зверху",
+      "diagram_type": "навчальна схема",
+      "scene": "Покрита дорога перетинає ґрунтову. У другій сцені ґрунтова має коротку покриту вставку перед перехрестям.",
+      "labels": [
+        "Дорога з покриттям",
+        "Ґрунтова дорога",
+        "Коротка ділянка покриття"
+      ],
+      "arrows_and_legend": "Виноски до фактичних матеріалів, без пріоритетних траєкторій.",
+      "accuracy_checks": "Коротка вставка не робить ґрунтову дорогу рівнозначною; не поширювати висновок на випадки з іншими знаками.",
+      "references": [
+        {
+          "locator": "n1307",
+          "clause": "1.10",
+          "body_sha256": "98d8795da63907fe0388b015509566e9c29ec76be0e84d90689bd8711d478399"
+        }
+      ],
+      "primary_locator": "n1307",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-27. Title/subject: Головна дорога: покриття та коротка вставка.\nView: Два плани зверху.\nScene: Покрита дорога перетинає ґрунтову. У другій сцені ґрунтова має коротку покриту вставку перед перехрестям.\nExact Ukrainian text to render: \"Дорога з покриттям\", \"Ґрунтова дорога\", \"Коротка ділянка покриття\".\nArrows, labels and legend: Виноски до фактичних матеріалів, без пріоритетних траєкторій.\nNormative accuracy constraints: Коротка вставка не робить ґрунтову дорогу рівнозначною; не поширювати висновок на випадки з іншими знаками.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-28",
+      "title": "Ознаки автомагістралі",
+      "section": 1,
+      "priority": "P2",
+      "view": "Ізометричний загальний план",
+      "diagram_type": "навчальна схема",
+      "scene": "Розділені проїзні частини, огородження, розв’язка на різних рівнях, немає безпосередніх в’їздів із прилеглої території.",
+      "labels": [
+        "Автомагістраль",
+        "Різні рівні",
+        "Розділені проїзні частини"
+      ],
+      "arrows_and_legend": "Короткі виноски до всіх ознак; знак 5.1 звірити з додатком.",
+      "accuracy_checks": "Одна розділювальна смуга не робить дорогу автомагістраллю; не пропускати визначальні ознаки.",
+      "references": [
+        {
+          "locator": "n1283",
+          "clause": "1.10",
+          "body_sha256": "b5d72297495528883bfa4ebfdcc27341b89084e1609b37ceb3c88a8f9dcaba7e"
+        },
+        {
+          "locator": "n1284",
+          "clause": "1.10",
+          "body_sha256": "8df5ebf6ab773634571af137a63a6419f8bf039befa82d9daa62fd18a9a6df87"
+        },
+        {
+          "locator": "n1285",
+          "clause": "1.10",
+          "body_sha256": "6e1106ee1f16e2171d7e21bb31d70e1bcfaf61d7b46345e3af09b0c46d4d983d"
+        },
+        {
+          "locator": "n1286",
+          "clause": "1.10",
+          "body_sha256": "b956ba34bd4a0e729ced0a214d93985963b0235a44b4d951161e25b32a33f57f"
+        },
+        {
+          "locator": "n1287",
+          "clause": "1.10",
+          "body_sha256": "b7b3d80cce22b337ec047ae666674ff3419460ca4b1bc27f33a66ecb193a8a0e"
+        }
+      ],
+      "primary_locator": "n1283",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-28. Title/subject: Ознаки автомагістралі.\nView: Ізометричний загальний план.\nScene: Розділені проїзні частини, огородження, розв’язка на різних рівнях, немає безпосередніх в’їздів із прилеглої території.\nExact Ukrainian text to render: \"Автомагістраль\", \"Різні рівні\", \"Розділені проїзні частини\".\nArrows, labels and legend: Короткі виноски до всіх ознак; знак 5.1 звірити з додатком.\nNormative accuracy constraints: Одна розділювальна смуга не робить дорогу автомагістраллю; не пропускати визначальні ознаки.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-29",
+      "title": "Межі населеного пункту",
+      "section": 1,
+      "priority": "P2",
+      "view": "Лінійна схема дороги",
+      "diagram_type": "навчальна схема",
+      "scene": "Будівлі поза умовною межею та всередині; статус задають відповідні знаки, а не кількість будівель.",
+      "labels": [
+        "Населений пункт",
+        "Початок",
+        "Кінець"
+      ],
+      "arrows_and_legend": "Пари знаків 5.49–5.52 після окремої перевірки зображень.",
+      "accuracy_checks": "Не встановлювати вигаданих швидкісних режимів або меж лише за забудовою.",
+      "references": [
+        {
+          "locator": "n1334",
+          "clause": "1.10",
+          "body_sha256": "f700d5462f8e6a6eb0e097affdafa2ae68b501cbca506ee5ecc988dc88f98a64"
+        }
+      ],
+      "primary_locator": "n1334",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-29. Title/subject: Межі населеного пункту.\nView: Лінійна схема дороги.\nScene: Будівлі поза умовною межею та всередині; статус задають відповідні знаки, а не кількість будівель.\nExact Ukrainian text to render: \"Населений пункт\", \"Початок\", \"Кінець\".\nArrows, labels and legend: Пари знаків 5.49–5.52 після окремої перевірки зображень.\nNormative accuracy constraints: Не встановлювати вигаданих швидкісних режимів або меж лише за забудовою.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-30",
+      "title": "Учасники руху та пішохід",
+      "section": 1,
+      "priority": "P1",
+      "view": "Порівняльні піктограми",
+      "diagram_type": "навчальна схема",
+      "scene": "Людина веде велосипед, людина їде на велосипеді, ручне крісло колісне, особа в кріслі з двигуном, дорожній працівник.",
+      "labels": [
+        "Пішохід",
+        "Велосипедист",
+        "Особа в кріслі колісному",
+        "Дорожні роботи"
+      ],
+      "arrows_and_legend": "Підписи окремих ролей без дублікатів; нейтральний інклюзивний вигляд.",
+      "accuracy_checks": "Не прирівнювати всі крісла колісні до пішоходів; особа, яка виконує роботи на дорозі, не є пішоходом за визначенням.",
+      "references": [
+        {
+          "locator": "n1364",
+          "clause": "1.10",
+          "body_sha256": "ca55cef2a01d989ea62251e198b2290f9ff4b26747f6ba5743ca2ced772703f9"
+        },
+        {
+          "locator": "n1346",
+          "clause": "1.10",
+          "body_sha256": "6202cdc4c360ddc799dbd2a00b1e57fd87589da97dd9f9b2e78a514c1e076974"
+        },
+        {
+          "locator": "n1855",
+          "clause": "1.10",
+          "body_sha256": "c48e0f3b628288cc248c6eb061ae75bd75a6565440459422739a10820645d679"
+        },
+        {
+          "locator": "n1853",
+          "clause": "1.10",
+          "body_sha256": "b20ac117a92dd28cff09a59f6fadbb75a4332165d75b6484d82e8c4bc053c01a"
+        }
+      ],
+      "primary_locator": "n1364",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-30. Title/subject: Учасники руху та пішохід.\nView: Порівняльні піктограми.\nScene: Людина веде велосипед, людина їде на велосипеді, ручне крісло колісне, особа в кріслі з двигуном, дорожній працівник.\nExact Ukrainian text to render: \"Пішохід\", \"Велосипедист\", \"Особа в кріслі колісному\", \"Дорожні роботи\".\nArrows, labels and legend: Підписи окремих ролей без дублікатів; нейтральний інклюзивний вигляд.\nNormative accuracy constraints: Не прирівнювати всі крісла колісні до пішоходів; особа, яка виконує роботи на дорозі, не є пішоходом за визначенням.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-31",
+      "title": "Особлива увага до вразливих учасників",
+      "section": 1,
+      "priority": "P2",
+      "view": "Окремі прості сценки",
+      "diagram_type": "навчальна схема",
+      "scene": "Дитина, людина старшого віку та людина з інвалідністю біля дороги без розвитку конфліктної ситуації.",
+      "labels": [
+        "Будьте особливо уважні"
+      ],
+      "arrows_and_legend": "Погляд водія і нейтральні виноски до людей.",
+      "accuracy_checks": "Не вигадувати абсолютну перевагу чи дозвіл переходити дорогу будь-де.",
+      "references": [
+        {
+          "locator": "n26",
+          "clause": "1.7",
+          "body_sha256": "7abc958b80d817919de894132276e0699fef46af5cd35a700b39c9825943af82"
+        }
+      ],
+      "primary_locator": "n26",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-31. Title/subject: Особлива увага до вразливих учасників.\nView: Окремі прості сценки.\nScene: Дитина, людина старшого віку та людина з інвалідністю біля дороги без розвитку конфліктної ситуації.\nExact Ukrainian text to render: \"Будьте особливо уважні\".\nArrows, labels and legend: Погляд водія і нейтральні виноски до людей.\nNormative accuracy constraints: Не вигадувати абсолютну перевагу чи дозвіл переходити дорогу будь-де.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-32",
+      "title": "Легковий автомобіль, автобус і мікроавтобус",
+      "section": 1,
+      "priority": "P2",
+      "view": "Бічний вигляд і вкладена класифікація",
+      "diagram_type": "навчальна схема",
+      "scene": "Силуети та кількість місць з урахуванням водія: легковий до 9, автобус понад 9; мікроавтобус як одноповерховий автобус до 17.",
+      "labels": [
+        "Разом із місцем водія",
+        "Легковий автомобіль",
+        "Автобус",
+        "Мікроавтобус"
+      ],
+      "arrows_and_legend": "Вкладена рамка для мікроавтобуса всередині автобусів.",
+      "accuracy_checks": "Не робити взаємовиключні групи автобус/мікроавтобус і не рахувати лише пасажирські місця.",
+      "references": [
+        {
+          "locator": "n1326",
+          "clause": "1.10",
+          "body_sha256": "d330eed3c83aaf82f6ef72f08286de54f94d7fee8fd7020ef6dfe3ca040b350b"
+        },
+        {
+          "locator": "n1282",
+          "clause": "1.10",
+          "body_sha256": "1d85a252267e4ff9046840e0d7e9ac4a6861e6d0f9e18af118ec6b1d73b9a822"
+        },
+        {
+          "locator": "n1330",
+          "clause": "1.10",
+          "body_sha256": "57d1d65c0671401c65ff86372b3e9c197ca7c35d003696e3b8926eb5628529b9"
+        }
+      ],
+      "primary_locator": "n1326",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-32. Title/subject: Легковий автомобіль, автобус і мікроавтобус.\nView: Бічний вигляд і вкладена класифікація.\nScene: Силуети та кількість місць з урахуванням водія: легковий до 9, автобус понад 9; мікроавтобус як одноповерховий автобус до 17.\nExact Ukrainian text to render: \"Разом із місцем водія\", \"Легковий автомобіль\", \"Автобус\", \"Мікроавтобус\".\nArrows, labels and legend: Вкладена рамка для мікроавтобуса всередині автобусів.\nNormative accuracy constraints: Не робити взаємовиключні групи автобус/мікроавтобус і не рахувати лише пасажирські місця.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-33",
+      "title": "Велосипед, мопед і мотоцикл",
+      "section": 1,
+      "priority": "P2",
+      "view": "Порівняльні бічні силуети",
+      "diagram_type": "навчальна схема",
+      "scene": "Узагальнені типи без брендів: велосипед із педальним приводом, мопед, мотоцикл.",
+      "labels": [
+        "Велосипед",
+        "Мопед",
+        "Мотоцикл"
+      ],
+      "arrows_and_legend": "Виноски на педалі/двигун; без самостійного числового дерева класифікації.",
+      "accuracy_checks": "Не вигадувати взаємовиключний поріг для формулювань про 50 куб. см; не класифікувати всі електричні пристрої однаково.",
+      "references": [
+        {
+          "locator": "n1296",
+          "clause": "1.10",
+          "body_sha256": "abf74f50df7c312fb96c8e3b714d814ed3ec9a3063d3c361e8e68810f1294a1c"
+        },
+        {
+          "locator": "n1332",
+          "clause": "1.10",
+          "body_sha256": "7d0696a82b39e2430bcf970355184bff6cbe56f12ce7bc4da6f06390aa8c9786"
+        },
+        {
+          "locator": "n1333",
+          "clause": "1.10",
+          "body_sha256": "43f81beff437b081fac84948a550918c55e58d053594aeeeccd73ad151d5ddfe"
+        }
+      ],
+      "primary_locator": "n1296",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-33. Title/subject: Велосипед, мопед і мотоцикл.\nView: Порівняльні бічні силуети.\nScene: Узагальнені типи без брендів: велосипед із педальним приводом, мопед, мотоцикл.\nExact Ukrainian text to render: \"Велосипед\", \"Мопед\", \"Мотоцикл\".\nArrows, labels and legend: Виноски на педалі/двигун; без самостійного числового дерева класифікації.\nNormative accuracy constraints: Не вигадувати взаємовиключний поріг для формулювань про 50 куб. см; не класифікувати всі електричні пристрої однаково.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-34",
+      "title": "Механічні та рейкові транспортні засоби",
+      "section": 1,
+      "priority": "P3",
+      "view": "Піктограми у двох незалежних групах",
+      "diagram_type": "навчальна схема",
+      "scene": "Трактор і тролейбус як механічні; трамвай як рейковий.",
+      "labels": [
+        "Механічний транспортний засіб",
+        "Рейковий транспортний засіб"
+      ],
+      "arrows_and_legend": "Рамки груп; не вимагати взаємовиключності різних ознак.",
+      "accuracy_checks": "Для електроприводу враховувати визначення понад 3 кВт; самі рейки не визначають механічність.",
+      "references": [
+        {
+          "locator": "n1329",
+          "clause": "1.10",
+          "body_sha256": "e88ab7d3e75b7ca1c20293adf001e436307e4f762b97626a14c79a633a65dbd9"
+        },
+        {
+          "locator": "n1354",
+          "clause": "1.10",
+          "body_sha256": "7670c526a78d0dbf2c257be634190cf60626c79160799702688b10b7a9368ada"
+        },
+        {
+          "locator": "n1359",
+          "clause": "1.10",
+          "body_sha256": "ddb83340b84e5d8a8e787bfc099c09317657e0f21148e4672e34f1b503971890"
+        }
+      ],
+      "primary_locator": "n1329",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-34. Title/subject: Механічні та рейкові транспортні засоби.\nView: Піктограми у двох незалежних групах.\nScene: Трактор і тролейбус як механічні; трамвай як рейковий.\nExact Ukrainian text to render: \"Механічний транспортний засіб\", \"Рейковий транспортний засіб\".\nArrows, labels and legend: Рамки груп; не вимагати взаємовиключності різних ознак.\nNormative accuracy constraints: Для електроприводу враховувати визначення понад 3 кВт; самі рейки не визначають механічність.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-35",
+      "title": "Причіп, автопоїзд та буксирування",
+      "section": 1,
+      "priority": "P2",
+      "view": "Три бічні мініатюри",
+      "diagram_type": "навчальна схема",
+      "scene": "Тягач із причепом; автопоїзд як з’єднаний склад; буксирування несправного автомобіля.",
+      "labels": [
+        "Причіп",
+        "Автопоїзд",
+        "Буксирування"
+      ],
+      "arrows_and_legend": "Виноски на зчіпку, штрихова лінія зв’язку для ілюстрації поняття.",
+      "accuracy_checks": "Не прирівнювати звичайну експлуатацію причепа до буксирування; не задавати довжини зчіпки з пам’яті.",
+      "references": [
+        {
+          "locator": "n1351",
+          "clause": "1.10",
+          "body_sha256": "9638cbfdb7ebe083e8b156a9b6f522fb7adfcfbd7e6f13f5ccab1411a1515bbf"
+        },
+        {
+          "locator": "n1290",
+          "clause": "1.10",
+          "body_sha256": "3c8e63b6ffc8bc4ae88608e998437cfae939da5e8ad2e71ea7c5c9a763b1aa17"
+        },
+        {
+          "locator": "n1294",
+          "clause": "1.10",
+          "body_sha256": "19f6cef6887f299a5f844ccae0c32c2c9bd35830c6a580092a56401d16bddfeb"
+        },
+        {
+          "locator": "n1315",
+          "clause": "1.10",
+          "body_sha256": "439a9358850c44dfcc18e3932a844aaed8079b63b25afbe111450bd3b7a1f7a8"
+        }
+      ],
+      "primary_locator": "n1351",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-35. Title/subject: Причіп, автопоїзд та буксирування.\nView: Три бічні мініатюри.\nScene: Тягач із причепом; автопоїзд як з’єднаний склад; буксирування несправного автомобіля.\nExact Ukrainian text to render: \"Причіп\", \"Автопоїзд\", \"Буксирування\".\nArrows, labels and legend: Виноски на зчіпку, штрихова лінія зв’язку для ілюстрації поняття.\nNormative accuracy constraints: Не прирівнювати звичайну експлуатацію причепа до буксирування; не задавати довжини зчіпки з пам’яті.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-36",
+      "title": "Колона транспортних засобів та пішоходів",
+      "section": 1,
+      "priority": "P2",
+      "view": "Зверху з малими бічними врізками",
+      "diagram_type": "навчальна схема",
+      "scene": "Щонайменше три ТЗ один за одним з увімкненим ближнім світлом; окремо організована група людей.",
+      "labels": [
+        "Колона транспортних засобів",
+        "Ближнє світло",
+        "Колона пішоходів"
+      ],
+      "arrows_and_legend": "Один напрямок для кожної колони.",
+      "accuracy_checks": "Не замінювати ближнє світло аварійною сигналізацією; для пішоходів не вигадувати мінімальну чисельність.",
+      "references": [
+        {
+          "locator": "n1323",
+          "clause": "1.10",
+          "body_sha256": "410ac0dcd8bd81e93bf5342476f915841c44c708f4ddc09974b7136c23f92dbe"
+        },
+        {
+          "locator": "n1322",
+          "clause": "1.10",
+          "body_sha256": "775f9ec767889463de3932ddd4aec33666548645717a1d1b1b72154790647ea1"
+        }
+      ],
+      "primary_locator": "n1323",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-36. Title/subject: Колона транспортних засобів та пішоходів.\nView: Зверху з малими бічними врізками.\nScene: Щонайменше три ТЗ один за одним з увімкненим ближнім світлом; окремо організована група людей.\nExact Ukrainian text to render: \"Колона транспортних засобів\", \"Ближнє світло\", \"Колона пішоходів\".\nArrows, labels and legend: Один напрямок для кожної колони.\nNormative accuracy constraints: Не замінювати ближнє світло аварійною сигналізацією; для пішоходів не вигадувати мінімальну чисельність.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-37",
+      "title": "Фактична маса, дозволена маса та габарити",
+      "section": 1,
+      "priority": "P2",
+      "view": "Бічний розріз та схема осей",
+      "diagram_type": "навчальна схема",
+      "scene": "Водій, вантаж і ТЗ як складові фактичної маси; окремо паспортна дозволена маса, осі та габаритні напрямки.",
+      "labels": [
+        "Фактична маса",
+        "Дозволена максимальна маса",
+        "Навантаження на вісь",
+        "Габарити"
+      ],
+      "arrows_and_legend": "Стрілки довжини/ширини/висоти та вагові складові без вигаданих числових меж.",
+      "accuracy_checks": "Не переносити норми пункту 22.5 без перевірки актуальної редакції та особливих періодів.",
+      "references": [
+        {
+          "locator": "n1310",
+          "clause": "1.10",
+          "body_sha256": "9899dd930a2eb84fa06fb013a55bf2201a3d87968df5994336ae995b8f1ad4f3"
+        },
+        {
+          "locator": "n2439",
+          "clause": "1.10",
+          "body_sha256": "e4dccdbe88947851f2b20da47a5db9c005c03a767358577810fc8e11b271db06"
+        },
+        {
+          "locator": "n2440",
+          "clause": "1.10",
+          "body_sha256": "c106dadf01eb8bbd319ed3c3b809bc16ee77fd5615266358a7348228ea6969da"
+        },
+        {
+          "locator": "n2445",
+          "clause": "1.10",
+          "body_sha256": "f874393c39aa65227b652376fff1a67a2027bb347ec53c56d8fe50f1b6b17145"
+        },
+        {
+          "locator": "n2446",
+          "clause": "1.10",
+          "body_sha256": "bb34ca6ac7975cbdd9e05e09383f748578ceef4843c698abef6756044cda056d"
+        }
+      ],
+      "primary_locator": "n1310",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-37. Title/subject: Фактична маса, дозволена маса та габарити.\nView: Бічний розріз та схема осей.\nScene: Водій, вантаж і ТЗ як складові фактичної маси; окремо паспортна дозволена маса, осі та габаритні напрямки.\nExact Ukrainian text to render: \"Фактична маса\", \"Дозволена максимальна маса\", \"Навантаження на вісь\", \"Габарити\".\nArrows, labels and legend: Стрілки довжини/ширини/висоти та вагові складові без вигаданих числових меж.\nNormative accuracy constraints: Не переносити норми пункту 22.5 без перевірки актуальної редакції та особливих періодів.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-38",
+      "title": "Контейнер, контейнеровоз і неподільний вантаж",
+      "section": 1,
+      "priority": "P3",
+      "view": "Три прості об’ємні піктограми",
+      "diagram_type": "навчальна схема",
+      "scene": "Контейнер на спеціальному ТЗ та неподільний агрегат як інший приклад вантажу.",
+      "labels": [
+        "Контейнер",
+        "Контейнеровоз",
+        "Неподільний вантаж"
+      ],
+      "arrows_and_legend": "Виноски на об’єкти, без нормативних вагових значень.",
+      "accuracy_checks": "Не називати будь-який великий вантаж неподільним лише через розмір.",
+      "references": [
+        {
+          "locator": "n2502",
+          "clause": "1.10",
+          "body_sha256": "56685a6079ee51a033753d7c9c52e79343811ae753f3a6ccc325f0881ab770b9"
+        },
+        {
+          "locator": "n2503",
+          "clause": "1.10",
+          "body_sha256": "a2bd6aac55a60fad06e26319ba564bd2794b44f4aef5006d50c649b0232d7d2a"
+        },
+        {
+          "locator": "n2443",
+          "clause": "1.10",
+          "body_sha256": "72fc439c17e90bdf39bc6a8996c977ba81ed35276c8723d2c9300925083ecace"
+        }
+      ],
+      "primary_locator": "n2502",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-38. Title/subject: Контейнер, контейнеровоз і неподільний вантаж.\nView: Три прості об’ємні піктограми.\nScene: Контейнер на спеціальному ТЗ та неподільний агрегат як інший приклад вантажу.\nExact Ukrainian text to render: \"Контейнер\", \"Контейнеровоз\", \"Неподільний вантаж\".\nArrows, labels and legend: Виноски на об’єкти, без нормативних вагових значень.\nNormative accuracy constraints: Не називати будь-який великий вантаж неподільним лише через розмір.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-39",
+      "title": "Швидкість, дорожні умови та обстановка",
+      "section": 1,
+      "priority": "P2",
+      "view": "Порівняльна інфографіка",
+      "diagram_type": "навчальна схема",
+      "scene": "Одна дорога за сухої погоди та в дощ із різною кількістю учасників; умови і динамічна обстановка позначені окремо.",
+      "labels": [
+        "Дорожні умови",
+        "Дорожня обстановка",
+        "Безпечна швидкість"
+      ],
+      "arrows_and_legend": "Виноски на покриття/світло та окремо на рухомих учасників.",
+      "accuracy_checks": "Не друкувати універсальну безпечну швидкість; безпечність залежить від обставин.",
+      "references": [
+        {
+          "locator": "n1293",
+          "clause": "1.10",
+          "body_sha256": "4bae20d8f228a9e2992f5e0210a3ae2f8f4002f38302c6d82adef991dcda8816"
+        },
+        {
+          "locator": "n1313",
+          "clause": "1.10",
+          "body_sha256": "c9b92ddb33ff24ea76e2795c115e4601a6ba0a42956c27dfd889df544bf68243"
+        },
+        {
+          "locator": "n1314",
+          "clause": "1.10",
+          "body_sha256": "17628dadb0301d2b638b782ffb0de911d7f2ad5fd9107ec492025a3a2df55fb2"
+        }
+      ],
+      "primary_locator": "n1293",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-39. Title/subject: Швидкість, дорожні умови та обстановка.\nView: Порівняльна інфографіка.\nScene: Одна дорога за сухої погоди та в дощ із різною кількістю учасників; умови і динамічна обстановка позначені окремо.\nExact Ukrainian text to render: \"Дорожні умови\", \"Дорожня обстановка\", \"Безпечна швидкість\".\nArrows, labels and legend: Виноски на покриття/світло та окремо на рухомих учасників.\nNormative accuracy constraints: Не друкувати універсальну безпечну швидкість; безпечність залежить від обставин.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-40",
+      "title": "ДТП та попередження створеної небезпеки",
+      "section": 1,
+      "priority": "P3",
+      "view": "Нейтральна схема без травм",
+      "diagram_type": "навчальна схема",
+      "scene": "Наслідок руху ТЗ із пошкодженням майна та окремо необхідність попередити про створену перешкоду.",
+      "labels": [
+        "Дорожньо-транспортна пригода",
+        "Попередьте про небезпеку"
+      ],
+      "arrows_and_legend": "Нейтральний символ повідомлення; жодних натуралістичних травм.",
+      "accuracy_checks": "Не вигадувати порядок домедичної допомоги, відстані встановлення трикутника або повноваження служб.",
+      "references": [
+        {
+          "locator": "n22",
+          "clause": "1.5",
+          "body_sha256": "bab69bf29b96f52ba82e3e6a9687b7233ff4fdaa2afd72b0a4af9f90d4e16f8e"
+        },
+        {
+          "locator": "n23",
+          "clause": "1.10",
+          "body_sha256": "cc764de2a2061f2fad1e2a802e78d6f15574bc08a1f2826f2747b1eeea259dd7"
+        },
+        {
+          "locator": "n1311",
+          "clause": "1.10",
+          "body_sha256": "daaf833e1749572d9ba3abd1dcf72e996add873c4476647c8b93a00bb8d0551a"
+        },
+        {
+          "locator": "n1318",
+          "clause": "1.10",
+          "body_sha256": "e0d8b51688dfac02960cfc0f03548bca1651cfce59ed89ad436ad5004f1e7a0d"
+        }
+      ],
+      "primary_locator": "n22",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-40. Title/subject: ДТП та попередження створеної небезпеки.\nView: Нейтральна схема без травм.\nScene: Наслідок руху ТЗ із пошкодженням майна та окремо необхідність попередити про створену перешкоду.\nExact Ukrainian text to render: \"Дорожньо-транспортна пригода\", \"Попередьте про небезпеку\".\nArrows, labels and legend: Нейтральний символ повідомлення; жодних натуралістичних травм.\nNormative accuracy constraints: Не вигадувати порядок домедичної допомоги, відстані встановлення трикутника або повноваження служб.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-41",
+      "title": "Денні ходові вогні",
+      "section": 1,
+      "priority": "P3",
+      "view": "Передній вигляд автомобіля",
+      "diagram_type": "навчальна схема",
+      "scene": "Спрощений автомобіль із двома заводськими білими передніми вогнями вдень.",
+      "labels": [
+        "Денні ходові вогні",
+        "Білі вогні спереду"
+      ],
+      "arrows_and_legend": "Дві виноски на вогні.",
+      "accuracy_checks": "Не фарбувати їх червоним і не представляти як заміну ближньому світлу вночі.",
+      "references": [
+        {
+          "locator": "n1309",
+          "clause": "1.10",
+          "body_sha256": "f95b08d88ea153ab032ba994c4c8fd6e93f83c8e8a160ddb960046927b1b18d8"
+        }
+      ],
+      "primary_locator": "n1309",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-41. Title/subject: Денні ходові вогні.\nView: Передній вигляд автомобіля.\nScene: Спрощений автомобіль із двома заводськими білими передніми вогнями вдень.\nExact Ukrainian text to render: \"Денні ходові вогні\", \"Білі вогні спереду\".\nArrows, labels and legend: Дві виноски на вогні.\nNormative accuracy constraints: Не фарбувати їх червоним і не представляти як заміну ближньому світлу вночі.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-42",
+      "title": "Призначення дитячої утримуючої системи",
+      "section": 1,
+      "priority": "P2",
+      "view": "Спрощений розріз салону",
+      "diagram_type": "навчальна схема",
+      "scene": "Узагальнена дитяча утримуюча система, яка обмежує переміщення під час різкого гальмування.",
+      "labels": [
+        "Дитяча утримуюча система"
+      ],
+      "arrows_and_legend": "Коротка стрілка інерції та утримання без моделювання травм.",
+      "accuracy_checks": "Не вигадувати вік, зріст, розташування або спосіб монтажу; потрібна окрема експертна перевірка безпеки.",
+      "references": [
+        {
+          "locator": "n1931",
+          "clause": "1.10",
+          "body_sha256": "4b44035d7a1d1fa915a47e067d0497ee7f029c1df1390a3e5c7d4b5d1d7661dd"
+        }
+      ],
+      "primary_locator": "n1931",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-42. Title/subject: Призначення дитячої утримуючої системи.\nView: Спрощений розріз салону.\nScene: Узагальнена дитяча утримуюча система, яка обмежує переміщення під час різкого гальмування.\nExact Ukrainian text to render: \"Дитяча утримуюча система\".\nArrows, labels and legend: Коротка стрілка інерції та утримання без моделювання травм.\nNormative accuracy constraints: Не вигадувати вік, зріст, розташування або спосіб монтажу; потрібна окрема експертна перевірка безпеки.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-43",
+      "title": "Удосконалене покриття",
+      "section": 1,
+      "priority": "P3",
+      "view": "Чотири зразки матеріалів",
+      "diagram_type": "навчальна схема",
+      "scene": "Асфальтобетон, цементобетон, бруківка та оброблений в’яжучим матеріалом щебінь.",
+      "labels": [
+        "Удосконалене покриття"
+      ],
+      "arrows_and_legend": "Виноски на текстури, жодних знаків пріоритету.",
+      "accuracy_checks": "Не прирівнювати необроблений щебінь до всіх видів удосконаленого покриття.",
+      "references": [
+        {
+          "locator": "n1362",
+          "clause": "1.10",
+          "body_sha256": "8bc04d534506e103094df81e7931b4a369ce4d4dd32d2eb1375d8922e327dfec"
+        }
+      ],
+      "primary_locator": "n1362",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-43. Title/subject: Удосконалене покриття.\nView: Чотири зразки матеріалів.\nScene: Асфальтобетон, цементобетон, бруківка та оброблений в’яжучим матеріалом щебінь.\nExact Ukrainian text to render: \"Удосконалене покриття\".\nArrows, labels and legend: Виноски на текстури, жодних знаків пріоритету.\nNormative accuracy constraints: Не прирівнювати необроблений щебінь до всіх видів удосконаленого покриття.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-44",
+      "title": "Дорожні роботи",
+      "section": 1,
+      "priority": "P3",
+      "view": "Нейтральна ізометрія",
+      "diagram_type": "навчальна схема",
+      "scene": "Ремонт покриття, робочий та інструмент як ілюстрація самого поняття.",
+      "labels": [
+        "Дорожні роботи"
+      ],
+      "arrows_and_legend": "Виноска до робочої ділянки без траєкторії об’їзду.",
+      "accuracy_checks": "Не конструювати нормативну схему огородження робочої зони без відповідних стандартів.",
+      "references": [
+        {
+          "locator": "n1312",
+          "clause": "1.10",
+          "body_sha256": "8338c8b2c7cea537b88964269f579db1420e79b618d2feb3a18c1f55ed1f962a"
+        }
+      ],
+      "primary_locator": "n1312",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-44. Title/subject: Дорожні роботи.\nView: Нейтральна ізометрія.\nScene: Ремонт покриття, робочий та інструмент як ілюстрація самого поняття.\nExact Ukrainian text to render: \"Дорожні роботи\".\nArrows, labels and legend: Виноска до робочої ділянки без траєкторії об’їзду.\nNormative accuracy constraints: Не конструювати нормативну схему огородження робочої зони без відповідних стандартів.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-45",
+      "title": "Регулювальник: впізнавання",
+      "section": 1,
+      "priority": "P3",
+      "view": "Фронтальна постать",
+      "diagram_type": "навчальна схема",
+      "scene": "Узагальнений уповноважений регулювальник у видимому форменому одязі зі світлоповертаючими елементами.",
+      "labels": [
+        "Регулювальник"
+      ],
+      "arrows_and_legend": "Виноски на засоби видимості, руки в нейтральному положенні.",
+      "accuracy_checks": "Не малювати вигаданий сигнал або конкретні відомчі емблеми; сигнали розділу 8 тут не пояснюються.",
+      "references": [
+        {
+          "locator": "n1353",
+          "clause": "1.10",
+          "body_sha256": "1e6c7331d08bcccee769beb14921ab396d3dbdf955dd62ca279935350ffe60fc"
+        }
+      ],
+      "primary_locator": "n1353",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-45. Title/subject: Регулювальник: впізнавання.\nView: Фронтальна постать.\nScene: Узагальнений уповноважений регулювальник у видимому форменому одязі зі світлоповертаючими елементами.\nExact Ukrainian text to render: \"Регулювальник\".\nArrows, labels and legend: Виноски на засоби видимості, руки в нейтральному положенні.\nNormative accuracy constraints: Не малювати вигаданий сигнал або конкретні відомчі емблеми; сигнали розділу 8 тут не пояснюються.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-46",
+      "title": "Маршрутні ТЗ, водій і пасажир",
+      "section": 1,
+      "priority": "P3",
+      "view": "Три картки без брендів",
+      "diagram_type": "навчальна схема",
+      "scene": "ТЗ на встановленому маршруті з місцями посадки, водій за кермом, пасажир окремо.",
+      "labels": [
+        "Маршрутний транспортний засіб",
+        "Водій",
+        "Пасажир"
+      ],
+      "arrows_and_legend": "Виноски на ролі та лінію маршруту.",
+      "accuracy_checks": "Не називати будь-яке таксі маршрутним; для водія враховувати особу, яка навчає керуванню у ТЗ.",
+      "references": [
+        {
+          "locator": "n1328",
+          "clause": "1.10",
+          "body_sha256": "0e30a488d5ecad3214f8aa0dd8b8f6ec8ee7107541841a7876a9e95ab6ff693d"
+        },
+        {
+          "locator": "n1303",
+          "clause": "1.10",
+          "body_sha256": "f60c37b5e3a5e6081bf050d7a5f8c8d5f9ae4bc20a773419992c18f26df43bcb"
+        },
+        {
+          "locator": "n1341",
+          "clause": "1.10",
+          "body_sha256": "61a06dba4acc5281d71c536db11e66cf78e6479c0241ac886c4ad98b479845bf"
+        }
+      ],
+      "primary_locator": "n1328",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-46. Title/subject: Маршрутні ТЗ, водій і пасажир.\nView: Три картки без брендів.\nScene: ТЗ на встановленому маршруті з місцями посадки, водій за кермом, пасажир окремо.\nExact Ukrainian text to render: \"Маршрутний транспортний засіб\", \"Водій\", \"Пасажир\".\nArrows, labels and legend: Виноски на ролі та лінію маршруту.\nNormative accuracy constraints: Не називати будь-яке таксі маршрутним; для водія враховувати особу, яка навчає керуванню у ТЗ.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    },
+    {
+      "code": "ch01-47",
+      "title": "Габаритно-ваговий контроль",
+      "section": 1,
+      "priority": "P3",
+      "view": "Бічна ізометрія",
+      "diagram_type": "навчальна схема",
+      "scene": "ТЗ на вимірювальній платформі та рамка вимірювання габаритів.",
+      "labels": [
+        "Габаритно-ваговий контроль"
+      ],
+      "arrows_and_legend": "Стрілки до осей і габаритів без числових порогів.",
+      "accuracy_checks": "Не вигадувати дозволені норми, процедуру перевірки чи повноваження інспектора.",
+      "references": [
+        {
+          "locator": "n1304",
+          "clause": "1.10",
+          "body_sha256": "01638960b1fdff1c4566cecb885fdc4d8b6e720da12d5341221cc7403cca085c"
+        }
+      ],
+      "primary_locator": "n1304",
+      "pilot": false,
+      "status": "planned",
+      "prompt": "Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.\nAsset: ch01-47. Title/subject: Габаритно-ваговий контроль.\nView: Бічна ізометрія.\nScene: ТЗ на вимірювальній платформі та рамка вимірювання габаритів.\nExact Ukrainian text to render: \"Габаритно-ваговий контроль\".\nArrows, labels and legend: Стрілки до осей і габаритів без числових порогів.\nNormative accuracy constraints: Не вигадувати дозволені норми, процедуру перевірки чи повноваження інспектора.\nDo not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic."
+    }
+  ]
+}

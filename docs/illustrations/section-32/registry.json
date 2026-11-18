@@ -1,0 +1,420 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 32,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-32",
+  "page_sha256": "a188d5f468668978fca2bf63b08ed725c4dceda7ef4202935f45ea4801aea388",
+  "items": [
+    {
+      "code": "gw-s32-73e7b9f952178a-n1830",
+      "section": 32,
+      "point_code": "32.1 а)",
+      "locator": "n1830",
+      "body_sha256": "73be650d7e24e4b546f94e3338653b2435277beccd9a538b872a5194aedd83c4",
+      "title": "32.1 а) · окремі питання дорожнього руху, що потребують узгодження",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-a-pytannja-pdr-dlja-uzgodzhennja.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-32#paragraph_1_a",
+      "source_context": "paragraph_1_a",
+      "source_text": "а) розміщення в смугах відведення автомобільних доріг або червоних лініях міських вулиць і доріг та їх штучних спорудах кіосків, павільйонів, рекламоносіїв, пересувних торговельних пунктів, а також на прилеглих територіях, будинках, спорудах — адміністративних приміщень підприємств, установ та організацій;",
+      "local_text": "а) розміщення в смугах відведення автомобільних доріг або червоних лініях міських вулиць і доріг та їх штучних спорудах кіосків, павільйонів, рекламоносіїв, пересувних торговельних пунктів, а також на прилеглих територіях, будинках, спорудах - адміністративних приміщень підприємств, установ та організацій;",
+      "binding_candidates": [
+        "n1830"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-a-pytannja-pdr-dlja-uzgodzhennja.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/ad912eceb6524efb3fdeefeb3d3cb97df73d631cdc174e008f9d5ac95990b5df.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-a-pytannja-pdr-dlja-uzgodzhennja.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-a-pytannja-pdr-dlja-uzgodzhennja.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/ad912eceb6524efb3fdeefeb3d3cb97df73d631cdc174e008f9d5ac95990b5df.jpg",
+          "original_sha256": "ad912eceb6524efb3fdeefeb3d3cb97df73d631cdc174e008f9d5ac95990b5df",
+          "local_path": "database/generated/theory-illustrations/assets/ad912eceb6524efb3fdeefeb3d3cb97df73d631cdc174e008f9d5ac95990b5df.jpg",
+          "sha256": "ad912eceb6524efb3fdeefeb3d3cb97df73d631cdc174e008f9d5ac95990b5df",
+          "width": 1200,
+          "height": 1390,
+          "bytes": 665898,
+          "served_bytes": 665898
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-a-pytannja-pdr-dlja-uzgodzhennja.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/ad912eceb6524efb3fdeefeb3d3cb97df73d631cdc174e008f9d5ac95990b5df.jpg",
+      "original_sha256": "ad912eceb6524efb3fdeefeb3d3cb97df73d631cdc174e008f9d5ac95990b5df",
+      "sha256": "ad912eceb6524efb3fdeefeb3d3cb97df73d631cdc174e008f9d5ac95990b5df",
+      "width": 1200,
+      "height": 1390,
+      "bytes": 665898,
+      "served_bytes": 665898,
+      "review_note": "Об'єкти в межах смуг відведення/червоних ліній: питання погодження з поліцією.",
+      "reviewed_at": "2026-11-14T16:56:54.757580+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s32-40cab9ba864c47-n1831",
+      "section": 32,
+      "point_code": "32.1 б)",
+      "locator": "n1831",
+      "body_sha256": "8b379fd8bbc9f9af4be21cd825fe07f29be79c6bb51a3d3a9f3da9862d335f0a",
+      "title": "32.1 б) · окремі питання дорожнього руху, що потребують узгодження",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-b-pytannja-dlja-uzgodzhennja.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-32#paragraph_1_b",
+      "source_context": "paragraph_1_b",
+      "source_text": "б) умови та порядок руху колон у складі більш як п’яти механічних транспортних засобів;",
+      "local_text": "б) умови та порядок руху колон у складі більш як п’яти механічних транспортних засобів;",
+      "binding_candidates": [
+        "n1831"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-b-pytannja-dlja-uzgodzhennja.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/baf4bb574d3932ecb568dabe5eb66e053f1e9af5462a92645e1c4513023307fd.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-b-pytannja-dlja-uzgodzhennja.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-b-pytannja-dlja-uzgodzhennja.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/baf4bb574d3932ecb568dabe5eb66e053f1e9af5462a92645e1c4513023307fd.jpg",
+          "original_sha256": "baf4bb574d3932ecb568dabe5eb66e053f1e9af5462a92645e1c4513023307fd",
+          "local_path": "database/generated/theory-illustrations/assets/baf4bb574d3932ecb568dabe5eb66e053f1e9af5462a92645e1c4513023307fd.jpg",
+          "sha256": "baf4bb574d3932ecb568dabe5eb66e053f1e9af5462a92645e1c4513023307fd",
+          "width": 1200,
+          "height": 480,
+          "bytes": 645639,
+          "served_bytes": 645639
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-b-pytannja-dlja-uzgodzhennja.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/baf4bb574d3932ecb568dabe5eb66e053f1e9af5462a92645e1c4513023307fd.jpg",
+      "original_sha256": "baf4bb574d3932ecb568dabe5eb66e053f1e9af5462a92645e1c4513023307fd",
+      "sha256": "baf4bb574d3932ecb568dabe5eb66e053f1e9af5462a92645e1c4513023307fd",
+      "width": 1200,
+      "height": 480,
+      "bytes": 645639,
+      "served_bytes": 645639,
+      "review_note": "Умови руху колони більше п'яти механічних ТЗ потребують погодження.",
+      "reviewed_at": "2026-11-14T16:56:54.757580+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s32-a64db7049828b8-n1832",
+      "section": 32,
+      "point_code": "32.1 в)",
+      "locator": "n1832",
+      "body_sha256": "be07104ddd78dd19dbbb6136237fa110dc627b6b7460439d21311da1df1c1b9c",
+      "title": "32.1 в) · окремі питання дорожнього руху, що потребують узгодження",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-v-pytannja-dlja-uzgodzhennja.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-32#paragraph_1_v",
+      "source_context": "paragraph_1_v",
+      "source_text": "в) порядок буксирування двох і більше транспортних засобів;",
+      "local_text": "в) порядок буксирування двох і більше транспортних засобів;",
+      "binding_candidates": [
+        "n1832"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-v-pytannja-dlja-uzgodzhennja.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/7cc0c70e85c804231e852f286dc0dbd965d88b420dd0633637a41d9e43aef54e.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-v-pytannja-dlja-uzgodzhennja.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-v-pytannja-dlja-uzgodzhennja.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/7cc0c70e85c804231e852f286dc0dbd965d88b420dd0633637a41d9e43aef54e.jpg",
+          "original_sha256": "7cc0c70e85c804231e852f286dc0dbd965d88b420dd0633637a41d9e43aef54e",
+          "local_path": "database/generated/theory-illustrations/assets/7cc0c70e85c804231e852f286dc0dbd965d88b420dd0633637a41d9e43aef54e.jpg",
+          "sha256": "7cc0c70e85c804231e852f286dc0dbd965d88b420dd0633637a41d9e43aef54e",
+          "width": 1200,
+          "height": 480,
+          "bytes": 537842,
+          "served_bytes": 537842
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-1-v-pytannja-dlja-uzgodzhennja.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/7cc0c70e85c804231e852f286dc0dbd965d88b420dd0633637a41d9e43aef54e.jpg",
+      "original_sha256": "7cc0c70e85c804231e852f286dc0dbd965d88b420dd0633637a41d9e43aef54e",
+      "sha256": "7cc0c70e85c804231e852f286dc0dbd965d88b420dd0633637a41d9e43aef54e",
+      "width": 1200,
+      "height": 480,
+      "bytes": 537842,
+      "served_bytes": 537842,
+      "review_note": "Порядок буксирування двох і більше ТЗ — погодження з поліцією.",
+      "reviewed_at": "2026-11-14T16:56:54.757580+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s32-33bfc79d64c49e-n1835",
+      "section": 32,
+      "point_code": "32.2 а)",
+      "locator": "n1835",
+      "body_sha256": "aed79c49a0dc5cc3e2106c38a6a91758bb73d6ff23a7d9a9804a7cfdd356d02b",
+      "title": "32.2 а) · окремі питання дорожнього руху, що потребують узгодження",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-32#paragraph_2_a",
+      "source_context": "paragraph_2_a",
+      "source_text": "а) технічні вимоги, конструкція та встановлення на транспортних засобах спеціальних звукових і світлових сигнальних пристроїв (крім встановлення проблискового маячка оранжевого кольору на великогабаритних та великовагових транспортних засобах, сільськогосподарській техніці, ширина якої перевищує 2,6 м, на механічних транспортних засобах дорожньо-експлуатаційної служби, на транспортних засобах спеціального, спеціалізованого призначення та на транспортних засобах із розпізнавальним знаком “Діти”), світлових покажчиків та розпізнавальних знаків автомобілів аварійної служби, а також нанесення білих смуг під нахилом на зовнішніх бокових поверхнях транспортних засобів ;",
+      "local_text": "а) технічні вимоги, конструкція та встановлення на транспортних засобах спеціальних звукових і світлових сигнальних пристроїв (крім встановлення проблискового маячка оранжевого кольору на великогабаритних та великовагових транспортних засобах, сільськогосподарській техніці, ширина якої перевищує 2,6 м, на механічних транспортних засобах дорожньо-експлуатаційної служби, на транспортних засобах спеціального, спеціалізованого призначення та на транспортних засобах із розпізнавальним знаком “Діти”), світлових покажчиків та розпізнавальних знаків автомобілів аварійної служби, а також нанесення білих смуг під нахилом на зовнішніх бокових поверхнях транспортних засобів;",
+      "binding_candidates": [
+        "n1835"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/1702384e20b51a06239bfc8aa1c4e217218d979afc5034d86ceb54c5844aa4fa.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/1702384e20b51a06239bfc8aa1c4e217218d979afc5034d86ceb54c5844aa4fa.jpg",
+          "original_sha256": "1702384e20b51a06239bfc8aa1c4e217218d979afc5034d86ceb54c5844aa4fa",
+          "local_path": "database/generated/theory-illustrations/assets/1702384e20b51a06239bfc8aa1c4e217218d979afc5034d86ceb54c5844aa4fa.jpg",
+          "sha256": "1702384e20b51a06239bfc8aa1c4e217218d979afc5034d86ceb54c5844aa4fa",
+          "width": 1200,
+          "height": 480,
+          "bytes": 159262,
+          "served_bytes": 159262
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/1702384e20b51a06239bfc8aa1c4e217218d979afc5034d86ceb54c5844aa4fa.jpg",
+      "original_sha256": "1702384e20b51a06239bfc8aa1c4e217218d979afc5034d86ceb54c5844aa4fa",
+      "sha256": "1702384e20b51a06239bfc8aa1c4e217218d979afc5034d86ceb54c5844aa4fa",
+      "width": 1200,
+      "height": 480,
+      "bytes": 159262,
+      "served_bytes": 159262,
+      "review_note": "Спеціальні світлові/звукові пристрої: технічні вимоги й встановлення погоджуються у передбачених випадках.",
+      "reviewed_at": "2026-11-14T16:56:54.757580+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s32-ac0ca75862dadd-n1835",
+      "section": 32,
+      "point_code": "32.2 а)",
+      "locator": "n1835",
+      "body_sha256": "aed79c49a0dc5cc3e2106c38a6a91758bb73d6ff23a7d9a9804a7cfdd356d02b",
+      "title": "32.2 а) · Дорожні та аварійні ТЗ: враховуйте виняток щодо оранжевого маячка",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-32#paragraph_2_a",
+      "source_context": "paragraph_2_a",
+      "source_text": "а) технічні вимоги, конструкція та встановлення на транспортних засобах спеціальних звукових і світлових сигнальних пристроїв (крім встановлення проблискового маячка оранжевого кольору на великогабаритних та великовагових транспортних засобах, сільськогосподарській техніці, ширина якої перевищує 2,6 м, на механічних транспортних засобах дорожньо-експлуатаційної служби, на транспортних засобах спеціального, спеціалізованого призначення та на транспортних засобах із розпізнавальним знаком “Діти”), світлових покажчиків та розпізнавальних знаків автомобілів аварійної служби, а також нанесення білих смуг під нахилом на зовнішніх бокових поверхнях транспортних засобів ;",
+      "local_text": "а) технічні вимоги, конструкція та встановлення на транспортних засобах спеціальних звукових і світлових сигнальних пристроїв (крім встановлення проблискового маячка оранжевого кольору на великогабаритних та великовагових транспортних засобах, сільськогосподарській техніці, ширина якої перевищує 2,6 м, на механічних транспортних засобах дорожньо-експлуатаційної служби, на транспортних засобах спеціального, спеціалізованого призначення та на транспортних засобах із розпізнавальним знаком “Діти”), світлових покажчиків та розпізнавальних знаків автомобілів аварійної служби, а також нанесення білих смуг під нахилом на зовнішніх бокових поверхнях транспортних засобів;",
+      "binding_candidates": [
+        "n1835"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/f738cfd1e97eb72175664aa89d877710c82ebd3fe4ae1c7815e084147b681862.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/f738cfd1e97eb72175664aa89d877710c82ebd3fe4ae1c7815e084147b681862.jpg",
+          "original_sha256": "f738cfd1e97eb72175664aa89d877710c82ebd3fe4ae1c7815e084147b681862",
+          "local_path": "database/generated/theory-illustrations/assets/f738cfd1e97eb72175664aa89d877710c82ebd3fe4ae1c7815e084147b681862.jpg",
+          "sha256": "f738cfd1e97eb72175664aa89d877710c82ebd3fe4ae1c7815e084147b681862",
+          "width": 1200,
+          "height": 600,
+          "bytes": 453274,
+          "served_bytes": 453274
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/f738cfd1e97eb72175664aa89d877710c82ebd3fe4ae1c7815e084147b681862.jpg",
+      "original_sha256": "f738cfd1e97eb72175664aa89d877710c82ebd3fe4ae1c7815e084147b681862",
+      "sha256": "f738cfd1e97eb72175664aa89d877710c82ebd3fe4ae1c7815e084147b681862",
+      "width": 1200,
+      "height": 600,
+      "bytes": 453274,
+      "served_bytes": 453274,
+      "review_note": "Аварійні/дорожні ТЗ: покажчики й позначення; виняток щодо самого оранжевого маячка прямо збережено в нормативному тексті.",
+      "reviewed_at": "2026-11-14T16:56:54.757580+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s32-f2f4e8719b0d7f-n1835",
+      "section": 32,
+      "point_code": "32.2 а)",
+      "locator": "n1835",
+      "body_sha256": "aed79c49a0dc5cc3e2106c38a6a91758bb73d6ff23a7d9a9804a7cfdd356d02b",
+      "title": "32.2 а) · окремі питання дорожнього руху, що потребують узгодження",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja3.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-32#paragraph_2_a",
+      "source_context": "paragraph_2_a",
+      "source_text": "а) технічні вимоги, конструкція та встановлення на транспортних засобах спеціальних звукових і світлових сигнальних пристроїв (крім встановлення проблискового маячка оранжевого кольору на великогабаритних та великовагових транспортних засобах, сільськогосподарській техніці, ширина якої перевищує 2,6 м, на механічних транспортних засобах дорожньо-експлуатаційної служби, на транспортних засобах спеціального, спеціалізованого призначення та на транспортних засобах із розпізнавальним знаком “Діти”), світлових покажчиків та розпізнавальних знаків автомобілів аварійної служби, а також нанесення білих смуг під нахилом на зовнішніх бокових поверхнях транспортних засобів ;",
+      "local_text": "а) технічні вимоги, конструкція та встановлення на транспортних засобах спеціальних звукових і світлових сигнальних пристроїв (крім встановлення проблискового маячка оранжевого кольору на великогабаритних та великовагових транспортних засобах, сільськогосподарській техніці, ширина якої перевищує 2,6 м, на механічних транспортних засобах дорожньо-експлуатаційної служби, на транспортних засобах спеціального, спеціалізованого призначення та на транспортних засобах із розпізнавальним знаком “Діти”), світлових покажчиків та розпізнавальних знаків автомобілів аварійної служби, а також нанесення білих смуг під нахилом на зовнішніх бокових поверхнях транспортних засобів;",
+      "binding_candidates": [
+        "n1835"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja3.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/42ae9e4d6315fe48899bf698842388813ed09a4cd2e2b691692b8a6e53fb50ec.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja3.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja3.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/42ae9e4d6315fe48899bf698842388813ed09a4cd2e2b691692b8a6e53fb50ec.jpg",
+          "original_sha256": "42ae9e4d6315fe48899bf698842388813ed09a4cd2e2b691692b8a6e53fb50ec",
+          "local_path": "database/generated/theory-illustrations/assets/42ae9e4d6315fe48899bf698842388813ed09a4cd2e2b691692b8a6e53fb50ec.jpg",
+          "sha256": "42ae9e4d6315fe48899bf698842388813ed09a4cd2e2b691692b8a6e53fb50ec",
+          "width": 1200,
+          "height": 480,
+          "bytes": 322936,
+          "served_bytes": 322936
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-a-pytannja-dlja-uzgodzhennja3.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/42ae9e4d6315fe48899bf698842388813ed09a4cd2e2b691692b8a6e53fb50ec.jpg",
+      "original_sha256": "42ae9e4d6315fe48899bf698842388813ed09a4cd2e2b691692b8a6e53fb50ec",
+      "sha256": "42ae9e4d6315fe48899bf698842388813ed09a4cd2e2b691692b8a6e53fb50ec",
+      "width": 1200,
+      "height": 480,
+      "bytes": 322936,
+      "served_bytes": 322936,
+      "review_note": "Білі похилі смуги на боках ТЗ — предмет погодження, не заборона заводського кольору.",
+      "reviewed_at": "2026-11-14T16:56:54.757580+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s32-e4c7d53e2a8994-n1837",
+      "section": 32,
+      "point_code": "32.2 б)",
+      "locator": "n1836",
+      "body_sha256": "75d3f64c678ad0bf7f257369e044fb71f82ec4c9476573f04de63b469f33a604",
+      "title": "32.2 б) · окремі питання дорожнього руху, що потребують узгодження",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-b-pytannja-dlja-uzgodzhennja.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-32#paragraph_2_b",
+      "source_context": "paragraph_2_b",
+      "source_text": "б) переобладнання транспортних засобів. З територіальними органами з надання сервісних послуг МВС узгоджуються також інші питання, передбачені законодавчими актами.",
+      "local_text": "б) переобладнання транспортних засобів.",
+      "binding_candidates": [
+        "n1836",
+        "n1837"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-b-pytannja-dlja-uzgodzhennja.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/3e352f041be31f8e949a43083ae5adbf92b4c36789ff8acaa9173cac11a63af9.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-b-pytannja-dlja-uzgodzhennja.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-b-pytannja-dlja-uzgodzhennja.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/3e352f041be31f8e949a43083ae5adbf92b4c36789ff8acaa9173cac11a63af9.jpg",
+          "original_sha256": "3e352f041be31f8e949a43083ae5adbf92b4c36789ff8acaa9173cac11a63af9",
+          "local_path": "database/generated/theory-illustrations/assets/3e352f041be31f8e949a43083ae5adbf92b4c36789ff8acaa9173cac11a63af9.jpg",
+          "sha256": "3e352f041be31f8e949a43083ae5adbf92b4c36789ff8acaa9173cac11a63af9",
+          "width": 1200,
+          "height": 600,
+          "bytes": 481931,
+          "served_bytes": 481931
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-2-b-pytannja-dlja-uzgodzhennja.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/3e352f041be31f8e949a43083ae5adbf92b4c36789ff8acaa9173cac11a63af9.jpg",
+      "original_sha256": "3e352f041be31f8e949a43083ae5adbf92b4c36789ff8acaa9173cac11a63af9",
+      "sha256": "3e352f041be31f8e949a43083ae5adbf92b4c36789ff8acaa9173cac11a63af9",
+      "width": 1200,
+      "height": 600,
+      "bytes": 481931,
+      "served_bytes": 481931,
+      "review_note": "Газобалонне обладнання як приклад переобладнання; перенесено до підпункту б), а не загальної фрази про інші питання.",
+      "reviewed_at": "2026-11-14T16:56:54.757580+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    },
+    {
+      "code": "gw-s32-d3097617e4117b-n1838",
+      "section": 32,
+      "point_code": "32.3",
+      "locator": "n1838",
+      "body_sha256": "a121efcf9284be7b31904727445c22eed796972a610677f656834c3059b3ebf4",
+      "title": "32.3 · окремі питання дорожнього руху, що потребують узгодження",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-3-pytannja-dlja-uzgodzhennja.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-32#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "32.3. Забороняється, у тому числі в умовах спеціалізованих підприємств, які здійснюють ремонт і технічне обслуговування транспортних засобів, внесення змін в ідентифікаційні номери і номерні таблички кузова чи шасі (рами), двигуна транспортного засобу, а також їх знищення (перенесення, закріплення, відновлення тощо) без попереднього узгодження з територіальними органами з надання сервісних послуг МВС.",
+      "local_text": "32.3. Забороняється, у тому числі в умовах спеціалізованих підприємств, які здійснюють ремонт і технічне обслуговування транспортних засобів, внесення змін в ідентифікаційні номери і номерні таблички кузова чи шасі (рами), двигуна транспортного засобу, а також їх знищення (перенесення, закріплення, відновлення тощо) без попереднього узгодження з територіальними органами з надання сервісних послуг МВС.",
+      "binding_candidates": [
+        "n1838"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-3-pytannja-dlja-uzgodzhennja.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/72a088e7ba8b85f4e4b32292985b7eed2febe75cf33b977bd2d777c98ea7f575.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-3-pytannja-dlja-uzgodzhennja.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-3-pytannja-dlja-uzgodzhennja.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/72a088e7ba8b85f4e4b32292985b7eed2febe75cf33b977bd2d777c98ea7f575.jpg",
+          "original_sha256": "72a088e7ba8b85f4e4b32292985b7eed2febe75cf33b977bd2d777c98ea7f575",
+          "local_path": "database/generated/theory-illustrations/assets/72a088e7ba8b85f4e4b32292985b7eed2febe75cf33b977bd2d777c98ea7f575.jpg",
+          "sha256": "72a088e7ba8b85f4e4b32292985b7eed2febe75cf33b977bd2d777c98ea7f575",
+          "width": 1200,
+          "height": 480,
+          "bytes": 276438,
+          "served_bytes": 276438
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel_32/32-3-pytannja-dlja-uzgodzhennja.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/72a088e7ba8b85f4e4b32292985b7eed2febe75cf33b977bd2d777c98ea7f575.jpg",
+      "original_sha256": "72a088e7ba8b85f4e4b32292985b7eed2febe75cf33b977bd2d777c98ea7f575",
+      "sha256": "72a088e7ba8b85f4e4b32292985b7eed2febe75cf33b977bd2d777c98ea7f575",
+      "width": 1200,
+      "height": 480,
+      "bytes": 276438,
+      "served_bytes": 276438,
+      "review_note": "VIN/номерна табличка — не змінювати, переносити чи відновлювати без попереднього погодження.",
+      "reviewed_at": "2026-11-14T16:56:54.757580+00:00",
+      "permission_evidence": "docs/illustrations/sections-12-33-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T16:43:32.907561+00:00"
+}

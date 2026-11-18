@@ -30,7 +30,8 @@ class PostgresRepository:
         from .categories import VehicleCategory
         with self.pool.connection() as conn:
             rows=conn.execute(f'''WITH eligible AS (
-                  SELECT q.id,q.topic_id,s.scope FROM {question_view(mode)} q
+                  SELECT q.id,coalesce(st.topic_id,q.topic_id) AS topic_id,s.scope FROM {question_view(mode)} q
+                  LEFT JOIN question_study_topic st ON st.question_id=q.id
                   JOIN topic_category_scope s ON s.topic_id=q.topic_id
                   JOIN source_document d ON d.id=s.source_document_id AND d.release_id=q.release_id AND d.kind='questions'
                   JOIN bank_release r ON r.id=q.release_id WHERE r.edition=%s
@@ -48,21 +49,35 @@ class PostgresRepository:
 
     def topics(self,categories=(),mode=TestMode.practice):
         with self.pool.connection() as conn:
-            return conn.execute(f'''SELECT t.id,t.code,t.title,count(q.id) AS question_count
-                FROM topic t JOIN {question_view(mode)} q ON q.topic_id=t.id
-                JOIN bank_release r ON r.id=t.release_id WHERE r.edition=%s
+            # Materialize eligibility before the coalesced taxonomy join. Without
+            # this boundary PostgreSQL may re-evaluate the expensive bank/category
+            # views for every study topic, especially in official-only mode.
+            return conn.execute(f'''WITH eligible AS MATERIALIZED (
+                SELECT q.id,q.topic_id FROM {question_view(mode)} q
+                JOIN bank_release r ON r.id=q.release_id WHERE r.edition=%s
                 AND question_matches_categories(q.id,%s::text[])
+                ) SELECT t.id,t.code,t.title,count(q.id) AS question_count
+                FROM eligible q
+                LEFT JOIN question_study_topic st ON st.question_id=q.id
+                JOIN topic t ON t.id=coalesce(st.topic_id,q.topic_id)
                 GROUP BY t.id ORDER BY string_to_array(t.code,'.')::integer[]''',(self.edition,list(categories))).fetchall()
 
     def questions(self,topic_id,page,page_size,categories=(),mode=TestMode.practice):
         with self.pool.connection() as conn,conn.transaction():
             conn.execute('SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY')
-            if not conn.execute('SELECT 1 FROM topic t JOIN bank_release r ON r.id=t.release_id WHERE t.id=%s AND r.edition=%s',(topic_id,self.edition)).fetchone():raise TopicNotFound()
-            total=conn.execute(f'SELECT count(*) AS n FROM {question_view(mode)} q WHERE topic_id=%s AND question_matches_categories(q.id,%s::text[])',(topic_id,list(categories))).fetchone()['n']
-            rows=conn.execute(f'''SELECT id,topic_id,source_key,body FROM {question_view(mode)} q
-                WHERE topic_id=%s AND question_matches_categories(q.id,%s::text[])
+            topic=conn.execute('''SELECT EXISTS(SELECT 1 FROM study_subtopic s WHERE s.topic_id=t.id) AS is_child
+                FROM topic t JOIN bank_release r ON r.id=t.release_id WHERE t.id=%s AND r.edition=%s''',(topic_id,self.edition)).fetchone()
+            if not topic:raise TopicNotFound()
+            # The source parent ID remains a supported aggregate for old links/runs.
+            # Separate predicates retain index use for the 64 unchanged topics.
+            scope=('q.id IN (SELECT question_id FROM question_study_topic WHERE topic_id=%s)' if topic['is_child'] else 'q.topic_id=%s')+' AND question_matches_categories(q.id,%s::text[])'
+            args=(topic_id,list(categories))
+            total=conn.execute(f'SELECT count(*) AS n FROM {question_view(mode)} q WHERE '+scope,args).fetchone()['n']
+            rows=conn.execute(f'''SELECT q.id,coalesce(st.topic_id,q.topic_id) AS topic_id,q.source_key,q.body FROM {question_view(mode)} q
+                LEFT JOIN question_study_topic st ON st.question_id=q.id
+                WHERE {scope}
                 ORDER BY split_part(source_key,':',2)::integer,id LIMIT %s OFFSET %s''',
-                (topic_id,list(categories),page_size,(page-1)*page_size)).fetchall()
+                args+(page_size,(page-1)*page_size)).fetchall()
             byid={q['id']:{**q,'options':[],'images':[]} for q in rows}
             if byid:
                 ids=list(byid)
@@ -87,7 +102,9 @@ class PostgresRepository:
     def public_questions(self,ids,mode=TestMode.practice):
         if not ids:return []
         with self.pool.connection() as conn:
-            rows=conn.execute(f'SELECT id,topic_id,source_key,body FROM {question_view(mode)} WHERE id=ANY(%s) ORDER BY array_position(%s::bigint[],id)',(ids,ids)).fetchall()
+            rows=conn.execute(f'''SELECT q.id,coalesce(st.topic_id,q.topic_id) AS topic_id,q.source_key,q.body
+                FROM {question_view(mode)} q LEFT JOIN question_study_topic st ON st.question_id=q.id
+                WHERE q.id=ANY(%s) ORDER BY array_position(%s::bigint[],q.id)''',(ids,ids)).fetchall()
             byid={q['id']:{**q,'options':[],'images':[]} for q in rows}
             for option in conn.execute(f'SELECT question_id,ordinal,body FROM {option_view(mode)} WHERE question_id=ANY(%s) ORDER BY question_id,ordinal',(ids,)):
                 if option['question_id'] in byid:byid[option['question_id']]['options'].append({'ordinal':option['ordinal'],'body':option['body']})

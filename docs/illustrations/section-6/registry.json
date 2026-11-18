@@ -1,0 +1,831 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 6,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6",
+  "page_sha256": "36bcba9f496fa82825c913825883885151ce304641f07a3c93684b0ca5f28528",
+  "items": [
+    {
+      "code": "gw-s6-1ccdc46197d917-n291",
+      "section": 6,
+      "point_code": "6.1",
+      "locator": "n291",
+      "body_sha256": "b111f531be40d80408755970e246002145979e92489c173cf9813662572e1b62",
+      "title": "6.1 · дозволений вік для керування велосипедом",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-1-keruvannja-velosypedom1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "6.1. Рухатися по дорозі на велосипедах дозволяється особам, які досягли 14-річного віку.",
+      "local_text": "6.1. Рухатися по дорозі на велосипедах дозволяється особам, які досягли 14-річного віку.",
+      "binding_candidates": [
+        "n291"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-1-keruvannja-velosypedom1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/2a9da34779e915025ed78a3edc532f5856907a2cf1b459ebe6684fded31f04e8.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-1-keruvannja-velosypedom1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-1-keruvannja-velosypedom1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/2a9da34779e915025ed78a3edc532f5856907a2cf1b459ebe6684fded31f04e8.jpg",
+          "original_sha256": "2a9da34779e915025ed78a3edc532f5856907a2cf1b459ebe6684fded31f04e8",
+          "local_path": "database/generated/theory-illustrations/assets/2a9da34779e915025ed78a3edc532f5856907a2cf1b459ebe6684fded31f04e8.jpg",
+          "sha256": "2a9da34779e915025ed78a3edc532f5856907a2cf1b459ebe6684fded31f04e8",
+          "width": 1200,
+          "height": 481,
+          "bytes": 576797,
+          "served_bytes": 576797
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-1-keruvannja-velosypedom1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/2a9da34779e915025ed78a3edc532f5856907a2cf1b459ebe6684fded31f04e8.jpg",
+      "original_sha256": "2a9da34779e915025ed78a3edc532f5856907a2cf1b459ebe6684fded31f04e8",
+      "sha256": "2a9da34779e915025ed78a3edc532f5856907a2cf1b459ebe6684fded31f04e8",
+      "width": 1200,
+      "height": 481,
+      "bytes": 576797,
+      "served_bytes": 576797,
+      "review_note": "Мінімальний вік 14 років для руху дорогою; 6.1.",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-b10ad2d4df9add-n292",
+      "section": 6,
+      "point_code": "6.2",
+      "locator": "n292",
+      "body_sha256": "143f06d0d0001c7ddd53e37fd9db9547cca247f01293fd62fd190c0380bd19a1",
+      "title": "6.2 · структура велосипеда",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-2-budova-velosypeda1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_2",
+      "source_context": "paragraph_2",
+      "source_text": "6.2. Велосипедист має право керувати велосипедом, який обладнаний звуковим сигналом та світлоповертачами: спереду – білого кольору, по боках – оранжевого, позаду – червоного. Для руху в темну пору доби і в умовах недостатньої видимості на велосипеді повинен бути встановлений та увімкнений ліхтар (фара).",
+      "local_text": "6.2. Велосипедист має право керувати велосипедом, який обладнаний звуковим сигналом та світлоповертачами: спереду - білого кольору, по боках - оранжевого, позаду - червоного. Для руху в темну пору доби і в умовах недостатньої видимості на велосипеді повинен бути встановлений та увімкнений ліхтар (фара).",
+      "binding_candidates": [
+        "n292"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-2-budova-velosypeda1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/98e1af7751b2791f3f3cb2fdd235065a44feb39347c892c9bf9ba7bf25a9286a.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-2-budova-velosypeda1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-2-budova-velosypeda1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/98e1af7751b2791f3f3cb2fdd235065a44feb39347c892c9bf9ba7bf25a9286a.jpg",
+          "original_sha256": "98e1af7751b2791f3f3cb2fdd235065a44feb39347c892c9bf9ba7bf25a9286a",
+          "local_path": "database/generated/theory-illustrations/assets/98e1af7751b2791f3f3cb2fdd235065a44feb39347c892c9bf9ba7bf25a9286a.jpg",
+          "sha256": "98e1af7751b2791f3f3cb2fdd235065a44feb39347c892c9bf9ba7bf25a9286a",
+          "width": 1200,
+          "height": 601,
+          "bytes": 367164,
+          "served_bytes": 367164
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-2-budova-velosypeda1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/98e1af7751b2791f3f3cb2fdd235065a44feb39347c892c9bf9ba7bf25a9286a.jpg",
+      "original_sha256": "98e1af7751b2791f3f3cb2fdd235065a44feb39347c892c9bf9ba7bf25a9286a",
+      "sha256": "98e1af7751b2791f3f3cb2fdd235065a44feb39347c892c9bf9ba7bf25a9286a",
+      "width": 1200,
+      "height": 601,
+      "bytes": 367164,
+      "served_bytes": 367164,
+      "review_note": "Звуковий сигнал, білий передній, оранжеві бокові й червоний задній світлоповертачі; увімкнена фара в темряві; 6.2.",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-8759f51ca9fedf-n292",
+      "section": 6,
+      "point_code": "6.2",
+      "locator": "n292",
+      "body_sha256": "143f06d0d0001c7ddd53e37fd9db9547cca247f01293fd62fd190c0380bd19a1",
+      "title": "6.2 · структура велосипеда",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-2-budova-velosypeda2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_2",
+      "source_context": "paragraph_2",
+      "source_text": "6.2. Велосипедист має право керувати велосипедом, який обладнаний звуковим сигналом та світлоповертачами: спереду – білого кольору, по боках – оранжевого, позаду – червоного. Для руху в темну пору доби і в умовах недостатньої видимості на велосипеді повинен бути встановлений та увімкнений ліхтар (фара).",
+      "local_text": "6.2. Велосипедист має право керувати велосипедом, який обладнаний звуковим сигналом та світлоповертачами: спереду - білого кольору, по боках - оранжевого, позаду - червоного. Для руху в темну пору доби і в умовах недостатньої видимості на велосипеді повинен бути встановлений та увімкнений ліхтар (фара).",
+      "binding_candidates": [
+        "n292"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-2-budova-velosypeda2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/350e760b20f3cccc7e0a61fef66cbd2ebb0daae2aa4cfa422b80c916fb35cb88.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-2-budova-velosypeda2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-2-budova-velosypeda2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/350e760b20f3cccc7e0a61fef66cbd2ebb0daae2aa4cfa422b80c916fb35cb88.jpg",
+          "original_sha256": "350e760b20f3cccc7e0a61fef66cbd2ebb0daae2aa4cfa422b80c916fb35cb88",
+          "local_path": "database/generated/theory-illustrations/assets/350e760b20f3cccc7e0a61fef66cbd2ebb0daae2aa4cfa422b80c916fb35cb88.jpg",
+          "sha256": "350e760b20f3cccc7e0a61fef66cbd2ebb0daae2aa4cfa422b80c916fb35cb88",
+          "width": 1200,
+          "height": 481,
+          "bytes": 381864,
+          "served_bytes": 381864
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-2-budova-velosypeda2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/350e760b20f3cccc7e0a61fef66cbd2ebb0daae2aa4cfa422b80c916fb35cb88.jpg",
+      "original_sha256": "350e760b20f3cccc7e0a61fef66cbd2ebb0daae2aa4cfa422b80c916fb35cb88",
+      "sha256": "350e760b20f3cccc7e0a61fef66cbd2ebb0daae2aa4cfa422b80c916fb35cb88",
+      "width": 1200,
+      "height": 481,
+      "bytes": 381864,
+      "served_bytes": 381864,
+      "review_note": "Звуковий сигнал, білий передній, оранжеві бокові й червоний задній світлоповертачі; увімкнена фара в темряві; 6.2.",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-73b1db0ee329fb-n294",
+      "section": 6,
+      "point_code": "6.3",
+      "locator": "n293",
+      "body_sha256": "5808a840adf4b881c2f215120ad144906a81925bbf4db71f706b72849ebee65f",
+      "title": "6.3 · колона велосипедистів",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-3-kolona-velosypedystiv-new1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "6.3. Велосипедисти, рухаючись групами, повинні їхати один за одним, щоб не заважати іншим учасникам дорожнього руху. Колона велосипедистів, що рухається по проїзній частині, повинна бути розділена на групи (до 10 велосипедистів у групі) з дистанцією руху між групами 80-100 м.",
+      "local_text": "6.3. Велосипедисти, рухаючись групами, повинні їхати один за одним, щоб не заважати іншим учасникам дорожнього руху.",
+      "binding_candidates": [
+        "n293",
+        "n294"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-3-kolona-velosypedystiv-new1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/932dbfeabccec24c06a3ab54e70b30f56ae7e0f91a8fedd8944402f0ffcbc485.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-3-kolona-velosypedystiv-new1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-3-kolona-velosypedystiv-new1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/932dbfeabccec24c06a3ab54e70b30f56ae7e0f91a8fedd8944402f0ffcbc485.jpg",
+          "original_sha256": "932dbfeabccec24c06a3ab54e70b30f56ae7e0f91a8fedd8944402f0ffcbc485",
+          "local_path": "database/generated/theory-illustrations/assets/932dbfeabccec24c06a3ab54e70b30f56ae7e0f91a8fedd8944402f0ffcbc485.jpg",
+          "sha256": "932dbfeabccec24c06a3ab54e70b30f56ae7e0f91a8fedd8944402f0ffcbc485",
+          "width": 1200,
+          "height": 481,
+          "bytes": 614285,
+          "served_bytes": 614285
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-3-kolona-velosypedystiv-new1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/932dbfeabccec24c06a3ab54e70b30f56ae7e0f91a8fedd8944402f0ffcbc485.jpg",
+      "original_sha256": "932dbfeabccec24c06a3ab54e70b30f56ae7e0f91a8fedd8944402f0ffcbc485",
+      "sha256": "932dbfeabccec24c06a3ab54e70b30f56ae7e0f91a8fedd8944402f0ffcbc485",
+      "width": 1200,
+      "height": 481,
+      "bytes": 614285,
+      "served_bytes": 614285,
+      "review_note": "Група їде один за одним, а не поруч; перший абзац 6.3.",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-d4826b46d8739a-n294",
+      "section": 6,
+      "point_code": "6.3",
+      "locator": "n294",
+      "body_sha256": "3cb1828d222e10d6429fa5e7b9ad5888023b127998bd4114bb0975498650ef05",
+      "title": "6.3 · колона велосипедистів",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-3-kolona-velosypedystiv-new2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "6.3. Велосипедисти, рухаючись групами, повинні їхати один за одним, щоб не заважати іншим учасникам дорожнього руху. Колона велосипедистів, що рухається по проїзній частині, повинна бути розділена на групи (до 10 велосипедистів у групі) з дистанцією руху між групами 80-100 м.",
+      "local_text": "Колона велосипедистів, що рухається по проїзній частині, повинна бути розділена на групи (до 10 велосипедистів у групі) з дистанцією руху між групами 80-100 м.",
+      "binding_candidates": [
+        "n293",
+        "n294"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-3-kolona-velosypedystiv-new2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/335ff9ae1eb2cbb1ad1955ebe2883209c1f54f869f717755d480744eff65f63d.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-3-kolona-velosypedystiv-new2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-3-kolona-velosypedystiv-new2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/335ff9ae1eb2cbb1ad1955ebe2883209c1f54f869f717755d480744eff65f63d.jpg",
+          "original_sha256": "335ff9ae1eb2cbb1ad1955ebe2883209c1f54f869f717755d480744eff65f63d",
+          "local_path": "database/generated/theory-illustrations/assets/335ff9ae1eb2cbb1ad1955ebe2883209c1f54f869f717755d480744eff65f63d.jpg",
+          "sha256": "335ff9ae1eb2cbb1ad1955ebe2883209c1f54f869f717755d480744eff65f63d",
+          "width": 1200,
+          "height": 360,
+          "bytes": 557042,
+          "served_bytes": 557042
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-3-kolona-velosypedystiv-new2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/335ff9ae1eb2cbb1ad1955ebe2883209c1f54f869f717755d480744eff65f63d.jpg",
+      "original_sha256": "335ff9ae1eb2cbb1ad1955ebe2883209c1f54f869f717755d480744eff65f63d",
+      "sha256": "335ff9ae1eb2cbb1ad1955ebe2883209c1f54f869f717755d480744eff65f63d",
+      "width": 1200,
+      "height": 360,
+      "bytes": 557042,
+      "served_bytes": 557042,
+      "review_note": "До 10 велосипедистів у групі та 80–100 м між групами; другий абзац 6.3.",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-711262e37e34fb-n295",
+      "section": 6,
+      "point_code": "6.4",
+      "locator": "n295",
+      "body_sha256": "a450fde6e05cc4e9ef95a31490adbc3d5a175553f073478f501fd04fc0ecfbeb",
+      "title": "6.4 · вантажі перевозяться на велосипеді",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-4-perevozka-vantazha.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "6.4. Велосипедист може перевозити лише такі вантажі, які не заважають керувати велосипедом і не створюють перешкод іншим учасникам дорожнього руху.",
+      "local_text": "6.4. Велосипедист може перевозити лише такі вантажі, які не заважають керувати велосипедом і не створюють перешкод іншим учасникам дорожнього руху.",
+      "binding_candidates": [
+        "n295"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-4-perevozka-vantazha.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/b0a6793074e01b4d0bbc165c94313acdde073a04f4d5a4d2ee9c5154fb476357.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-4-perevozka-vantazha.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-4-perevozka-vantazha.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/b0a6793074e01b4d0bbc165c94313acdde073a04f4d5a4d2ee9c5154fb476357.jpg",
+          "original_sha256": "b0a6793074e01b4d0bbc165c94313acdde073a04f4d5a4d2ee9c5154fb476357",
+          "local_path": "database/generated/theory-illustrations/assets/b0a6793074e01b4d0bbc165c94313acdde073a04f4d5a4d2ee9c5154fb476357.jpg",
+          "sha256": "b0a6793074e01b4d0bbc165c94313acdde073a04f4d5a4d2ee9c5154fb476357",
+          "width": 1200,
+          "height": 481,
+          "bytes": 500825,
+          "served_bytes": 500825
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-4-perevozka-vantazha.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/b0a6793074e01b4d0bbc165c94313acdde073a04f4d5a4d2ee9c5154fb476357.jpg",
+      "original_sha256": "b0a6793074e01b4d0bbc165c94313acdde073a04f4d5a4d2ee9c5154fb476357",
+      "sha256": "b0a6793074e01b4d0bbc165c94313acdde073a04f4d5a4d2ee9c5154fb476357",
+      "width": 1200,
+      "height": 481,
+      "bytes": 500825,
+      "served_bytes": 500825,
+      "review_note": "Вантажі, що заважають керуванню або іншим учасникам, перекреслені; 6.4.",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-8db1d27448b1aa-n1960",
+      "section": 6,
+      "point_code": "6.5",
+      "locator": "n296",
+      "body_sha256": "5a27ba378112f5ac981dcfeff953971edc5e3fd13c819678cb45bfad30368487",
+      "title": "6.5 · велосипедна доріжка",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-5-velosypedna-dorizhka-new.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_5",
+      "source_context": "paragraph_5",
+      "source_text": "6.5. Якщо велосипедна доріжка перетинає дорогу поза перехрестям, велосипедисти зобов'язані дати дорогу іншим транспортним засобам, що рухаються по дорозі. Велосипедисти повинні переїжджати проїзну частину по велосипедному переїзді, а у разі його відсутності - відповідно до вимог цих Правил. У місцях, де рух регулюється, велосипедисти повинні керуватися сигналами регулювальника або світлофора.",
+      "local_text": "6.5. Якщо велосипедна доріжка перетинає дорогу поза перехрестям, велосипедисти зобов'язані дати дорогу іншим транспортним засобам, що рухаються по дорозі.",
+      "binding_candidates": [
+        "n296",
+        "n1959",
+        "n1960"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-5-velosypedna-dorizhka-new.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/034b008f24902f2ad7a562a4f59196f6c10d2281faa6197abad69a270db43d1a.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-5-velosypedna-dorizhka-new.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-5-velosypedna-dorizhka-new.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/034b008f24902f2ad7a562a4f59196f6c10d2281faa6197abad69a270db43d1a.jpg",
+          "original_sha256": "034b008f24902f2ad7a562a4f59196f6c10d2281faa6197abad69a270db43d1a",
+          "local_path": "database/generated/theory-illustrations/assets/034b008f24902f2ad7a562a4f59196f6c10d2281faa6197abad69a270db43d1a.jpg",
+          "sha256": "034b008f24902f2ad7a562a4f59196f6c10d2281faa6197abad69a270db43d1a",
+          "width": 1200,
+          "height": 481,
+          "bytes": 519918,
+          "served_bytes": 519918
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-5-velosypedna-dorizhka-new.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/034b008f24902f2ad7a562a4f59196f6c10d2281faa6197abad69a270db43d1a.jpg",
+      "original_sha256": "034b008f24902f2ad7a562a4f59196f6c10d2281faa6197abad69a270db43d1a",
+      "sha256": "034b008f24902f2ad7a562a4f59196f6c10d2281faa6197abad69a270db43d1a",
+      "width": 1200,
+      "height": 481,
+      "bytes": 519918,
+      "served_bytes": 519918,
+      "review_note": "Велосипедний переїзд поза перехрестям: велосипедист дає дорогу автомобілям. Перенесено до першого абзацу 6.5, а не наступного про сигнали світлофора.",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-f0b2f4e2ded06f-n298",
+      "section": 6,
+      "point_code": "6.6 а)",
+      "locator": "n298",
+      "body_sha256": "69a7721b7c46f400098aa960ef6ceefe8c98f24aa6f1c358fd09ad15d224c4d9",
+      "title": "6.6 а) · Велосипедисту забороняється керувати велосипедом з несправним гальмом",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-a-velosypedystu-zaboronjajetsja-new.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_6_a",
+      "source_context": "paragraph_6_a",
+      "source_text": "а) керувати велосипедом з несправним гальмом, звуковим сигналом, а в темну пору доби і в умовах недостатньої видимості – з вимкненим ліхтарем (фарою) чи без світлоповертачів;",
+      "local_text": "а) керувати велосипедом з несправним гальмом, звуковим сигналом, а в темну пору доби і в умовах недостатньої видимості - з вимкненим ліхтарем (фарою) чи без світлоповертачів;",
+      "binding_candidates": [
+        "n298"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-a-velosypedystu-zaboronjajetsja-new.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/8afd2e34ded66d053ab38c7f1d6f8f6aa1a223b0987026c19abf1296c6b415f2.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-a-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-a-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/8afd2e34ded66d053ab38c7f1d6f8f6aa1a223b0987026c19abf1296c6b415f2.jpg",
+          "original_sha256": "8afd2e34ded66d053ab38c7f1d6f8f6aa1a223b0987026c19abf1296c6b415f2",
+          "local_path": "database/generated/theory-illustrations/assets/8afd2e34ded66d053ab38c7f1d6f8f6aa1a223b0987026c19abf1296c6b415f2.jpg",
+          "sha256": "8afd2e34ded66d053ab38c7f1d6f8f6aa1a223b0987026c19abf1296c6b415f2",
+          "width": 1200,
+          "height": 601,
+          "bytes": 419241,
+          "served_bytes": 419241
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-a-velosypedystu-zaboronjajetsja-new.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/8afd2e34ded66d053ab38c7f1d6f8f6aa1a223b0987026c19abf1296c6b415f2.jpg",
+      "original_sha256": "8afd2e34ded66d053ab38c7f1d6f8f6aa1a223b0987026c19abf1296c6b415f2",
+      "sha256": "8afd2e34ded66d053ab38c7f1d6f8f6aa1a223b0987026c19abf1296c6b415f2",
+      "width": 1200,
+      "height": 601,
+      "bytes": 419241,
+      "served_bytes": 419241,
+      "review_note": "Справні гальма й сигнал, належні світлоповертачі та фара; 6.6 а).",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-573f47e9b17621-n299",
+      "section": 6,
+      "point_code": "6.6 б)",
+      "locator": "n299",
+      "body_sha256": "c8228f96dd1b202d1364bfe9103ee37a511359f02752a08868f184911c997f7c",
+      "title": "6.6 б) · велосипедистам забороняється",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-b-velosypedystu-zaboronjajetsja-new1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_6_b",
+      "source_context": "paragraph_6_b",
+      "source_text": "б) рухатися по автомагістралях і дорогах для автомобілів, а також по проїзній частині, коли поряд облаштовано велосипедну доріжку;",
+      "local_text": "б) рухатися по автомагістралях і дорогах для автомобілів, а також по проїзній частині, коли поряд облаштовано велосипедну доріжку;",
+      "binding_candidates": [
+        "n299"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-b-velosypedystu-zaboronjajetsja-new1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/d38f8e4dd31bb625fe47a3ca3d8b3029cb59022a7e0a14b3bc2a7269c154505e.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-b-velosypedystu-zaboronjajetsja-new1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-b-velosypedystu-zaboronjajetsja-new1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/d38f8e4dd31bb625fe47a3ca3d8b3029cb59022a7e0a14b3bc2a7269c154505e.jpg",
+          "original_sha256": "d38f8e4dd31bb625fe47a3ca3d8b3029cb59022a7e0a14b3bc2a7269c154505e",
+          "local_path": "database/generated/theory-illustrations/assets/d38f8e4dd31bb625fe47a3ca3d8b3029cb59022a7e0a14b3bc2a7269c154505e.jpg",
+          "sha256": "d38f8e4dd31bb625fe47a3ca3d8b3029cb59022a7e0a14b3bc2a7269c154505e",
+          "width": 1200,
+          "height": 481,
+          "bytes": 551459,
+          "served_bytes": 551459
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-b-velosypedystu-zaboronjajetsja-new1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/d38f8e4dd31bb625fe47a3ca3d8b3029cb59022a7e0a14b3bc2a7269c154505e.jpg",
+      "original_sha256": "d38f8e4dd31bb625fe47a3ca3d8b3029cb59022a7e0a14b3bc2a7269c154505e",
+      "sha256": "d38f8e4dd31bb625fe47a3ca3d8b3029cb59022a7e0a14b3bc2a7269c154505e",
+      "width": 1200,
+      "height": 481,
+      "bytes": 551459,
+      "served_bytes": 551459,
+      "review_note": "Заборонено рух велосипеда автомагістраллю та проїзною частиною за наявності облаштованої велосипедної доріжки; 6.6 б).",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-b4e9c2d9d5345f-n299",
+      "section": 6,
+      "point_code": "6.6 б)",
+      "locator": "n299",
+      "body_sha256": "c8228f96dd1b202d1364bfe9103ee37a511359f02752a08868f184911c997f7c",
+      "title": "6.6 б) · велосипедистам забороняється",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-b-velosypedystu-zaboronjajetsja-new2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_6_b",
+      "source_context": "paragraph_6_b",
+      "source_text": "б) рухатися по автомагістралях і дорогах для автомобілів, а також по проїзній частині, коли поряд облаштовано велосипедну доріжку;",
+      "local_text": "б) рухатися по автомагістралях і дорогах для автомобілів, а також по проїзній частині, коли поряд облаштовано велосипедну доріжку;",
+      "binding_candidates": [
+        "n299"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-b-velosypedystu-zaboronjajetsja-new2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/f5d17f1519136166f35c5ae175379d388abe48551a733423958c1e128dd4401c.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-b-velosypedystu-zaboronjajetsja-new2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-b-velosypedystu-zaboronjajetsja-new2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/f5d17f1519136166f35c5ae175379d388abe48551a733423958c1e128dd4401c.jpg",
+          "original_sha256": "f5d17f1519136166f35c5ae175379d388abe48551a733423958c1e128dd4401c",
+          "local_path": "database/generated/theory-illustrations/assets/f5d17f1519136166f35c5ae175379d388abe48551a733423958c1e128dd4401c.jpg",
+          "sha256": "f5d17f1519136166f35c5ae175379d388abe48551a733423958c1e128dd4401c",
+          "width": 1200,
+          "height": 481,
+          "bytes": 620005,
+          "served_bytes": 620005
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-b-velosypedystu-zaboronjajetsja-new2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/f5d17f1519136166f35c5ae175379d388abe48551a733423958c1e128dd4401c.jpg",
+      "original_sha256": "f5d17f1519136166f35c5ae175379d388abe48551a733423958c1e128dd4401c",
+      "sha256": "f5d17f1519136166f35c5ae175379d388abe48551a733423958c1e128dd4401c",
+      "width": 1200,
+      "height": 481,
+      "bytes": 620005,
+      "served_bytes": 620005,
+      "review_note": "Заборонено рух велосипеда автомагістраллю та проїзною частиною за наявності облаштованої велосипедної доріжки; 6.6 б).",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-5e075293ab08a2-n300",
+      "section": 6,
+      "point_code": "6.6 в)",
+      "locator": "n300",
+      "body_sha256": "222ecd9b390ab1ca1d5546053c5fb534f1ff14ad49cb1cd43a37de67de1ebc26",
+      "title": "6.6 в) · рух велосипедистів по тротуару",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-v-velosypedystu-zaboronjajetsja-new.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_6_v",
+      "source_context": "paragraph_6_v",
+      "source_text": "в) рухатися по тротуарах і пішохідних доріжках (крім дітей до 7 років на дитячих велосипедах під наглядом дорослих);",
+      "local_text": "в) рухатися по тротуарах і пішохідних доріжках (крім дітей до 7 років на дитячих велосипедах під наглядом дорослих);",
+      "binding_candidates": [
+        "n300"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-v-velosypedystu-zaboronjajetsja-new.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/b4c33730d1901bb751ae4ba47a541e3d012cd4b978fdddeae252fffa19ee937f.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-v-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-v-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/b4c33730d1901bb751ae4ba47a541e3d012cd4b978fdddeae252fffa19ee937f.jpg",
+          "original_sha256": "b4c33730d1901bb751ae4ba47a541e3d012cd4b978fdddeae252fffa19ee937f",
+          "local_path": "database/generated/theory-illustrations/assets/b4c33730d1901bb751ae4ba47a541e3d012cd4b978fdddeae252fffa19ee937f.jpg",
+          "sha256": "b4c33730d1901bb751ae4ba47a541e3d012cd4b978fdddeae252fffa19ee937f",
+          "width": 1200,
+          "height": 481,
+          "bytes": 598111,
+          "served_bytes": 598111
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-v-velosypedystu-zaboronjajetsja-new.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/b4c33730d1901bb751ae4ba47a541e3d012cd4b978fdddeae252fffa19ee937f.jpg",
+      "original_sha256": "b4c33730d1901bb751ae4ba47a541e3d012cd4b978fdddeae252fffa19ee937f",
+      "sha256": "b4c33730d1901bb751ae4ba47a541e3d012cd4b978fdddeae252fffa19ee937f",
+      "width": 1200,
+      "height": 481,
+      "bytes": 598111,
+      "served_bytes": 598111,
+      "review_note": "Тротуар/пішохідна доріжка: виняток лише дитині до 7 років на дитячому велосипеді під наглядом; старшого велосипедиста перекреслено.",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-3781eee76c7d45-n301",
+      "section": 6,
+      "point_code": "6.6 г)",
+      "locator": "n301",
+      "body_sha256": "31f600aae930e271684bf6b180b1378aec822c5835465db7ac8699dd72dc2881",
+      "title": "6.6 г) · велосипедистам забороняється",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-h-velosypedystu-zaboronjajetsja-new.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_6_h",
+      "source_context": "paragraph_6_h",
+      "source_text": "г) під час руху триматися за інший транспортний засіб;",
+      "local_text": "г) під час руху триматися за інший транспортний засіб;",
+      "binding_candidates": [
+        "n301"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-h-velosypedystu-zaboronjajetsja-new.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/60ced7c6d82e2aba4e13e43300bb0cdfb9306d0ea201fa53608bfaf89ce9b5ec.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-h-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-h-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/60ced7c6d82e2aba4e13e43300bb0cdfb9306d0ea201fa53608bfaf89ce9b5ec.jpg",
+          "original_sha256": "60ced7c6d82e2aba4e13e43300bb0cdfb9306d0ea201fa53608bfaf89ce9b5ec",
+          "local_path": "database/generated/theory-illustrations/assets/60ced7c6d82e2aba4e13e43300bb0cdfb9306d0ea201fa53608bfaf89ce9b5ec.jpg",
+          "sha256": "60ced7c6d82e2aba4e13e43300bb0cdfb9306d0ea201fa53608bfaf89ce9b5ec",
+          "width": 1200,
+          "height": 481,
+          "bytes": 558159,
+          "served_bytes": 558159
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-h-velosypedystu-zaboronjajetsja-new.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/60ced7c6d82e2aba4e13e43300bb0cdfb9306d0ea201fa53608bfaf89ce9b5ec.jpg",
+      "original_sha256": "60ced7c6d82e2aba4e13e43300bb0cdfb9306d0ea201fa53608bfaf89ce9b5ec",
+      "sha256": "60ced7c6d82e2aba4e13e43300bb0cdfb9306d0ea201fa53608bfaf89ce9b5ec",
+      "width": 1200,
+      "height": 481,
+      "bytes": 558159,
+      "served_bytes": 558159,
+      "review_note": "Заборона триматися за інший транспорт, їхати без тримання керма чи без ніг на педалях; точні підпункти 6.6 г), ґ).",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-2b3b76902b0e99-n302",
+      "section": 6,
+      "point_code": "6.6 ґ)",
+      "locator": "n302",
+      "body_sha256": "00aa3f67578f8910c3f4106f887db38df4f02cb4165d3f0796e101c95c14547e",
+      "title": "6.6 ґ) · велосипедистам забороняється",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-g-velosypedystu-zaboronjajetsja-new.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_6_g",
+      "source_context": "paragraph_6_g",
+      "source_text": "ґ) їздити, не тримаючись за руль, та знімати ноги з педалей (підніжок);",
+      "local_text": "ґ) їздити, не тримаючись за руль, та знімати ноги з педалей (підніжок);",
+      "binding_candidates": [
+        "n302"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-g-velosypedystu-zaboronjajetsja-new.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/38e8bf1dcafdd554a4cc78bb9a3ea6f96589fda005cd5efc59f263c58696cf8d.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-g-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-g-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/38e8bf1dcafdd554a4cc78bb9a3ea6f96589fda005cd5efc59f263c58696cf8d.jpg",
+          "original_sha256": "38e8bf1dcafdd554a4cc78bb9a3ea6f96589fda005cd5efc59f263c58696cf8d",
+          "local_path": "database/generated/theory-illustrations/assets/38e8bf1dcafdd554a4cc78bb9a3ea6f96589fda005cd5efc59f263c58696cf8d.jpg",
+          "sha256": "38e8bf1dcafdd554a4cc78bb9a3ea6f96589fda005cd5efc59f263c58696cf8d",
+          "width": 1200,
+          "height": 481,
+          "bytes": 570636,
+          "served_bytes": 570636
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-g-velosypedystu-zaboronjajetsja-new.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/38e8bf1dcafdd554a4cc78bb9a3ea6f96589fda005cd5efc59f263c58696cf8d.jpg",
+      "original_sha256": "38e8bf1dcafdd554a4cc78bb9a3ea6f96589fda005cd5efc59f263c58696cf8d",
+      "sha256": "38e8bf1dcafdd554a4cc78bb9a3ea6f96589fda005cd5efc59f263c58696cf8d",
+      "width": 1200,
+      "height": 481,
+      "bytes": 570636,
+      "served_bytes": 570636,
+      "review_note": "Заборона триматися за інший транспорт, їхати без тримання керма чи без ніг на педалях; точні підпункти 6.6 г), ґ).",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-d64334392941fa-n303",
+      "section": 6,
+      "point_code": "6.6 д)",
+      "locator": "n303",
+      "body_sha256": "57735ac1fb2a7dc23726581cde3bbae10180b6f612671fccc7675e2e04bb1b0d",
+      "title": "6.6 д) · велосипедисту забороняється перевозити пасажирів на велосипеді",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-d-velosypedystu-zaboronjajetsja-new.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_6_d",
+      "source_context": "paragraph_6_d",
+      "source_text": "д) перевозити пасажирів на велосипеді (за винятком дітей до 7 років, які перевозяться на додатковому сидінні, обладнаному надійно закріпленими підніжками);",
+      "local_text": "д) перевозити пасажирів на велосипеді (за винятком дітей до 7 років, які перевозяться на додатковому сидінні, обладнаному надійно закріпленими підніжками);",
+      "binding_candidates": [
+        "n303"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-d-velosypedystu-zaboronjajetsja-new.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/c4d4f6ac30cefee0aafc17a41ac86c6ceaf092010bb0f8d1ca120859daa15a97.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-d-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-d-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/c4d4f6ac30cefee0aafc17a41ac86c6ceaf092010bb0f8d1ca120859daa15a97.jpg",
+          "original_sha256": "c4d4f6ac30cefee0aafc17a41ac86c6ceaf092010bb0f8d1ca120859daa15a97",
+          "local_path": "database/generated/theory-illustrations/assets/c4d4f6ac30cefee0aafc17a41ac86c6ceaf092010bb0f8d1ca120859daa15a97.jpg",
+          "sha256": "c4d4f6ac30cefee0aafc17a41ac86c6ceaf092010bb0f8d1ca120859daa15a97",
+          "width": 1200,
+          "height": 481,
+          "bytes": 554435,
+          "served_bytes": 554435
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-d-velosypedystu-zaboronjajetsja-new.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/c4d4f6ac30cefee0aafc17a41ac86c6ceaf092010bb0f8d1ca120859daa15a97.jpg",
+      "original_sha256": "c4d4f6ac30cefee0aafc17a41ac86c6ceaf092010bb0f8d1ca120859daa15a97",
+      "sha256": "c4d4f6ac30cefee0aafc17a41ac86c6ceaf092010bb0f8d1ca120859daa15a97",
+      "width": 1200,
+      "height": 481,
+      "bytes": 554435,
+      "served_bytes": 554435,
+      "review_note": "Дитина до 7 років на додатковому сидінні з підніжками; інший пасажир перекреслений; 6.6 д).",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-5b5bd7536fc711-n304",
+      "section": 6,
+      "point_code": "6.6 е)",
+      "locator": "n304",
+      "body_sha256": "3f6e9914f23677fd3644845ab75f2748ced76af40bc0c81f6f035e30f7d3579c",
+      "title": "6.6 е) · велосипедистам забороняється",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-e-velosypedystu-zaboronjajetsja-new.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_6_e",
+      "source_context": "paragraph_6_e",
+      "source_text": "е) буксирувати велосипеди;",
+      "local_text": "е) буксирувати велосипеди;",
+      "binding_candidates": [
+        "n304"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-e-velosypedystu-zaboronjajetsja-new.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/c997242275d942d41d212676322468358465570aca98134fdb80386c00ace4dc.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-e-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-e-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/c997242275d942d41d212676322468358465570aca98134fdb80386c00ace4dc.jpg",
+          "original_sha256": "c997242275d942d41d212676322468358465570aca98134fdb80386c00ace4dc",
+          "local_path": "database/generated/theory-illustrations/assets/c997242275d942d41d212676322468358465570aca98134fdb80386c00ace4dc.jpg",
+          "sha256": "c997242275d942d41d212676322468358465570aca98134fdb80386c00ace4dc",
+          "width": 1200,
+          "height": 481,
+          "bytes": 576670,
+          "served_bytes": 576670
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-e-velosypedystu-zaboronjajetsja-new.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/c997242275d942d41d212676322468358465570aca98134fdb80386c00ace4dc.jpg",
+      "original_sha256": "c997242275d942d41d212676322468358465570aca98134fdb80386c00ace4dc",
+      "sha256": "c997242275d942d41d212676322468358465570aca98134fdb80386c00ace4dc",
+      "width": 1200,
+      "height": 481,
+      "bytes": 576670,
+      "served_bytes": 576670,
+      "review_note": "Буксирування велосипеда заборонено; 6.6 е).",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s6-36a6ce631ea86f-n305",
+      "section": 6,
+      "point_code": "6.6 є)",
+      "locator": "n305",
+      "body_sha256": "3adfefe10b82168eaa709ad5a425449aef204277c7388f3402a738a96e0ba053",
+      "title": "6.6 є) · велосипедисту забороняється буксирувати причеп",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-je-velosypedystu-zaboronjajetsja-new.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6#paragraph_6_je",
+      "source_context": "paragraph_6_je",
+      "source_text": "є) буксирувати причеп, не передбачений для експлуатації з велосипедом.",
+      "local_text": "є) буксирувати причеп, не передбачений для експлуатації з велосипедом.",
+      "binding_candidates": [
+        "n305"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-je-velosypedystu-zaboronjajetsja-new.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/ac51d5c983ca82e7e65292ee3ecf893def90423cbf94dce7b51f99977d2fa772.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-je-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-je-velosypedystu-zaboronjajetsja-new.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/ac51d5c983ca82e7e65292ee3ecf893def90423cbf94dce7b51f99977d2fa772.jpg",
+          "original_sha256": "ac51d5c983ca82e7e65292ee3ecf893def90423cbf94dce7b51f99977d2fa772",
+          "local_path": "database/generated/theory-illustrations/assets/ac51d5c983ca82e7e65292ee3ecf893def90423cbf94dce7b51f99977d2fa772.jpg",
+          "sha256": "ac51d5c983ca82e7e65292ee3ecf893def90423cbf94dce7b51f99977d2fa772",
+          "width": 1200,
+          "height": 481,
+          "bytes": 556626,
+          "served_bytes": 556626
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel6/6-6-je-velosypedystu-zaboronjajetsja-new.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/ac51d5c983ca82e7e65292ee3ecf893def90423cbf94dce7b51f99977d2fa772.jpg",
+      "original_sha256": "ac51d5c983ca82e7e65292ee3ecf893def90423cbf94dce7b51f99977d2fa772",
+      "sha256": "ac51d5c983ca82e7e65292ee3ecf893def90423cbf94dce7b51f99977d2fa772",
+      "width": 1200,
+      "height": 481,
+      "bytes": 556626,
+      "served_bytes": 556626,
+      "review_note": "Побутовий причіп перекреслено, спеціально призначений для велосипеда не перекреслений; 6.6 є).",
+      "reviewed_at": "2026-11-14T15:51:16.943948+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T15:50:45.564098+00:00"
+}

@@ -137,7 +137,8 @@ def validate_record(q,topics,documents,ctx):
             ev=q['answer_evidence'];ctx.verify(ev['scan_path'],ev['scan_sha256'],image=True)
             if ev.get('review_event'):
                 event=ctx.load(ev['review_event'],ev['review_event_sha256'])
-                if event['source_key']!=key or event['correct_ordinal']!=answer or event['identity_checked'] is not True or event['answer_read_from_scan'] is not True:
+                from answer_key_corrections import corrected_event_answer
+                if event['source_key']!=key or corrected_event_answer(q,event)!=answer or event['identity_checked'] is not True or event['answer_read_from_scan'] is not True:
                     raise ValueError('review_event_disagrees')
                 for kind,d in documents.items():
                     if event['source_hashes'][kind]!=d['sha256']:raise ValueError('wrong_review_edition')

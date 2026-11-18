@@ -54,7 +54,7 @@ class CategoryDatabaseTests(unittest.TestCase):
         self.assertFalse(self.db.execute("SELECT 1 FROM topic_category_scope WHERE scope='needs_review'").fetchone())
     def test_no_selection_is_common_only(self):
         r=self.client.get('/api/topics');self.assertEqual(r.status_code,200)
-        self.assertEqual(len(r.json()),41);self.assertEqual(sum(t['question_count'] for t in r.json()),1697)
+        self.assertEqual(len(r.json()),48);self.assertEqual(sum(t['question_count'] for t in r.json()),1697)
         topic=self.db.execute("SELECT id FROM topic WHERE code='44'").fetchone()['id']
         self.assertEqual(self.client.get('/api/questions',params={'topic_id':topic}).json()['total'],0)
         q=next(r for r in self.rows if r['code']=='44')
@@ -65,7 +65,7 @@ class CategoryDatabaseTests(unittest.TestCase):
         for category in summary:
             with self.subTest(category=category['code']):
                 topics=self.client.get('/api/topics',params={'categories':category['code']}).json()
-                self.assertEqual(len(topics),category['topic_count']);self.assertEqual(len(topics),45)
+                self.assertEqual(len(topics),category['topic_count']);self.assertEqual(len(topics),52)
                 self.assertEqual(sum(t['question_count'] for t in topics),category['question_count'])
                 self.assertEqual(category['question_count'],len(self.expected([category['code']])))
     def test_all_14_categories_full_pagination_and_exact_membership(self):

@@ -1,0 +1,28 @@
+{
+  "built_at": "2026-11-18T12:38:23.779227+00:00",
+  "existing_main": 80,
+  "free_main_slots": 20,
+  "candidate_file": "C:\\Study\\VisualStudio\\Works\\karaiuz\\degree\\database\\review-ui\\ranking-selection\\ranking-candidates.json",
+  "candidates": 172,
+  "issues": [
+    {
+      "index": 107,
+      "reason": "Відповідність не підтверджена: на скриншоті обрізано нижню частину списку відповідей. Залишено для окремого уточнення.",
+      "raw": {
+        "source_position": 107,
+        "source": "Архів скрин.rar · позиція 107/126 · IMG_20261118_115557_852.jpg",
+        "screenshot_path": "../../generated/ranking-screens/20261118/source/IMG_20261118_115557_852.jpg",
+        "screenshot_sha256": "16e1e312c64547cb5dad1438a25fd92fc9b12b4cef52ecb7c8581d7c7594f958",
+        "archive_sha256": "c8cb80a50f7e8fdd17afccbafcf9d83eb0594ff7e5333a3668ff32e12f78cd3f",
+        "mapping_status": "needs_review",
+        "reason": "Відповідність не підтверджена: на скриншоті обрізано нижню частину списку відповідей. Залишено для окремого уточнення.",
+        "possible_source_keys": [
+          "12:5"
+        ]
+      }
+    }
+  ],
+  "excluded_existing": 44,
+  "status": "ready",
+  "html": "C:\\Study\\VisualStudio\\Works\\karaiuz\\degree\\database\\review-ui\\ranking-selection\\index.html"
+}

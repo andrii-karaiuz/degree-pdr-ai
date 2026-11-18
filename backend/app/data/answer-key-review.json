@@ -1,0 +1,2013 @@
+{
+  "format": "degree-pdr-answer-key-review/1",
+  "origin": "full-semantic-findings 2026-11-16; proposals only; PostgreSQL remains authoritative",
+  "cases": {
+    "1:18": {
+      "content_sha256": "49d3e7933e768849f4ab1c4281fba6ee4e7d291282106dc87c2042a858158151",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сам в’їзд до житлової зони не доводить, що територія не призначена для наскрізного проїзду. Потрібна схема для класифікації прилеглої території.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "1:19": {
+      "content_sha256": "92cb0930dd807d165c346e34e79f4c1d38dc40b871a1f8dca9f89b0d0f3febb0",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сам в’їзд до житлової зони не доводить, що територія не призначена для наскрізного проїзду. Потрібна схема для класифікації прилеглої території.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "1:45": {
+      "content_sha256": "1860acf811c75858fb11894ed1250ed86cbc22cc53ae5286ee592417309f4daf",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Допомога пасажиру залежить від реальної небезпеки та конкретних обставин; умова їх не визначає.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "2:22": {
+      "content_sha256": "c92f946cf3ab2c2f5dbdb9c08f33e2bf558c7b764936902979490afe56a1775c",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Межі категорії B потрібно застосовувати разом; окремі альтернативи з формулюванням «тільки» створюють неоднозначність.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "2:23": {
+      "content_sha256": "105290f8c14256831c7c4fd404040abb3683ea499f89c0e42f270b284e05e7da",
+      "expected_saved_ordinal": 5,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Потрібно узгодити формулювання про ремені з точними територіальними та фізіологічними винятками для водіїв і пасажирів.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "2:28": {
+      "content_sha256": "1dbe0de208509687717fe2ea5dbae5ba47df1b55a92fe8667924bb93aef8b5c2",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Заборона передавати керування втомленому водію не є дослівним переліком відповідного підпункту; потрібна точна правова підстава для всього твердження.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "2:32": {
+      "content_sha256": "881752f08a2620d742591df6f65ebedfb09f7a6d7de5b0f3441d68c51dde570b",
+      "expected_saved_ordinal": 5,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сукупність прав і слово «тільки» у варіантах потребують редакційного уточнення; однозначного іншого ключа не встановлено.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "2:36": {
+      "content_sha256": "80dda0f27c03b29d48939031dd575b14dd1406199c04e7a92afbf0ba9ea9a849",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Зображення не доводить, що номерний знак стоїть поза передбаченим виробником місцем. Саме зміщення від геометричного центра недостатнє.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "3:2": {
+      "content_sha256": "cc0f4474c90a27e002b2590bde017be2fb8660abf1a34143493414a75f3a0c8e",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Перевага спеціального транспортного засобу залежить від виконання невідкладного завдання й установлених сигналів; потрібно уточнити ці умови.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "4:11": {
+      "content_sha256": "cf307bebde480062dee2aa5b9fd4738bd71c7f0c57306d358c87edce4814ec63",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Для пішохода, який не завершив перехід, важливо встановити наявність та положення острівця/розділювальної смуги.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "4:14": {
+      "content_sha256": "214096c380ac2994ac3c7bbd4dc17b35c20512550476c1d2963c86a742355060",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Безумовне «завжди» не враховує обов’язки перед спеціальними транспортними засобами за п. 4.13.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "4:25": {
+      "content_sha256": "2777bf3f0c5397afee6e0a75d0c5f483868be5239ab5c1015d7b9c555de075c1",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Видиме узбіччя не підтверджує неможливість іти ним; потрібно уточнити підставу виходу пішохода на проїзну частину.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "5:8": {
+      "content_sha256": "0467a4074ca5c50d762b6bd9224be4ed5a108d3d9832e1e408ae74786bbd11e1",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Загальний обов’язок користуватися ременем правильний, але безумовна відповідь не враховує прямо передбачених фізіологічних та інших винятків. Потрібна примітка, а не доведена інша відповідь.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "8.1:33": {
+      "content_sha256": "4b71e058ca7e8337003849b84e4e17d66692c655c8f019f94f0cec07602bd312",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Дозвіл регулювальника з лівого боку потрібно зіставити з фактичними смугами; кадр не доводить зайняття крайньої лівої смуги.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "9:18": {
+      "content_sha256": "8aac886daa854b56a712ec12d0e1481f17022ae05a079524a745a1b5bd2219c8",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Для встановлення знака при несправній аварійній сигналізації бракує точних умов вимушеної зупинки та видимості.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "9:55": {
+      "content_sha256": "362937ca9e3bbe137f76eb610c9f6f498aa6502e0d3341e7203d43b05222d10f",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Пункт 19.1 допускає ближнє або дальнє світло в тунелі; формулювання про обов’язково лише ближнє потребує уточнення.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "10:18": {
+      "content_sha256": "cbf57642c14bd8fe82fae4f9a5f8ace8afa5b86f148e665427d1a1bf11f2fd45",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Схема допускає різні прочитання траєкторії під мостом/на мосту; без точнішої геометрії сукупний ключ не підтверджено.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "10:20": {
+      "content_sha256": "7972c229060656766a88fd720a07e66e061b8ac12630d74661c9adcaa19a906f",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "З картинки не можна виміряти потрібну видимість у 100 м; потрібне явно задане значення або точніший матеріал.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "10:24": {
+      "content_sha256": "eaa4cf6dd775258e0d9e0a6048d575c8047e653a0f6bdab47211140a3e2ce14c",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Потрібна точна оцінка смуг приймальної дороги та вимоги крайнього правого положення під час паралельних поворотів.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "10:26": {
+      "content_sha256": "ef670e5a3a529c1fdb130e45bebace1f0db47611ab462a01503141e7f686a491",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Положення точки щодо точної межі 10 м не визначене достатньо чітко для безумовного висновку.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "10:33": {
+      "content_sha256": "37718a8f5348e10ea184116851d37a253f2224926b63dd024ff9feaadd4aa917",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Умова не встановлює всі обставини заборони маневру; відсутність знака сама по собі не доводить загальний дозвіл.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "10:63": {
+      "content_sha256": "40eccc95010d0ea4617ab6664d72daa8f0da5f6cf8841004f2df521dd704cc18",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "З картинки не можна виміряти потрібну видимість у 100 м; потрібне явно задане значення або точніший матеріал.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "10:66": {
+      "content_sha256": "00be8dae50abe010ed768e1bc2c2be811b19aebfb736c0f8ead0b68041c50619",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Обрізане зображення не дає надійно встановити смугу та дозволену з неї траєкторію.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "11:34": {
+      "content_sha256": "867f3c516847992ae7707512ebd380fc3f4bff824c5753315644fa2d8ad4e927",
+      "expected_saved_ordinal": 5,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Можливість об’їзду трамвайною колією залежить від умов п. 11.8 та ширини проїзної частини; універсальний висновок неповний.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "12:4": {
+      "content_sha256": "cdf0778ea92e6f5254cc43ddae2226425abab108d348bf529d7dd4c6f1cf4be9",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Знак «Дорога для автомобілів» сам по собі не доводить наявності розділювальної смуги. Межа 110 км/год залежить від конструкції дороги.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "12:30": {
+      "content_sha256": "19e7e25de2754de542b37fa66541c60bea36c06b5afd72ab1061cb27722154da",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Для підвищеної міської швидкості недостатньо згадати лише знак: треба врахувати всі умови п. 12.8.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "14:52": {
+      "content_sha256": "0a5ee296f858c903e1660894e8910683a046e6bab9e59fa96f987fa5c38e392d",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Дзеркальне зображення не дозволяє впевнено встановити, чи задній автомобіль уже почав обгін. Потрібен чіткіший оригінал.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "15:3": {
+      "content_sha256": "79b8a679a323e6b0a98a7648211b5dbce480daf0535cc5283d023a7cf859901a",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Не доведено положення автомобіля відносно межі 10 м біля переходу; потрібна однозначна прив’язка розмірної лінії.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "15:23": {
+      "content_sha256": "c56d053b1d6452f83b7cebe00967762db8fb99cd894191994992a165b2da8e04",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Відстані до переїзду не задано розмірами; попереджувальні знаки не можна без перевірки використати як точну межу 50 м.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "15:24": {
+      "content_sha256": "d9d5c9c28f7642aa27268d0df2004906648e7ec4f64c4add4bb1e0ea8337df5e",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Відстані до переїзду не задано розмірами; попереджувальні знаки не можна без перевірки використати як точну межу 50 м.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "15:28": {
+      "content_sha256": "908e000cb6c523beca537901d615b572d60abe1e8b2c99c2c64cdfb86895dfb7",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Зупинка біля дорожніх робіт заборонена за умови створення перешкоди робочим транспортним засобам; потрібну умову не встановлено.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "15:36": {
+      "content_sha256": "3387898845d998b2613f1d6b8d2c79670be2d7addba945fa7f13e72e74588080",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Потрібно точно встановити початок зони 3.34 та відстань до перехрестя; на зображенні автомобіль A може бути перед знаком.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "15:49": {
+      "content_sha256": "4d8994d49968b8a81f603121320e739ecaa35943189d388f56f1ae686361f5c7",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Без належної таблички способу паркування самі перпендикулярні місця не доводять заборони для відповідного виду транспортного засобу.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "15:52": {
+      "content_sha256": "50074866ef61c81d6f9f6fcb3bb20d61f22fe8eaf2861c8886716349837bbee4",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Умова не розмежовує зупинку/стоянку й режим поза населеним пунктом, потрібний для застосування заборони на схилі.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "15:53": {
+      "content_sha256": "0190d285c0ad798501470b6c1ffe63cdf2034e25385ab78a42869e25e59ed85e",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Не визначено напрямки руху та режим населеного пункту; від цього залежить допустимість зупинки зліва.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "16.2:101": {
+      "content_sha256": "5d6a6badc93c0494b23d87973b9ba892e87569b81cff2b570ca3e0da5829a070",
+      "expected_saved_ordinal": 5,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Визначення нерегульованого перехрестя у складеному варіанті не враховує відсутності регулювальника.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "18:8": {
+      "content_sha256": "8d3e9be7ce7388f9ca174739f633223ee2a5b27a65dbf58f275f0ee35788f31c",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Потрібно уточнити розміщення трамвайної посадкової площадки; п. 18.8 не однаково застосовується до всіх зупинок.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "20:25": {
+      "content_sha256": "e245a8d11e2a8cf176859fd15b9a3cb0d256ca89b8e1b74b70caabe5a3d17a09",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Наведені місця зупинки відповідають п. 20.3, коли зупинка потрібна; умова не задає поїзда або заборони руху.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "21:9": {
+      "content_sha256": "b4a44a0c1a3b0cf190626dc5830c83f154712e5d3ff6f22c8385ce43fa07c187",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Найбезпечніше місце дитячого крісла залежить від сумісності крісла, ременів і надійного встановлення; середина ззаду не є безумовною відповіддю для кожного автомобіля.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "31:5": {
+      "content_sha256": "3961e337ddaf7c2704770ae71eee1092a33491d78bc69ee6adf031f5bbcf559a",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Відсутність протитуманних фар може бути штатною або наслідком демонтажу. Без вимог конструкції загальний дозвіл не доведено.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "33:68": {
+      "content_sha256": "71c58041ac95dc3ad7ec56d63c60e1d0152414cf94ce05592433cfb43d3e9355",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Потрібно уточнити геометрію першого перехрещення та дію знака 4.4; зображення не дає достатньої підстави для однозначної відповіді.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "33:74": {
+      "content_sha256": "d36f9a961633131d720aec1525f9085fd4566b16ea7ce77bbb4898309e0573b9",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Не встановлено, чи зображений в’їзд є перехрестям або виїздом із прилеглої території; від цього залежить дія 4.1.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "33:149": {
+      "content_sha256": "dff5907244bf64c6b998967e26971d240543d2184b94ffed17246d12b82c835a",
+      "expected_saved_ordinal": 4,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Ілюстрація зберігає старий сезонний строк увімкнення світла. Локальний п. 9.8 вимагає ДХВ/ближнє поза населеними пунктами цілий рік. Це дефект актуальності зображення, а не доведена перестановка номера відповіді.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "33:232": {
+      "content_sha256": "695f006ab9d3751ea3b951479553543f1961e67ea1d32e05fd9851c2f5daf2c8",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сукупне формулювання умов попередження про тунель не можна підтвердити без уточнення сполучників та відповідного опису знака.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "33:293": {
+      "content_sha256": "12bfeab13ff98e8823f1e31f52d5781531cf532cfdbfaafa63536dd9ca881d9c",
+      "expected_saved_ordinal": 5,
+      "status": "corrected_key_error",
+      "proposed_ordinal": 5,
+      "reason": "Надрукований ключ №5 помилково внесено як №3 під час локального ручного visual review. Оригінальний ключ і знак 3.34 підтверджують №5. Виправлено лише це запитання після резервного копіювання; історичні відповіді не перераховано.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "34:2": {
+      "content_sha256": "2e86b49e727033d3b1a04713155a9c15ac6d587cb2c83994cfdab06f4d1c726d",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "На фото потрібно надійно розрізнити бордюр та огородження: це впливає на ідентифікацію вертикальної розмітки.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "34:18": {
+      "content_sha256": "6776949e5a9bef1b3bb2c06fc842ce36ad6147cfcbeb54edbbca76bcc44c65b3",
+      "expected_saved_ordinal": 3,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Зображене старе оформлення огородження не відповідає чинному опису розмітки. Потрібна актуалізація матеріалу, а не вгадування іншого ключа.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "35:3": {
+      "content_sha256": "47640634ee1536ce8962b1d73ac093faaf3fbfb151c0a56678677493ddedbcdc",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Метод переривчастого гальмування залежить від наявності ABS; для ABS звичайна рекомендація — безперервний натиск.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "35:14": {
+      "content_sha256": "0a9845f82ab5fb471e1f2f51c21787be6ead4fa04c4756c3f3da441f8aa8ffe2",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Потрібно уточнити, який саме технічний документ містить допустиму масу причепа; реєстраційний документ не завжди містить усі тягові обмеження.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "35:25": {
+      "content_sha256": "3bf8fcf880b58c4bdd23eaebe98447ca85df061631fd4ec4e0d5d47166defe17",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Твердження про обов’язковий напрямок спотворення сприйняття відстані/швидкості потребує профільного джерела та точних умов; загальної безпеки недостатньо.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "35:38": {
+      "content_sha256": "aff7c783d06bafc8c2394d3d1471d22e62faf743e6ca1efed960d9a592a71188",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Твердження про обов’язковий напрямок спотворення сприйняття відстані/швидкості потребує профільного джерела та точних умов; загальної безпеки недостатньо.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "35:47": {
+      "content_sha256": "ff9047df1c42e784417fb8b381c21229e667d286eb4d04cd4ef7767448ec6f27",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Твердження про обов’язковий напрямок спотворення сприйняття відстані/швидкості потребує профільного джерела та точних умов; загальної безпеки недостатньо.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "35:64": {
+      "content_sha256": "a07fff5029814055c2ce6850390dc4615ed3e7a33d1596dcae7c2d39e2e6c52b",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Знак дорожніх робіт не встановлює універсального обов’язку зменшувати швидкість і до, і після робіт незалежно від обстановки.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "35:75": {
+      "content_sha256": "0a0192e3db208c4006f649527bf4eba5f4507ce26f7ddbcd47677df8e052e9e6",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Текст указує на біле світло заднього ходу, але світіння на фото виглядає жовтогарячим. Потрібна перевірка кольору оригіналу.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "35:117": {
+      "content_sha256": "f105d87ed26a603a0870bd58a2a1bf06fcb16721da4fe675b482fda724646212",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Медична придатність до навчання не тотожна обов’язку постійно возити медичну довідку; потрібна норма про документи під час конкретного навчання.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "35:147": {
+      "content_sha256": "157904e3a0e8a8a270a9c9894bd5d85b7bcdaacae92afa02fee67a19603e34f5",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Твердження про обов’язковий напрямок спотворення сприйняття відстані/швидкості потребує профільного джерела та точних умов; загальної безпеки недостатньо.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "35:150": {
+      "content_sha256": "db12c34c1b96867234f202cee1b7c66a9e1da37f8d7b06c5121805c7b339c06d",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Небезпечне підрізання й помста неприпустимі, але ключ відкидає також будь-який сигнал фарами без уточнення його характеру.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "36:8": {
+      "content_sha256": "eded8b23303f0a50a61f3e5cdd6777ed1b7ec1406c0198ebc86ce2c5ff1e9672",
+      "expected_saved_ordinal": 1,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "У санкції ст. 122-4 КУпАП більше немає зазначених у відповіді громадських робіт. Чинні альтернативи включають штраф, позбавлення права керування або адміністративний арешт. Жоден варіант не відтворює належну актуальну відповідь.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "37:1": {
+      "content_sha256": "de6caa9840e982584142f1355364a6deaa2fe128b67315d9a0abf1e8c2c6b9e4",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Потрібна медична перевірка повної послідовності допомоги та техніки іммобілізації. Найкращий із запропонованих варіантів не є повним підтвердженим алгоритмом.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "37:2": {
+      "content_sha256": "b5c445f98d4dbecb21ab6a02550fb240d490702e6101114484139d04f9afc8d5",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Потрібна медична перевірка повної послідовності допомоги та техніки іммобілізації. Найкращий із запропонованих варіантів не є повним підтвердженим алгоритмом.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "37:15": {
+      "content_sha256": "73695ab0b8cd51f66224a5b50304e91e6d40cd9267ae1b0b86d1115856e735a9",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Для непритомного потерпілого перед стабільним боковим положенням обов’язково встановити нормальне дихання; умова цього не задає.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "37:16": {
+      "content_sha256": "956e2229e5e852c27bccdec99fe82b41ad67a311e52b8e9963e2b4dd8859fbde",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Джгут залежить від локалізації кровотечі; загальне слово «артеріальна» не доводить, що поранення на кінцівці.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "37:20": {
+      "content_sha256": "2d95c0e111b4faa0e4d5287a7eaeca8ebe124a3a2e21dcd28637e6fd5b5dbf35",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Штучне дихання потребує показань, зокрема відсутності нормального дихання; не можна радити його безумовно після кожного вдихання парів.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "37:22": {
+      "content_sha256": "d93326229134ba904b656d83761bce11f779702335ba88284f27a504484841da",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Безумовна порада викликати блювання й приймати активоване вугілля за будь-якого харчового отруєння не відповідає сучасній домедичній допомозі. Потрібна медична редакція питання; серед наявних альтернатив немає належної повної відповіді.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://www.poisonsinfo.nsw.gov.au/first-aid",
+          "description": "Державний центр отруєнь: безпека домедичної допомоги"
+        }
+      ]
+    },
+    "37:26": {
+      "content_sha256": "237123d73d7adcd0089883114fb2087378740b59efeae21b57ce44f068dd263a",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Нітрогліцерин і валідол не є взаємозамінними універсальними засобами при болю в грудях; потрібні показання, протипоказання та виклик допомоги.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "37:30": {
+      "content_sha256": "2b7fe8a9d839700f861c13eb5fc77059c8e275098786b27de5c404eb6d2e8f26",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Джгут залежить від локалізації кровотечі; загальне слово «артеріальна» не доводить, що поранення на кінцівці.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "37:53": {
+      "content_sha256": "9dd6e34735b5f8ffe2c86a1ec1a8e2bc9553e56b836f2ecadd5c4f8399e1c94e",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Порядок повторного джгута, тиску та тампонування залежить від ефективності й доступності засобів; складений варіант опускає ці умови.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "38:6": {
+      "content_sha256": "2d1845799d06e9f2846f867624462632425490ed63253a8b641ea976775c8b19",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Варіант звільняє житлові зони від нічних габаритних/стоянкових ліхтарів, але такого винятку немає у повному п. 19.4.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "38:14": {
+      "content_sha256": "2924ad2d8133afb141b1759211f0a05136002a474d6f2a3d2fb72bc82945cfc9",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Небезпечне підрізання й помста неприпустимі, але ключ відкидає також будь-який сигнал фарами без уточнення його характеру.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "41:3": {
+      "content_sha256": "67f3f472ee5ea683d07a6772bf47878f36366c8329ec2d3fad93382221085711",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Інтервал перевірки зчеплення 6000 км не можна переносити на кожну модель без відповідного регламенту виробника.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "41:5": {
+      "content_sha256": "f1d6356dc0c37132aa86b1f429ddcecb1b3d311b6ce08c88eda971aa8dce5f5c",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Вміст води важливий для гальмівної рідини, але вимірювання густини без конкретної методики не тотожне перевірці температури кипіння чи електропровідності.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "42:19": {
+      "content_sha256": "a367c4f5d7aac39da6b45e220495c3d1bc3f0a17cffd1df0bcff7ad2c58def17",
+      "expected_saved_ordinal": 5,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Основні документи визначено правильно, але старий текст винятку зі страхування потребує узгодження з чинним законом та перехідними положеннями.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "43:4": {
+      "content_sha256": "3b60c20ffaf0200cb8dbee9478a0fdb26acbedc927809b0f9c2254197aa75237",
+      "expected_saved_ordinal": 5,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Поради щодо нахилу й утримання керма при пориві вітру потребують перевіреної техніки; крайні формулювання можуть бути небезпечними.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "43:6": {
+      "content_sha256": "f97a95b9d97c7f7af0d37f8ff4351cdbdbca89fd6fd719edcedb85b369525ced",
+      "expected_saved_ordinal": 5,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Крім зниження швидкості й обережного гальмування, плавний газ також може бути належною дією. Сукупності варіантів не дають однозначного повного вибору.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "43:9": {
+      "content_sha256": "af18726dca5529fd593fa283dd640f5e4806d6fca97d16e7fb87c7e38616bab2",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Безумовна відмова від гальм на піску/гравії у повороті потребує уточнення нахилу та необхідності сповільнення; обережне гальмування не завжди виключене.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "43:17": {
+      "content_sha256": "44555152acf1396832ddb230cd99ec602cd46a62c349a1f68d68fff69199e04b",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Наведені місця зупинки відповідають п. 20.3, коли зупинка потрібна; умова не задає поїзда або заборони руху.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "43:34": {
+      "content_sha256": "274044c96811236ef006d659813c87a22a2343f88c9732f462a1237795e9f920",
+      "expected_saved_ordinal": 3,
+      "status": "confirmed_key_error",
+      "proposed_ordinal": 2,
+      "reason": "Умова прямо задає коляску справа. Її колесо схильне підійматися в правому, а не лівому повороті. Гальмування без гальма коляски може тягнути вліво. Тому правильний варіант №2, а не «1 і 2» (№3). Помилкове формулювання й ключ є в оригінальному джерелі.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://dol.wa.gov/driver-licenses-and-permits/motorcycle/motorcycle-endorsement-training-and-testing/motorcycle-operator-manual/motorcycle-operator-manual-text-only",
+          "description": "Washington DOL: motorcycle with sidecar; braking and turn direction"
+        }
+      ]
+    },
+    "44:4": {
+      "content_sha256": "e3ce108da6bd82401b43f34515359e6db8bed879732fca57072aad53c2702a08",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Програма передбачає нічне навчання на дорозі, але твердження про обов’язкове нічне навчання саме на майданчику потребує підтвердження.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "44:14": {
+      "content_sha256": "25fc19eeaa0d6e43ed2e0e3dd8fed87953172f5382898fa9c9226f7a8a183c28",
+      "expected_saved_ordinal": 5,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Основні документи визначено правильно, але старий текст винятку зі страхування потребує узгодження з чинним законом та перехідними положеннями.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "45:7": {
+      "content_sha256": "3961e337ddaf7c2704770ae71eee1092a33491d78bc69ee6adf031f5bbcf559a",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Відсутність протитуманних фар може бути штатною або наслідком демонтажу. Без вимог конструкції загальний дозвіл не доведено.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "45:12": {
+      "content_sha256": "5363d8b96bc3df925fdaf8b6927341cc8badd1526a4d3c393a91e52f4971f3bc",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Індикатор акумулятора попереджає про систему заряджання, зокрема генератор чи коло; ключ звужує всі причини до несправності самого акумулятора.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "46:2": {
+      "content_sha256": "be9a8045d6d607fcfa27d42bbdf0bcabd94ebf69b9944fc1aef92a5a95e19714",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Стаття 266 передбачає відеозапис огляду, а двох свідків — лише коли відеозапис неможливий. Банк подає стару безумовну вимогу; правильної актуальної альтернативи немає.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://web.court.gov.ua/press/news/1313381/",
+          "description": "Офіційний судовий огляд: ст. 266, відеозапис і свідки"
+        }
+      ]
+    },
+    "46:3": {
+      "content_sha256": "a9a40f8d8b030b045545dfac35799ba358e9189a4677df6aef6253e25c57334f",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Особистий огляд, огляд речей/автомобіля з власником та невідкладний огляд без нього мають різні процесуальні вимоги. Умова їх не розмежовує.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "46:4": {
+      "content_sha256": "461e015e5a81623cf49ef6dea3ea9c39f68c3fea9a315322cf57e9355d6991f6",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Особистий огляд, огляд речей/автомобіля з власником та невідкладний огляд без нього мають різні процесуальні вимоги. Умова їх не розмежовує.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "46:9": {
+      "content_sha256": "4918cb45bc53b541bc0282bef795e314f4fcf5ffa029e110c0f0cb22bb757442",
+      "expected_saved_ordinal": 5,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Поліція й уповноважений медзаклад можуть проводити огляд, але варіант про двох свідків опускає чинний пріоритет відеозапису.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://web.court.gov.ua/press/news/1313381/",
+          "description": "Офіційний судовий огляд: ст. 266, відеозапис і свідки"
+        }
+      ]
+    },
+    "47:3": {
+      "content_sha256": "bb8ec126d1a2a8cd96e4b0cee27e24306cfceb6445d47417dc6abef511e66bd0",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Відкривання задимленого капота залежить від пожежі/пари та безпеки людей. Перелік підготовчих дій не доводить, що його слід відкривати за кожних обставин.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "47:4": {
+      "content_sha256": "5b961fc49a15f52712554c338ccb7a85fada024fcf15896a11417b8c5f947344",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Швидкість потоку може бути небезпечною або незаконною; рекомендація рухатися з потоком потребує цієї обмовки.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "47:6": {
+      "content_sha256": "1e7bb8f5cc9c50cd3a6124068ca6916bb39f345915546b8d6afe0cb698b0df63",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Категоричне твердження, що освіта ніяк не впливає на реакцію, потребує визначення вимірюваної реакції та наукового джерела.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "48:28": {
+      "content_sha256": "facd6ed032fea68efb92e71a8ae09621e092ac7005db82d7aa1d62ea00f5fb35",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Оранжевий маячок сам по собі не дає відступу від знаків: п. 3.6 обмежує це дорожньо-експлуатаційними роботами та безпекою.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "48:51": {
+      "content_sha256": "20ddf57afeae0bb444c116737eb096b2d043499db1ea82b87447c7c3ecbfe0a7",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинна редакція наказу №340, розд. III п. 2: загальний щотижневий час керування — до 56 годин. У ключі залишено 48 годин; 56 серед варіантів немає. Робочий час і час керування не тотожні.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "48:52": {
+      "content_sha256": "1b74860901226b07765ecbc78f27fc36281b76277fefeaac1b3d9330ee72c626",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "9 годин — звичайний добовий час керування, але його можна подовжити до 10 двічі на тиждень. Запитання про безумовний максимум не розмежовує ці режими.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "48:53": {
+      "content_sha256": "a9edd73f4fcc00a2fa28a7b384658debf8bada5c4797575166a7e1eadf715f1f",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинна редакція наказу №340 від 26.07.2026 не містить колишньої окремої восьмигодинної межі для зазначених спеціальних вантажів. Діє режим розд. III; потрібне оновлення питання.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "48:54": {
+      "content_sha256": "8798b8f5d55a5952bbbafa7ba6b2287ba01806d9a506f5ff6cba9291714b9890",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинна редакція наказу №340 від 26.07.2026 не містить колишньої окремої восьмигодинної межі для зазначених спеціальних вантажів. Діє режим розд. III; потрібне оновлення питання.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "48:55": {
+      "content_sha256": "72b638f426c106cd9182d1a77131e0bdfeea47ab8709f2e81f38c2a28fc15e65",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинна редакція наказу №340, розд. III п. 2: загальний щотижневий час керування — до 56 годин. У ключі залишено 48 годин; 56 серед варіантів немає. Робочий час і час керування не тотожні.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "48:59": {
+      "content_sha256": "02ef802c2b8f40053cecb5f9b5969fe947b2a09bd214f689985f153e285a72c7",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Домкрат установлюють у визначеній виробником міцній точці. Порада «якнайближче до колеса» сама по собі не визначає безпечної точки.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "48:63": {
+      "content_sha256": "27777206d78be38f41c7d58673d584ca2562dc857aedbb67526f6a4e23e79d5e",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "45 годин — звичайний щотижневий відпочинок; чинні правила також дозволяють скорочений за певних умов. Потрібно уточнити, про який режим питають.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "48:64": {
+      "content_sha256": "98b7887a91b976d46d6210d353b504e2e21a932027188b57c2413d5d842568f4",
+      "expected_saved_ordinal": 1,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинний звичайний щоденний відпочинок — щонайменше 11 годин; передбачено окремий скорочений режим від 9 годин. Стару універсальну межу 10 годин не можна подавати як чинну.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "48:67": {
+      "content_sha256": "24afcd4f36c55cca01bce483573434442e61ffe2351daba3f1990cef4d6220be",
+      "expected_saved_ordinal": 1,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "За розд. IV наказу №340 звичайна перерва 45 хвилин настає після 4 годин 30 хвилин керування. У питанні залишено стару чотиригодинну межу. Потрібна редакція умови, а не інший випадковий варіант.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "48:68": {
+      "content_sha256": "bbc879344bd21569ced655f13bbdf30b3def35efa5ba7d11e0497649d87b839a",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "9 годин — звичайний добовий час керування, але його можна подовжити до 10 двічі на тиждень. Запитання про безумовний максимум не розмежовує ці режими.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "48:83": {
+      "content_sha256": "6cfae735d5cef1e599218f53f30c420d3babcecfc76119800a748216ff6e3b0c",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Перед підніманням потрібні і справний домкрат, і противідкотні упори. Умова не дає підстав відкинути першу з цих необхідних дій.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "48:85": {
+      "content_sha256": "f173428448e990cf7e4130409b50b41c6a5aadb62a4b950a394114098e355e26",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Домкрат установлюють у визначеній виробником міцній точці. Порада «якнайближче до колеса» сама по собі не визначає безпечної точки.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "49:1": {
+      "content_sha256": "a5dae3591b1f0f8272fffcfdf8686f76bc720e85bbe7188f36fd53cbfe9a2cc6",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Призначення вантажівки для вантажу не є абсолютною забороною пасажирів: пп. 21.5 і 21.10 передбачають їх перевезення за умовами.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "49:2": {
+      "content_sha256": "20a63e089ac83c31f5104cfbd10680fa8e7870e915b6fa07e7c3ee5030a4285c",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Розташування керма не визначає однозначно схему пучка фар та сторону руху. Потрібна конкретна система схвалення/конструкція.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "49:6": {
+      "content_sha256": "dbf88afd042cb6e0da49d5e99278a5c0e6f10f2578173ef482541d3e747b7a3e",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сумісність охолоджувальних рідин визначають хімічні властивості та допуск виробника. Сам колір не є достатньою універсальною ознакою дозволу чи заборони змішування.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "49:16": {
+      "content_sha256": "b484823ddfbe5159a5872a86bea98d4597b3e92307faa10cc2c4cc2dbcaa3537",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Діагностика відключенням форсунок залежить від двигуна та безпечної процедури. Не можна подавати фізичне відключення як універсальний прийом.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "49:22": {
+      "content_sha256": "c33b021d033434b104a741852949016d43769ffc0ded819b56d3f8c6eb38785a",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Підбір зчіпного пристрою залежить від допустимих навантажень і геометрії; абсолютну неважливість довжини причепа треба звірити зі стандартом.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "49:23": {
+      "content_sha256": "49f362645bddcabfd3ecefb52f55f45f75581676c1806b0341c8d0c0d9bf34db",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Термінологія пристрою не дає надійно вибрати лише один нехарактерний елемент: потрібно уточнити конкретну конструкцію гака/шкворневого механізму.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "49:25": {
+      "content_sha256": "756262e905777562c5364f057fb620a2782eb5fa991d2e9a4d4ca73ef7a88587",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сумісність охолоджувальних рідин визначають хімічні властивості та допуск виробника. Сам колір не є достатньою універсальною ознакою дозволу чи заборони змішування.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "49:27": {
+      "content_sha256": "dcbcfc26da55fb8419149001993d142bc49a4f70bbdf9b7d8d3cf9474bd7f774",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Воду з відстійника може бути потрібно зливати за попереджувальним сигналом до заміни фільтра. Універсального інтервалу без моделі не встановлено.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "49:33": {
+      "content_sha256": "2d1821b82f29cd90e55e9b7369925477983888753c5c037ba538701a978f3c45",
+      "expected_saved_ordinal": 5,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сукупний ключ одночасно обирає «тільки для охолодження» та інші функції оливи. Це внутрішня суперечність варіантів; потрібна редакція.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "49:34": {
+      "content_sha256": "471520c707f1f7bba159d3d8904fc9e1253f4a843f18a0876a0f9e88a6a3f363",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Холод підвищує в’язкість, але сучасна належна всесезонна олива не потребує безумовної заміни лише через зиму.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "49:36": {
+      "content_sha256": "250363d4444f6d1fd5a401f96146cce332f5f870afb0443c3d6756c4023a967f",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "За помилкової заправки потрібні зупинка запуску та належне обслуговування. Універсальна промивка бака гасом не підтверджена інструкцією для кожної моделі.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "49:51": {
+      "content_sha256": "1af1c0b8110de198a704e1bded910dac87aca893f9a17d9af7949c07ab5ff623",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сумісність охолоджувальних рідин визначають хімічні властивості та допуск виробника. Сам колір не є достатньою універсальною ознакою дозволу чи заборони змішування.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "50:1": {
+      "content_sha256": "2dc0909e3ec78f7f46ca8774fea0cc5ed129ba2f9c09e1124225d89cc18c44d8",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Пункт 21.5 каже «більше трьох років», тоді як питання про мінімум пропонує рівно три. Потрібна точність граничного формулювання.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "50:3": {
+      "content_sha256": "6bfaba13ff7360e1d4f536d262a831e0100a3436cd6dab9d7c096f56a69f29e3",
+      "expected_saved_ordinal": 3,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "У чинній ст. 53 Закону «Про автомобільний транспорт» частину другу зі старою вимогою трирічного досвіду внутрішніх перевезень виключено Законом №4337-IX. Не плутати цю норму про перевізника з окремими вимогами до стажу водія.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/2344-14",
+          "description": "Закон «Про автомобільний транспорт», ст. 53; ч. 2 виключено"
+        }
+      ]
+    },
+    "51:1": {
+      "content_sha256": "7132487446d9186e798fef05c2fb13685174b69c3f4ccd88e8e9e4616cd0bb4d",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Умова каже «перед знаком», але зона 3.34 починається від його встановлення. Зображення не доводить іншої самостійної заборони або положення передньої частини вантажівки.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "51:3": {
+      "content_sha256": "2a6ad4eb313a0126a5da4bc4d21df10b1eeea6a13f3169322e67a5e53a09c273",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Варіанти одночасно містять вантаж понад 50 кг; для єдиного вибору потрібно уточнити поєднання умов висоти/маси та відповідну норму.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "51:8": {
+      "content_sha256": "d80e9bc858babe96a768db9f10c0f0640f2454322334622fff239ebce510d539",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Після раптового руйнування шини важливо стабілізувати автомобіль і уникати різкого гальмування. Запропонована послідовність не задає цих умов.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "51:10": {
+      "content_sha256": "498d0ced0c795fb8ffbf6224b90ed4b8ab0bac9f7745cd87eda985245ec7b476",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Нижня межа роботи ABS залежить від системи; універсальний поріг 10 км/год без конкретного обладнання не встановлено.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "51:16": {
+      "content_sha256": "5895172cbdd8caa34513cd4a121c3a17cfcbdd74675de2c49ed21e63ec49546f",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Перед підніманням потрібні і справний домкрат, і противідкотні упори. Умова не дає підстав відкинути першу з цих необхідних дій.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "51:29": {
+      "content_sha256": "1ed32f94d0d9944498d1722bb65a34dfe27496a4db64547e1b55c84a8561b96c",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Пункт 22.5 задає абсолютну ширину 2,6 м, а фразу «на 2,6 м» можна прочитати як величину перевищення. Потрібна редакційна точність.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "51:34": {
+      "content_sha256": "6aa2fe1f0923993e7641e51fe31879e0e82e06c4a70dcf9c251b2156cfbcd749",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "«Старші 16» не охоплює рівно 16 років, хоча заборонено лише до 16. Потрібно уточнити вікову межу.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "51:35": {
+      "content_sha256": "aa4392d0ace8227f492144987bdec323f43e1cbeb3da7e303207e1536b5a556c",
+      "expected_saved_ordinal": 2,
+      "status": "confirmed_key_error",
+      "proposed_ordinal": 3,
+      "reason": "Ключ №2 радить привідкрити гарячу систему охолодження. Інструкція виробника забороняє це через ризик опіку: слід дочекатися охолодження, як у варіанті №3. Оригінальні PDF також містять ключ №2; імпорт його відтворив. Виправлення потребує підтвердження.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "51:41": {
+      "content_sha256": "279123bb9ae4b85201d3274c1b260c9eadcab50b05379861bf5b71963359e1ee",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинна таблиця п. 22.5 розрізняє типи: вантажівка 12 м, автопоїзд 22 м, тягач із напівпричепом 18,75 м. Стара універсальна межа 22 м для всіх немаршрутних транспортних засобів не є актуальною.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "52:8": {
+      "content_sha256": "866f2bf6481ae921cf50ee4ecbd842ad4abb06fdfa24fba163818605185cab50",
+      "expected_saved_ordinal": 5,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "У тексті мікроавтобус, на зображенні — великий автобус із попереднього запитання. Від типу залежить межа 90/110 км/год.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "52:11": {
+      "content_sha256": "3b3a980f5e98bb9bdb4e8fb93a0e2bd21aa291e3dbdd7a4ee18efda137ce2ebe",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Знак «Дорога для автомобілів» сам по собі не доводить наявності розділювальної смуги. Межа 110 км/год залежить від конструкції дороги.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "52:20": {
+      "content_sha256": "27777206d78be38f41c7d58673d584ca2562dc857aedbb67526f6a4e23e79d5e",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "45 годин — звичайний щотижневий відпочинок; чинні правила також дозволяють скорочений за певних умов. Потрібно уточнити, про який режим питають.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:21": {
+      "content_sha256": "9228d76e097e3c3f423d9bd0419693c7cfdf6a83236b83602efa34b4a4f87df2",
+      "expected_saved_ordinal": 1,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинний розд. V п. 5 наказу №340: водій у складі екіпажу бере щонайменше 9 годин щоденного відпочинку протягом 30 годин. Стару межу 8 годин збережено помилково; актуального числа серед варіантів немає.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:24": {
+      "content_sha256": "f08439fed19fcef897578d021c69c184841865e184f16dcc6bf49d572cd80eaa",
+      "expected_saved_ordinal": 1,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "За розд. IV наказу №340 звичайна перерва 45 хвилин настає після 4 годин 30 хвилин керування. У питанні залишено стару чотиригодинну межу. Потрібна редакція умови, а не інший випадковий варіант.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:25": {
+      "content_sha256": "e2d7902d1e305179af0be2c46f82e6b4f74ff27fe050eaf464ebcccf33190dc9",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "90 годин за два тижні та 56 за тиждень — межі часу керування. Умова називає їх загальним робочим часом, який включає й іншу роботу.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:26": {
+      "content_sha256": "0508bd340395b901c93d038020c24dff9165498272a7e0a76dd3a27d40dd4353",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "За розд. IV наказу №340 звичайна перерва 45 хвилин настає після 4 годин 30 хвилин керування. У питанні залишено стару чотиригодинну межу. Потрібна редакція умови, а не інший випадковий варіант.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:29": {
+      "content_sha256": "5d93ce82214a6bb67d734b6e7af2c5a62edc5504dc701e7fbe75a0bafdff0cee",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "У чинній ст. 53 Закону «Про автомобільний транспорт» частину другу зі старою вимогою трирічного досвіду внутрішніх перевезень виключено Законом №4337-IX. Не плутати цю норму про перевізника з окремими вимогами до стажу водія.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/2344-14",
+          "description": "Закон «Про автомобільний транспорт», ст. 53; ч. 2 виключено"
+        }
+      ]
+    },
+    "52:30": {
+      "content_sha256": "b09333aafff26512c340922f753d1e7cf66f89cfb19a5d97784593bac40f1d3a",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинний розд. V п. 5 наказу №340: водій у складі екіпажу бере щонайменше 9 годин щоденного відпочинку протягом 30 годин. Стару межу 8 годин збережено помилково; актуального числа серед варіантів немає.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:31": {
+      "content_sha256": "2e40eb2a3461c4fd676f1c7e365d8bf09de91270f828380df82e2045ccb48b17",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "90 годин за два тижні та 56 за тиждень — межі часу керування. Умова називає їх загальним робочим часом, який включає й іншу роботу.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:33": {
+      "content_sha256": "7957bff7c3d7fed7c9be782a27cab678450c49b86d8e2e4d86cc8132e5a23c42",
+      "expected_saved_ordinal": 1,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинний звичайний щоденний відпочинок — щонайменше 11 годин; передбачено окремий скорочений режим від 9 годин. Стару універсальну межу 10 годин не можна подавати як чинну.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:35": {
+      "content_sha256": "4290623c84adf6f068c17a57107df2ef4a45554e61409a1f96e7a481f996a1b1",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "9 годин — звичайний добовий час керування, але його можна подовжити до 10 двічі на тиждень. Запитання про безумовний максимум не розмежовує ці режими.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:42": {
+      "content_sha256": "20ddf57afeae0bb444c116737eb096b2d043499db1ea82b87447c7c3ecbfe0a7",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинна редакція наказу №340, розд. III п. 2: загальний щотижневий час керування — до 56 годин. У ключі залишено 48 годин; 56 серед варіантів немає. Робочий час і час керування не тотожні.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:45": {
+      "content_sha256": "72b638f426c106cd9182d1a77131e0bdfeea47ab8709f2e81f38c2a28fc15e65",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинна редакція наказу №340, розд. III п. 2: загальний щотижневий час керування — до 56 годин. У ключі залишено 48 годин; 56 серед варіантів немає. Робочий час і час керування не тотожні.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:49": {
+      "content_sha256": "f173428448e990cf7e4130409b50b41c6a5aadb62a4b950a394114098e355e26",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Домкрат установлюють у визначеній виробником міцній точці. Порада «якнайближче до колеса» сама по собі не визначає безпечної точки.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "52:53": {
+      "content_sha256": "46409aa2acd6918b6f51b78f803bd00947672d1346601e7796af4ec1beb33a43",
+      "expected_saved_ordinal": 5,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Для маршрутного транспортного засобу чинна таблиця п. 22.5 задає 18,75 м. У банку обрано старі 25 м; жоден із запропонованих порогів 21–25 м не є актуальним.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "52:54": {
+      "content_sha256": "4ef8cf28542c96e521035efe6c88da96b40116026f306682b2fc56cd1f2d4492",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "За розд. IV наказу №340 звичайна перерва 45 хвилин настає після 4 годин 30 хвилин керування. У питанні залишено стару чотиригодинну межу. Потрібна редакція умови, а не інший випадковий варіант.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:55": {
+      "content_sha256": "191114e336199d1dd71ec9eec255a2c39a476efd3fa7489db646820b919115d1",
+      "expected_saved_ordinal": 1,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "За розд. IV наказу №340 звичайна перерва 45 хвилин настає після 4 годин 30 хвилин керування. У питанні залишено стару чотиригодинну межу. Потрібна редакція умови, а не інший випадковий варіант.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:60": {
+      "content_sha256": "2818e027e7b4483bcf689e5c48a5d8fff6cbe7dfc8bc9db78bfcd139ad291b7c",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "У варіанті «500 км і більше», а первинна норма про маршрут — «понад 500 км». Потрібно узгодити точну граничну відстань.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "52:61": {
+      "content_sha256": "2efe087de3c591507398026d8b8bf45da3714c7f711273f01c5929b74ce4e373",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "45 годин — звичайний щотижневий відпочинок; чинні правила також дозволяють скорочений за певних умов. Потрібно уточнити, про який режим питають.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:62": {
+      "content_sha256": "4d16ee753bab08f0110a03e70c41c2cb219d6bbdae8304c3ed081854835e70d1",
+      "expected_saved_ordinal": 1,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинний розд. V п. 5 наказу №340: водій у складі екіпажу бере щонайменше 9 годин щоденного відпочинку протягом 30 годин. Стару межу 8 годин збережено помилково; актуального числа серед варіантів немає.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "52:63": {
+      "content_sha256": "02d356c6905e28044541fdfafe381e14d6ff8990f549cb32afac4cd258671688",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Чинний звичайний щоденний відпочинок — щонайменше 11 годин; передбачено окремий скорочений режим від 9 годин. Стару універсальну межу 10 годин не можна подавати як чинну.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/z0811-10",
+          "description": "Наказ №340, редакція 26.07.2026, розділи III–V"
+        }
+      ]
+    },
+    "53:11": {
+      "content_sha256": "dbf88afd042cb6e0da49d5e99278a5c0e6f10f2578173ef482541d3e747b7a3e",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сумісність охолоджувальних рідин визначають хімічні властивості та допуск виробника. Сам колір не є достатньою універсальною ознакою дозволу чи заборони змішування.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "53:17": {
+      "content_sha256": "dcbcfc26da55fb8419149001993d142bc49a4f70bbdf9b7d8d3cf9474bd7f774",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Воду з відстійника може бути потрібно зливати за попереджувальним сигналом до заміни фільтра. Універсального інтервалу без моделі не встановлено.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "53:18": {
+      "content_sha256": "8490e50b8b72ce0a4383a7b856b3e06c0d120f5284fb2e4fdcf75f0e3e1472c2",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Діагностика відключенням форсунок залежить від двигуна та безпечної процедури. Не можна подавати фізичне відключення як універсальний прийом.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "53:22": {
+      "content_sha256": "4ffca94da78b8d9e2a5389cda680af34d2613cce9c15ba3e2f7a0375bfce3230",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Стенд і вимірювання можуть підтвердити однобічне зношення колодок, але сам звук не є надійним підтвердженням його ступеня.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "53:29": {
+      "content_sha256": "2d1821b82f29cd90e55e9b7369925477983888753c5c037ba538701a978f3c45",
+      "expected_saved_ordinal": 5,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сукупний ключ одночасно обирає «тільки для охолодження» та інші функції оливи. Це внутрішня суперечність варіантів; потрібна редакція.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "53:30": {
+      "content_sha256": "20450b1f9a6279672d6c2eb8ce3355be602fd0385ff5355cc9dc3ddc24cfdde7",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Холод підвищує в’язкість, але сучасна належна всесезонна олива не потребує безумовної заміни лише через зиму.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "53:41": {
+      "content_sha256": "1af1c0b8110de198a704e1bded910dac87aca893f9a17d9af7949c07ab5ff623",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сумісність охолоджувальних рідин визначають хімічні властивості та допуск виробника. Сам колір не є достатньою універсальною ознакою дозволу чи заборони змішування.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "54:9": {
+      "content_sha256": "8b20b3f0783789c6f7a8769bda059b950707080cba68aa09aae369caf99d0036",
+      "expected_saved_ordinal": 3,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Стара межа 12 років для переднього сидіння не відповідає чинним положенням про зріст, утримуючі системи й автобусні винятки. Сукупний ключ включає застарілий складник.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "54:10": {
+      "content_sha256": "16f70ef4924f0aff83342e8f2b5243432ed3505d828321e96008e4471666a29b",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сукупний перелік опускає умови щодо кабіни та створення перешкод надто малою швидкістю. Потрібне точне спеціальне обґрунтування всіх заборон.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "54:14": {
+      "content_sha256": "73d6ec68b561e9b7c560cb88b87933dd98af2447adaaf889008123f13ac07d3a",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "ПДР задають обов’язкові упори для автобусів понад 5 т. Умова поширює вимогу на невизначену масу або від 3,5 т без іншого належного технічного джерела.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "54:15": {
+      "content_sha256": "81a39c00ffc6c1addf22f2c05f619e5d4d8c86cff71620f83e2bdedb443aa7a6",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "ПДР задають обов’язкові упори для автобусів понад 5 т. Умова поширює вимогу на невизначену масу або від 3,5 т без іншого належного технічного джерела.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "54:16": {
+      "content_sha256": "9bffae183c2f8fdf8656ecd44a604206e39a7e66294071385dab0bdc0115dd2d",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Обов’язковий технічний контроль потрібний, але назва «талон державного контролю» не узгоджена з чинною процедурою та формою протоколу.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "54:19": {
+      "content_sha256": "f622d61b003a64f38a0a069c2752a827680cd96ff6f3c65dba8748ef56926aef",
+      "expected_saved_ordinal": 2,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "Пункт 43 чинних Правил №176 задає супровід для дітей до 14 років на міжміських маршрутах, з окремими винятками. У банку обрано 10; варіанта 14 немає. Запитання 54:23 уже використовує межу 14 років.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/176-97-%D0%BF",
+          "description": "Правила пасажирських перевезень №176, пп. 43, 147, 148"
+        }
+      ]
+    },
+    "54:20": {
+      "content_sha256": "b40c96083c5b6664c0d807333355ca2425bf89541dadaa38513b08aeba067e55",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Безумовна евакуація після будь-якої ДТП потребує перевірки за процедурою: важливі травми, зовнішня небезпека й безпечний шлях виходу.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "54:34": {
+      "content_sha256": "32e609307e5a128d67bb823ad8f2e2ff61665f16fba79747efba5eb574a281a2",
+      "expected_saved_ordinal": 3,
+      "status": "obsolete_content",
+      "proposed_ordinal": null,
+      "reason": "У чинній ст. 53 Закону «Про автомобільний транспорт» частину другу зі старою вимогою трирічного досвіду внутрішніх перевезень виключено Законом №4337-IX. Не плутати цю норму про перевізника з окремими вимогами до стажу водія.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [
+        {
+          "url_or_path": "https://zakon.rada.gov.ua/laws/show/2344-14",
+          "description": "Закон «Про автомобільний транспорт», ст. 53; ч. 2 виключено"
+        }
+      ]
+    },
+    "55:4": {
+      "content_sha256": "6a27a452e2c46555d31e48ecae726418861da6cff8426a14f0d392d6b293170a",
+      "expected_saved_ordinal": 2,
+      "status": "confirmed_key_error",
+      "proposed_ordinal": 4,
+      "reason": "Пункт 9.8 вимагає ближнє світло і для організованих груп дітей, і поза населеними пунктами за відсутності ДХВ. Правильна сукупна відповідь №4 («2 і 3»), а не лише №2. Оригінальний PDF-ключ теж містить №2.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "55:6": {
+      "content_sha256": "9ff5acc91049c06aa4aa6a82563f11e6167fde605da9d4c234d0c41ee80caf79",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "ПДР задають обов’язкові упори для автобусів понад 5 т. Умова поширює вимогу на невизначену масу або від 3,5 т без іншого належного технічного джерела.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "55:15": {
+      "content_sha256": "38e730d70f2353fdbbdc6ddfea5fa87dbbf96c9c2854fe2c870f4e29ff774211",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Для організованої групи дітей ближнє потрібне; формулювання може також охоплювати будь-який маломісний автобус незалежно від цієї умови.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "55:16": {
+      "content_sha256": "51b6bfcdfdbc6b5e6309e1fd6cc482d8014e91fb82cc1a8c145832ff7604460a",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Безумовна евакуація після будь-якої ДТП потребує перевірки за процедурою: важливі травми, зовнішня небезпека й безпечний шлях виходу.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "55:20": {
+      "content_sha256": "36068537c8d3c7b470100316c4b7980d9f26f8df50a99ebd6fa6923e7e0a89c5",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "ПДР вимагають не менше 5 років, а варіант — понад 5. Потрібно узгодити випадок рівно п’ятирічного стажу.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "55:24": {
+      "content_sha256": "2c19ba98cf70bb5e8efc1675f785dc65e067d8f7193ceee430847715c1761009",
+      "expected_saved_ordinal": 2,
+      "status": "confirmed_key_error",
+      "proposed_ordinal": 3,
+      "reason": "Ключ №2 радить привідкрити гарячу систему охолодження. Інструкція виробника забороняє це через ризик опіку: слід дочекатися охолодження, як у варіанті №3. Оригінальні PDF також містять ключ №2; імпорт його відтворив. Виправлення потребує підтвердження.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "55:26": {
+      "content_sha256": "498d0ced0c795fb8ffbf6224b90ed4b8ab0bac9f7745cd87eda985245ec7b476",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Нижня межа роботи ABS залежить від системи; універсальний поріг 10 км/год без конкретного обладнання не встановлено.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "55:27": {
+      "content_sha256": "fcdb281f0e996be2f6ac429567a993e43cce24e136b1352211107192ae690221",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Після раптового руйнування шини важливо стабілізувати автомобіль і уникати різкого гальмування. Запропонована послідовність не задає цих умов.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "55:28": {
+      "content_sha256": "a53859f876d382088be01f698aa909a0b54ff0f7f17a886848ffc31d7eb20eb6",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "ПДР задають обов’язкові упори для автобусів понад 5 т. Умова поширює вимогу на невизначену масу або від 3,5 т без іншого належного технічного джерела.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "56:4": {
+      "content_sha256": "699f493c418ee98e39aed63a4060936f6917df8d38976c81016be69f0d753588",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Знак «Дорога для автомобілів» сам по собі не доводить наявності розділювальної смуги. Межа 110 км/год залежить від конструкції дороги.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "56:16": {
+      "content_sha256": "497fc946cfbb5ab109bf125da3b199187e310ba6135727fb1ad4ab8f4ed8971f",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Безумовне «завжди» ігнорує обмеження п. 23.10; не визначено, до якого саме транспортного засобу приєднаний причіп.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "56:17": {
+      "content_sha256": "de7fdcc3ff217d84d482c38e57a63d9804ea3b9016130985dd64e71831887e74",
+      "expected_saved_ordinal": 1,
+      "status": "corrected_key_error",
+      "proposed_ordinal": 1,
+      "reason": "16.11.2026: користувач особисто перевірив 56:17 і затвердив варіант №1. Ключ 4 → 1 звірено з оригінальним PDF ГСЦ, с. 11, та локальними ПДР 19.1. Історичні відповіді й оцінки не перераховуються. Це задокументоване рішення користувача, без заяви про незалежну експертну кваліфікацію.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "59:4": {
+      "content_sha256": "925d1a542123458391d280e3993bb4288a749c67f4939523dccff4e4751106ef",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Твердження про найчастішу причину перекидання потребує визначених умов або статистики; загальна динаміка підтверджує ризик, але не частоту.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "60:9": {
+      "content_sha256": "26f228646a7532f9c87ccd489cb0b6fe4aaff089330aa118c301e304277e5b67",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Близька зупинка до краю потрібна, але точну універсальну межу 0,3 м не знайдено в перевірених чинних національних та первинних місцевих правилах.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "60:10": {
+      "content_sha256": "28a9969c909255fa2161363ff21808ae14350baea045e9dab0c594594ea596bf",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сукупний перелік опускає умови щодо кабіни та створення перешкод надто малою швидкістю. Потрібне точне спеціальне обґрунтування всіх заборон.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "60:18": {
+      "content_sha256": "7776dc7922b5f48ce04af5996f2d61628ebb050d1c48feb2d5f77a0b1e61a64d",
+      "expected_saved_ordinal": 4,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Сукупний перелік опускає умови щодо кабіни та створення перешкод надто малою швидкістю. Потрібне точне спеціальне обґрунтування всіх заборон.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "61:3": {
+      "content_sha256": "e25328413f0dff554de93e7f55d02865333c2a1c044e6e61c7f93f7e97c94682",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Чинні правила передбачають упор, але універсальну кількість два та поріг 3,5 т для тролейбуса треба підтвердити належним стандартом.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "61:6": {
+      "content_sha256": "22c11a6dcd7cb400137f2ffa1abc9b72f011e20d2e7c49e7c0b36cf5ccb744e8",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Чинний загальний перелік передбачає вогнегасник. Точну кількість два й місця для кожної конструкції потрібно підтвердити технічними/пожежними нормами.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "61:7": {
+      "content_sha256": "54f007de107c27e0f53ab22ca8131eab83ba6aac28bb9b5dd34c3fd174c27d22",
+      "expected_saved_ordinal": 3,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Чинний загальний перелік передбачає вогнегасник. Точну кількість два й місця для кожної конструкції потрібно підтвердити технічними/пожежними нормами.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "62:14": {
+      "content_sha256": "76f1552915b4f5473a87cffa9d5726f2bfb80496cd0f440eb1a02700757146e9",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Безумовна евакуація після будь-якої ДТП потребує перевірки за процедурою: важливі травми, зовнішня небезпека й безпечний шлях виходу.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "62:15": {
+      "content_sha256": "25f5d8abe5397ecde6b6a71a01c0efb7dc3fa1b8b77ad5af7acad5c57846c439",
+      "expected_saved_ordinal": 1,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Безумовна евакуація після будь-якої ДТП потребує перевірки за процедурою: важливі травми, зовнішня небезпека й безпечний шлях виходу.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "63:6": {
+      "content_sha256": "833bc5b210dc90ce0cf7a340efc3586d486d3f9ea6b053da5d97067f098976fa",
+      "expected_saved_ordinal": 2,
+      "status": "requires_expert",
+      "proposed_ordinal": null,
+      "reason": "Умова буквально описує зчленований тролейбус без гальмівної системи, а варіанти — вплив причепа. Потрібно виправити пропущену або неоднозначну умову.",
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": []
+    },
+    "53:37": {
+      "expected_saved_ordinal": 3,
+      "proposed_ordinal": null,
+      "status": "open_official_pdf_discrepancy",
+      "reason": "16.11.2026: користувач особисто перевірив 53:37 і залишив №3 «Камерні і безкамерні». У PDF ГСЦ номер №37 розташований на с. 10, відповідь у продовженні таблиці на с. 11 — №2. Розбіжність залишається відкритою для уточнення. №3 не є офіційно підтвердженим цією таблицею ключем; відповіді в БД не змінено.",
+      "official_ordinal": 2,
+      "official_key_verified": false,
+      "reviewed_at": "2026-11-16",
+      "independent_expert_confirmation": false,
+      "sources": [],
+      "content_sha256": "7e68c80ea2eedb83f86aebacfb450ca9d357b12f8c66e999fc3d83073bdbf55b"
+    }
+  }
+}

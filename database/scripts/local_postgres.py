@@ -67,7 +67,16 @@ class ProjectPostgres:
 
     def start(self):
         self.settings()
-        if (self.data/'postmaster.pid').exists():return self.identity()
+        if (self.data/'postmaster.pid').exists():
+            try:return self.identity()
+            except psycopg.OperationalError as error:
+                # An unclean shutdown can leave a PID file behind. Let pg_ctl
+                # and postgres validate/recover it; never delete a live lock.
+                status=subprocess.run([str(Path(self.settings()['bin'])/'pg_ctl.exe'),'-D',str(self.data),'status'],
+                    capture_output=True,env=clean_environment(),timeout=10,
+                    creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+                if status.returncode!=3:
+                    raise RuntimeError('Project PostgreSQL is running or its process state is uncertain, but cannot be reached; inspect server.log') from error
         with socket.socket() as sock:sock.bind(('127.0.0.1',PORT))
         self.command('pg_ctl.exe','-D',self.data,'-l',self.root/'server.log','-w','-t','30','start')
         return self.identity()

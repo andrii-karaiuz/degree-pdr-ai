@@ -1,0 +1,776 @@
+{
+  "format": "degree-pdr-illustrations/1",
+  "section": 7,
+  "edition_date": "2026-10-14",
+  "source_sha256": "e0548c34fc7f2965b91aaad0bead3a2271c7d6035b1d625a90b638a843518bc0",
+  "source_page": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7",
+  "page_sha256": "c843ddf28453bf91bbace65c5add421df9d0a51b5048ae72e7de8add22472f53",
+  "items": [
+    {
+      "code": "gw-s7-4c53d8f59a27c4-n309",
+      "section": 7,
+      "point_code": "7.1",
+      "locator": "n309",
+      "body_sha256": "467956aad60287da91202419d8f74200fd18232c8743c57fee089f3fb7a27dc6",
+      "title": "7.1 · вік погонича тварин",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-1-vik-pogonycha-tvaryn.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_1",
+      "source_context": "paragraph_1",
+      "source_text": "7.1. Керувати гужовим транспортом та переганяти тварин по дорозі дозволяється особам, не молодшим 14-річного віку.",
+      "local_text": "7.1. Керувати гужовим транспортом та переганяти тварин по дорозі дозволяється особам, не молодшим 14-річного віку.",
+      "binding_candidates": [
+        "n309"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-1-vik-pogonycha-tvaryn.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/c43e0717d4fcb418da654877d4fbc5122101e53b5ff8ee3d31089854f61f2f6a.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-1-vik-pogonycha-tvaryn.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-1-vik-pogonycha-tvaryn.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/c43e0717d4fcb418da654877d4fbc5122101e53b5ff8ee3d31089854f61f2f6a.jpg",
+          "original_sha256": "c43e0717d4fcb418da654877d4fbc5122101e53b5ff8ee3d31089854f61f2f6a",
+          "local_path": "database/generated/theory-illustrations/assets/c43e0717d4fcb418da654877d4fbc5122101e53b5ff8ee3d31089854f61f2f6a.jpg",
+          "sha256": "c43e0717d4fcb418da654877d4fbc5122101e53b5ff8ee3d31089854f61f2f6a",
+          "width": 1200,
+          "height": 481,
+          "bytes": 568571,
+          "served_bytes": 568571
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-1-vik-pogonycha-tvaryn.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/c43e0717d4fcb418da654877d4fbc5122101e53b5ff8ee3d31089854f61f2f6a.jpg",
+      "original_sha256": "c43e0717d4fcb418da654877d4fbc5122101e53b5ff8ee3d31089854f61f2f6a",
+      "sha256": "c43e0717d4fcb418da654877d4fbc5122101e53b5ff8ee3d31089854f61f2f6a",
+      "width": 1200,
+      "height": 481,
+      "bytes": 568571,
+      "served_bytes": 568571,
+      "review_note": "Керування гужовим транспортом і перегін тварин — від 14 років; 7.1.",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-5c22606af96d8c-n310",
+      "section": 7,
+      "point_code": "7.2",
+      "locator": "n310",
+      "body_sha256": "58fc9c937b4732bed8ae723911190c8c827b351213ca4ea9f58fb0447eeda4b4",
+      "title": "7.2 · гужова повозка",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-2-guzhova-povozka.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_2",
+      "source_context": "paragraph_2",
+      "source_text": "7.2. Гужовий віз (сани) повинен бути обладнаний сві­тлоповертачами: спереду білого кольору, ззаду – червоного.",
+      "local_text": "7.2. Гужовий віз (сани) повинен бути обладнаний світлоповертачами: спереду білого кольору, ззаду - червоного.",
+      "binding_candidates": [
+        "n310"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-2-guzhova-povozka.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/3b973e01bdbbd7b593e3ccf12ed1451795332ff5bf2e0f0cca2ce03cbff0169b.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-2-guzhova-povozka.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-2-guzhova-povozka.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/3b973e01bdbbd7b593e3ccf12ed1451795332ff5bf2e0f0cca2ce03cbff0169b.jpg",
+          "original_sha256": "3b973e01bdbbd7b593e3ccf12ed1451795332ff5bf2e0f0cca2ce03cbff0169b",
+          "local_path": "database/generated/theory-illustrations/assets/3b973e01bdbbd7b593e3ccf12ed1451795332ff5bf2e0f0cca2ce03cbff0169b.jpg",
+          "sha256": "3b973e01bdbbd7b593e3ccf12ed1451795332ff5bf2e0f0cca2ce03cbff0169b",
+          "width": 1200,
+          "height": 481,
+          "bytes": 559497,
+          "served_bytes": 559497
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-2-guzhova-povozka.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/3b973e01bdbbd7b593e3ccf12ed1451795332ff5bf2e0f0cca2ce03cbff0169b.jpg",
+      "original_sha256": "3b973e01bdbbd7b593e3ccf12ed1451795332ff5bf2e0f0cca2ce03cbff0169b",
+      "sha256": "3b973e01bdbbd7b593e3ccf12ed1451795332ff5bf2e0f0cca2ce03cbff0169b",
+      "width": 1200,
+      "height": 481,
+      "bytes": 559497,
+      "served_bytes": 559497,
+      "review_note": "Білі передні й червоні задні світлоповертачі; 7.2.",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-5ba49d1537fab9-n311",
+      "section": 7,
+      "point_code": "7.3",
+      "locator": "n311",
+      "body_sha256": "aabdeb3063686aa4dde7d6cf74737028258de669f9d5fee2ccdb7d7f8207815b",
+      "title": "7.3 · гужовий транспорт",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-3-guzhova-povozka.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_3",
+      "source_context": "paragraph_3",
+      "source_text": "7.3. Для руху в темну пору доби та в умовах недостатньої видимості на гужовому транспорті необхідно увімк­нути ліхтарі: спереду – білого кольору, ззаду – червоного кольору, що встановлюються з лівого боку воза (саней).",
+      "local_text": "7.3. Для руху в темну пору доби та в умовах недостатньої видимості на гужовому транспорті необхідно увімкнути ліхтарі: спереду - білого кольору, ззаду - червоного кольору, що встановлюються з лівого боку воза (саней).",
+      "binding_candidates": [
+        "n311"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-3-guzhova-povozka.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/87078dd38cc90a3d952c14e4e47c24bb589288962574f132171ef4e1738a0ed1.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-3-guzhova-povozka.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-3-guzhova-povozka.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/87078dd38cc90a3d952c14e4e47c24bb589288962574f132171ef4e1738a0ed1.jpg",
+          "original_sha256": "87078dd38cc90a3d952c14e4e47c24bb589288962574f132171ef4e1738a0ed1",
+          "local_path": "database/generated/theory-illustrations/assets/87078dd38cc90a3d952c14e4e47c24bb589288962574f132171ef4e1738a0ed1.jpg",
+          "sha256": "87078dd38cc90a3d952c14e4e47c24bb589288962574f132171ef4e1738a0ed1",
+          "width": 1200,
+          "height": 481,
+          "bytes": 454550,
+          "served_bytes": 454550
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-3-guzhova-povozka.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/87078dd38cc90a3d952c14e4e47c24bb589288962574f132171ef4e1738a0ed1.jpg",
+      "original_sha256": "87078dd38cc90a3d952c14e4e47c24bb589288962574f132171ef4e1738a0ed1",
+      "sha256": "87078dd38cc90a3d952c14e4e47c24bb589288962574f132171ef4e1738a0ed1",
+      "width": 1200,
+      "height": 481,
+      "bytes": 454550,
+      "served_bytes": 454550,
+      "review_note": "У темряві ліхтарі з лівого боку воза: білий спереду, червоний ззаду; 7.3.",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-978498da3f5e93-n312",
+      "section": 7,
+      "point_code": "7.4",
+      "locator": "n312",
+      "body_sha256": "96d508a3a1e1d8d2b3d959a3643254fad5be94529980829daea4f5a063d59f7f",
+      "title": "7.4 · у разі виїзду на дорогу з прилеглої території",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-4-vymogy-do-pogonychej-tvaryn.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_4",
+      "source_context": "paragraph_4",
+      "source_text": "7.4. У разі виїзду на дорогу з прилеглої території або з другорядної дороги в місцях з обмеженою оглядовістю водій воза (саней) повинен вести тварину за вуздечку, повід.",
+      "local_text": "7.4. У разі виїзду на дорогу з прилеглої території або з другорядної дороги в місцях з обмеженою оглядовістю водій воза (саней) повинен вести тварину за вуздечку, повід.",
+      "binding_candidates": [
+        "n312"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-4-vymogy-do-pogonychej-tvaryn.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/fda2e334240f13453431aabfcc0dd30f8392109f7737201473662190ae15d7c5.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-4-vymogy-do-pogonychej-tvaryn.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-4-vymogy-do-pogonychej-tvaryn.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/fda2e334240f13453431aabfcc0dd30f8392109f7737201473662190ae15d7c5.jpg",
+          "original_sha256": "fda2e334240f13453431aabfcc0dd30f8392109f7737201473662190ae15d7c5",
+          "local_path": "database/generated/theory-illustrations/assets/fda2e334240f13453431aabfcc0dd30f8392109f7737201473662190ae15d7c5.jpg",
+          "sha256": "fda2e334240f13453431aabfcc0dd30f8392109f7737201473662190ae15d7c5",
+          "width": 1200,
+          "height": 481,
+          "bytes": 648003,
+          "served_bytes": 648003
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-4-vymogy-do-pogonychej-tvaryn.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/fda2e334240f13453431aabfcc0dd30f8392109f7737201473662190ae15d7c5.jpg",
+      "original_sha256": "fda2e334240f13453431aabfcc0dd30f8392109f7737201473662190ae15d7c5",
+      "sha256": "fda2e334240f13453431aabfcc0dd30f8392109f7737201473662190ae15d7c5",
+      "width": 1200,
+      "height": 481,
+      "bytes": 648003,
+      "served_bytes": 648003,
+      "review_note": "Вихід з обмеженою оглядовістю: водій веде коня за вуздечку, пропускає автомобіль; 7.4.",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-f6113c4cecda99-n313",
+      "section": 7,
+      "point_code": "7.5",
+      "locator": "n313",
+      "body_sha256": "c54e8201a3b9fefcc9d84938c0ab3ab3fc143b2df46dfaec4d2e3ffe7c4260b5",
+      "title": "7.5 · гужовий транспорт",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-5-guzhovyj-transport.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_5",
+      "source_context": "paragraph_5",
+      "source_text": "7.5. Перевозити людей гужовим транспортом дозволяється за наявності умов, які б виключали можливість перебування пасажирів за боковими та заднім габаритами транспортного засобу.",
+      "local_text": "7.5. Перевозити людей гужовим транспортом дозволяється за наявності умов, які б виключали можливість перебування пасажирів за боковими та заднім габаритами транспортного засобу.",
+      "binding_candidates": [
+        "n313"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-5-guzhovyj-transport.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/eb8b3405e3c2f7a96e437a5ca511f46c6fa708475b328d71e8f0514c45865d47.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-5-guzhovyj-transport.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-5-guzhovyj-transport.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/eb8b3405e3c2f7a96e437a5ca511f46c6fa708475b328d71e8f0514c45865d47.jpg",
+          "original_sha256": "eb8b3405e3c2f7a96e437a5ca511f46c6fa708475b328d71e8f0514c45865d47",
+          "local_path": "database/generated/theory-illustrations/assets/eb8b3405e3c2f7a96e437a5ca511f46c6fa708475b328d71e8f0514c45865d47.jpg",
+          "sha256": "eb8b3405e3c2f7a96e437a5ca511f46c6fa708475b328d71e8f0514c45865d47",
+          "width": 1200,
+          "height": 360,
+          "bytes": 521602,
+          "served_bytes": 521602
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-5-guzhovyj-transport.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/eb8b3405e3c2f7a96e437a5ca511f46c6fa708475b328d71e8f0514c45865d47.jpg",
+      "original_sha256": "eb8b3405e3c2f7a96e437a5ca511f46c6fa708475b328d71e8f0514c45865d47",
+      "sha256": "eb8b3405e3c2f7a96e437a5ca511f46c6fa708475b328d71e8f0514c45865d47",
+      "width": 1200,
+      "height": 360,
+      "bytes": 521602,
+      "served_bytes": 521602,
+      "review_note": "Пасажири не виходять за бокові й задній габарити; небезпечні місця перекреслено; 7.5.",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-3e76295fe1ec68-n314",
+      "section": 7,
+      "point_code": "7.6",
+      "locator": "n314",
+      "body_sha256": "57f4ac0b2c1e06e5a9faa9fd83aa5dff6f20b5d77b12f00b79f559afbd4fcb8c",
+      "title": "7.6 · перегін тварин через проїздну частину",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-6-peregin-tvaryn.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_6",
+      "source_context": "paragraph_6",
+      "source_text": "7.6. Переганяти стадо тварин по дорозі дозволяється лише у світлу пору доби, при цьому залучається така кількість погоничів, щоб можна було направляти тварин якомога ближче до правого краю дороги і не створювати небезпеку та перешкод іншим учасникам дорожнього руху.",
+      "local_text": "7.6. Переганяти стадо тварин по дорозі дозволяється лише у світлу пору доби, при цьому залучається така кількість погоничів, щоб можна було направляти тварин якомога ближче до правого краю дороги і не створювати небезпеку та перешкод іншим учасникам дорожнього руху.",
+      "binding_candidates": [
+        "n314"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-6-peregin-tvaryn.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/c2278bad4ad539a2818a3f7987103352a97763b1d416d73df63e4997c7ba1e19.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-6-peregin-tvaryn.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-6-peregin-tvaryn.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/c2278bad4ad539a2818a3f7987103352a97763b1d416d73df63e4997c7ba1e19.jpg",
+          "original_sha256": "c2278bad4ad539a2818a3f7987103352a97763b1d416d73df63e4997c7ba1e19",
+          "local_path": "database/generated/theory-illustrations/assets/c2278bad4ad539a2818a3f7987103352a97763b1d416d73df63e4997c7ba1e19.jpg",
+          "sha256": "c2278bad4ad539a2818a3f7987103352a97763b1d416d73df63e4997c7ba1e19",
+          "width": 1200,
+          "height": 601,
+          "bytes": 779006,
+          "served_bytes": 779006
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-6-peregin-tvaryn.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/c2278bad4ad539a2818a3f7987103352a97763b1d416d73df63e4997c7ba1e19.jpg",
+      "original_sha256": "c2278bad4ad539a2818a3f7987103352a97763b1d416d73df63e4997c7ba1e19",
+      "sha256": "c2278bad4ad539a2818a3f7987103352a97763b1d416d73df63e4997c7ba1e19",
+      "width": 1200,
+      "height": 601,
+      "bytes": 779006,
+      "served_bytes": 779006,
+      "review_note": "Стадо в світлу пору, біля правого краю, під керуванням достатньої кількості погоничів; 7.6.",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-b1243ab6e1927e-n316",
+      "section": 7,
+      "point_code": "7.7 а)",
+      "locator": "n316",
+      "body_sha256": "0fae9ce8c16a7f6fa6ee6558e3e1e5997a554a41c25374154df276f0dfc8d74a",
+      "title": "7.7 а) · погоничам тварин забороняється рухатися по автомобільних дорогах державного значення",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-a-keruvannja-guzhovym-transportom.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_7_a",
+      "source_context": "paragraph_7_a",
+      "source_text": "а) рухатися по автомобільних дорогах державного значення (за можливості рухатися автомобільними дорогами місцевого значення);",
+      "local_text": "а) рухатися по автомобільних дорогах державного значення (за можливості рухатися автомобільними дорогами місцевого значення);",
+      "binding_candidates": [
+        "n316"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-a-keruvannja-guzhovym-transportom.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/45d95d208fc31832b7fe2ccfb7cacb6a4a03de058b307b811ff6f7f0db7ece7d.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-a-keruvannja-guzhovym-transportom.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-a-keruvannja-guzhovym-transportom.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/45d95d208fc31832b7fe2ccfb7cacb6a4a03de058b307b811ff6f7f0db7ece7d.jpg",
+          "original_sha256": "45d95d208fc31832b7fe2ccfb7cacb6a4a03de058b307b811ff6f7f0db7ece7d",
+          "local_path": "database/generated/theory-illustrations/assets/45d95d208fc31832b7fe2ccfb7cacb6a4a03de058b307b811ff6f7f0db7ece7d.jpg",
+          "sha256": "45d95d208fc31832b7fe2ccfb7cacb6a4a03de058b307b811ff6f7f0db7ece7d",
+          "width": 1200,
+          "height": 481,
+          "bytes": 630554,
+          "served_bytes": 630554
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-a-keruvannja-guzhovym-transportom.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/45d95d208fc31832b7fe2ccfb7cacb6a4a03de058b307b811ff6f7f0db7ece7d.jpg",
+      "original_sha256": "45d95d208fc31832b7fe2ccfb7cacb6a4a03de058b307b811ff6f7f0db7ece7d",
+      "sha256": "45d95d208fc31832b7fe2ccfb7cacb6a4a03de058b307b811ff6f7f0db7ece7d",
+      "width": 1200,
+      "height": 481,
+      "bytes": 630554,
+      "served_bytes": 630554,
+      "review_note": "Заборона руху державною дорогою за наявності місцевої альтернативи; альтернативну дорогу показано окремо; 7.7 а).",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-33375b600e971f-n316",
+      "section": 7,
+      "point_code": "7.7 а)",
+      "locator": "n316",
+      "body_sha256": "0fae9ce8c16a7f6fa6ee6558e3e1e5997a554a41c25374154df276f0dfc8d74a",
+      "title": "7.7 а) · погоничам тварин забороняється рухатися по автомобільних дорогах державного значення",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-a-keruvannja-guzhovym-transportom2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_7_a",
+      "source_context": "paragraph_7_a",
+      "source_text": "а) рухатися по автомобільних дорогах державного значення (за можливості рухатися автомобільними дорогами місцевого значення);",
+      "local_text": "а) рухатися по автомобільних дорогах державного значення (за можливості рухатися автомобільними дорогами місцевого значення);",
+      "binding_candidates": [
+        "n316"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-a-keruvannja-guzhovym-transportom2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/774ad69778136f7e54b9140ed5bfcf881e3a6494d44c5e1e9d44421824f31de2.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-a-keruvannja-guzhovym-transportom2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-a-keruvannja-guzhovym-transportom2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/774ad69778136f7e54b9140ed5bfcf881e3a6494d44c5e1e9d44421824f31de2.jpg",
+          "original_sha256": "774ad69778136f7e54b9140ed5bfcf881e3a6494d44c5e1e9d44421824f31de2",
+          "local_path": "database/generated/theory-illustrations/assets/774ad69778136f7e54b9140ed5bfcf881e3a6494d44c5e1e9d44421824f31de2.jpg",
+          "sha256": "774ad69778136f7e54b9140ed5bfcf881e3a6494d44c5e1e9d44421824f31de2",
+          "width": 1200,
+          "height": 481,
+          "bytes": 740436,
+          "served_bytes": 740436
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-a-keruvannja-guzhovym-transportom2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/774ad69778136f7e54b9140ed5bfcf881e3a6494d44c5e1e9d44421824f31de2.jpg",
+      "original_sha256": "774ad69778136f7e54b9140ed5bfcf881e3a6494d44c5e1e9d44421824f31de2",
+      "sha256": "774ad69778136f7e54b9140ed5bfcf881e3a6494d44c5e1e9d44421824f31de2",
+      "width": 1200,
+      "height": 481,
+      "bytes": 740436,
+      "served_bytes": 740436,
+      "review_note": "Заборона руху державною дорогою за наявності місцевої альтернативи; альтернативну дорогу показано окремо; 7.7 а).",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-64f5123cad1da3-n318",
+      "section": 7,
+      "point_code": "7.7 б)",
+      "locator": "n318",
+      "body_sha256": "cac24b838467afc3a15e9302f360388b1f765615a5f93d63acb136f667256c1c",
+      "title": "7.7 б) · погоничам тварин забороняється використовувати вози, не обладнані світлоповертачами",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-b-keruvannja-guzhovym-transportom1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_7_b",
+      "source_context": "paragraph_7_b",
+      "source_text": "б) використовувати вози, не обладнані світлоповертачами, без ліхтарів у темну пору доби та в умовах недостатньої видимості;",
+      "local_text": "б) використовувати вози, не обладнані світлоповертачами, без ліхтарів у темну пору доби та в умовах недостатньої видимості;",
+      "binding_candidates": [
+        "n318"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-b-keruvannja-guzhovym-transportom1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/9897a36ca18ac1096d8313fbe22783ad7f655477ff1ef857346ae748caa15762.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-b-keruvannja-guzhovym-transportom1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-b-keruvannja-guzhovym-transportom1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/9897a36ca18ac1096d8313fbe22783ad7f655477ff1ef857346ae748caa15762.jpg",
+          "original_sha256": "9897a36ca18ac1096d8313fbe22783ad7f655477ff1ef857346ae748caa15762",
+          "local_path": "database/generated/theory-illustrations/assets/9897a36ca18ac1096d8313fbe22783ad7f655477ff1ef857346ae748caa15762.jpg",
+          "sha256": "9897a36ca18ac1096d8313fbe22783ad7f655477ff1ef857346ae748caa15762",
+          "width": 1200,
+          "height": 481,
+          "bytes": 671645,
+          "served_bytes": 671645
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-b-keruvannja-guzhovym-transportom1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/9897a36ca18ac1096d8313fbe22783ad7f655477ff1ef857346ae748caa15762.jpg",
+      "original_sha256": "9897a36ca18ac1096d8313fbe22783ad7f655477ff1ef857346ae748caa15762",
+      "sha256": "9897a36ca18ac1096d8313fbe22783ad7f655477ff1ef857346ae748caa15762",
+      "width": 1200,
+      "height": 481,
+      "bytes": 671645,
+      "served_bytes": 671645,
+      "review_note": "Заборона воза без світлоповертачів або без потрібних ліхтарів у темряві; 7.7 б).",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-77c31f9304f864-n318",
+      "section": 7,
+      "point_code": "7.7 б)",
+      "locator": "n318",
+      "body_sha256": "cac24b838467afc3a15e9302f360388b1f765615a5f93d63acb136f667256c1c",
+      "title": "7.7 б) · погоничам тварин забороняється використовувати вози, не обладнані світлоповертачами",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-b-keruvannja-guzhovym-transportom2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_7_b",
+      "source_context": "paragraph_7_b",
+      "source_text": "б) використовувати вози, не обладнані світлоповертачами, без ліхтарів у темну пору доби та в умовах недостатньої видимості;",
+      "local_text": "б) використовувати вози, не обладнані світлоповертачами, без ліхтарів у темну пору доби та в умовах недостатньої видимості;",
+      "binding_candidates": [
+        "n318"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-b-keruvannja-guzhovym-transportom2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/6b76638fda93a7c4330b8c7d942e2f91961dcbd00910046f957b3bfc3ea40813.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-b-keruvannja-guzhovym-transportom2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-b-keruvannja-guzhovym-transportom2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/6b76638fda93a7c4330b8c7d942e2f91961dcbd00910046f957b3bfc3ea40813.jpg",
+          "original_sha256": "6b76638fda93a7c4330b8c7d942e2f91961dcbd00910046f957b3bfc3ea40813",
+          "local_path": "database/generated/theory-illustrations/assets/6b76638fda93a7c4330b8c7d942e2f91961dcbd00910046f957b3bfc3ea40813.jpg",
+          "sha256": "6b76638fda93a7c4330b8c7d942e2f91961dcbd00910046f957b3bfc3ea40813",
+          "width": 1200,
+          "height": 481,
+          "bytes": 428833,
+          "served_bytes": 428833
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-b-keruvannja-guzhovym-transportom2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/6b76638fda93a7c4330b8c7d942e2f91961dcbd00910046f957b3bfc3ea40813.jpg",
+      "original_sha256": "6b76638fda93a7c4330b8c7d942e2f91961dcbd00910046f957b3bfc3ea40813",
+      "sha256": "6b76638fda93a7c4330b8c7d942e2f91961dcbd00910046f957b3bfc3ea40813",
+      "width": 1200,
+      "height": 481,
+      "bytes": 428833,
+      "served_bytes": 428833,
+      "review_note": "Заборона воза без світлоповертачів або без потрібних ліхтарів у темряві; 7.7 б).",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-e808126f6370ad-n319",
+      "section": 7,
+      "point_code": "7.7 в)",
+      "locator": "n319",
+      "body_sha256": "8e15909027b38f8fc53643225ddb2ea3193e570848e3ca01647ab39e1f46d5a4",
+      "title": "7.7 в) · погоничам тварин забороняється залишати на смузі відведення дороги тварин без нагляду",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-v-keruvannja-guzhovym-transportom.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_7_v",
+      "source_context": "paragraph_7_v",
+      "source_text": "в) залишати на смузі відведення дороги тварин без нагляду та випасати їх;",
+      "local_text": "в) залишати на смузі відведення дороги тварин без нагляду та випасати їх;",
+      "binding_candidates": [
+        "n319"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-v-keruvannja-guzhovym-transportom.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/2259123b9c52eeb76c3515b258c58a4f4f95b805a94e3404081862d20b4e6232.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-v-keruvannja-guzhovym-transportom.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-v-keruvannja-guzhovym-transportom.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/2259123b9c52eeb76c3515b258c58a4f4f95b805a94e3404081862d20b4e6232.jpg",
+          "original_sha256": "2259123b9c52eeb76c3515b258c58a4f4f95b805a94e3404081862d20b4e6232",
+          "local_path": "database/generated/theory-illustrations/assets/2259123b9c52eeb76c3515b258c58a4f4f95b805a94e3404081862d20b4e6232.jpg",
+          "sha256": "2259123b9c52eeb76c3515b258c58a4f4f95b805a94e3404081862d20b4e6232",
+          "width": 1200,
+          "height": 481,
+          "bytes": 556049,
+          "served_bytes": 556049
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-v-keruvannja-guzhovym-transportom.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/2259123b9c52eeb76c3515b258c58a4f4f95b805a94e3404081862d20b4e6232.jpg",
+      "original_sha256": "2259123b9c52eeb76c3515b258c58a4f4f95b805a94e3404081862d20b4e6232",
+      "sha256": "2259123b9c52eeb76c3515b258c58a4f4f95b805a94e3404081862d20b4e6232",
+      "width": 1200,
+      "height": 481,
+      "bytes": 556049,
+      "served_bytes": 556049,
+      "review_note": "Заборонено залишати тварин без нагляду й випасати у смузі відведення; 7.7 в).",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-1dd0e06e818734-n320",
+      "section": 7,
+      "point_code": "7.7 г)",
+      "locator": "n320",
+      "body_sha256": "8e176ea781a57cef3e3bb04f7b299f6d576f7f7a8e99c1bdd0847ce3e2653630",
+      "title": "7.7 г) · погоничам тварин забороняється вести тварин по дорогах з удосконаленим покриттям",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-h-keruvannja-guzhovym-transportom.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_7_h",
+      "source_context": "paragraph_7_h",
+      "source_text": "г) вести тварин по дорогах з удосконаленим покриттям, якщо поруч є інші дороги;",
+      "local_text": "г) вести тварин по дорогах з удосконаленим покриттям, якщо поруч є інші дороги;",
+      "binding_candidates": [
+        "n320"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-h-keruvannja-guzhovym-transportom.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/ce77499047afff2169c496e58f770406ca6d47a996000c57a41f5cea9974304c.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-h-keruvannja-guzhovym-transportom.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-h-keruvannja-guzhovym-transportom.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/ce77499047afff2169c496e58f770406ca6d47a996000c57a41f5cea9974304c.jpg",
+          "original_sha256": "ce77499047afff2169c496e58f770406ca6d47a996000c57a41f5cea9974304c",
+          "local_path": "database/generated/theory-illustrations/assets/ce77499047afff2169c496e58f770406ca6d47a996000c57a41f5cea9974304c.jpg",
+          "sha256": "ce77499047afff2169c496e58f770406ca6d47a996000c57a41f5cea9974304c",
+          "width": 1200,
+          "height": 481,
+          "bytes": 823869,
+          "served_bytes": 823869
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-h-keruvannja-guzhovym-transportom.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/ce77499047afff2169c496e58f770406ca6d47a996000c57a41f5cea9974304c.jpg",
+      "original_sha256": "ce77499047afff2169c496e58f770406ca6d47a996000c57a41f5cea9974304c",
+      "sha256": "ce77499047afff2169c496e58f770406ca6d47a996000c57a41f5cea9974304c",
+      "width": 1200,
+      "height": 481,
+      "bytes": 823869,
+      "served_bytes": 823869,
+      "review_note": "За наявності іншої дороги не ведуть тварин дорогою з удосконаленим покриттям; 7.7 г).",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-b7e3ed53beef6e-n321",
+      "section": 7,
+      "point_code": "7.7 ґ)",
+      "locator": "n321",
+      "body_sha256": "c9ba32635b40c56b04c641725bbbdf5df362943a942216a19e0cb3109f7d5666",
+      "title": "7.7 ґ) · погоничам тварин забороняється переганяти тварин по дорогах у темну пору доби",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-g-keruvannja-guzhovym-transportom.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_7_g",
+      "source_context": "paragraph_7_g",
+      "source_text": "ґ) переганяти тварин по дорогах у темну пору доби та в умовах недостатньої видимості;",
+      "local_text": "ґ) переганяти тварин по дорогах у темну пору доби та в умовах недостатньої видимості;",
+      "binding_candidates": [
+        "n321"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-g-keruvannja-guzhovym-transportom.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/f633595c3bda2410cb089fac50356940e43e34fba76a9d6d697679a9624d134a.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-g-keruvannja-guzhovym-transportom.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-g-keruvannja-guzhovym-transportom.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/f633595c3bda2410cb089fac50356940e43e34fba76a9d6d697679a9624d134a.jpg",
+          "original_sha256": "f633595c3bda2410cb089fac50356940e43e34fba76a9d6d697679a9624d134a",
+          "local_path": "database/generated/theory-illustrations/assets/f633595c3bda2410cb089fac50356940e43e34fba76a9d6d697679a9624d134a.jpg",
+          "sha256": "f633595c3bda2410cb089fac50356940e43e34fba76a9d6d697679a9624d134a",
+          "width": 1200,
+          "height": 481,
+          "bytes": 436159,
+          "served_bytes": 436159
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-g-keruvannja-guzhovym-transportom.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/f633595c3bda2410cb089fac50356940e43e34fba76a9d6d697679a9624d134a.jpg",
+      "original_sha256": "f633595c3bda2410cb089fac50356940e43e34fba76a9d6d697679a9624d134a",
+      "sha256": "f633595c3bda2410cb089fac50356940e43e34fba76a9d6d697679a9624d134a",
+      "width": 1200,
+      "height": 481,
+      "bytes": 436159,
+      "served_bytes": 436159,
+      "review_note": "Заборона перегону тварин у темну пору та за недостатньої видимості; 7.7 ґ).",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-eed1824c3da4d9-n322",
+      "section": 7,
+      "point_code": "7.7 д)",
+      "locator": "n322",
+      "body_sha256": "6cea37866d818ae78992038383ba57e5685825628f016538f0a5f7317d268efa",
+      "title": "7.7 д) · перегін тварин через залізничний переїзд",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-d-keruvannja-guzhovym-transportom1.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_7_d",
+      "source_context": "paragraph_7_d",
+      "source_text": "д) переганяти тварин через залізничні колії і дороги з удосконаленим покриттям поза спеціально відведеними місцями.",
+      "local_text": "д) переганяти тварин через залізничні колії і дороги з удосконаленим покриттям поза спеціально відведеними місцями.",
+      "binding_candidates": [
+        "n322"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-d-keruvannja-guzhovym-transportom1.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/ba97fe67e4fc07072ffc15de6d044104b94522c1af32c78855f3d06e33b6c223.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-d-keruvannja-guzhovym-transportom1.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-d-keruvannja-guzhovym-transportom1.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/ba97fe67e4fc07072ffc15de6d044104b94522c1af32c78855f3d06e33b6c223.jpg",
+          "original_sha256": "ba97fe67e4fc07072ffc15de6d044104b94522c1af32c78855f3d06e33b6c223",
+          "local_path": "database/generated/theory-illustrations/assets/ba97fe67e4fc07072ffc15de6d044104b94522c1af32c78855f3d06e33b6c223.jpg",
+          "sha256": "ba97fe67e4fc07072ffc15de6d044104b94522c1af32c78855f3d06e33b6c223",
+          "width": 1200,
+          "height": 481,
+          "bytes": 762427,
+          "served_bytes": 762427
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-d-keruvannja-guzhovym-transportom1.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/ba97fe67e4fc07072ffc15de6d044104b94522c1af32c78855f3d06e33b6c223.jpg",
+      "original_sha256": "ba97fe67e4fc07072ffc15de6d044104b94522c1af32c78855f3d06e33b6c223",
+      "sha256": "ba97fe67e4fc07072ffc15de6d044104b94522c1af32c78855f3d06e33b6c223",
+      "width": 1200,
+      "height": 481,
+      "bytes": 762427,
+      "served_bytes": 762427,
+      "review_note": "Перегін через колії лише спеціально відведеним місцем; перетин поза переїздом перекреслений; 7.7 д).",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    },
+    {
+      "code": "gw-s7-a1751f3f11cfe0-n322",
+      "section": 7,
+      "point_code": "7.7 д)",
+      "locator": "n322",
+      "body_sha256": "6cea37866d818ae78992038383ba57e5685825628f016538f0a5f7317d268efa",
+      "title": "7.7 д) · перегін тварин через залізничний переїзд",
+      "source_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-d-keruvannja-guzhovym-transportom2.jpg",
+      "context_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7#paragraph_7_d",
+      "source_context": "paragraph_7_d",
+      "source_text": "д) переганяти тварин через залізничні колії і дороги з удосконаленим покриттям поза спеціально відведеними місцями.",
+      "local_text": "д) переганяти тварин через залізничні колії і дороги з удосконаленим покриттям поза спеціально відведеними місцями.",
+      "binding_candidates": [
+        "n322"
+      ],
+      "text_match": "exact_normalized",
+      "candidates": [
+        "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-d-keruvannja-guzhovym-transportom2.jpg"
+      ],
+      "status": "approved",
+      "copyright_holder": "monolith.in.ua · публікатор Green-Way",
+      "usage_permission": "Використання для degree-pdr-ai за дорученням користувача; погодження авторів через автошколу.",
+      "permission_url": null,
+      "local_path": "database/generated/theory-illustrations/assets/5d9d460bf99ddee2246d9dd0db5e2e42d763f3ffb6078246b5bb83dcead66c4e.jpg",
+      "downloads": [
+        {
+          "url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-d-keruvannja-guzhovym-transportom2.jpg",
+          "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-d-keruvannja-guzhovym-transportom2.jpg",
+          "original_path": "database/generated/theory-illustrations/assets/5d9d460bf99ddee2246d9dd0db5e2e42d763f3ffb6078246b5bb83dcead66c4e.jpg",
+          "original_sha256": "5d9d460bf99ddee2246d9dd0db5e2e42d763f3ffb6078246b5bb83dcead66c4e",
+          "local_path": "database/generated/theory-illustrations/assets/5d9d460bf99ddee2246d9dd0db5e2e42d763f3ffb6078246b5bb83dcead66c4e.jpg",
+          "sha256": "5d9d460bf99ddee2246d9dd0db5e2e42d763f3ffb6078246b5bb83dcead66c4e",
+          "width": 1200,
+          "height": 481,
+          "bytes": 690148,
+          "served_bytes": 690148
+        }
+      ],
+      "decoded": true,
+      "original_url": "https://green-way.com.ua/storage/app/media/books/pdd-ukr/razdel7/7-7-d-keruvannja-guzhovym-transportom2.jpg",
+      "original_path": "database/generated/theory-illustrations/assets/5d9d460bf99ddee2246d9dd0db5e2e42d763f3ffb6078246b5bb83dcead66c4e.jpg",
+      "original_sha256": "5d9d460bf99ddee2246d9dd0db5e2e42d763f3ffb6078246b5bb83dcead66c4e",
+      "sha256": "5d9d460bf99ddee2246d9dd0db5e2e42d763f3ffb6078246b5bb83dcead66c4e",
+      "width": 1200,
+      "height": 481,
+      "bytes": 690148,
+      "served_bytes": 690148,
+      "review_note": "Перегін через колії лише спеціально відведеним місцем; перетин поза переїздом перекреслений; 7.7 д).",
+      "reviewed_at": "2026-11-14T15:51:56.910143+00:00",
+      "permission_evidence": "docs/illustrations/sections-2-11-permission.md"
+    }
+  ],
+  "downloaded_at": "2026-11-14T15:51:24.449639+00:00"
+}

@@ -1,0 +1,8 @@
+Create an ORIGINAL scientific-educational road-rules diagram for a Ukrainian learning app. Never imitate a third-party composition. High-resolution square raster, ideally 1536 by 1536 or larger. Consistent clean 2.5D technical illustration: white #FFFFFF background, graphite asphalt, white Ukrainian road markings, muted sage vegetation, restrained red #D62839 callouts, teal secondary accents. Simplified realistic unbranded vehicles, soft shadows, generous margins. Educational geometry and legibility outrank decoration. Large correct Ukrainian sans-serif labels, clear arrow endpoints, no clutter; readable at 360px width with zoom. Annotation arrows are not painted road markings: visually separate them. No logos, watermark, advertising, web screenshots, pseudo-text, foreign-language words, invented traffic signs, legal thresholds, distances or priorities. Every listed label exactly once unless a brief explicitly requires repetition. No explanatory paragraph embedded in the raster.
+Asset: ch01-12. Title/subject: Перехрестя та виїзд із прилеглої території.
+View: Порівняння зверху.
+Scene: Окремо перетин доріг і виїзд з двору/паркінгу, який не призначений для наскрізного руху.
+Exact Ukrainian text to render: "Перехрестя", "Виїзд із прилеглої території".
+Arrows, labels and legend: Виноски на зони, а не стрілки першочергового проїзду.
+Normative accuracy constraints: Виїзд з прилеглої території не є перехрестям; не класифікувати лише за шириною або виглядом покриття.
+Do not add anything not required by this brief. Do not draw driving advice or imply permission beyond the concept. Keep all cars consistent with right-hand traffic. This is a draft subject to road-rules review, not a licensed official graphic.

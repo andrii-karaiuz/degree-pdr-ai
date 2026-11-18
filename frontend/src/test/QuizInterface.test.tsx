@@ -41,7 +41,7 @@ it('offers all three exit actions and prevents completion while a write is pendi
   expect(screen.getByRole('alert')).toHaveTextContent('Не вдалося зберегти'); fireEvent.click(screen.getByRole('button', { name: 'Результати' })); expect(props.onResults).toHaveBeenCalledOnce();
 });
 
-function session(answers: Record<number, AnswerResult>): Session { return { topic: { id: 7, code: '99', title: 'Synthetic', question_count: 10 }, questions, answers, index: 0, categories: ['B'], filter: 'all', runId: 'synthetic-run', size: 10, startedAt: 0, finished: true }; }
+function session(answers: Record<number, AnswerResult>): Session { return { topic: { id: 7, code: '99', title: 'Synthetic', question_count: 10 }, questions, answers, index: 0, categories: ['B'], filter: 'all', runId: 'synthetic-run', runType: 'standard', size: 10, startedAt: 0, finished: true }; }
 it('calculates success only from attempted questions and keeps skipped questions neutral', () => {
   render(<Results session={session({ 1: answer(1, true), 2: answer(2, false) })} starting={false} error="" onRestart={vi.fn()} onTopics={vi.fn()} onBack={vi.fn()} />);
   expect(document.querySelector('.result-ring strong')).toHaveTextContent('50%');

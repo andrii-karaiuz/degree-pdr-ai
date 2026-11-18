@@ -43,6 +43,7 @@ def apply_migrations(conn):
 
 
 def validate_bundle(bundle):
+    from answer_key_corrections import require_corrected_key
     if bundle.get('format') != 'degree-pdr-import/1' or bundle.get('global_errors'):
         raise ImportConflict('Invalid bundle or global validation errors')
     semantic = {k:v for k,v in bundle.items() if k not in {'bundle_sha256','input_bank','input_bank_sha256'}}
@@ -53,6 +54,7 @@ def validate_bundle(bundle):
         raise ImportConflict('Incomplete or duplicate record identities')
     for r in rows:
         q = r['payload']
+        require_corrected_key(q)
         if r['source_key'] != q['source_key'] or source_fingerprint(q) != r['source_fingerprint']:
             raise ImportConflict('Source fingerprint mismatch: '+r['source_key'])
         ready = q.get('status') == 'confirmed' and q['source_key'] not in FORCED_REVIEW and checks_ready(r['verification'])

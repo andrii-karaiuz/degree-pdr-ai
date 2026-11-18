@@ -1,0 +1,1730 @@
+[
+  {
+    "question_id": 1034,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 1125,
+    "evidence": {
+      "frame_sha256": "782b139922742fc5aec25655391e7141e0479c8d1da49bdd7793615f8f2350c3",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "7200aa10a8d3841d7ca2474d1c6979d803b9e2903a9d7d59e296c9903bb7073c",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        1095,
+        1125
+      ]
+    }
+  },
+  {
+    "question_id": 1382,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 1215,
+    "evidence": {
+      "frame_sha256": "0dbb41d76240d65d24d7021b4f0679e80102518d41c94b8e14d049e9e2f78a3d",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "3af0d490829bf57abb7501edea0b2bc953a08c24d6022a78adadd80e55fa2c1b",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        1185,
+        1215
+      ]
+    }
+  },
+  {
+    "question_id": 50,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 1335,
+    "evidence": {
+      "frame_sha256": "6f48b2a65190ccf1511d3a9aa312fb7a2ebd3fd72a419ed59cb5f7b71961bc87",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "50931a49583a30b672ff78b202cb1d3103ff474d18cff9d0436d3db9570b02a6",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        1305,
+        1335
+      ]
+    }
+  },
+  {
+    "question_id": 1109,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 1365,
+    "evidence": {
+      "frame_sha256": "c894cbb11cc1a223ace54f33911dff15a6b69849c8592b6dbc1a98d0d36ef425",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "07d1b5d4e1620dd8592a6cc58bd85c6eea506300a54a66032c4e70116aa9049e",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        1335,
+        1365
+      ]
+    }
+  },
+  {
+    "question_id": 331,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 1485,
+    "evidence": {
+      "frame_sha256": "c2a9a26cdc32d452eb0dbe565fc2dc5ca2d817e1563a84e0873e57af905d2a84",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "d1dbd19fdb06d6b636180a39422fa4311c7beb340405aed223fd5308b9bb1a16",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        1455,
+        1485
+      ]
+    }
+  },
+  {
+    "question_id": 585,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 1605,
+    "evidence": {
+      "frame_sha256": "30134014aae7aec2ad2df5faf1976938a22d39bdf733b9f4d5f5bb30eaef7f91",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "baec41dd889d6780689091333aba738f2f42feceb75e3d2c61a75c1f3b1d73b2",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        1575,
+        1605
+      ]
+    }
+  },
+  {
+    "question_id": 660,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 1995,
+    "evidence": {
+      "frame_sha256": "42c102336a0aa1328aed87e295235504544ba4da3a1a7dcedb966fac5abfdf7d",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "5c803d19bd2870836297dd60c1598bbc0fe475503e40c11a6e2383e3b198a183",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        1965,
+        1995
+      ]
+    }
+  },
+  {
+    "question_id": 682,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 2055,
+    "evidence": {
+      "frame_sha256": "6a3da3179c0a4184301f934b5092ee421da8b90773704afd0027ee027447be8d",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "17ad9998ccb4d0974bcab2e99cd8efb697b7c8a2c12f998c6d5fa7eafa9fd545",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        2025,
+        2055
+      ]
+    }
+  },
+  {
+    "question_id": 1386,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 2115,
+    "evidence": {
+      "frame_sha256": "b83eec5d4451179fe145d7060b9a7b9a0a0bb29c644b2a3794bd383e1089b6bd",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "d8d0a61bfb313160db858bb017fc990cc3157b246776920b284356b1dd28e58c",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        2085,
+        2115
+      ]
+    }
+  },
+  {
+    "question_id": 1338,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 2205,
+    "evidence": {
+      "frame_sha256": "53a19c95e53a35906a38da0541419298c4c1d4963b26ec0791d9ad5bc506f5b4",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "016b5c52e7604175a6cd05ce890362c6851de972384be1150b17460a6f1bfe4f",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        2175,
+        2205
+      ]
+    }
+  },
+  {
+    "question_id": 1390,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 2385,
+    "evidence": {
+      "frame_sha256": "34094340fbc8f2eb0ea24d3909dee2bc395b958353b82227a3dd4242aee2176e",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "878dd6e936da428492b4c15cca07287cf35375af1fa6d190657b336a1e4cb452",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        2355,
+        2385
+      ]
+    }
+  },
+  {
+    "question_id": 1630,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 2385,
+    "evidence": {
+      "frame_sha256": "fbc0351d4c98333fc5f070f2a355e85c7ee7bc921160290fedf0e14602a39363",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "60d1e9ba17246e78f81faaf6f4b0fadcccb103208045528ad5e62551114d8a80",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        2355,
+        2385
+      ]
+    }
+  },
+  {
+    "question_id": 26,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 2445,
+    "evidence": {
+      "frame_sha256": "719d8901ca7d73686b9e648e6f93913adf814a0db69ba2fdef90ab5d6654771d",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "d22226b19730d6bae232abfd0442e25121970879f5781b89f86366dfadb90bed",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        2415,
+        2445
+      ]
+    }
+  },
+  {
+    "question_id": 1702,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 2685,
+    "evidence": {
+      "frame_sha256": "0605ede3eac425aa7accf4c922a2c8fcd986bad68ae5371e4c67a02f6b64cb77",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "d1f79707177deaaaae3d4d396f052f14f0bc4bc2542356c46917c113eaa4b1b4",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        2655,
+        2685
+      ]
+    }
+  },
+  {
+    "question_id": 1160,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 2775,
+    "evidence": {
+      "frame_sha256": "15e21c93c96418826ce2c66735fe7c8130d147a70ca743bfc0357031bc0e3cdd",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "19a3f6d43067668e8df243961b6211f106cf1bf2243c17a7e4a66705fa8330ee",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        2745,
+        2775
+      ]
+    }
+  },
+  {
+    "question_id": 244,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 2865,
+    "evidence": {
+      "frame_sha256": "abbebc8085c7162af65eaf0dc097a64e070670982971d876909dabff01fdb7fe",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "4c2719e27713e3b4022e8a3c334977da57f6291525458b83d8dae1ed34d01a08",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        2835,
+        2865
+      ]
+    }
+  },
+  {
+    "question_id": 1694,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 2895,
+    "evidence": {
+      "frame_sha256": "d1abc9d1d8671efe2b49ebe36d52f423541fc026c7bfd7e29477426e72a648ab",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "9b33b28dd86fbebc3a68dd5b83ebf2e74b56af35bc3debc84f0f7681c2ec95c4",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        2865,
+        2895
+      ]
+    }
+  },
+  {
+    "question_id": 195,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 2985,
+    "evidence": {
+      "frame_sha256": "f7f0694e6022885eb8270c8b4e8a766e95af7281381146c5f3bd1b37e31cc896",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "71091f04853753b00ea4336c419dc9f8fde806cd36f74a2026829e3a62d221f7",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        2955,
+        2985
+      ]
+    }
+  },
+  {
+    "question_id": 250,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 3015,
+    "evidence": {
+      "frame_sha256": "14beeee7b7f58829cced316583ba40ecc43136b35c1f2f584efe8ff8dfd604e6",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "ab7a86b8dd640f4a1f4e910a67495bb49e838e7b81e2502bf7ffc667f0c59dcd",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        2985,
+        3015
+      ]
+    }
+  },
+  {
+    "question_id": 159,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 3045,
+    "evidence": {
+      "frame_sha256": "e8fcb3766b9865dce435002b80c3d9a30449992642e37fb3619deb11c3c951ec",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "03ad45d76aa80df2311c88167622671ee9e1807fced57191caa3216d4a8bc0e4",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        3015,
+        3045
+      ]
+    }
+  },
+  {
+    "question_id": 1111,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 3165,
+    "evidence": {
+      "frame_sha256": "8cc493671c7422782797842c72222a2885807adaa375e2103acc349435b4bcb4",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "df677aa2623ea551469cee260b62298c0f86e0069f5baa621ab2924bb58d7648",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        3135,
+        3165
+      ]
+    }
+  },
+  {
+    "question_id": 1640,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 3255,
+    "evidence": {
+      "frame_sha256": "35cdf36cce551fee3507ff293931c1c49158720fc4568b96f662056a6c68b924",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "2ec6050b0c6cda6eecbc2c43097bd7301d6324411b14b4cdd4455a89c171ea5f",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        3225,
+        3255
+      ]
+    }
+  },
+  {
+    "question_id": 1109,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 3315,
+    "evidence": {
+      "frame_sha256": "c5731eb20c3821bb6f13d6fe2a6a25598f1e9741e361e0d5e7181a817c49a30b",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "07d1b5d4e1620dd8592a6cc58bd85c6eea506300a54a66032c4e70116aa9049e",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        3285,
+        3315
+      ]
+    }
+  },
+  {
+    "question_id": 160,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 3345,
+    "evidence": {
+      "frame_sha256": "efd7db343b6b1d7f32f03550d6d554c51f8f602cab2b089d4094d89ad7c8be4c",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "349d8af802ac60b61cfb3d52f74dd311353e0b8e0875982c9abb6c42a8985515",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        3315,
+        3345
+      ]
+    }
+  },
+  {
+    "question_id": 357,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 375,
+    "evidence": {
+      "frame_sha256": "cca64aca9768ea28288808fde77a1848bb734247709dd4de8c3adb4aeb77f7a5",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "1a832a13b5541d64a277a81c28a0e00eb6ecaa33774e969bcb48d3d4238b954f",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        345,
+        375
+      ]
+    }
+  },
+  {
+    "question_id": 487,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 3495,
+    "evidence": {
+      "frame_sha256": "97dfb1615eed1586c1ee7955f03fa4f3d7662c43f371fca55b0c72c876d46360",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "36a0f0a47694dfb597e4e732d48a444c0f474db2ad3f3afc6197a5541a068852",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        3465,
+        3495
+      ]
+    }
+  },
+  {
+    "question_id": 23,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 3555,
+    "evidence": {
+      "frame_sha256": "9157a5b9a869c69f92f07a04213643ec1faa63298fc2fbe5b6df31cd484322c7",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "a2892b27fd8cac03495cbf5e30e3dc26554b86973a9782b5aea536a400ddc434",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        3525,
+        3555
+      ]
+    }
+  },
+  {
+    "question_id": 519,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 3615,
+    "evidence": {
+      "frame_sha256": "71a4fb09505bb3b98cbbf8e8fae1a9195916e1105511acf7ca348979d262d668",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "19d670b2744ac2df752cff1dc7dd6e933a9b859e6b1b4a9ef508b0b496e10c50",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        3585,
+        3615
+      ]
+    }
+  },
+  {
+    "question_id": 1134,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 3675,
+    "evidence": {
+      "frame_sha256": "31978990282f3f45893e793ac3769c331b95c233dd2f79e226abb30e98775c5f",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "c5f90ea8ef888d79a550d1c4ccc7d143c2ea9d707024d733f15218433ef019f4",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        3645,
+        3675
+      ]
+    }
+  },
+  {
+    "question_id": 1402,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 405,
+    "evidence": {
+      "frame_sha256": "5fdb9be1b069fca29551fedfbae183de6683390d41f963b1513c8a4c24d98b42",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "d06dc1632b0af0cb2270d4ab88b076d77856d1f6ff538d5258b51b11c44bb9fd",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        375,
+        405
+      ]
+    }
+  },
+  {
+    "question_id": 1657,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 3855,
+    "evidence": {
+      "frame_sha256": "78003105cd90d813b0d1c26fa9099a751fadc45e2c1d3078414a5831a41bea0a",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "e474ce19c4f0642c29c756717dd49f0df7ff6213538ee8000e3e926aaa926f9b",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        3825,
+        3855
+      ]
+    }
+  },
+  {
+    "question_id": 144,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 3855,
+    "evidence": {
+      "frame_sha256": "eb4531e7287953fa963e0df5aa12b504ecc945e08bfe2d688c60c7fb53685ccc",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "403b73eeccd6659459f47542143bef0ae638931cf5ec54048fb2271d804dd095",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        3825,
+        3855
+      ]
+    }
+  },
+  {
+    "question_id": 682,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 3915,
+    "evidence": {
+      "frame_sha256": "4d20a2e64ebc6ca0151618d9edebbd4edc51b610578930df96b9130e1177db4c",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "17ad9998ccb4d0974bcab2e99cd8efb697b7c8a2c12f998c6d5fa7eafa9fd545",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        3885,
+        3915
+      ]
+    }
+  },
+  {
+    "question_id": 962,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 4035,
+    "evidence": {
+      "frame_sha256": "be92fb217455294a51d0838d4f20978d12fd6861519b4c97d2350b4a25c7e062",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "5705248c4b74f29f186330c1b6725062a059ec47acc1c334a0ee617f7983f9a3",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4005,
+        4035
+      ]
+    }
+  },
+  {
+    "question_id": 977,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 435,
+    "evidence": {
+      "frame_sha256": "666b0b88a52e4f8a5ccb09295e50751038acf8e038a2e599c920fe2f2eceb9d5",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "78ff17574357933673fbc2a23c889a0caf9c0d830a43a7954f19725fc7897f8e",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        405,
+        435
+      ]
+    }
+  },
+  {
+    "question_id": 1663,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 435,
+    "evidence": {
+      "frame_sha256": "e10975103b0e0330f89191ffa99475af67132d4e18e80a3a3a083a8de00bc4d7",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "080b47a3668c33ace55112c9b6693a98ce5ca3a87a775d21a0d7e8f57e52cd1d",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        405,
+        435
+      ]
+    }
+  },
+  {
+    "question_id": 1668,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 4095,
+    "evidence": {
+      "frame_sha256": "4f11ee91cfea53189a1fec5174da52b7d7259b9bfc053476994d652815a47581",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "367f5aeff064a4cf97c3d7adf21583e1da515f4c1d361d3664f028bbf2de1a1d",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4065,
+        4095
+      ]
+    }
+  },
+  {
+    "question_id": 1438,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 4095,
+    "evidence": {
+      "frame_sha256": "accb5cdffa5070e79aa3ee2d1f0179eaf0a94a78d0dcfd86a30960ac8f2d4d8f",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "97c6c5e6eec0564bd98aa570d2e76cfd54a8f8a1f7e23587ae9b6b8dbb234443",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4065,
+        4095
+      ]
+    }
+  },
+  {
+    "question_id": 54,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 4125,
+    "evidence": {
+      "frame_sha256": "a2647555ab9008d5c9e1bcae3af48b7f85edfdd18e852b1cfb32008ea33bb88e",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "1fb16afec366950508da009e92e013c845b6f9872a28b508713672f38d38495c",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4095,
+        4125
+      ]
+    }
+  },
+  {
+    "question_id": 1134,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 4155,
+    "evidence": {
+      "frame_sha256": "e8b651705daf3034e00d20569d653aa47c60b72aaec4bd9790fe2729e18c1670",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "c5f90ea8ef888d79a550d1c4ccc7d143c2ea9d707024d733f15218433ef019f4",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4125,
+        4155
+      ]
+    }
+  },
+  {
+    "question_id": 44,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 4215,
+    "evidence": {
+      "frame_sha256": "88d3b5a24b5d0fd35caff5efd18e41ee2229a709c194174413dab3109513d5ec",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "bf8c2921d0e527e22737f26a5bcfd53ed0d061cdca6248b0090d53ebe7fb4ec7",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4185,
+        4215
+      ]
+    }
+  },
+  {
+    "question_id": 1360,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 4305,
+    "evidence": {
+      "frame_sha256": "5245121ab9c148f0ac30ddfd57951806b7a8871b78a9ac8255cb8013f73996dd",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "bfe1c03c86bebd9ac148674f8b91627030b51b1f8dbcd3074dc0aa794e796a97",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4275,
+        4305
+      ]
+    }
+  },
+  {
+    "question_id": 987,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 4305,
+    "evidence": {
+      "frame_sha256": "5b871a0714efbd8efd4d5b3bd341d44c8094ca58ebb498fb6594ecf68eac19aa",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "2c7d8bfedcbad0a7fda38aecbdf8aa8753d533688bbc5cd539f4af3dfc83b457",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4275,
+        4305
+      ]
+    }
+  },
+  {
+    "question_id": 1338,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 4365,
+    "evidence": {
+      "frame_sha256": "721aeb775c9c224aa9b3b55d827d0c968b862fcb919280f28a7f3ce96173555f",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "016b5c52e7604175a6cd05ce890362c6851de972384be1150b17460a6f1bfe4f",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4335,
+        4365
+      ]
+    }
+  },
+  {
+    "question_id": 1484,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 4575,
+    "evidence": {
+      "frame_sha256": "771c4fa794e6fe4721dc019db3e88b83c308b4940db980620f943ec652ebf9b5",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "e2b515d4389a1896f6dc07825b0c726a74dc2b2fd087b7843dff9baf72ed8cee",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4545,
+        4575
+      ]
+    }
+  },
+  {
+    "question_id": 58,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 4605,
+    "evidence": {
+      "frame_sha256": "fbc4cb2b44fbda03324e38279d6a0698114ba4773b8ee0c038497a0eb7be2786",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "1e61071f00abdd0f869d688bc035e5d6655e7991e102560d49e7c6a4924c5d49",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4575,
+        4605
+      ]
+    }
+  },
+  {
+    "question_id": 160,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 4695,
+    "evidence": {
+      "frame_sha256": "52ae3a3f05d32204764129dd801c95a86ad9b6ed1a91925676387ec80da86b9c",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "349d8af802ac60b61cfb3d52f74dd311353e0b8e0875982c9abb6c42a8985515",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4665,
+        4695
+      ]
+    }
+  },
+  {
+    "question_id": 487,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 4725,
+    "evidence": {
+      "frame_sha256": "f316d455a3466a52ee61fbb79fc6e9b46a84b5f5a6b5db33a6993cc899ada7e9",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "36a0f0a47694dfb597e4e732d48a444c0f474db2ad3f3afc6197a5541a068852",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4695,
+        4725
+      ]
+    }
+  },
+  {
+    "question_id": 21,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 4785,
+    "evidence": {
+      "frame_sha256": "5288da7fc18b2288c3a4487578b359bbd875e77725783f52db80535fc5d03cc3",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "48d216633fb41d9f9702eb2582fc8a87e2319a999bb27a27038e54e707f48d99",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4755,
+        4785
+      ]
+    }
+  },
+  {
+    "question_id": 424,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 4875,
+    "evidence": {
+      "frame_sha256": "93b39dc8af982dd4eeaaf8a0c430d656ca12041f982134226ae998e7d304a35e",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "13ee90970c580d2d1440bd1deb6b9923bfb3ac8f7719b5f69c892d303f2a5e14",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4845,
+        4875
+      ]
+    }
+  },
+  {
+    "question_id": 145,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 4935,
+    "evidence": {
+      "frame_sha256": "08aa8e3816f763fcb17a8d64ce00b458b365b99be4c2a53acb46ed52e0427b9f",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "b3a80f3edc6cf65a7cc1f5cf6abdf764f9f6202c970399355a74300926866a2d",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        4905,
+        4935
+      ]
+    }
+  },
+  {
+    "question_id": 886,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 525,
+    "evidence": {
+      "frame_sha256": "6b27ee755cd3df983fd8b7df3f95d1982de3334e28a31594da482c7669b2d0de",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "8091d11a561696757856207d8ceb20a6f3aa323babbb34c05510d58c1ae42f62",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        495,
+        525
+      ]
+    }
+  },
+  {
+    "question_id": 1157,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 5085,
+    "evidence": {
+      "frame_sha256": "8c1ff248c30015236956acfb86062777018b195718b23dcac3eb457d47910f81",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "2c7af349824ca3ae9a0d90178741b218ff8dc784c8ee2831dc071af1c49b5eec",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        5055,
+        5085
+      ]
+    }
+  },
+  {
+    "question_id": 68,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 5145,
+    "evidence": {
+      "frame_sha256": "f5980bc78578de8adbfc8ea578bbebb1e03c7d7d3aa503c23bed66e51b9f14c7",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "d428ec467ede91727536fe7761f431230a44b6266bfad55225de47e98d83be12",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        5115,
+        5145
+      ]
+    }
+  },
+  {
+    "question_id": 357,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 5205,
+    "evidence": {
+      "frame_sha256": "2a84358dd2f2ec286c3f8a0f66f8bd9322bde42d06397b46c56bc2e4d296f631",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "1a832a13b5541d64a277a81c28a0e00eb6ecaa33774e969bcb48d3d4238b954f",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        5175,
+        5205
+      ]
+    }
+  },
+  {
+    "question_id": 354,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 5235,
+    "evidence": {
+      "frame_sha256": "e6eb7a4cfc593d66f564bad7fbb309a39814e2478693415fa9146efd652135b6",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "bb46cc2570e2ad971996a06dc2e9a3924c92a2a762b087317c965c1f55fc43db",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        5205,
+        5235
+      ]
+    }
+  },
+  {
+    "question_id": 142,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 5265,
+    "evidence": {
+      "frame_sha256": "951233d8ba39c7bbd462b78f96586d26b850f9519552838a8be9e8e363972906",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "60bed16dd8b70798e74965470398e33af2326aec65c9cbed7226897a302bf359",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        5235,
+        5265
+      ]
+    }
+  },
+  {
+    "question_id": 50,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 5325,
+    "evidence": {
+      "frame_sha256": "518df9269ea04266e4edd51ef0dcc37a95f4d72c3a3d758b34234a7a91235903",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "50931a49583a30b672ff78b202cb1d3103ff474d18cff9d0436d3db9570b02a6",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        5295,
+        5325
+      ]
+    }
+  },
+  {
+    "question_id": 1140,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 5565,
+    "evidence": {
+      "frame_sha256": "c4013c49a288d16bc5fb813b66140fb8e39fc354f7bbb12f48cb930106e19ab8",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "7af9da7b9e39d19c2d3e141f1426c4976dcef792f7964863d0a5159b7f2890e4",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        5535,
+        5565
+      ]
+    }
+  },
+  {
+    "question_id": 144,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 5775,
+    "evidence": {
+      "frame_sha256": "30d6e21eafa0b6fe05aab4b89f09c8908493b2c8a7903da90d428726a30a3314",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "403b73eeccd6659459f47542143bef0ae638931cf5ec54048fb2271d804dd095",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        5745,
+        5775
+      ]
+    }
+  },
+  {
+    "question_id": 1179,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 6045,
+    "evidence": {
+      "frame_sha256": "ae45129fa73d23aeef7710f9d12ab805d170c5f53e6d94ec7a6b8450fd138d31",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "fc2c598f78782e534505b97643523916b4e9cce5bf4cb02077c05aa51d544534",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        6015,
+        6045
+      ]
+    }
+  },
+  {
+    "question_id": 1690,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 645,
+    "evidence": {
+      "frame_sha256": "88b29a1ba7c5d5140fcffd6784425755179e4157b425611e5410d3d348141cb8",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "6fcbf1bceb2d5dde7803c83255dad789f561ecb855c858c9b05f6ff24dffb8f0",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        615,
+        645
+      ]
+    }
+  },
+  {
+    "question_id": 145,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 6225,
+    "evidence": {
+      "frame_sha256": "43daf8c1784364c2aad1dd10917cb7c0c93816cfd9b708981fc8982936ac7e21",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "b3a80f3edc6cf65a7cc1f5cf6abdf764f9f6202c970399355a74300926866a2d",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        6195,
+        6225
+      ]
+    }
+  },
+  {
+    "question_id": 992,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 6345,
+    "evidence": {
+      "frame_sha256": "44b7ef3c0dfa0a89d1697f0a45fb3ba01366d6e9732f783235fe4d3622dbd47e",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "6a0e595f7dbd10e6a4761585d27cc9a5e474717ff3bcdcc8f113c854c5d9e150",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        6315,
+        6345
+      ]
+    }
+  },
+  {
+    "question_id": 68,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 6405,
+    "evidence": {
+      "frame_sha256": "83161322ca485712ead1d89386321a28ccba6320289674761974f99e33e0e19e",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "d428ec467ede91727536fe7761f431230a44b6266bfad55225de47e98d83be12",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        6375,
+        6405
+      ]
+    }
+  },
+  {
+    "question_id": 1376,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 6465,
+    "evidence": {
+      "frame_sha256": "037710f21458c29947dcc8c91b369035a6d9ff31a2c0600d2498ea1330560a81",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "d25159367ee22d33a9fddfd966e288a7221b486a9f01d17450a196215342feb7",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        6435,
+        6465
+      ]
+    }
+  },
+  {
+    "question_id": 1483,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 6615,
+    "evidence": {
+      "frame_sha256": "fec03e739a0cd1e00c1b6388643404d53a767296cab7577a6a74a660daf9d5c8",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "d05a88022e4e35bc35a58bab3bcc3710b69a894aa64072213d240a8e442cf446",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        6585,
+        6615
+      ]
+    }
+  },
+  {
+    "question_id": 520,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 6705,
+    "evidence": {
+      "frame_sha256": "8edb7299afb621286cc6d062f9f656417087447620880a08219a7e8ab7b3a9a4",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "8aa6ada6db311da6b851c4ef84e523535da7df23a7b7a390a8f7a8c13e013e5e",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        6675,
+        6705
+      ]
+    }
+  },
+  {
+    "question_id": 1694,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 6765,
+    "evidence": {
+      "frame_sha256": "9f2559f4cc7a9f10ef6b9a9653a193696fd9eddc2490b370b9e0b3239bdf16c6",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "9b33b28dd86fbebc3a68dd5b83ebf2e74b56af35bc3debc84f0f7681c2ec95c4",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        6735,
+        6765
+      ]
+    }
+  },
+  {
+    "question_id": 64,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 6915,
+    "evidence": {
+      "frame_sha256": "8d18d5d5703119ac19e0d99e8ab37020881cdce95307d0dfa706fd500b7bbb03",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "6e0f95beaf2361c2b3d3373a9e2271a7f105816e91a9ca0c035408bbb6d9d249",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        6885,
+        6915
+      ]
+    }
+  },
+  {
+    "question_id": 1004,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 6945,
+    "evidence": {
+      "frame_sha256": "1e6189f83c919de4a086588f882348b1a1d37cafa54ea3469cea304d1db70a8c",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "fc15ae1fa9325b5426ac1aeb5a95ba9805f602dfb07552cfd2a96bac5fbe1c29",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        6915,
+        6945
+      ]
+    }
+  },
+  {
+    "question_id": 988,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7005,
+    "evidence": {
+      "frame_sha256": "d9d8ce66a8ad8d699ca5f787d55aa10bedfb64b180e8a6b7fb35da02dcd015a1",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "8efff08360860e187a1ac950a241167ff251699117a650cfd7bbf7a44beb1f06",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        6975,
+        7005
+      ]
+    }
+  },
+  {
+    "question_id": 1630,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7065,
+    "evidence": {
+      "frame_sha256": "1cac964591f53621c3010e43d54ce194cb644175daf40358c4a11c20ad606d6c",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "60d1e9ba17246e78f81faaf6f4b0fadcccb103208045528ad5e62551114d8a80",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7035,
+        7065
+      ]
+    }
+  },
+  {
+    "question_id": 331,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7095,
+    "evidence": {
+      "frame_sha256": "baa95c8d0178816510f5ed3a81856300c43fc572baa2837454ea8b53bb7a677a",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "d1dbd19fdb06d6b636180a39422fa4311c7beb340405aed223fd5308b9bb1a16",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7065,
+        7095
+      ]
+    }
+  },
+  {
+    "question_id": 991,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7215,
+    "evidence": {
+      "frame_sha256": "142899e9ee539ba17d8b6929e99fe74e589d0306e815f180bb1a67caa02372e1",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "547af7667b92f03e626c2f36276aa2afe9a81c1ab5b4eb7d153c1e4cc5451109",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7185,
+        7215
+      ]
+    }
+  },
+  {
+    "question_id": 222,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7485,
+    "evidence": {
+      "frame_sha256": "17fe5e0f6adb04df052283653f59a6e03dc7c5e3c2b85ebe456b42550c372446",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "2876c895d79cedef89dd5f731bda6bb0fc879ec7ff4f1652f2abff5520ccb2d3",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7455,
+        7485
+      ]
+    }
+  },
+  {
+    "question_id": 152,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7515,
+    "evidence": {
+      "frame_sha256": "af6e3277c251200a0ce5a73017c7c7522b7d95ac56cd6afe57712865737ae329",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "c098fed95ef159b99dfa08f4f325b3b2c7c1806c0aece613d5ea9dd3fecd42f7",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7485,
+        7515
+      ]
+    }
+  },
+  {
+    "question_id": 1405,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7545,
+    "evidence": {
+      "frame_sha256": "d1f6a5e9ea5b57e6e1bb060761e4c643fa98c4eb67d61011d98734d0c34e4794",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "ce1393c1766a2d3c97b9b50ea5542adbf72091a73ae590cbc324ebe261b8cca3",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7515,
+        7545
+      ]
+    }
+  },
+  {
+    "question_id": 1449,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7575,
+    "evidence": {
+      "frame_sha256": "67ffae7f1df989e58ac453cf7cf2d4a38db43db235a71c5f9db8501e18f618a0",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "d8e1d103c40f7bde9beac884e6998b05e4d14fcb50e556e615b2d7b5383f7552",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7545,
+        7575
+      ]
+    }
+  },
+  {
+    "question_id": 356,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7605,
+    "evidence": {
+      "frame_sha256": "f32a434e7d5ddbc255fab494331db1d9e1ecf6868ffe86461dd12d8e836c34d6",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "a6903d2fbcfc5feabcfc2fcbcf2503ebcf0f474437c84233668751635d06412c",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7575,
+        7605
+      ]
+    }
+  },
+  {
+    "question_id": 445,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7635,
+    "evidence": {
+      "frame_sha256": "84e4038c80037489ccb72afd4a54f0033c4effd26b50a08b59929e773329ead1",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "d5dd4acd3a7406b7c52096c105f3b9de2cfce46fe17db8025022518a714edef9",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7605,
+        7635
+      ]
+    }
+  },
+  {
+    "question_id": 589,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7665,
+    "evidence": {
+      "frame_sha256": "9864f64e2196ebe573988e61e3f96c541f7ec4f2a9d3d2f0def06be61e6ff768",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "df4f1d0eb99678e9dbb6d2ea02af4fd35348e04ce6359706fb00da9cf0a49789",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7635,
+        7665
+      ]
+    }
+  },
+  {
+    "question_id": 661,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7725,
+    "evidence": {
+      "frame_sha256": "c69fc17abc56cd0130c026c3f1b86c5ef99b79dfa6101d81e46d4079baf0cff6",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "1a8bfbcbdf6832106d15b6f621de966f09f234c629b653146eff035825d76089",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7695,
+        7725
+      ]
+    }
+  },
+  {
+    "question_id": 258,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7785,
+    "evidence": {
+      "frame_sha256": "9f051842c9325becc1cd4749e207f1ab791a048748ab9b25687096c4c6d45624",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "5b9a3cd065c398d7864c7190f9196c219c4fb7a8b24a1d3ce36788a5e74314d7",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7755,
+        7785
+      ]
+    }
+  },
+  {
+    "question_id": 926,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7875,
+    "evidence": {
+      "frame_sha256": "c111353f45932a8804aaa5178e68164581a1fe793a2333e19db64a895189e426",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "fe99096def19e73a1220e6092854fd7b4f188820db44cc5b105bb72b3594dfc5",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7845,
+        7875
+      ]
+    }
+  },
+  {
+    "question_id": 953,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7905,
+    "evidence": {
+      "frame_sha256": "d27f89bff2b29f46a59dbd8a2263109542d62a90dc50c1164cf72ef7635a98cf",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "b0f3736513665b82fc78fc323ac4eb2cd381c9aa37fd4d828ebe6ffa461e2b4b",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7875,
+        7905
+      ]
+    }
+  },
+  {
+    "question_id": 1664,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7965,
+    "evidence": {
+      "frame_sha256": "1a59dfb90490a076cc3e6133d93a120ac49a528fedc66d3448fc5b4dedcbeb1f",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "b1c59fee165bda845be8a6d1b59beec04849897f339d1d4b77d98f2c9a7e77a3",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7935,
+        7965
+      ]
+    }
+  },
+  {
+    "question_id": 520,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 825,
+    "evidence": {
+      "frame_sha256": "2cc15e8d66e4a2f7fe2504464fc2a5b1524ee24a6aba161ef526dfe0a0ec49a8",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "8aa6ada6db311da6b851c4ef84e523535da7df23a7b7a390a8f7a8c13e013e5e",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        795,
+        825
+      ]
+    }
+  },
+  {
+    "question_id": 1716,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 7995,
+    "evidence": {
+      "frame_sha256": "7828deef1b085ca864146ce6c58fe32e0cc4ed66d6ff207baeb7f24fd684134f",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "4790f367e691749032f52f2a1350e99d52f2ebea7c9c6a83d35c04067f92a46a",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7965,
+        7995
+      ]
+    }
+  },
+  {
+    "question_id": 1327,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 8025,
+    "evidence": {
+      "frame_sha256": "7ca7b9c9f9c6a4056f8d790df093d6e5541c374e7efd3496905bda1653253668",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "b7382b21f1c3901014f13c56348339c0ecef104ee1678d6a78fca9901cff9e8d",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        7995,
+        8025
+      ]
+    }
+  },
+  {
+    "question_id": 1709,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 8085,
+    "evidence": {
+      "frame_sha256": "37d164bb6158d214628b63be9034e84c42b6e87e4d2d065541e0697f2cb078c0",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "66c33a221878c7fa340c84b186db025e44d4a978baced8fd2c9223b585b6441a",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        8055,
+        8085
+      ]
+    }
+  },
+  {
+    "question_id": 92,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 8115,
+    "evidence": {
+      "frame_sha256": "77a7488a4b89da2d3444b786e775ebaf055df215dbc93a7d95bf8d1045e77df4",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "c41b251b3c606207ef9b2626a48df408fea88a8efb11ee989bb61e469d73e60f",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        8085,
+        8115
+      ]
+    }
+  },
+  {
+    "question_id": 1047,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 8145,
+    "evidence": {
+      "frame_sha256": "951a02d093adc4db88286dd7ff0681f37de1cb4309978994abc276232510e375",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "70d2e2e399a459a242136c56ecd6ace02c33cf5fedc77d734befff4fb98203ad",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        8115,
+        8145
+      ]
+    }
+  },
+  {
+    "question_id": 1577,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 8205,
+    "evidence": {
+      "frame_sha256": "b4440a005368fc42fa6bdb42c186b6d0d03e93415d6c9f880388c26c7e35b59e",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "bf77f7de9b483816b8776bc12cde09eecad6f2dd5afb6f86dbc0a477278c58e9",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        8175,
+        8205
+      ]
+    }
+  },
+  {
+    "question_id": 1110,
+    "youtube_id": "ALSfH0pr2dI",
+    "video_title": "Вирішуємо тести ПДР 2025. 100 найпоширеніших помилок.",
+    "start_seconds": 975,
+    "evidence": {
+      "frame_sha256": "57460096d5310c5d473524210e40b4ef6a33b15df9dba611a4afed283de99563",
+      "video_sha256": "3cecbf265e1a8b7e1111b2184c7004635232fe3a6b0bae34f82e71ad44748fe3",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "1a96dd3a8a29f4ab828cbf8b4400a393fb8939cf23aa75ec57361d45cbbe797f",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        945,
+        975
+      ]
+    }
+  },
+  {
+    "question_id": 1110,
+    "youtube_id": "-CiGBr0obCI",
+    "video_title": "Вирішуємо тести ПДР 2025. Найрозповсюдженіші помилки.",
+    "start_seconds": 1005,
+    "evidence": {
+      "frame_sha256": "d15a888f2d718b71896555312028f0df73fbc7902587b52818139ed4cbaa46e9",
+      "video_sha256": "49b87538b9129c5d500a74988e1707c09be663a5c35e0e5b156a4eda4fb4726a",
+      "timestamp_kind": "verified_visible_frame",
+      "question_sha256": "1a96dd3a8a29f4ab828cbf8b4400a393fb8939cf23aa75ec57361d45cbbe797f",
+      "mapping_reviewed": true,
+      "explanation_endorsed": false,
+      "first_appearance_bracket": [
+        975,
+        1005
+      ]
+    }
+  }
+]

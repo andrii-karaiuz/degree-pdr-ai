@@ -48,7 +48,7 @@ def run():
         assert abs(logo_size['w']/logo_size['h'] - logo_size['cw']/logo_size['ch']) < .001
         page.screenshot(path=str(out / 'splash-mobile.png'))
         # Real topic data is present while the splash still overlays the page.
-        expect(page.locator('.feature-count')).to_contain_text('41 тема')
+        expect(page.locator('.feature-count')).to_contain_text('48 тем')
         expect(page.locator('.splash-screen')).to_have_count(1)
         expect(page.locator('.splash-screen')).to_have_count(0)
         expect(page.locator('.app-shell')).not_to_have_attribute('inert', '')
@@ -60,9 +60,9 @@ def run():
         for width in [320, 390, 768, 1440]:
             page.set_viewport_size({'width': width, 'height': 844})
             page.evaluate('scrollTo(0,0)')
-            expect(page.locator('.format-row')).to_have_count(7)
+            expect(page.locator('.format-row')).to_have_count(8)
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
-            assert page.locator('.app-header').evaluate('(e)=>getComputedStyle(e).backgroundColor') == 'rgb(214, 40, 57)'
+            assert page.locator('.app-header').evaluate('(e)=>getComputedStyle(e).backgroundColor') == 'rgb(255, 255, 255)'
             for tab in ['Тести', 'Теорія', 'Іспит', 'Параметри']:
                 button = page.get_by_role('navigation').get_by_role('button', name=tab, exact=True)
                 button.click(); expect(button).to_have_attribute('aria-current', 'page')
