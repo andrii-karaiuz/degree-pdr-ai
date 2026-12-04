@@ -19,11 +19,11 @@ def ready(settings):
 
 COPY={
     'verify':('Підтвердження електронної пошти',
-        'Відкрийте сторінку й підтвердьте, що ця електронна адреса належить вам.',
+        'Відкрийте посилання, щоб підтвердити адресу. Якщо ви реєструєтеся, використайте той самий браузер.',
         'Підтвердити електронну пошту','Посилання діє 24 години. Якщо ви не надсилали запит, проігноруйте цей лист.'),
     'welcome':('Вітаємо у Тестах ПДР України!',
-        'Електронну пошту підтверджено. Увійдіть, щоб почати тренування та зберігати прогрес.',
-        'Перейти до входу','Якщо ви не підтверджували адресу, перевірте безпеку своєї поштової скриньки.'),
+        'Реєстрацію завершено. Проходьте тести за темами, готуйтеся до іспиту й зберігайте прогрес.',
+        'Розпочати навчання','Якщо ви не підтверджували адресу, перевірте безпеку своєї поштової скриньки.'),
     'recover':('Відновлення пароля',
         'Відкрийте сторінку та встановіть новий пароль для свого акаунта.',
         'Встановити новий пароль','Посилання діє 30 хвилин. Якщо ви не надсилали запит, проігноруйте цей лист.'),
@@ -33,24 +33,31 @@ COPY={
 }
 
 
-def render(origin, kind, token=None, *, pilot=False):
+def render(origin, kind, token=None, *, pilot=False, requested_at=None):
     subject,body,action,footer=COPY[kind]
     path={'verify':'email-confirm','recover':'email-reset'}.get(kind)
+    title=subject
+    stamp=''
     if path:
-        target=origin+('/?email-pilot=1' if pilot else '/')+'#'+path+'/'+token
+        target=origin+('/?email-pilot=1' if pilot else '/?email-link=1')+'#'+path+'/'+token
+        if requested_at:
+            stamp=requested_at.strftime('%d.%m.%Y, %H:%M UTC')
+            subject=f'{subject} · {stamp}'
     else:
-        target=origin+'/?auth=password'+('&email-pilot=1' if pilot else '')
+        target=origin+('/' if kind=='welcome' else '/?auth=password'+('&email-pilot=1' if pilot else ''))
     logo=escape(origin+'/brand/app-192.png',quote=True)
     safe_target=escape(target,quote=True)
-    return {'subject':subject,'text':f'{subject}\n\n{body}\n\n{action}: {target}\n\n{footer}\n\nТести ПДР України',
+    request_detail=f'Час запиту: {stamp}' if stamp else ''
+    return {'subject':subject,'text':'\n\n'.join(filter(None,(title,f'{action}: {target}',body,request_detail,footer,'Тести ПДР України'))),
         'html':f'''<!doctype html><html lang="uk"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <body style="margin:0;background:#f6f4f3;color:#232027;font-family:Arial,sans-serif">
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr><td align="center" style="padding:24px 12px">
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:560px;background:#fff;border-radius:16px">
-<tr><td style="padding:28px"><img src="{logo}" alt="" width="44" height="44" style="vertical-align:middle;margin-right:10px"><strong>Тести ПДР України</strong>
-<h1 style="font-size:25px;line-height:1.25;margin:26px 0 14px">{subject}</h1>
+<tr><td style="padding:20px"><img src="{logo}" alt="" width="36" height="36" style="vertical-align:middle;margin-right:8px"><strong>Тести ПДР України</strong>
+<h1 style="font-size:21px;line-height:1.25;margin:16px 0 12px">{title}</h1>
+<p style="margin:12px 0"><a style="background:#a62038;color:#fff;font-weight:bold;padding:13px 18px;border-radius:8px;text-decoration:none;display:inline-block" href="{safe_target}">{action}</a></p>
 <p style="font-size:16px;line-height:1.55">{body}</p>
-<p style="margin:24px 0"><a style="background:#a62038;color:#fff;font-weight:bold;padding:13px 18px;border-radius:8px;text-decoration:none;display:inline-block" href="{safe_target}">{action}</a></p>
+{f'<p style="font-size:13px;color:#58515b">{request_detail}</p>' if request_detail else ''}
 <p style="font-size:14px;line-height:1.5;color:#58515b">{footer}</p>
 <p style="font-size:13px;color:#58515b">pdr.karaiuz.app</p></td></tr></table></td></tr></table></body></html>'''}
 
@@ -78,7 +85,8 @@ def reserve_mail(conn, settings):
 
 
 def send(settings, address, kind, identifier, token=None):
-    content=render(settings.public_base_url.rstrip('/'),kind,token,pilot=settings.email_auth_mode=='pilot')
+    content=render(settings.public_base_url.rstrip('/'),kind,token,pilot=settings.email_auth_mode=='pilot',
+                   requested_at=datetime.now(timezone.utc))
     send_message(settings,address,kind,identifier,content)
 
 

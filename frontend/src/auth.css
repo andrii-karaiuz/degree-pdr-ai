@@ -100,6 +100,12 @@
 .auth-error{color:#96263c}
 .auth-form .account-fields>p,.auth-form .account-fields small{font-size:.875rem;line-height:1.45;margin:0}
 .auth-field-error{color:#96263c}
+.auth-success-toast{
+  position:fixed;z-index:100;inset-block-start:calc(env(safe-area-inset-top) + 12px);inset-inline:12px;
+  width:max-content;max-width:calc(100% - 24px);margin-inline:auto;padding:10px 16px;
+  border:1px solid var(--border,#dfdedf);border-radius:10px;background:var(--surface,#fff);color:var(--text,#232027);
+  font-size:.875rem;line-height:1.45;
+}
 .registration-school-code{display:grid;gap:10px;min-width:0;padding:14px;border:1px solid var(--border);border-radius:12px;background:var(--app-surface,#fff)}
 .registration-school-code h3{display:flex;align-items:center;gap:8px;margin:0;font-size:.9rem;line-height:1.4}
 .registration-school-code h3 svg{flex:none;color:var(--muted)}

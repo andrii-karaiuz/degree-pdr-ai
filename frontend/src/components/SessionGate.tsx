@@ -15,13 +15,7 @@ import { ArrowLeft } from 'lucide-react';
 import { recordTime, unlockManaged } from '../offline/service';
 import type { Unlocked } from '../offline/service';
 import { EmailAuthLink, emailLinkFromHash } from './EmailAuthLink';
-
-function AuthWordmark(){
-  return <div className="auth-wordmark">
-    <img src="/brand/steering-wheel.svg" alt="" width="52" height="52"/>
-    <span className="auth-wordmark-text"><span>КОРПОРАЦІЯ</span><span>АВТОШКІЛ</span></span>
-  </div>;
-}
+import { AuthWordmark } from './AuthWordmark';
 
 function StudyWebGate(){
   const [error,setError]=useState(false);
@@ -35,8 +29,36 @@ function StudyWebGate(){
 }
 
 export function SessionGate(){
-  const [emailLink]=useState(()=>emailLinkFromHash(location.hash));
-  return emailLink?<EmailAuthLink {...emailLink}/>:<SessionApp/>;
+  const [emailLink,setEmailLink]=useState(()=>emailLinkFromHash(location.hash));
+  const [notice,setNotice]=useState('');
+  useEffect(()=>{
+    const navigate=()=>{
+      const link=emailLinkFromHash(location.hash);
+      if(link)setEmailLink(link);
+    };
+    window.addEventListener('hashchange',navigate);
+    return ()=>window.removeEventListener('hashchange',navigate);
+  },[]);
+  useEffect(()=>{
+    const verified=()=>setNotice('Електронну пошту підтверджено');
+    window.addEventListener('pdr-email-verified',verified);
+    return ()=>window.removeEventListener('pdr-email-verified',verified);
+  },[]);
+  useEffect(()=>{
+    if(!notice)return;
+    const timer=window.setTimeout(()=>setNotice(''),5000);
+    return ()=>window.clearTimeout(timer);
+  },[notice]);
+  if(emailLink)return <EmailAuthLink key={emailLink.kind+'/'+emailLink.token} {...emailLink} onComplete={status=>{
+    resetAnonymousSession();
+    const url=entryUrl(status==='changed'?'password':'welcome');
+    url.searchParams.delete('email-link');
+    url.hash='';
+    history.replaceState(null,'',url);
+    setEmailLink(undefined);
+    setNotice(status==='changed'?'Пароль змінено. Увійдіть із новим паролем.':'Електронну пошту підтверджено');
+  }}/>;
+  return <><SessionApp/>{notice&&<div className="auth-success-toast" role="status">{notice}</div>}</>;
 }
 
 function SessionApp(){

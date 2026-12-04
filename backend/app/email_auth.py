@@ -1,10 +1,12 @@
 """Email links share the regular account, guest profile and device-session system."""
 from datetime import datetime, timedelta, timezone
+import hmac
 import logging
+import re
 import secrets
 import unicodedata
 
-from fastapi import BackgroundTasks, Depends, HTTPException, Request
+from fastapi import BackgroundTasks, Depends, HTTPException, Request, Response
 from psycopg import Error as DatabaseError
 from psycopg_pool import PoolTimeout
 from psycopg.types.json import Jsonb
@@ -14,13 +16,15 @@ from starlette.responses import JSONResponse
 from . import auth_mail, password_login_limit
 from .account_admin import available_school_code, redeem_school_code
 from .account_routes import (RegistrationNames, account_id_for, attach, audit, claim_guest, clean_destination,
-                             legacy_email_owner, rate_limit, record_terms, require_terms, revoke_sessions,
+                             enroll, legacy_email_owner, rate_limit, record_terms, require_terms, revoke_sessions,
                              validate_new_password)
-from .accounts import check_password, code_digest, digest, lock_member, password_hash
+from .accounts import code_digest, digest, lock_member, password_hash, set_cookie
 
 log=logging.getLogger(__name__)
 NEUTRAL='Якщо обліковий запис із цією електронною адресою існує та доступний для відновлення, ми надішлемо відповідний лист'
 TOKEN=r'^[A-Za-z0-9_-]{43}$'
+REGISTRATION_COOKIE='pdr_email_registration'
+REGISTRATION_SECONDS=24*60*60
 
 
 class Address(BaseModel):
@@ -42,6 +46,8 @@ class Link(BaseModel):
     password: str=Field(default='',max_length=128,repr=False)
     confirmation: str=Field(default='',max_length=128,repr=False)
     without_school_code: bool=False
+    school_code: str=Field(default='',pattern=r'^(?:[0-9]{8})?$',repr=False)
+    confirm_legacy: bool=False
 
 
 def confirmed_password(password,confirmation):
@@ -118,13 +124,22 @@ def notify(settings,store,address,kind,hashed):
     deliver(settings,address,kind,None,hashed)
 
 
-def install(router,learning,settings,guest,authenticate,member):
+def registration_browser(request,profile,row):
+    proof=request.cookies.get(REGISTRATION_COOKIE,'')
+    expected=row['payload'].get('browser_sha256','')
+    if (profile['id']==row['profile_id'] and 'device_id' not in profile and expected
+            and re.fullmatch(TOKEN,proof) and hmac.compare_digest(expected,digest(proof))):
+        return proof
+    return None
+
+
+def install(router,learning,settings,guest,authenticate,member,cookies):
     def throttle(request,store,action,address='',per_key=5,per_ip=65,seconds=3600):
         return rate_limit(store,request,'email-link:'+action,digest(address) if address else '',
                           per_key=per_key,per_ip=per_ip,seconds=seconds,reject=False)
 
     @router.post('/email/register')
-    def register(body:Registration,request:Request,tasks:BackgroundTasks,store=Depends(learning)):
+    def register(body:Registration,request:Request,response:Response,tasks:BackgroundTasks,store=Depends(learning)):
         require_ready(settings)
         profile=guest(request,store)
         address=clean_destination('email',body.email)
@@ -138,6 +153,7 @@ def install(router,learning,settings,guest,authenticate,member):
         value=confirmed_password(body.password,body.confirmation)
         hashed=password_hash(value)
         school=code_digest(settings,body.school_code) if body.school_code else None
+        browser=secrets.token_urlsafe(32)
         try:
             with store.pool.connection() as conn,conn.transaction():
                 lock_address(conn,address)
@@ -147,36 +163,40 @@ def install(router,learning,settings,guest,authenticate,member):
                 if identity(conn,address):
                     return {'status':'requested'}
                 payload={'names':names,'phone':phone,'password_hash':hashed,'school_code':school,
+                         'browser_sha256':digest(browser),
                          'terms_version':settings.terms_version,'terms_at':datetime.now(timezone.utc).isoformat()}
                 result=issue(conn,settings,'register',address,profile['id'],payload)
         except auth_mail.MailQuotaExceeded:
             log.warning('Transactional registration deferred by quota')
             return {'status':'requested'}
         if result:
+            set_cookie(request,response,settings,REGISTRATION_COOKIE,browser,REGISTRATION_SECONDS)
             tasks.add_task(deliver,settings,address,'verify',*result)
         return {'status':'requested'}
 
     @router.post('/email/resend')
-    def resend(body:Address,request:Request,tasks:BackgroundTasks,store=Depends(learning)):
+    def resend(body:Address,request:Request,response:Response,tasks:BackgroundTasks,store=Depends(learning)):
         require_ready(settings)
-        guest(request,store)
+        profile=guest(request,store)
         address=clean_destination('email',body.email)
-        if allowed(settings,address) and not throttle(request,store,'resend',address):
-            tasks.add_task(send_registration_reminder,store,address)
-        return {'status':'requested'}
-
-    def send_registration_reminder(store,address):
+        if not allowed(settings,address) or throttle(request,store,'resend',address):
+            return {'status':'requested'}
         try:
             with store.pool.connection() as conn,conn.transaction():
                 lock_address(conn,address)
                 pending=conn.execute('''SELECT profile_id,payload FROM account_email_link WHERE purpose='register'
                     AND address=%s AND consumed_at IS NULL AND expires_at>now()''',(address,)).fetchone()
-                result=issue(conn,settings,'register',address,pending['profile_id'],pending['payload']) if pending else None
+                browser=registration_browser(request,profile,pending) if pending else None
+                if not browser:
+                    return {'status':'requested'}
+                result=issue(conn,settings,'register',address,pending['profile_id'],pending['payload'])
         except (auth_mail.MailQuotaExceeded,DatabaseError,PoolTimeout):
             log.warning('Registration reminder deferred by quota')
-            return
+            return {'status':'requested'}
         if result:
-            deliver(settings,address,'verify',*result)
+            set_cookie(request,response,settings,REGISTRATION_COOKIE,browser,REGISTRATION_SECONDS)
+            tasks.add_task(deliver,settings,address,'verify',*result)
+        return {'status':'requested'}
 
     @router.get('/email/legacy')
     def legacy_state(request:Request,store=Depends(learning)):
@@ -258,23 +278,22 @@ def install(router,learning,settings,guest,authenticate,member):
                      (row['token_sha256'],))
 
     @router.post('/email/confirm')
-    def confirm(body:Link,request:Request,tasks:BackgroundTasks,store=Depends(learning)):
+    def confirm(body:Link,request:Request,response:Response,tasks:BackgroundTasks,store=Depends(learning)):
         require_ready(settings)
-        authenticate(request,store)
-        if throttle(request,store,'confirm',body.token,per_ip=160):
+        actor=authenticate(request,store)
+        if throttle(request,store,'confirm',str(actor['id']),per_key=15,per_ip=160):
             raise HTTPException(429,'Забагато спроб. Спробуйте пізніше')
         with store.pool.connection() as conn,conn.transaction():
             row,status=locked_link(conn,body.token,['register','verify'])
             if status:
                 return {'status':status}
             address,owner,payload=row['address'],row['profile_id'],row['payload']
-            existing=identity(conn,address)
             if row['purpose']=='register':
-                if not body.password:
-                    return {'status':'password_required'}
-                if not check_password(unicodedata.normalize('NFC',body.password),payload['password_hash']):
-                    raise HTTPException(401,'Введіть пароль, який ви вказали під час реєстрації')
-                if existing:
+                if 'device_id' in actor:
+                    return {'status':'account_open'}
+                if not registration_browser(request,actor,row):
+                    return {'status':'original_browser_required'}
+                if identity(conn,address):
                     spend(conn,row)
                     return {'status':'invalid'}
                 require_terms(payload['terms_version'],settings)
@@ -283,17 +302,23 @@ def install(router,learning,settings,guest,authenticate,member):
                              (payload['password_hash'],payload['phone'],owner))
                 record_terms(conn,owner,{'registration_terms_version':payload['terms_version'],
                                         'registration_terms_at':datetime.fromisoformat(payload['terms_at'])})
-                if payload.get('school_code') and not body.without_school_code:
+                school=code_digest(settings,body.school_code) if body.school_code else payload.get('school_code')
+                if school and not body.without_school_code:
                     try:
-                        access=redeem_school_code(conn,owner,payload['school_code'])
+                        access=redeem_school_code(conn,owner,school)
                     except HTTPException as exc:
                         if exc.status_code!=409:
                             raise
                         access=None
                     if not access:
                         raise HTTPException(409,detail={'code':'school_code_unavailable',
-                            'message':'Код автошколи вже використано. Можна завершити з базовим доступом.'})
-            elif existing!=owner or not conn.execute('''SELECT 1 FROM learner_account WHERE id=%s AND deleted_at IS NULL
+                            'message':'Код автошколи недоступний. Введіть інший код або завершіть без PRO.'})
+                credentials=enroll(conn,request,owner)
+            elif 'device_id' in actor and actor['id']!=owner:
+                return {'status':'account_open'}
+            elif not body.confirm_legacy:
+                return {'status':'legacy_confirmation_required'}
+            elif identity(conn,address)!=owner or not conn.execute('''SELECT 1 FROM learner_account WHERE id=%s AND deleted_at IS NULL
                     AND (blocked_until IS NULL OR blocked_until<=now())
                     AND NOT EXISTS(SELECT 1 FROM study_pilot_participant WHERE account_id=%s) FOR UPDATE''',(owner,owner)).fetchone():
                 return {'status':'invalid'}
@@ -303,7 +328,10 @@ def install(router,learning,settings,guest,authenticate,member):
             spend(conn,row)
             audit(conn,'email_address_verified',owner,owner)
         if row['purpose']=='register':
+            cookies(request,response,credentials,created=True)
+            response.delete_cookie(REGISTRATION_COOKIE,path='/api')
             tasks.add_task(notify,settings,store,address,'welcome',row['token_sha256'])
+            return {'status':'signed_in'}
         return {'status':'verified'}
 
     @router.post('/email/reset')

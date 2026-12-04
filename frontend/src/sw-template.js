@@ -13,7 +13,7 @@ self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
   if(event.request.method !== 'GET' || url.origin !== self.location.origin || url.pathname.startsWith('/api/')) return;
   if(event.request.mode === 'navigate') {
-    if(url.searchParams.has('auth') || url.searchParams.has('email-pilot')) {
+    if(url.searchParams.has('auth') || url.searchParams.has('email-pilot') || url.searchParams.has('email-link')) {
       event.respondWith(fetch(event.request,{cache:'no-store'}).catch(() => new Response(
         'Для входу, реєстрації та відновлення пароля потрібне інтернет-з’єднання.',
         {status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})));

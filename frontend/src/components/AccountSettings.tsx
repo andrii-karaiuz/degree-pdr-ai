@@ -57,7 +57,7 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
   const [registrationPhone,setRegistrationPhone]=useState('');
   const [emailRequested,setEmailRequested]=useState('');
   const [resendUntil,setResendUntil]=useState(0);
-  const [canResend,setCanResend]=useState(false);
+  const [resendSeconds,setResendSeconds]=useState(0);
   const [legacyEmail,setLegacyEmail]=useState<{eligible:boolean;verified:boolean}>();
   const [firstName,setFirstName]=useState(''),[lastName,setLastName]=useState('');
   const [middleName,setMiddleName]=useState('');
@@ -124,12 +124,35 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
   },[entry,mode]);
   useEffect(()=>{setEmailRequested('');},[mode]);
   useEffect(()=>{
-    const remaining=resendUntil-Date.now();
-    setCanResend(remaining<=0);
-    if(remaining<=0)return;
-    const timer=window.setTimeout(()=>setCanResend(true),remaining);
+    if(!resendUntil)return;
+    let timer:number;
+    function tick(){
+      const remaining=Math.max(0,Math.ceil((resendUntil-Date.now())/1000));
+      setResendSeconds(remaining);
+      if(remaining)timer=window.setTimeout(tick,1000);
+    }
+    tick();
     return ()=>window.clearTimeout(timer);
   },[resendUntil]);
+  useEffect(()=>{
+    if(mode!=='register'||!emailRequested)return;
+    let live=true,inFlight=false;
+    async function check(){
+      if(inFlight||!live)return;
+      inFlight=true;
+      try {
+        const current=await accountCall<AccountAccess>('');
+        if(live&&current.authenticated&&current.email_verified&&current.email?.toLowerCase()===emailRequested){
+          window.dispatchEvent(new Event('pdr-email-verified'));
+          window.dispatchEvent(new Event('pdr-session-check'));
+        }
+      } catch {/* Try again during the next check or on returning to the tab. */}
+      finally {inFlight=false;}
+    }
+    const timer=window.setInterval(check,4000);
+    document.addEventListener('visibilitychange',check);
+    return ()=>{live=false;window.clearInterval(timer);document.removeEventListener('visibilitychange',check);};
+  },[mode,emailRequested]);
   useEffect(()=>{
     if(!emailAuth||!securityOpen||!account?.authenticated||account.pilot_alias)return;
     let live=true;
@@ -259,7 +282,7 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
         if(mode==='register')await accountCall('/email/register','POST',{...registrationNames,email:destination,
           phone:optionalPhone.number,password,confirmation:repeatPassword,school_code:schoolCode,terms_version:acceptedTerms});
         else await accountCall('/email/recover','POST',{email:destination});
-        setEmailRequested(destination);setResendUntil(Date.now()+60_000);setPassword('');setRepeatPassword('');
+        setEmailRequested(destination);setResendSeconds(60);setResendUntil(Date.now()+60_000);setPassword('');setRepeatPassword('');
       } else if (mode === 'password') {
         await accountCall('/login', 'POST', {login:smsEntry?normalizePhone(address):address, password});
         await reloadIdentity();
@@ -341,13 +364,14 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
     ].filter(Boolean) : [];
     if(linkBased&&emailRequested)return <>
       <h2 tabIndex={-1}>{mode==='register'?'Перевірте свою електронну пошту':'Відновлення доступу'}</h2>
-      <p role="status">{mode==='register'?'Запит прийнято. Якщо реєстрація доступна й поштовий сервіс прийме лист, відкрийте посилання в ньому. Зачекайте кілька хвилин і перевірте також папку «Спам».':recoveryNotice}</p>
+      <p role="status">{mode==='register'?'Для завершення реєстрації відкрийте лист і підтвердьте свою електронну адресу. Якщо лист не надійшов, перевірте папку «Спам».':recoveryNotice}</p>
+      {mode==='register'&&<p>{emailRequested[0]}•••@{emailRequested.split('@')[1]}</p>}
       {notice&&<p role="status">{notice}</p>}{error&&<p role="alert">{error}</p>}
-      <button type="button" className="button secondary" disabled={busy||!canResend} onClick={()=>perform(async()=>{
+      <button type="button" className="button secondary" disabled={busy||resendSeconds>0} onClick={()=>perform(async()=>{
         await accountCall(mode==='register'?'/email/resend':'/email/recover','POST',{email:emailRequested});
-        setResendUntil(Date.now()+60_000);setNotice('Запит прийнято. Перевірте свою пошту.');
-      })}>Надіслати лист повторно</button>
-      <p><a className="text-button" href={entryUrl('password').href}>До входу</a></p>
+        setResendSeconds(60);setResendUntil(Date.now()+60_000);setNotice('Запит прийнято. Перевірте свою пошту.');
+      })}>{resendSeconds>0?`Надіслати повторно через ${resendSeconds} с`:'Надіслати лист повторно'}</button>
+      {mode==='recover'&&recoveryLinks()}
     </>;
     return <>
       {entry?<h2 ref={heading} tabIndex={-1}>{title}</h2>:<h3>{title}</h3>}

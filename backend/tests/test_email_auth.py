@@ -1,6 +1,7 @@
 """Email-auth regression checks with synthetic accounts and no outbound mail."""
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import ExitStack, closing
+from datetime import datetime, timedelta, timezone
 import io
 import json
 import os
@@ -16,8 +17,8 @@ from pydantic import SecretStr
 
 from backend.app import auth_mail
 from backend.app.account_admin import issue_secret
-from backend.app.accounts import digest
-from backend.app.email_auth import NEUTRAL
+from backend.app.accounts import SESSION_COOKIE, digest
+from backend.app.email_auth import NEUTRAL, REGISTRATION_COOKIE
 from backend.app.main import create_app
 from backend.tests import test_accounts as accounts
 
@@ -29,6 +30,8 @@ class EmailAccountTests(unittest.TestCase):
     good = accounts.AccountTests.good
     login = accounts.AccountTests.login
     info = accounts.AccountTests.info
+    practice = accounts.AccountTests.practice
+    answer = accounts.AccountTests.answer
 
     @classmethod
     def setUpClass(cls):
@@ -74,8 +77,8 @@ class EmailAccountTests(unittest.TestCase):
             'terms_version':self.config.terms_version, **overrides,
         })
 
-    def confirm(self, client, token, password=None):
-        return self.call(client,'/email/confirm', {'token':token, **({'password':password} if password else {})})
+    def confirm(self, client, token, **options):
+        return self.call(client,'/email/confirm', {'token':token, **options})
 
     def saved_link(self, purpose):
         with accounts.connect() as conn:
@@ -88,22 +91,41 @@ class EmailAccountTests(unittest.TestCase):
                 expires_at=CASE WHEN %s THEN now()-interval '1 second' ELSE expires_at END
                 WHERE address=%s AND purpose=%s''',(expired,self.email,purpose))
 
-    def test_register_confirm_requires_explicit_post_and_original_password(self):
-        self.assertEqual(self.good(self.signup()), {'status':'requested'})
+    def test_confirmation_signs_in_the_original_browser_without_a_password(self):
+        self.good(self.owner.put('/api/bookmarks/1004',headers=self.csrf(self.owner)))
+        run=self.practice(self.owner,1004)
+        self.answer(self.owner,run,1004)
+        request=self.signup()
+        self.assertEqual(self.good(request), {'status':'requested'})
+        cookie=request.headers['set-cookie'].lower()
+        for attribute in ('httponly','secure','samesite=strict','max-age=86400'):
+            self.assertIn(attribute,cookie)
         _, _, token = self.sent[-1]
         pending = self.saved_link('register')
         self.assertEqual(pending['token_sha256'], digest(token))
         self.assertEqual(pending['lifetime'].total_seconds(), 86400)
         self.assertNotIn(self.password, str(pending['payload']))
+        proof=self.owner.cookies.get(REGISTRATION_COOKIE)
+        self.assertEqual(pending['payload']['browser_sha256'],digest(proof))
         with closing(self.client()) as other:
             self.assertEqual(self.login(other,self.email).status_code, 401)
             self.assertEqual(other.get('/api/account/email/confirm').status_code,405)
-            self.assertEqual(self.good(self.confirm(other,token)), {'status':'password_required'})
-            self.assertEqual(self.confirm(other,token,'Неправильний тестовий пароль').status_code,401)
-            self.assertEqual(self.good(self.confirm(other,token,self.password)), {'status':'verified'})
-            self.assertEqual(self.good(self.confirm(other,token,self.password)), {'status':'invalid'})
-            self.assertEqual(self.good(self.login(other,self.email)), {'signed_in':True})
-            self.assertEqual(str(pending['profile_id']), self.info(other)['id'])
+            self.assertEqual(self.good(self.confirm(other,token)), {'status':'original_browser_required'})
+            self.assertEqual(self.good(self.confirm(other,token,password=self.password)), {'status':'original_browser_required'})
+            self.assertIsNone(self.saved_link('register')['consumed_at'])
+        csrf=self.csrf(self.owner)
+        self.assertEqual(self.owner.post('/api/account/email/confirm',json={'token':token},
+            headers={**csrf,'Origin':'https://another.test.invalid'}).status_code,403)
+        self.assertEqual(self.owner.post('/api/account/email/confirm',json={'token':token}).status_code,403)
+        self.assertEqual(self.good(self.confirm(self.owner,token)), {'status':'signed_in'})
+        self.assertIsNotNone(self.owner.cookies.get(SESSION_COOKIE))
+        self.assertIsNone(self.owner.cookies.get(REGISTRATION_COOKIE))
+        self.assertNotEqual(csrf,self.csrf(self.owner))
+        self.assertEqual(str(pending['profile_id']), self.info(self.owner)['id'])
+        items=self.good(self.owner.get('/api/me/questions?selection_filter=saved'))['items']
+        self.assertIn(1004,[item['id'] for item in items])
+        self.assertEqual(len(self.good(self.owner.get('/api/runs/'+run['id']))['answers']),1)
+        self.assertEqual(self.good(self.confirm(self.owner,token)), {'status':'invalid'})
         self.assertEqual([kind for _,kind,_ in self.sent], ['verify','welcome'])
         self.assertEqual(self.saved_link('register')['payload'], {})
         with closing(self.client()) as duplicate:
@@ -112,32 +134,54 @@ class EmailAccountTests(unittest.TestCase):
 
     def test_parallel_registration_and_resend_replace_only_one_pending_link(self):
         boundary = Barrier(2)
+        clients=[self.stack.enter_context(self.client()) for _ in range(2)]
 
-        def register(_):
-            with closing(self.client()) as client:
-                boundary.wait()
-                return self.signup(client).status_code
+        def register(client):
+            boundary.wait()
+            return self.signup(client).status_code
 
         with ThreadPoolExecutor(2) as workers:
-            self.assertEqual(list(workers.map(register, range(2))), [200,200])
+            self.assertEqual(list(workers.map(register, clients)), [200,200])
         self.assertEqual(len(self.sent),1)
+        original, = [client for client in clients if client.cookies.get(REGISTRATION_COOKIE)]
         first = self.sent[-1][2]
-        self.good(self.call(self.owner,'/email/resend',{'email':self.email}))
+        self.good(self.call(original,'/email/resend',{'email':self.email}))
         self.assertEqual(len(self.sent),1)
         self.set_age('register')
         self.good(self.call(self.owner,'/email/resend',{'email':self.email}))
+        self.assertEqual(len(self.sent),1)
+        self.good(self.call(original,'/email/resend',{'email':self.email}))
         second = self.sent[-1][2]
         self.assertNotEqual(first,second)
-        self.assertEqual(self.good(self.confirm(self.owner,first,self.password)), {'status':'invalid'})
+        self.assertEqual(self.good(self.confirm(original,first)), {'status':'invalid'})
         self.set_age('register',expired=True)
-        self.assertEqual(self.good(self.confirm(self.owner,second,self.password)), {'status':'expired'})
+        self.assertEqual(self.good(self.confirm(original,second)), {'status':'expired'})
+
+    def test_missing_browser_cookie_or_an_active_account_never_finishes_registration(self):
+        self.good(self.signup())
+        token=self.sent[-1][2]
+        with closing(self.client()) as guest:
+            guest.cookies.update(self.owner.cookies)
+            for cookie in list(guest.cookies.jar):
+                if cookie.name==REGISTRATION_COOKIE:
+                    guest.cookies.delete(cookie.name,cookie.domain,cookie.path)
+            self.assertEqual(self.good(self.confirm(guest,token)),{'status':'original_browser_required'})
+        with closing(self.client()) as signed_in:
+            email=f'other-{uuid4().hex}@test.invalid'
+            self.good(self.signup(signed_in,email=email))
+            self.good(self.confirm(signed_in,self.sent[-1][2]))
+            account=self.info(signed_in)['id']
+            self.assertEqual(self.good(self.confirm(signed_in,token)),{'status':'account_open'})
+            self.assertEqual(self.info(signed_in)['id'],account)
+        self.assertIsNone(self.saved_link('register')['consumed_at'])
+        self.assertEqual(self.good(self.confirm(self.owner,token)),{'status':'signed_in'})
 
     def test_recovery_is_neutral_and_revokes_web_and_android_sessions(self):
         self.good(self.signup(phone=''))
-        self.good(self.confirm(self.owner,self.sent[-1][2],self.password))
-        with closing(self.client()) as web, closing(self.client()) as android, closing(self.client()) as recovery:
+        self.good(self.confirm(self.owner,self.sent[-1][2]))
+        web=self.owner
+        with closing(self.client()) as android, closing(self.client()) as recovery:
             android.headers['User-Agent'] = 'Mozilla/5.0 (Linux; Android 15) Chrome/140.0 Mobile'
-            self.good(self.login(web,self.email))
             self.good(self.login(android,self.email))
             old_owner = self.info(web)['id']
             expected = {'status':'requested','message':NEUTRAL}
@@ -159,18 +203,20 @@ class EmailAccountTests(unittest.TestCase):
 
     def test_recovery_excludes_legacy_unproven_and_profile_keeps_phone_only(self):
         self.good(self.signup())
-        self.good(self.confirm(self.owner,self.sent[-1][2],self.password))
+        self.good(self.confirm(self.owner,self.sent[-1][2]))
         with accounts.connect(write=True) as conn:
             conn.execute('DELETE FROM account_email_proof WHERE address=%s',(self.email,))
-        self.good(self.call(self.owner,'/email/recover',{'email':self.email}))
+        with closing(self.client()) as recovery:
+            self.good(self.call(recovery,'/email/recover',{'email':self.email}))
         self.assertEqual(len(self.sent),2)
-        self.good(self.login(self.owner,self.email))
         self.assertEqual(self.good(self.owner.get('/api/account/email/legacy')),{'eligible':True,'verified':False})
         self.assertEqual(self.call(self.owner,'/email/legacy').status_code,403)
         self.good(self.call(self.owner,'/confirm/password',{'password':self.password}))
         self.assertEqual(self.good(self.call(self.owner,'/email/legacy')),{'status':'accepted'})
         with closing(self.client()) as recipient:
-            self.assertEqual(self.good(self.confirm(recipient,self.sent[-1][2])),{'status':'verified'})
+            token=self.sent[-1][2]
+            self.assertEqual(self.good(self.confirm(recipient,token)),{'status':'legacy_confirmation_required'})
+            self.assertEqual(self.good(self.confirm(recipient,token,confirm_legacy=True)),{'status':'verified'})
         self.assertEqual(self.call(self.owner,'/profile',{'first_name':'Інше'},method='PATCH').status_code,403)
         self.assertEqual(self.call(self.owner,'/profile',{'email':'other@test.invalid'},method='PATCH').status_code,422)
         self.good(self.call(self.owner,'/profile',{'phone':'+380631000098'},method='PATCH'))
@@ -198,7 +244,8 @@ class EmailAccountTests(unittest.TestCase):
         self.assertEqual(self.signup(password=minimum[:7],confirmation=minimum[:7]).status_code,422)
         self.assertEqual(self.signup(password='Ї'*128+'1',confirmation='Ї'*128+'1').status_code,422)
         self.good(self.signup(password=minimum,confirmation=minimum))
-        self.good(self.confirm(self.owner,self.sent[-1][2],minimum))
+        self.good(self.confirm(self.owner,self.sent[-1][2]))
+        self.good(self.call(self.owner,'/logout'))
         self.good(self.call(self.owner,'/email/recover',{'email':self.email}))
         token=self.sent[-1][2]
         for invalid in ('ї'*6+'1','ї'*128+'1','ї'*8,' '*8):
@@ -213,8 +260,7 @@ class EmailAccountTests(unittest.TestCase):
         with closing(self.client()) as operator:
             actor_email=f'issuer-{uuid4().hex}@test.invalid'
             self.good(self.signup(operator,email=actor_email))
-            self.good(self.confirm(operator,self.sent[-1][2],self.password))
-            self.good(self.login(operator,actor_email))
+            self.good(self.confirm(operator,self.sent[-1][2]))
             actor=self.info(operator)['id']
         with accounts.connect(write=True) as conn,conn.transaction():
             number=conn.execute('INSERT INTO school_student(created_by) VALUES(%s) RETURNING number',(actor,)).fetchone()['number']
@@ -222,7 +268,7 @@ class EmailAccountTests(unittest.TestCase):
 
         self.good(self.signup(school_code=code))
         self.set_age('register',expired=True)
-        self.assertEqual(self.good(self.confirm(self.owner,self.sent[-1][2],self.password)),{'status':'expired'})
+        self.assertEqual(self.good(self.confirm(self.owner,self.sent[-1][2])),{'status':'expired'})
         self.good(self.call(self.owner,'/email/resend',{'email':self.email}))
         self.assertEqual(self.sent[-1][:2],(self.email,'verify'))
         self.good(self.signup(school_code=code))
@@ -243,7 +289,7 @@ class EmailAccountTests(unittest.TestCase):
             def confirm(pair):
                 client,token=pair
                 boundary.wait()
-                return self.confirm(client,token,self.password)
+                return self.confirm(client,token)
 
             clients=((self.owner,current),(rival,rival_token))
             emails=(self.email,rival_email)
@@ -254,8 +300,9 @@ class EmailAccountTests(unittest.TestCase):
                 won=response.status_code==200
                 if not won:
                     self.assertEqual(response.json()['detail']['code'],'school_code_unavailable')
-                    self.good(self.call(client,'/email/confirm',{'token':token,'password':self.password,'without_school_code':True}))
-                self.good(self.login(client,email))
+                    self.assertFalse(self.info(client)['authenticated'])
+                    self.assertEqual(self.good(self.confirm(client,token,without_school_code=True)),{'status':'signed_in'})
+                self.assertEqual(self.info(client)['email'],email)
                 self.assertEqual(self.info(client)['school_access'],won)
         with closing(self.client()) as other:
             unavailable=self.signup(other,email=f'used-{uuid4().hex}@test.invalid',school_code=code)
@@ -264,6 +311,15 @@ class EmailAccountTests(unittest.TestCase):
 
 
 class ResendTransportTests(unittest.TestCase):
+    def test_verify_and_recovery_reminders_are_separate_messages_with_the_action_first(self):
+        for kind in ('verify','recover'):
+            issued=datetime(2026,12,4,12,14,tzinfo=timezone.utc)
+            first=auth_mail.render('https://pdr.karaiuz.app',kind,'sample',requested_at=issued)
+            reminder=auth_mail.render('https://pdr.karaiuz.app',kind,'sample',requested_at=issued+timedelta(minutes=1))
+            self.assertNotEqual(first['subject'],reminder['subject'])
+            self.assertIn('?email-link=1#email-',first['text'])
+            self.assertLess(first['html'].index('href='),first['html'].index('Час запиту'))
+
     def test_four_templates_and_retry_use_valid_utf8_and_stable_idempotency_key(self):
         config = accounts.settings().model_copy(update={
             'resend_from_email':'noreply@karaiuz.app', 'resend_api_key':SecretStr('mock-key'),

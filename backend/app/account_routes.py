@@ -753,7 +753,7 @@ def build_router(learning, settings):
     from .study_pilot import install_pilot_routes
     install_pilot_routes(router,learning,settings,member)
     from .email_auth import install as install_email_auth
-    install_email_auth(router,learning,settings,guest,authenticating,member)
+    install_email_auth(router,learning,settings,guest,authenticating,member,cookies)
     if settings.android_offline_enabled:
         from .android_offline import install_offline_routes
         install_offline_routes(router,learning,settings,member,rate_limit)
