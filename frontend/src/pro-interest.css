@@ -1,0 +1,29 @@
+.pro-lock { flex: none; color: var(--muted, currentColor); }
+.confirm-dialog.pro-interest-dialog { max-width: min(29rem, calc(100% - 1.5rem)); padding: 0; background: var(--app-surface, #fff); color: #25252a; }
+[data-theme=dark] .confirm-dialog.pro-interest-dialog { color: #eeedf1; }
+.pro-interest-content { padding: clamp(1rem, 4vw, 1.5rem); }
+.pro-interest-heading, .pro-interest-actions { display: flex; align-items: center; gap: .65rem; }
+.pro-interest-dialog .pro-interest-heading h2 { margin: 0; }
+.pro-interest-heading .pro-interest-close { position: static; flex: none; margin-inline-start: auto; width: 2.5rem; height: 2.5rem; color: var(--muted); }
+.pro-interest-heading .pro-interest-close:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+.pro-interest-content > p, .pro-interest-content > ul { margin-block: .7rem; }
+.pro-interest-content > ul { padding-inline-start: 1.25rem; }
+.pro-interest-actions { flex-wrap: wrap; margin-top: .8rem; }
+.pro-interest-dialog .school-purchase-panel { margin-top: .75rem; }
+.pro-interest-offer {
+  padding: .8rem 1rem;
+  margin: .75rem 0;
+  border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--primary);
+  border-radius: .75rem;
+  background: var(--card, transparent);
+}
+.pro-interest-offer p { margin: .25rem 0 0; }
+.pro-interest-price { white-space: nowrap; }
+.admin-interest-cell { display: grid; gap: .2rem; overflow-wrap: anywhere; }
+.admin-interest-table th { white-space: normal; }
+@media (max-width: 390px) {
+  .pro-interest-dialog .pro-interest-actions > .button { flex: 1 1 100%; }
+  .admin-interest-filters > label:first-child { flex: 1 1 7rem; }
+  .admin-interest-filters > label:last-child { flex: 1.5 1 11.5rem; }
+}

@@ -1,6 +1,6 @@
-"""Editorial video links come from an approved immutable record, after the answer gate."""
+"""Editorial video links come from an approved immutable record, for offline audit only."""
 import copy,unittest
-from backend.app.difficulty import question_sources
+from database.scripts.ranking_video_provenance import question_sources
 
 
 class Cursor:

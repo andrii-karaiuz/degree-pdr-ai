@@ -1,0 +1,9 @@
+.offline-page { width: 100%; max-width: 760px; margin: 0 auto; }
+.offline-page h1 { margin: 0 0 8px; font-size: clamp(1.35rem, 5vw, 2rem); }
+.offline-page .cabinet-setting-group { margin-block: 14px; }
+.offline-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.offline-status { display: grid; gap: 7px; }
+.offline-status progress { width: 100%; accent-color: var(--primary); }
+.app-shell.app-shell-focused { padding-bottom: calc(16px + env(safe-area-inset-bottom,0px)); }
+.offline-page .offline-network-option{display:flex;align-items:center;gap:.55rem}
+.offline-page .offline-network-option input{width:1.15rem;height:1.15rem;min-height:0;accent-color:var(--accent)}

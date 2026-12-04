@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Інструкція для учасника дослідження навчання ПДР</title>
+  <style>
+    :root { font: 13pt/1.4 "Segoe UI", Arial, sans-serif; color: #22252d; background: #f2f2f4; }
+    * { box-sizing: border-box; }
+    @page { size: A4; margin: 0; }
+    body { margin: 0; }
+    .sheet {
+      width: 210mm; height: 296.8mm; padding: 13mm 16mm 12mm;
+      margin: 10mm auto; background: #fff; display: flex; flex-direction: column;
+    }
+    @media print {
+      :root { background: #fff; }
+      .sheet { margin: 0; break-after: page; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .sheet:last-of-type { break-after: auto; }
+    }
+    .brand { display: flex; align-items: center; gap: 3mm; padding-bottom: 3mm; border-bottom: 1px solid #e6dadd; }
+    .brand img { width: 9mm; height: 9mm; }
+    .brand strong { font-size: 10.5pt; letter-spacing: .012em; }
+    .brand span { margin-left: auto; color: #6d5960; font-size: 10pt; }
+    h1 { margin: 5mm 0 2mm; font-size: 35pt; line-height: 1.06; letter-spacing: -.025em; font-weight: 750; }
+    .lead { color: #505460; margin: 2mm 0 5mm; font-size: 14pt; }
+    h2 { font-size: 21pt; margin: 5mm 0 2mm; line-height: 1.14; letter-spacing: -.014em; display: flex; align-items: baseline; gap: 3mm; }
+    .num {
+      display: inline-grid; place-items: center; min-width: 9mm; height: 9mm;
+      border-radius: 2.6mm; color: #a71b37; background: #fff0f3; font-size: 13pt; font-weight: 750;
+    }
+    p { margin: 1.5mm 0 3mm; }
+    .site { color: #a71b37; font-weight: 700; text-decoration: underline; text-underline-offset: .13em; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; align-items: start; }
+    .pair > * { min-width: 0; }
+    .lead-grid { display: grid; grid-template-columns: 1.32fr 1fr; gap: 7mm; margin-top: 2mm; align-items: center; }
+    .foot {
+      display: flex; justify-content: space-between; gap: 4mm; margin-top: auto;
+      padding-top: 3mm; border-top: 1px solid #e6dadd; color: #68636b; font-size: 9.5pt;
+    }
+    .foot a { color: #68636b; text-decoration: none; }
+    .hint { border-left: 1mm solid #cf2348; padding: 2.5mm 4mm; background: #fff4f5; color: #382b32; margin: 3mm 0; font-size: 12pt; }
+    .qr-panel { display: flex; gap: 5mm; align-items: center; background: #fff4f5; padding: 4mm; border-radius: 3mm; margin: 4mm 0; }
+    .qr-panel img { width: 29mm; height: 29mm; flex: none; border: 1px solid #f4d8de; border-radius: 2mm; background: #fff; }
+    .qr-panel p { margin: 0; }
+    figure { margin: 2mm auto 3mm; width: 100%; max-width: var(--shot-width, 124mm); break-inside: avoid; }
+    figure img { width: 100%; height: auto; display: block; }
+    .capture { position: relative; isolation: isolate; border: 1px solid #e4d8dd; border-radius: 2.6mm; overflow: hidden; background: #f5f4f6; }
+    .capture svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+    .call { fill: #b6173b; }
+    .outline { fill: none; stroke: #be1c44; stroke-width: 2.8; }
+    .line { stroke: #be1c44; stroke-width: 2.6; stroke-linecap: round; }
+    .call-text { fill: white; font: bold 13px "Segoe UI", Arial, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    figcaption { margin-top: 1.3mm; color: #625860; font-size: 10pt; line-height: 1.32; }
+    ol, ul { margin: 1.5mm 0 3.2mm; padding-left: 6.5mm; }
+    li + li { margin-top: 1.3mm; }
+    .themes { list-style: none; padding: 0; display: grid; gap: 2mm; }
+    .themes li { display: grid; grid-template-columns: 13mm 1fr auto; gap: 3mm; align-items: baseline; margin: 0; }
+    .themes .code { color: #a71b37; font-weight: 750; }
+    .themes .count { color: #5e515b; white-space: nowrap; font-size: 12pt; }
+    .finished { color: #26483b; background: #edf6f1; border-radius: 2.5mm; padding: 4mm; font-size: 15pt; font-weight: 650; }
+    .minor { font-size: 11.5pt; color: #56505a; }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="brand"><img src="assets/logo.svg" alt=""><strong>Тести ПДР України</strong><span>Інструкція учасника</span></header>
+    <h1>Інструкція для учасника дослідження навчання ПДР</h1>
+    <p class="lead">Пройдіть три теми й виконайте повторення для кожної з них.</p>
+    <div class="lead-grid">
+      <div>
+        <h2><span class="num">1</span> Відкрийте сайт</h2>
+        <p>На комп’ютері або смартфоні відкрийте <a class="site" href="https://pdr.karaiuz.app">pdr.karaiuz.app</a> у Google Chrome. На початковому екрані натисніть <strong>«Увійти»</strong>.</p>
+        <h2><span class="num">2</span> Увійдіть</h2>
+        <p>Уведіть логін і пароль, які отримали від організатора, та натисніть <strong>«Увійти»</strong> у формі.</p>
+      </div>
+      <figure data-shot="01-login" data-marks="1" style="--shot-width: 80mm"><figcaption>Форма входу</figcaption></figure>
+    </div>
+    <div class="qr-panel">
+      <a href="https://pdr.karaiuz.app" aria-label="Відкрити сайт"><img src="assets/qr-pdr.svg" alt="QR-код для переходу на сайт"></a>
+      <p><strong>Відкрити сайт зі смартфона</strong><br>Наведіть камеру на QR-код або торкніться посилання <a class="site" href="https://pdr.karaiuz.app">pdr.karaiuz.app</a>.</p>
+    </div>
+    <footer class="foot"><a href="https://pdr.karaiuz.app">pdr.karaiuz.app</a><span>1 / 7</span></footer>
+  </article>
+
+  <article class="sheet">
+    <header class="brand"><img src="assets/logo.svg" alt=""><strong>Тести ПДР України</strong><span>Вхід у дослідження</span></header>
+    <h2><span class="num">3</span> Відкрийте «Дослідження навчання»</h2>
+    <p>Після входу відкрийте вкладку <strong>«Тести»</strong> та натисніть рядок <strong>«Дослідження навчання»</strong>.</p>
+    <figure data-shot="02-entry" data-marks="1"></figure>
+    <h2><span class="num">4</span> Заповніть анкету й прочитайте умови</h2>
+    <p>Оберіть відповіді на всі чотири запитання. Відкрийте <strong>«Умови дослідження та обробки даних»</strong>. Якщо погоджуєтеся, поставте позначку і натисніть <strong>«Зберегти анкету»</strong>.</p>
+    <div class="pair">
+      <figure data-shot="03-survey" data-marks="1"><figcaption>Початок анкети</figcaption></figure>
+      <figure data-shot="04-consent" data-marks="1,2,3"><figcaption>1. Умови · 2. Позначка згоди · 3. Збереження</figcaption></figure>
+    </div>
+    <p class="minor">Якщо вашу анкету вже збережено, застосунок може попросити лише підтвердити чинні умови.</p>
+    <footer class="foot"><a href="https://pdr.karaiuz.app">pdr.karaiuz.app</a><span>2 / 7</span></footer>
+  </article>
+
+  <article class="sheet">
+    <header class="brand"><img src="assets/logo.svg" alt=""><strong>Тести ПДР України</strong><span>Тематичні тести</span></header>
+    <h2><span class="num">5</span> Пройдіть три призначені теми</h2>
+    <p>У блоці <strong>«Проходження призначених тем»</strong> натисніть <strong>«Пройти тему»</strong> біля потрібної теми. Дайте відповіді на всі запитання.</p>
+    <ul class="themes">
+      <li><span class="code">1</span><strong>Загальні положення</strong><span class="count">15 запитань</span></li>
+      <li><span class="code">2</span><strong>Обов’язки і права водіїв механічних транспортних засобів</strong><span class="count">15 запитань</span></li>
+      <li><span class="code">33.2</span><strong>Знаки пріоритету</strong><span class="count">15 запитань</span></li>
+    </ul>
+    <figure data-shot="05-topics" data-marks="1" style="--shot-width: 106mm"><figcaption>Кнопка запуску теми. Загалом у трьох темах 45 запитань.</figcaption></figure>
+    <footer class="foot"><a href="https://pdr.karaiuz.app">pdr.karaiuz.app</a><span>3 / 7</span></footer>
+  </article>
+
+  <article class="sheet">
+    <header class="brand"><img src="assets/logo.svg" alt=""><strong>Тести ПДР України</strong><span>Під час тесту</span></header>
+    <h2><span class="num">6</span> Відповідайте й читайте пояснення</h2>
+    <ol>
+      <li>Оберіть один варіант. Правильна відповідь підсвічується зеленим. Помилковий вибір позначається окремо.</li>
+      <li>Після відповіді натисніть <strong>«Пояснення»</strong>, щоб прочитати розбір. Відкрите пояснення призупиняє автоматичний перехід. Щоб перейти вручну, згорніть пояснення й натисніть <strong>«Далі»</strong>.</li>
+      <li>Скористайтеся номерами над запитанням, щоб повернутися до пропущеного. Якщо є ілюстрація, натисніть значок збільшення.</li>
+    </ol>
+    <figure data-shot="06-answer" data-marks="1,2" style="--shot-width: 137mm"><figcaption>1. Пояснення · 2. Перехід до наступного запитання</figcaption></figure>
+    <p>Автоматичний перехід увімкнено за замовчуванням. Його можна змінити в <strong>«Кабінет» → «Налаштування» → «Тестування»</strong>.</p>
+    <figure data-shot="07-auto" data-marks="1" style="--shot-width: 128mm"></figure>
+    <p class="hint">Проходьте тест самостійно, уважно й у звичному для себе темпі.</p>
+    <footer class="foot"><a href="https://pdr.karaiuz.app">pdr.karaiuz.app</a><span>4 / 7</span></footer>
+  </article>
+
+  <article class="sheet">
+    <header class="brand"><img src="assets/logo.svg" alt=""><strong>Тести ПДР України</strong><span>Збереження прогресу</span></header>
+    <h2><span class="num">7</span> Зробіть паузу й продовжте</h2>
+    <p>Якщо потрібно перерватися, натисніть <strong>«Завершити тест»</strong>, а у вікні підтвердження — <strong>«Продовжити пізніше»</strong>. Уже надані відповіді збережуться.</p>
+    <figure data-shot="08-pause" data-marks="1" style="--shot-width: 125mm"><figcaption>Вихід зі збереженням відповідей</figcaption></figure>
+    <p>Поверніться в <strong>«Дослідження навчання»</strong> та натисніть <strong>«Продовжити тему»</strong> біля незавершеної теми.</p>
+    <figure data-shot="09-resume" data-marks="1" style="--shot-width: 125mm"><figcaption>Повернення до розпочатої теми</figcaption></figure>
+    <p class="hint">Після завершення теми відкриються результати. Натисніть «До дослідження», щоб повернутися до списку тем.</p>
+    <footer class="foot"><a href="https://pdr.karaiuz.app">pdr.karaiuz.app</a><span>5 / 7</span></footer>
+  </article>
+
+  <article class="sheet">
+    <header class="brand"><img src="assets/logo.svg" alt=""><strong>Тести ПДР України</strong><span>Повторення</span></header>
+    <h2><span class="num">8</span> Відкрийте «Повторення матеріалу»</h2>
+    <p>Після завершення всіх трьох тем поверніться на сторінку дослідження. У блоці <strong>«Повторення матеріалу»</strong> натисніть <strong>«Почати повторення»</strong> біля теми.</p>
+    <figure data-shot="10-repeat" data-marks="1" style="--shot-width: 112mm"><figcaption>Запуск повторення для вибраної теми</figcaption></figure>
+    <h2><span class="num">9</span> Виконайте всі повторення</h2>
+    <p>Перегляньте матеріал, якщо його показано, і перейдіть до запитань за кнопкою на екрані. Після добірки натисніть <strong>«До повторення теми»</strong>. Якщо відкриється наступна добірка, виконайте її. Повторіть ці дії для кожної теми.</p>
+    <figure data-shot="11-next-repeat" data-marks="1" style="--shot-width: 105mm"><figcaption>Кнопка повертає до повторення теми або до списку після його завершення.</figcaption></figure>
+    <footer class="foot"><a href="https://pdr.karaiuz.app">pdr.karaiuz.app</a><span>6 / 7</span></footer>
+  </article>
+
+  <article class="sheet">
+    <header class="brand"><img src="assets/logo.svg" alt=""><strong>Тести ПДР України</strong><span>Завершення участі</span></header>
+    <h2><span class="num">10</span> Перевірте свій прогрес</h2>
+    <p>Поверніться на сторінку <strong>«Дослідження навчання»</strong> й перевірте блок <strong>«Ваш прогрес»</strong>.</p>
+    <figure data-shot="12-complete" data-marks="1" style="--shot-width: 136mm"></figure>
+    <p class="finished">Теми — 3 із 3 · Повторення — 3 із 3</p>
+    <p>Обидва лічильники показують <strong>3 із 3</strong> — завдання дослідження виконано.</p>
+    <p>Якщо один із лічильників менший, поверніться до відповідного блоку й продовжте незавершену тему або повторення.</p>
+    <footer class="foot"><a href="https://pdr.karaiuz.app">pdr.karaiuz.app</a><span>7 / 7</span></footer>
+  </article>
+
+  <script id="screenshot-geometry" type="application/json">{
+  "01-login": {
+    "width": 464.0,
+    "height": 330.0,
+    "targets": [
+      {
+        "x": 40,
+        "y": 266,
+        "w": 384,
+        "h": 44
+      }
+    ]
+  },
+  "02-entry": {
+    "width": 412.0,
+    "height": 112.0,
+    "targets": [
+      {
+        "x": 7,
+        "y": 7,
+        "w": 398,
+        "h": 97
+      }
+    ]
+  },
+  "03-survey": {
+    "width": 378.0,
+    "height": 365,
+    "targets": [
+      {
+        "x": 42,
+        "y": 103,
+        "w": 329,
+        "h": 48
+      }
+    ]
+  },
+  "04-consent": {
+    "width": 412.0,
+    "height": 313.0,
+    "targets": [
+      {
+        "x": 59,
+        "y": 188,
+        "w": 264,
+        "h": 44
+      },
+      {
+        "x": 24,
+        "y": 68,
+        "w": 23,
+        "h": 23
+      },
+      {
+        "x": 24,
+        "y": 256,
+        "w": 364,
+        "h": 50
+      }
+    ]
+  },
+  "05-topics": {
+    "width": 412.0,
+    "height": 527.0,
+    "targets": [
+      {
+        "x": 21,
+        "y": 140,
+        "w": 113,
+        "h": 44
+      }
+    ]
+  },
+  "06-answer": {
+    "width": 412.0,
+    "height": 197.0,
+    "targets": [
+      {
+        "x": 7,
+        "y": 141,
+        "w": 195,
+        "h": 49
+      },
+      {
+        "x": 212,
+        "y": 141,
+        "w": 193,
+        "h": 49
+      }
+    ]
+  },
+  "08-pause": {
+    "width": 412.0,
+    "height": 282.0,
+    "targets": [
+      {
+        "x": 32,
+        "y": 147,
+        "w": 168,
+        "h": 46
+      }
+    ]
+  },
+  "09-resume": {
+    "width": 384.0,
+    "height": 158.0,
+    "targets": [
+      {
+        "x": 7,
+        "y": 94,
+        "w": 145,
+        "h": 44
+      }
+    ]
+  },
+  "07-auto": {
+    "width": 378.0,
+    "height": 42.0,
+    "targets": [
+      {
+        "x": 346,
+        "y": 10,
+        "w": 22,
+        "h": 22
+      }
+    ]
+  },
+  "10-repeat": {
+    "width": 412.0,
+    "height": 104,
+    "targets": [
+      {
+        "x": 21,
+        "y": 43,
+        "w": 154,
+        "h": 44
+      }
+    ]
+  },
+  "11-next-repeat": {
+    "width": 374.0,
+    "height": 112.0,
+    "targets": [
+      {
+        "x": 7,
+        "y": 60,
+        "w": 360,
+        "h": 45
+      }
+    ]
+  },
+  "12-complete": {
+    "width": 412.0,
+    "height": 110.0,
+    "targets": [
+      {
+        "x": 21,
+        "y": 53,
+        "w": 370,
+        "h": 28
+      }
+    ]
+  }
+}</script>
+  <script>
+    const geometry = JSON.parse(document.getElementById('screenshot-geometry').textContent);
+    for (const figure of document.querySelectorAll('[data-shot]')) {
+      const name = figure.dataset.shot;
+      const region = geometry[name];
+      if (!region) throw new Error('Відсутні координати знімка ' + name);
+      const picture = document.createElement('div');
+      picture.className = 'capture';
+      const caption = figure.querySelector('figcaption');
+      const alt = caption?.textContent || figure.closest('.sheet').querySelector('h2')?.textContent.trim();
+      picture.innerHTML = '<img aria-hidden="true" alt="" src="screenshots/' + name + '.png">';
+      picture.setAttribute('role', 'img');
+      picture.setAttribute('aria-label', alt);
+      const marks = figure.dataset.marks.split(',');
+      const shapes = region.targets.map(({x, y, w, h}, i) => {
+        const left = Math.max(2, x - 2);
+        const right = Math.min(region.width - 2, x + w + 2);
+        const top = Math.max(2, y - 2);
+        const bottom = Math.min(region.height - 2, y + h + 2);
+        const center = Math.max(13, Math.min(region.height - 13, (top + bottom) / 2));
+        let badgeX = left + 14, badgeY = center, line = '';
+        const freeSide = side => !region.targets.some((other, j) => {
+          const tip = side > 0 ? right : left;
+          const mark = tip + side * 43;
+          return j !== i && other.y < center + 12 && other.y + other.h > center - 12 &&
+            other.x < Math.max(tip, mark) && other.x + other.w > Math.min(tip, mark);
+        });
+        const direction = region.width - right >= 43 && freeSide(1) ? 1 : left >= 43 && freeSide(-1) ? -1 : 0;
+        const checkbox = name === '04-consent' && i === 1;
+        if (direction && !checkbox) {
+          const tip = (direction > 0 ? right : left) + direction * 2;
+          badgeX = tip + direction * 27;
+          line = '<path class="line" d="M' + (badgeX - direction*10) + ' ' + center + 'H' + (tip + direction*8) +
+            '"/><path class="call" d="M' + tip + ' ' + center + 'l' + (8*direction) + ' -4v8z"/>';
+        } else if (checkbox || top >= 31) {
+          const direction = checkbox ? 1 : -1;
+          const tip = (checkbox ? bottom : top) + direction * 2;
+          badgeX = checkbox ? (left+right)/2 : right-20;
+          badgeY = tip + direction * 18;
+          line = '<path class="line" d="M' + badgeX + ' ' + (badgeY - direction*10) + 'V' + (tip + direction*7) +
+            '"/><path class="call" d="M' + badgeX + ' ' + tip + 'l-4 ' + (7*direction) + 'h8z"/>';
+        }
+        const badge = '<circle class="call" cx="' + badgeX + '" cy="' + badgeY + '" r="10"/><text class="call-text" x="' + badgeX + '" y="' + badgeY + '">' + marks[i] + '</text>';
+        return '<rect class="outline" x="' + left + '" y="' + top + '" width="' + (right-left) + '" height="' + (bottom-top) + '" rx="5"/>' + line + badge;
+      }).join('');
+      picture.insertAdjacentHTML('beforeend','<svg aria-hidden="true" viewBox="0 0 ' + region.width + ' ' + region.height + '">' + shapes + '</svg>');
+      figure.prepend(picture);
+    }
+  </script>
+</body>
+</html>

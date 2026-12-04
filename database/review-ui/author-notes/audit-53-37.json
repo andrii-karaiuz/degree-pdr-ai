@@ -1,0 +1,18 @@
+{
+  "source_key": "53:37",
+  "checked_at": "2026-11-21",
+  "postgres_key_unchanged": 3,
+  "owner_reports_official_key": 3,
+  "archived_pdf_visual_read": 2,
+  "archived_pdf_sha256": "40d2db5467af027c3e806db51bba9517be2e8487a8ad2d22a2bebf8c3830ccc6",
+  "answer_page": 11,
+  "number_page": 10,
+  "status": "disputed_original_awaiting_owner_copy",
+  "interpretation": "Нове твердження про №3 поки не підтверджено наявним примірником. Попередній висновок не використовується як підстава для примітки. Виправлення номера офіційного ключа в журналі допускається лише після візуального підтвердження іншим або уточненим оригіналом.",
+  "evidence": [
+    "database/generated/author-note-review/20261121/section53-question-numbers-original.png",
+    "database/generated/author-note-review/20261121/section53-answer-row-original.png"
+  ],
+  "database_writes": 0,
+  "author_note_prepared": false
+}

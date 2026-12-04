@@ -3,9 +3,9 @@ import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { beforeEach, expect, it, vi } from 'vitest';
 import { ExamPage } from '../components/ExamPage';
 import type { ExamAttempt, ExamOptions } from '../types';
-import { fetchCurrentExam, fetchExam, fetchExamHistory, fetchExamOptions, finishExam, startExam, submitAnswer } from '../api';
+import { fetchCurrentExam, fetchExam, fetchExamHistory, fetchExamOptions, finishExam, startExam, submitAnswer, personal } from '../api';
 
-vi.mock('../api', () => ({ fetchCurrentExam: vi.fn(), fetchExam: vi.fn(), fetchExamHistory: vi.fn(), fetchExamOptions: vi.fn(), finishExam: vi.fn(), startExam: vi.fn(), submitAnswer: vi.fn(), setBookmark: vi.fn(), safeImageUrl: (url: string) => url }));
+vi.mock('../api', () => ({ fetchCurrentExam: vi.fn(), fetchExam: vi.fn(), fetchExamHistory: vi.fn(), fetchExamOptions: vi.fn(), finishExam: vi.fn(), startExam: vi.fn(), submitAnswer: vi.fn(), personal:vi.fn(), setBookmark: vi.fn(), safeImageUrl: (url: string) => url }));
 let record: ExamAttempt, created: boolean;
 const options: ExamOptions = { categories: [{ code: 'B', groups: {}, unassigned: 2, available: true }], quotas: { road_rules: 10, safety: 4, vehicle: 4, first_aid: 2 }, duration_seconds: 1200, maximum_errors: 2, mapping_version: 'synthetic-test', official_classifier_verified: false, notice: 'Synthetic mapping notice' };
 const props = () => ({ initialCategories: ['B'] as const as ['B'], exitRequested: false, onGuardChange: vi.fn(), onContinue: vi.fn(), onExited: vi.fn() });
@@ -29,11 +29,28 @@ beforeEach(() => {
 
 it('uses one category, the supplied rules and the server start request', async () => {
   render(<ExamPage {...props()} />); await screen.findByRole('heading', { name: 'Тренувальний іспит' });
-  expect(screen.getByRole('combobox')).not.toHaveAttribute('multiple'); expect(screen.getByRole('combobox')).toHaveValue('B'); expect(screen.getByText('Synthetic mapping notice')).toBeInTheDocument();
+  expect(screen.getByRole('combobox')).not.toHaveAttribute('multiple'); expect(screen.getByRole('combobox')).toHaveValue('B'); expect(screen.queryByText('Synthetic mapping notice')).toBeNull();
   fireEvent.click(screen.getByRole('button', { name: 'ПОЧАТИ ІСПИТ' })); await screen.findByRole('heading', { name: 'SYNTHETIC EXAM 1' });
   expect(startExam).toHaveBeenCalledTimes(1); expect(startExam).toHaveBeenCalledWith('B', expect.any(String));
   expect(document.querySelectorAll('.carousel-number')).toHaveLength(20); expect(screen.getByRole('timer')).toHaveTextContent('20:00');
   expect(document.querySelector('.answer-option.correct')).not.toBeInTheDocument();
+  expect(screen.queryByRole('button',{name:'Пояснення'})).not.toBeInTheDocument();expect(personal).not.toHaveBeenCalled();
+});
+it('uses the same grouped citations and preserves the school note in completed-exam review',async()=>{
+ created=true;record.exam.status='failed';record.exam.finish_reason='voluntary';
+ record.answers=[{question_id:1,selected_ordinal:2,is_correct:false,correct_ordinal:1,correct_answer:record.questions[0].options[0],history_saved:true}];
+ Object.assign(record.exam,{incorrect_count:1,unanswered_count:19});
+ const rule={block_id:100,point_code:'4.16',section_number:4,locator:'parent',body:'4.16. Synthetic parent:',application_text:'',edition_date:'2026-10-14'};
+ vi.mocked(personal).mockResolvedValue({status:'ready',rules:[rule,{...rule,block_id:101,locator:'child',body:'а) Synthetic exam subpoint.'}],author_note:{text:'Synthetic retained note.',source_title:'Synthetic source',source_url:'https://example.org/norm'}});
+ render(<ExamPage {...props()}/>);await screen.findByRole('heading',{name:'Іспит не складено'});
+ fireEvent.click(screen.getByText('99:1 · SYNTHETIC EXAM 1'));
+ fireEvent.click(screen.getByRole('button',{name:'Пояснення'}));
+ expect(await screen.findAllByRole('heading',{name:'Відповідно до пункту 4.16 ПДР України'})).toHaveLength(1);
+ expect(screen.getAllByText('Редакція від 2026-10-14')).toHaveLength(1);
+ expect(screen.getAllByRole('link',{name:'Перейти до теорії'})).toHaveLength(1);
+ expect(screen.getByText('а) Synthetic exam subpoint.')).toBeVisible();
+ expect(screen.getByRole('complementary',{name:'Примітка автошколи'})).toHaveTextContent('Synthetic retained note.');
+ expect(personal).toHaveBeenCalledWith('/api/runs/synthetic-exam/questions/1/explanation',expect.anything());
 });
 it('recovers a committed start after a lost HTTP response instead of creating another attempt', async () => {
   vi.mocked(startExam).mockImplementation(async () => { created = true; throw Error('Synthetic lost reply'); });
@@ -59,7 +76,7 @@ it('uses the server third-error decision and does not send a separate finish on 
   render(<ExamPage {...props()} />); await screen.findByRole('heading', { name: 'SYNTHETIC EXAM 1' });
   fireEvent.click(screen.getByRole('button', { name: 'Перейти до запитання 3' })); fireEvent.click(screen.getByRole('button', { name: /TOKEN B 3/ }));
   await screen.findByRole('heading', { name: 'Іспит не складено' }); expect(document.querySelectorAll('.result-stats strong')[1]).toHaveTextContent('3'); expect(document.querySelectorAll('.result-stats strong')[2]).toHaveTextContent('17');
-  expect(finishExam).not.toHaveBeenCalled(); expect(submitAnswer).toHaveBeenCalledWith(expect.objectContaining({ id: 3 }), 2, expect.any(Number), ['B'], record.id, expect.any(String), 'exam');
+  expect(finishExam).not.toHaveBeenCalled(); expect(submitAnswer).toHaveBeenCalledWith(expect.objectContaining({ id: 3 }), 2, undefined, ['B'], record.id, expect.any(String), 'exam');
 });
 it('restores a timed-out result with neutral unanswered questions', async () => {
   created = true; record.exam.status = 'failed'; record.exam.finish_reason = 'timeout'; record.exam.elapsed_seconds = 1200; record.exam.remaining_seconds = 0;

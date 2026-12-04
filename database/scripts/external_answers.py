@@ -12,12 +12,15 @@ EXTERNAL_STATUS='confirmed_external'
 
 class QuestionPage(HTMLParser):
     """Read only visible question/numbered-option markup and its answer declaration."""
+    BLOCK_BREAKS={'br','p','div','li','tr','td','section'}
+
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.questions=[];self.options=[];self.declarations=[];self.in_question=False
         self.current=None;self.span_depth=0;self.explanation_depth=0;self.explanation=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs);classes=a.get('class','').split()
+        if tag in self.BLOCK_BREAKS:self.handle_data(' ')
         if tag=='section' and 'data-correct-variant' in a:
             self.declarations.append((a.get('data-question-id'),int(a['data-correct-variant'])))
         if tag=='h1' and 'test2-question-text' in classes:
@@ -43,10 +46,15 @@ class QuestionPage(HTMLParser):
                                  'external_question_id':self.current['external_question_id']})
             self.current=None;self.span_depth=0
         if tag=='div' and self.explanation_depth:self.explanation_depth-=1
+        if tag in self.BLOCK_BREAKS-{'br'}:self.handle_data(' ')
+
+    def handle_startendtag(self,tag,attrs):
+        if tag=='br':self.handle_starttag(tag,attrs)
+        else:super().handle_startendtag(tag,attrs)
 
 
 def parse_question_page(html):
-    p=QuestionPage();p.feed(html)
+    p=QuestionPage();p.feed(html);p.close()
     if len(p.questions)!=1 or len(p.declarations)!=1:raise ValueError('External question is not unique')
     external_id,answer=p.declarations[0]
     if any(o['external_question_id']!=external_id for o in p.options):raise ValueError('Mixed external identities')

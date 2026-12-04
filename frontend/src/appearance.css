@@ -10,12 +10,28 @@
 [data-theme=dark] .app-shell:not(:has([data-screen^="theory"])){background:#14151a;color:#eeedf1}
 [data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.app-header,.bottom-nav,.format-row,.topic-row,.settings-topic-summary,.question-filter,.question-card,.progress-card,.collection-question,.collection-heading,.search-field,.settings-category-row,.category-choice,.category-required-card,.result-card,.exam-rules,.exam-history,.confirm-dialog,.error-notice,.empty-state,.rule-block,.theory-reader-tools,.rule-illustration-open,.illustration-dialog,.illustration-toolbar button){background:var(--app-surface);color:#eeedf1;border-color:var(--border)}
 [data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .app-header{border-bottom-color:#d62839}
-[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .header-logo{background:#fff;border-radius:6px}
-[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.header-brand-subtitle,.header-credit,.lead,.eyebrow,.settings-footnote,.developer-credit,.category-note,.format-description,.format-copy small,.formats-footnote,.back-link,.muted,.topic-count,.topic-count small,.question-source,.question-filter p,.question-filter small,.progress-card strong,.progress-card>div:first-child,.topic-statistics,.topic-progress-label,.option-number,.quiz-counter,.result-footnote,.theory-muted,.theory-source){color:var(--muted)}
+[data-theme=dark] .splash-screen{background:#14151a}
+[data-theme=dark] .splash-title{color:#eeedf1}
+[data-theme=dark] .splash-credit{color:#b0aebc}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme]) .splash-screen{background:#14151a}
+  :root:not([data-theme]) .splash-title{color:#eeedf1}
+  :root:not([data-theme]) .splash-credit{color:#b0aebc}
+}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.header-brand-subtitle,.header-credit,.lead,.eyebrow,.settings-footnote,.developer-credit,.category-note,.format-description,.format-copy small,.formats-footnote,.muted,.topic-count,.topic-count small,.question-source,.question-filter p,.question-filter small,.progress-card strong,.progress-card>div:first-child,.topic-statistics,.topic-progress-label,.option-number,.quiz-counter,.result-footnote,.theory-muted,.theory-source){color:var(--muted)}
 [data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.format-title,.topic-title,.settings-category-row strong,.category-code,.question-quantity label,.quiz-heading h1,.results-page h1){color:#eeedf1}
+[data-theme=dark] .app-shell [data-screen=settings] .question-filter{background:transparent}
+[data-theme=dark] [data-screen=settings] :is(.question-quantity,.question-filter label){background:var(--app-surface)}
+[data-theme=dark] [data-screen=settings] .question-quantity output{color:#ff9bab}
 [data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(input,select){color:#eeedf1;background:var(--app-surface);border-color:var(--border)}
 [data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.button.secondary,.quantity-presets button,.question-filter label,.answer-option,.carousel-number,.rule-illustration-sources){background:var(--app-surface);color:#eeedf1;border-color:var(--border)}
-[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.format-row:hover,.topic-row:hover,.category-choice:hover){background:var(--app-hover)}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.format-row:hover:not(:disabled),.topic-row:hover,.category-choice:hover){background:var(--app-hover)}
+[data-theme=dark] .formats-page{
+  --format-menu-disabled-bg:#30313a;--format-menu-disabled-ink:#a8a8b3;
+  --format-menu-caption:#b0aebc;
+}
+[data-theme=dark] :is(.main-content:has(.formats-page),.formats-page .formats-intro){background:#14151a}
+[data-theme=dark] .formats-page .formats-intro h1{color:inherit}
 [data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) :is(.bottom-tab.active .tab-icon,.category-choice.selected,.quantity-presets button.selected,.quantity-presets button[aria-pressed=true]){background:#46232e;color:#ffb2bf;border-color:#a74356}
 [data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .bottom-tab{color:#b0aebc}
 [data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .bottom-tab.active{color:#ff9bab}
@@ -31,3 +47,70 @@
 [data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .rule-illustration-open img,[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .question-images figure{background:white}
 /* Keep the existing Theory presentation unchanged in this task. */
 [data-theme=dark] .app-shell:has([data-screen^="theory"]){color-scheme:light;background:#f5f5f7;color:#28282e;--border:#e9e9ed;--muted:#77777f;--app-text-scale:1}
+
+:root{--menu-chevron-inset:20px;--menu-row-icon-color:var(--primary)}
+:root[data-theme=dark]{--menu-row-icon-color:#df596b}
+.menu-row-icon,.menu-row-chevron{flex:none}
+.menu-row-icon{color:var(--menu-row-icon-color)}
+.menu-row-chevron{color:#858591}
+.formats-page .format-row,.theory-home-row{padding-inline-end:var(--menu-chevron-inset)}
+.cabinet-menu-card{padding-inline-end:calc(var(--menu-chevron-inset) - 1px)}
+
+:root {
+  --accent-gradient: linear-gradient(90deg, #ed174b, #ff5427);
+  --accent-gradient-hover: linear-gradient(90deg, #f32758, #ff6538);
+  --accent-gradient-active: linear-gradient(90deg, #ec1749, #f74a21);
+  --accent-ink: #ffffff;
+  --accent-disabled-background: #e5e5eb;
+  --accent-disabled-ink: #565660;
+  --accent-focus: #ed174b;
+}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) {
+  --accent-disabled-background: #383943;
+  --accent-disabled-ink: #c7c6d2;
+  --accent-focus: #ff9bab;
+}
+:is(.button.primary, .ranking-tabs button[aria-selected=true], .bottom-tab.active, .sign-nav-link[aria-current]) {
+  --accent-state: var(--accent-gradient);
+}
+:is(.button.primary, .ranking-tabs button[aria-selected=true], .bottom-tab.active, .sign-nav-link[aria-current]):hover:not(:disabled) {
+  --accent-state: var(--accent-gradient-hover);
+}
+:is(.button.primary, .ranking-tabs button[aria-selected=true], .bottom-tab.active, .sign-nav-link[aria-current]):active:not(:disabled) {
+  --accent-state: var(--accent-gradient-active);
+}
+:is(.button.primary, .ranking-tabs button[aria-selected=true], .sign-nav-link[aria-current]):not(:disabled) {
+  background: var(--accent-state);
+  color: var(--accent-ink);
+  border-color: transparent;
+}
+:is(.button.primary, .ranking-tabs button[aria-selected=true], .sign-nav-link[aria-current]):not(:disabled) :is(span, svg) {
+  color: var(--accent-ink);
+}
+:is(.button.primary, .ranking-tabs button[aria-selected=true]):disabled {
+  background: var(--accent-disabled-background);
+  color: var(--accent-disabled-ink);
+  opacity: 1;
+}
+:is(.button.primary, .ranking-tabs button, .bottom-tab, .sign-navigation a, .sign-navigation button):focus-visible {
+  outline-color: var(--accent-focus);
+}
+.format-icon.red, .progress-track > span {
+  background: var(--accent-gradient);
+}
+.bottom-tab.active .tab-icon,
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .bottom-tab.active .tab-icon {
+  background: var(--accent-state);
+  color: var(--accent-ink);
+}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .bottom-tab:hover {
+  background: var(--app-hover);
+}
+
+:root{--text-action:#b12f40;--text-action-hover:#8f2332}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])){--text-action:#ffa1af;--text-action-hover:#ffc0cb}
+:is(.text-button,.back-link,.forum-inline-link,.lecture-youtube-link,a:not([class])){color:var(--text-action);font-size:inherit;font-weight:650;line-height:1.4;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+:is(button,a):is(.text-button,.back-link){min-height:36px}
+:is(button,a):is(.text-button,.back-link,.forum-inline-link,.lecture-youtube-link):hover:not(:disabled),a:not([class]):hover{color:var(--text-action-hover);text-decoration-thickness:2px}
+:is(button,a):is(.text-button,.back-link,.forum-inline-link,.lecture-youtube-link):focus-visible,a:not([class]):focus-visible{outline:2px solid var(--text-action);outline-offset:3px;border-radius:3px}
+@media(pointer:coarse){:is(button,a):is(.text-button,.back-link){min-height:44px}}

@@ -1,5 +1,9 @@
 /* Only the application header changes; the splash and screen styles stay intact. */
-.app-header{background:#fff;color:#28282e;border-bottom:3px solid #d62839;padding:16px max(24px,env(safe-area-inset-right)) 16px max(24px,env(safe-area-inset-left))}
+.app-header{position:relative;background:#fff;color:#28282e;border-bottom:3px solid transparent;padding:16px max(24px,env(safe-area-inset-right)) 16px max(24px,env(safe-area-inset-left))}
+.header-line{position:absolute;inset:auto 0 -3px;height:3px;background:var(--border)}
+.header-line>span{display:block;height:100%;width:100%;background:var(--accent-gradient)}
+.header-line[role=progressbar]>span{transition:width .2s ease-out}
+@media(prefers-reduced-motion:reduce){.header-line[role=progressbar]>span{transition:none}}
 .app-header .header-inner{gap:24px;min-width:0}
 .header-brand{display:inline-flex;align-items:center;gap:14px;min-width:0;max-width:100%;padding:0;border:0;border-radius:8px;background:transparent;color:inherit;text-align:left}
 .header-logo{display:block;width:48px;height:48px;object-fit:contain;flex:0 0 auto}
@@ -7,5 +11,22 @@
 .header-brand-title{font-size:22px;font-weight:650;line-height:1.25;letter-spacing:-.35px}
 .header-brand-subtitle{font-size:12px;font-weight:450;line-height:1.4;color:#77777f}
 .header-credit{flex:0 0 auto;color:#8b8b93;font-size:12px;line-height:1.4}
+.header-actions{display:flex;align-items:center;gap:16px;flex:none}
+.header-account{display:grid;place-items:center;width:44px;min-width:44px;height:44px;padding:2px;border:0;border-radius:50%;background:transparent;color:inherit}
+.header-account:hover{background:var(--app-hover,#fff4f6)}
+.progress-avatar{--avatar-size:40px;--avatar-ring:#16824a;--avatar-track:#dfe3e6;--avatar-center:#f0f2f4;--avatar-text:#303640;position:relative;display:grid;place-items:center;width:var(--avatar-size);height:var(--avatar-size);flex-shrink:0;color:var(--avatar-text)}
+.progress-avatar-large{--avatar-size:88px}
+.progress-avatar-ring{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke-width:4}
+.progress-avatar-track{stroke:var(--avatar-track)}
+.progress-avatar-value{stroke:var(--avatar-ring)}
+.progress-avatar-center{display:grid;place-items:center;width:80%;height:80%;border-radius:50%;background:var(--avatar-center);font-size:calc(var(--avatar-size)*.4);font-weight:650;line-height:1}
+.progress-avatar-guest .progress-avatar-center{width:100%;height:100%;color:#68717b}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .progress-avatar{--avatar-ring:#55cb88;--avatar-track:#454b55;--avatar-center:#30343e;--avatar-text:#f0f2f5}
+[data-theme=dark] .app-shell:not(:has([data-screen^="theory"])) .progress-avatar-guest .progress-avatar-center{color:#c4cbd4}
+.settings-progress-profile{display:flex;align-items:center;gap:18px;margin-bottom:20px}
+.settings-progress-profile strong{display:block;font-size:1.65rem;margin-bottom:4px}
+.settings-progress-profile p{margin:0;line-height:1.5}
+.settings-progress-profile>div{min-width:0}
+#settings-progress{scroll-margin-top:16px}
 @media(max-width:640px){.app-header{padding:12px max(16px,env(safe-area-inset-right)) 12px max(16px,env(safe-area-inset-left))}.app-header .header-inner{gap:12px}.header-brand{gap:11px}.header-logo{width:40px;height:40px}.header-brand-title{font-size:18px;line-height:1.3;letter-spacing:-.25px}.header-brand-subtitle,.header-credit{display:none}}
 @media(max-width:360px){.header-brand-title{font-size:17px}.header-brand{gap:10px}}

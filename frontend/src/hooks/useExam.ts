@@ -16,7 +16,6 @@ export function useExam() {
   const [reload, setReload] = useState(0);
   const current = useRef<ExamAttempt | null>(null), alive = useRef(true), locked = useRef(false), polling = useRef(false), revision = useRef(0);
   const clock = useRef({ at: performance.now(), seconds: 0 }), pendingStart = useRef<{ category: CategoryCode; key: string } | null>(null), choices = useRef<Record<string, { key: string; ordinal: number }>>({});
-  const shownAt = useRef(performance.now());
   const apply = useCallback((value: ExamAttempt) => {
     if (!alive.current) return;
     if (value.mode !== 'exam' || value.questions.length !== 20 || new Set(value.questions.map(q => q.id)).size !== 20) throw Error('Сервер повернув некоректний білет.');
@@ -50,7 +49,6 @@ export function useExam() {
     })();
     return () => { alive.current = false; controller.abort(); revision.current++; };
   }, [apply, reload]);
-  useEffect(() => { shownAt.current = performance.now(); }, [attempt?.id, index]);
   useEffect(() => {
     if (attempt?.exam.status !== 'active') return;
     const timer = window.setInterval(() => setTick(performance.now()), 250), poll = window.setInterval(() => void refresh(), 2500);
@@ -74,7 +72,7 @@ export function useExam() {
     const prior = choices.current[question.id]; if (prior && prior.ordinal !== ordinal) { setError('Повторіть попередній вибір: збереження ще не підтверджено.'); return; }
     const choice = prior || { key: crypto.randomUUID(), ordinal }; choices.current[question.id] = choice;
     locked.current = true; revision.current++; setBusy(true); setError('');
-    try { await submitAnswer(question, ordinal, performance.now() - shownAt.current, [run.exam.category_code], run.id, choice.key, 'exam'); apply(await fetchExam(run.id)); }
+    try { await submitAnswer(question, ordinal, undefined, [run.exam.category_code], run.id, choice.key, 'exam'); apply(await fetchExam(run.id)); }
     catch (e) { if (alive.current) setError(e instanceof Error ? e.message : 'Не вдалося зберегти відповідь.'); try { apply(await fetchExam(run.id)); } catch { /* Keep the pinned retry key and selected ordinal. */ } }
     finally { locked.current = false; if (alive.current) setBusy(false); }
   }

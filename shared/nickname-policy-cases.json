@@ -1,0 +1,8 @@
+{
+  "approved": ["", "Mark", "Abcdefghijklmnopqrst", "RoadLearner", "RoadLEARNER", "Classroom", "Passion", "Dickinson", "Scunthorpe", "Shiitake", "Asuka", "SukiSky", "Debater", "Shell", "Grapefruit", "Blook", "MarkKo"],
+  "format": ["Abc", "Abcdefghijklmnopqrstu", "Road User", " RoadUser", "RoadUser ", "RoadUser\n", "RoadUser1", "Road_User", "Road-User", "Водій", "Rоad", "Émile", "Ａlex", "    ", "Road\u200dUser"],
+  "blocked": ["FuCk", "fuuck", "fuuuccckkk", "shiit", "SuperFuuuck", "Bullshiit", "pidor", "PIDDOOR", "Pizdets", "PYZDA", "khui", "HuuYlo", "xxyyjj", "NaKhUy", "BlYAT", "Bllyat", "Yobanyi", "YibaTy", "Dovboyob", "ZaLuPa", "SuuKa", "Kuurwa"],
+  "reserved": ["Admin", "Admiin", "Avtoshkola", "DrivingSchool"],
+  "spam": ["qwerty", "aaaaaa", "xyxyxy", "abcabcabc"],
+  "pending": ["AdminTeamExtra", "przntlk", "BlyatDriver", "Dick", "Pussy"]
+}

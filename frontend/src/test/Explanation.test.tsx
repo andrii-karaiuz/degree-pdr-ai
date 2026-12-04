@@ -34,6 +34,68 @@ beforeEach(()=>{
 });
 const explanationCalls=()=>vi.mocked(fetch).mock.calls.filter(([u])=>String(u).endsWith('/explanation'));
 describe('Reviewed question explanations',()=>{
+ it('removes imported technical metadata while preserving the source URL and approved note',async()=>{
+  const original=vi.mocked(fetch).getMockImplementation()!;
+  const author_note={text:'Approved note with a concrete exception.',source_title:'Actual current norm',source_url:'https://example.org/norm'};
+  const external={explanation_type:'pdr_rule',explanation_text:'Unique answer rationale.\n\nA specific exception.',source_title:'ПДР · n1382',source_section:'Правило, умови застосування та наявні відмінності від формулювання тесту пояснені в погодженому тексті.',source_url:'https://example.org/rules#n1382',source_date:null};
+  vi.mocked(fetch).mockImplementation((url,init)=>String(url).endsWith('/explanation')?ok({status:'ready',rules:[],external,author_note}):original(url,init));
+  render(<ExplanationPanel runId="synthetic" questionId={1}/>);
+  expect(await screen.findByText('Unique answer rationale.')).toBeVisible();
+  expect(screen.getByText('A specific exception.')).toBeVisible();
+  expect(screen.queryByText(external.source_title)).not.toBeInTheDocument();expect(screen.queryByText(external.source_section)).not.toBeInTheDocument();
+  expect(screen.getByRole('link',{name:'Переглянути джерело'})).toHaveAttribute('href',external.source_url);
+  expect(screen.getByRole('complementary',{name:'Примітка автошколи'})).toHaveTextContent(author_note.text);
+ });
+ it('renders course fragments but never analysis walkthroughs, retaining rules and school notes',async()=>{
+  const original=vi.mocked(fetch).getMockImplementation()!;
+  const video_sources=['-CiGBr0obCI','ALSfH0pr2dI','PgW2PEgoUnA'].map(youtube_id=>({youtube_id,title:'Legacy walkthrough',url:`https://www.youtube.com/watch?v=${youtube_id}`,start_seconds:35,note:'Legacy video caveat'}));
+  const videos=[{kind:'lecture',id:1,video_id:14,youtube_id:'C2BBKodAOFw',lecture_title:'Legacy lecture link',title:'Legacy lecture link',summary:'Legacy summary',start_seconds:10,end_seconds:20}];
+  vi.mocked(fetch).mockImplementation((url,init)=>String(url).endsWith('/explanation')?ok({status:'ready',rules:[rule],videos:[...videos,{...videos[0],kind:'walkthrough',id:2,youtube_id:'PgW2PEgoUnA',title:'Forbidden walkthrough'}],video_sources,author_note:{text:'Retained school note.',source_title:'Norm',source_url:'https://example.org/norm'}}):original(url,init));
+  const {container}=render(<ExplanationPanel runId="synthetic" questionId={1004}/>);
+  expect(await screen.findByText('Retained school note.')).toBeVisible();expect(screen.getByText(rule.body)).toBeVisible();
+  for(const text of ['Запитання у відеодобірці','Legacy video caveat','Forbidden walkthrough'])expect(screen.queryByText(text)).not.toBeInTheDocument();
+  expect(container.querySelector('a[href*="youtube"]')).toBeNull();
+  expect(screen.getByRole('link',{name:'Відеопояснення · 0:10'})).toHaveAttribute('href','#theory/video/14/10/20');
+ });
+ it('renders one heading/date/theory action per exact point while retaining every unique quote and learner paragraph',async()=>{
+  const original=vi.mocked(fetch).getMockImplementation()!,open=vi.fn();
+  const rules=[
+   {...rule,block_id:1,point_code:'4.16',section_number:4,locator:'n267',body:'4.16. Synthetic parent:',application_text:''},
+   {...rule,block_id:2,point_code:'4.16(а)',section_number:4,locator:'n268',body:'а) Synthetic right of way.',application_text:'Unique learner paragraph.'},
+   {...rule,block_id:3,point_code:'4.14',section_number:4,locator:'n259',body:'4.14. Synthetic prohibition:',application_text:''},
+   {...rule,block_id:4,point_code:'4.14',section_number:4,locator:'n260',body:'а) First distinct prohibition.',application_text:''},
+   {...rule,block_id:5,point_code:'4.14',section_number:4,locator:'n261',body:'б) Second distinct prohibition.',application_text:''},
+   {...rule,block_id:6,point_code:'4.13',section_number:4,locator:'n258',body:'4.13. Synthetic exception.',application_text:''},
+  ];
+  vi.mocked(fetch).mockImplementation((url,init)=>String(url).endsWith('/explanation')?ok({status:'ready',rules}):original(url,init));
+  const {container}=render(<ExplanationPanel runId="synthetic" questionId={1} onOpenRule={open}/>);
+  expect(await screen.findAllByRole('heading',{name:'Відповідно до пункту 4.16 ПДР України'})).toHaveLength(1);
+  expect(screen.getAllByText('Редакція від 2026-10-14')).toHaveLength(3);
+  const links=screen.getAllByRole('button',{name:'Перейти до теорії'});expect(links).toHaveLength(3);
+  expect(container.querySelectorAll('blockquote')).toHaveLength(6);
+  for(const r of rules)expect(screen.getByText(r.body)).toBeVisible();
+  expect(screen.getByText('Unique learner paragraph.')).toBeVisible();
+  fireEvent.click(links[0]);expect(open).toHaveBeenCalledWith(4,'n267');
+ });
+ it('keeps every image, source, zoom viewer and school note when repeated generic captions are removed',async()=>{
+  vi.stubGlobal('ResizeObserver',class{observe(){}disconnect(){}});
+  const original=vi.mocked(fetch).getMockImplementation()!;
+  const artwork={id:700,block_id:11,point_code:'1.10',title:'Приклад застосування наведеного правила.',source_url:'https://example.org/image-700.jpg',copyright_holder:'Synthetic author',usage_permission:'Synthetic permission',permission_url:null,status:'approved',url:'/api/runs/synthetic/questions/1/explanation/illustrations/700',width:1200,height:700};
+  const illustrations=[artwork,{...artwork,id:701,url:'/api/runs/synthetic/questions/1/explanation/illustrations/701',source_url:'https://example.org/image-701.jpg'}];
+  const author_note={text:'Owner-approved note remains unchanged.',source_title:'Checked note source',source_url:'https://example.org/norm'};
+  vi.mocked(fetch).mockImplementation((url,init)=>String(url).endsWith('/explanation')?ok({status:'ready',rules:[rule],illustrations,author_note}):original(url,init));
+  const {container}=render(<ExplanationPanel runId="synthetic" questionId={1}/>);
+  await screen.findByRole('complementary',{name:'Примітка автошколи'});
+  expect(screen.queryByText(artwork.title)).not.toBeInTheDocument();
+  expect(screen.getAllByRole('img')).toHaveLength(2);expect(screen.getAllByRole('link',{name:'Оригінал'})).toHaveLength(2);
+  expect(container.querySelectorAll('figcaption small')).toHaveLength(2);
+  expect(screen.getByText(author_note.text)).toBeVisible();
+  fireEvent.click(screen.getAllByRole('button',{name:/Збільшити: Приклад застосування/})[0]);
+  for(let n=0;n<6;n++)fireEvent.click(screen.getByRole('button',{name:'Збільшити ілюстрацію'}));
+  expect(screen.getByRole('button',{name:'Скинути масштаб'})).toHaveTextContent('400%');
+  fireEvent.click(screen.getByRole('button',{name:'Закрити ілюстрацію'}));
+  expect(screen.getAllByRole('img')).toHaveLength(2);
+ });
  it('keeps ordinary explanations unlabelled and separates learner paragraphs from normative quotes',async()=>{
   const original=vi.mocked(fetch).getMockImplementation()!;
   vi.mocked(fetch).mockImplementation((url,init)=>String(url).endsWith('/explanation')?ok({status:'ready',rules:[{...rule,application_text:'First learner paragraph.\n\nSecond learner paragraph.'}]}):original(url,init));
@@ -41,14 +103,14 @@ describe('Reviewed question explanations',()=>{
   expect(await screen.findByText('First learner paragraph.')).toHaveProperty('tagName','P');
   expect(screen.getByText('Second learner paragraph.')).toHaveProperty('tagName','P');
   expect(screen.getByText(rule.body)).toHaveProperty('tagName','BLOCKQUOTE');
-  expect(screen.queryByRole('complementary',{name:'Примітка автора'})).not.toBeInTheDocument();
+  expect(screen.queryByRole('complementary',{name:'Примітка автошколи'})).not.toBeInTheDocument();
  });
  it('renders an optional checked author note separately, without bold learner text',async()=>{
   const original=vi.mocked(fetch).getMockImplementation()!;
   const author_note={text:'Synthetic confirmed discrepancy.\n\nSecond note paragraph.',source_title:'Checked source',source_url:'https://example.org/checked'};
   vi.mocked(fetch).mockImplementation((url,init)=>String(url).endsWith('/explanation')?ok({status:'ready',rules:[rule],author_note}):original(url,init));
   render(<ExplanationPanel runId="synthetic" questionId={1}/>);
-  const note=await screen.findByRole('complementary',{name:'Примітка автора'});
+  const note=await screen.findByRole('complementary',{name:'Примітка автошколи'});
   expect(note).toHaveTextContent('Synthetic confirmed discrepancy.');
   expect(note.querySelectorAll('p')).toHaveLength(2);expect(note.querySelector('strong,b,blockquote')).toBeNull();
   expect(screen.getByRole('link',{name:'Checked source'})).toHaveAttribute('href',author_note.source_url);
@@ -58,7 +120,7 @@ describe('Reviewed question explanations',()=>{
   vi.mocked(fetch).mockImplementation((url,init)=>String(url).endsWith('/explanation')?ok({status:'pending',rules:[],author_note:{text:'Hidden draft.'}}):original(url,init));
   render(<ExplanationPanel runId="synthetic" questionId={1}/>);await screen.findByText(/Пояснення готується/);
   expect(screen.queryByText('Hidden draft.')).not.toBeInTheDocument();
-  expect(screen.queryByRole('heading',{name:'Примітка автора'})).not.toBeInTheDocument();
+  expect(screen.queryByRole('heading',{name:'Примітка автошколи'})).not.toBeInTheDocument();
  });
  it('renders only selected artwork belonging to the exact displayed block with a scoped media URL',async()=>{
   vi.stubGlobal('ResizeObserver',class{observe(){}disconnect(){}});

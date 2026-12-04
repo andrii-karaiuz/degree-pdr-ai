@@ -3,7 +3,7 @@ import {describe,it,expect} from 'vitest';
 import {VideoExplanationLinks} from '../components/VideoExplanationLinks';
 import {videoLink,youtubeEmbed} from '../theory';
 
-const video={id:31,video_id:14,youtube_id:'C2BBKodAOFw',lecture_title:'Synthetic lecture',title:'Synthetic verified fragment',summary:'Synthetic transport fixture',start_seconds:1112,end_seconds:1132};
+const video={kind:'lecture' as const,id:31,video_id:14,youtube_id:'C2BBKodAOFw',lecture_title:'Synthetic lecture',title:'Synthetic verified fragment',summary:'Synthetic transport fixture',start_seconds:1112,end_seconds:1132};
 describe('Reviewed video links',()=>{
  it('opens the exact fragment in a separate tab so the quiz remains mounted',()=>{
   render(<VideoExplanationLinks items={[video]}/>);

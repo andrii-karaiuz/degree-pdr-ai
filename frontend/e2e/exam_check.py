@@ -47,7 +47,7 @@ def run():
             page.wait_for_function("document.querySelector('[data-screen=\"exam-results\"]') || Boolean(document.querySelector('.answer-feedback'))")
         try:
             page.goto('http://127.0.0.1:5173/');page.get_by_role('button',name='Іспит',exact=True).click();expect(page.locator('[data-screen="exam-intro"]')).to_be_visible()
-            expect(page.get_by_text('Це навчальний режим, а не офіційний іспит МВС.',exact=True)).to_be_visible()
+            expect(page.get_by_text('Це навчальний режим, а не офіційний іспит МВС.',exact=True)).to_have_count(0)
             assert page.get_by_role('combobox').get_attribute('multiple') is None
             page.get_by_role('combobox').select_option('D')
             for width in [320,390,1440]:

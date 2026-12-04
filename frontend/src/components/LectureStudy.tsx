@@ -8,7 +8,7 @@ import { TheoryBlocks } from './TheoryBlocks';
 import { YouTubePlayer } from './YouTubePlayer';
 import { Loading, Notice } from './Shared';
 
-export function LectureStudy({video,fontSize,onSeek,seekVersion=0}:{video:Lecture;fontSize:number;onSeek:(start:number,end?:number|null)=>void;seekVersion?:number}){
+export function LectureStudy({video,fontSize,onSeek,seekVersion=0,trackStudy=false}:{video:Lecture;fontSize:number;onSeek:(start:number,end?:number|null)=>void;seekVersion?:number;trackStudy?:boolean}){
   const [documents,setDocuments]=useState<Record<number,SectionDocument>>({});
   const cache=useRef<Record<number,SectionDocument>>({});
   const pending=useRef(new Map<number,Promise<SectionDocument>>());
@@ -68,7 +68,7 @@ export function LectureStudy({video,fontSize,onSeek,seekVersion=0}:{video:Lectur
   }
   return <><div className="lecture-scroll-anchor" ref={anchor} aria-hidden="true"/><div className={`lecture-study${compact?' is-compact':''}`}>
     <div className="lecture-player-dock">
-      <YouTubePlayer key={video.id} video={video} start={video.start_seconds??0} end={video.end_seconds} seekVersion={seekVersion}/>
+      <YouTubePlayer key={video.id} video={video} start={video.start_seconds??0} end={video.end_seconds} seekVersion={seekVersion} trackStudy={trackStudy} reportIssue={trackStudy}/>
       {!!video.chapters?.length&&<label className="lecture-chapter-picker"><span className="sr-only">Момент лекції</span><select aria-label="Момент лекції" value="" onChange={e=>{if(e.target.value!=='')onSeek(Number(e.target.value));}}><option value="">Момент лекції</option>{video.chapters.map(c=><option key={c.id} value={c.start_seconds}>{duration(c.start_seconds)} · {c.title}</option>)}</select></label>}
     </div>
     <div className="lecture-reading" tabIndex={0} aria-label="Теорія до лекції" onScroll={e=>readScroll(e.currentTarget.scrollTop)}>

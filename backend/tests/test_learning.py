@@ -81,7 +81,8 @@ class LearningTests(unittest.TestCase):
         self.assertNotIn(qid,{q['id'] for q in self.collection('correct')['items']})
         topics=self.client.get('/api/me/topics?categories=B').json();topic=next(t for t in topics if t['id']==self.question['topic_id'])
         self.assertEqual(topic['answered_unique'],1);self.assertEqual(topic['correct_answers'],1);self.assertEqual(topic['incorrect_answers'],2)
-        self.assertAlmostEqual(float(topic['progress_percent']),round(100/topic['question_count'],1))
+        self.assertEqual(topic['correct_unique'],1)
+        self.assertAlmostEqual(float(topic['progress_percent']),round(100/topic['question_count']))
         same=next(t for t in self.client.get('/api/me/topics?categories=A').json() if t['id']==topic['id']);self.assertEqual(same['answered_unique'],1);self.assertEqual(same['incorrect_answers'],2)
     def test_bookmarks_are_idempotent_and_scoped_to_identity(self):
         url=f'/api/bookmarks/{self.question["id"]}?categories=B'

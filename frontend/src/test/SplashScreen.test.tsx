@@ -12,7 +12,7 @@ describe('first visit splash', () => {
   it('mounts the app immediately and releases it after 2.7 seconds under StrictMode', () => {
     render(<StrictMode><Harness /></StrictMode>);
     expect(screen.getByTestId('application')).toHaveAttribute('inert');
-    expect(screen.getByRole('img')).toHaveAttribute('src', '/brand/logo.png');
+    expect(screen.getByRole('img')).toHaveAttribute('src', '/brand/steering-wheel.svg');
     expect(screen.getByText('by karaiuz')).toBeInTheDocument();
     act(() => vi.advanceTimersByTime(2699)); expect(screen.getByRole('status')).toBeInTheDocument();
     act(() => vi.advanceTimersByTime(1)); expect(screen.queryByRole('status')).not.toBeInTheDocument();

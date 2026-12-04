@@ -6,9 +6,9 @@ from fastapi import HTTPException
 from pydantic import BaseModel,ConfigDict,Field,model_validator
 from psycopg.types.json import Jsonb
 from .categories import VehicleCategory,category_codes
-from .learning import LearningConflict
+from .learning import LearningConflict, PROGRESS_PERCENT
 
-DEFAULTS={'categories':[],'question_count':'20','auto_advance':False,'sound_enabled':False,'color_scheme':'system','text_size':'standard'}
+DEFAULTS={'categories':[],'question_count':'20','auto_advance':True,'sound_enabled':False,'color_scheme':'system','text_size':'standard'}
 ResetScope=Literal['tests','bookmarks','exams','all']
 PartialReset=Literal['tests','bookmarks','exams']
 RESET_ORDER=('tests','bookmarks','exams')
@@ -64,29 +64,40 @@ class PreferenceStore:
     def read(self,profile):
         with self.pool.connection() as c:return self.read_in(c,profile)
     def save(self,profile,submission):
+        with self.pool.connection() as c,c.transaction():
+            return self.save_in(c,profile,submission)
+    @staticmethod
+    def save_in(c,profile,submission,*,replay=False):
         patch=submission.model_dump(exclude_unset=True,exclude={'expected_revision'},mode='json')
         if 'categories' in patch:patch['categories']=category_codes(patch['categories'])
-        with self.pool.connection() as c,c.transaction():
-            c.execute('SELECT id FROM anonymous_profile WHERE id=%s FOR UPDATE',(profile,))
-            current=self.read_in(c,profile)
-            if submission.expected_revision is not None and submission.expected_revision!=current['revision']:raise LearningConflict('Налаштування змінено в іншій вкладці. Оновіть їх перед збереженням.')
-            values={k:patch.get(k,current[k]) for k in DEFAULTS}
-            c.execute('''INSERT INTO user_preference(profile_id,categories,question_count,auto_advance,sound_enabled,color_scheme,text_size)
-                VALUES(%s,%s,%s,%s,%s,%s,%s) ON CONFLICT(profile_id) DO UPDATE SET categories=excluded.categories,
-                question_count=excluded.question_count,auto_advance=excluded.auto_advance,sound_enabled=excluded.sound_enabled,
-                color_scheme=excluded.color_scheme,text_size=excluded.text_size,revision=user_preference.revision+1,updated_at=clock_timestamp()''',(profile,)+tuple(values[k] for k in DEFAULTS))
-            return self.read_in(c,profile)
+        c.execute('SELECT id FROM anonymous_profile WHERE id=%s FOR UPDATE',(profile,))
+        current=PreferenceStore.read_in(c,profile)
+        values={k:patch.get(k,current[k]) for k in DEFAULTS}
+        if replay and all(values[k]==current[k] for k in DEFAULTS):
+            return current
+        if submission.expected_revision is not None and submission.expected_revision!=current['revision']:
+            message=('Налаштування змінено на сервері. Локальні зміни збережено.' if replay else
+                     'Налаштування змінено в іншій вкладці. Оновіть їх перед збереженням.')
+            raise LearningConflict(message)
+        c.execute('''INSERT INTO user_preference(profile_id,categories,question_count,auto_advance,sound_enabled,color_scheme,text_size)
+            VALUES(%s,%s,%s,%s,%s,%s,%s) ON CONFLICT(profile_id) DO UPDATE SET categories=excluded.categories,
+            question_count=excluded.question_count,auto_advance=excluded.auto_advance,sound_enabled=excluded.sound_enabled,
+            color_scheme=excluded.color_scheme,text_size=excluded.text_size,revision=user_preference.revision+1,updated_at=clock_timestamp()''',(profile,)+tuple(values[k] for k in DEFAULTS))
+        return PreferenceStore.read_in(c,profile)
     def reset(self,profile):return self.save(profile,PreferenceWrite(**DEFAULTS))
     def statistics(self,profile,categories):
         query,args=self.learning.scope(profile,categories,'practice')
         with self.pool.connection() as c,c.transaction():
             c.execute('SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY')
-            selected=c.execute(query+''' SELECT count(*) AS total_questions,count(*) FILTER(WHERE attempt_count>0) AS answered_unique,
+            selected=c.execute(query+f''' SELECT count(*) AS total_questions,count(*) FILTER(WHERE attempt_count>0) AS answered_unique,
+                count(*) FILTER(WHERE correct_count>0) AS correct_unique,
                 coalesce(sum(correct_count),0) AS correct_answers,coalesce(sum(mistake_count),0) AS incorrect_answers,
                 count(*) FILTER(WHERE bookmarked) AS bookmarked,
-                coalesce(round(100.0*count(*) FILTER(WHERE attempt_count>0)/nullif(count(*),0),1),0) AS progress_percent FROM scoped''',args).fetchone()
-            overall=c.execute('''SELECT count(DISTINCT question_id) AS answered_unique,count(*) FILTER(WHERE is_correct) AS correct_answers,
-                count(*) FILTER(WHERE NOT is_correct) AS incorrect_answers FROM learning_attempt WHERE profile_id=%s''',(profile,)).fetchone()
+                {PROGRESS_PERCENT} AS progress_percent FROM scoped''',args).fetchone()
+            overall=c.execute('''SELECT count(DISTINCT question_id) AS answered_unique,
+                count(DISTINCT question_id) FILTER(WHERE is_correct) AS correct_unique,count(*) FILTER(WHERE is_correct) AS correct_answers,
+                count(*) FILTER(WHERE NOT is_correct) AS incorrect_answers FROM learning_attempt WHERE profile_id=%s
+                AND NOT EXISTS (SELECT 1 FROM study_pilot_run p WHERE p.run_id=learning_attempt.run_id)''',(profile,)).fetchone()
             overall['bookmarked']=c.execute('SELECT count(*) n FROM learning_bookmark WHERE profile_id=%s',(profile,)).fetchone()['n']
             overall['completed_exams']=c.execute("SELECT count(*) n FROM exam_attempt WHERE profile_id=%s AND status<>'active'",(profile,)).fetchone()['n']
             selected['completed_exams']=c.execute("SELECT count(*) n FROM exam_attempt WHERE profile_id=%s AND status<>'active' AND category_code=ANY(%s::text[])",(profile,list(categories))).fetchone()['n']
@@ -106,12 +117,16 @@ class PreferenceStore:
         fingerprint={table:c.execute("SELECT md5(coalesce(string_agg(md5(row_to_json(t)::text),'' ORDER BY md5(row_to_json(t)::text)),'')) AS digest FROM "+table+' t WHERE profile_id=%s',(profile,)).fetchone()['digest'] for table in PERSONAL_TABLES}
         return {**attempts,**runs,'bookmarks':counts['learning_bookmark'],'theory_bookmarks':counts['regulation_bookmark'],
             'reading_progress':counts['regulation_progress'],'_fingerprint':fingerprint}
-    @staticmethod
-    def active_in(c,profile):
-        return c.execute('''SELECT r.id,r.mode,r.run_type,r.started_at,
+    def active_in(self,c,profile):
+        # The explicit reset removes suspended review runs directly. A reset does not
+        # require (or permit) completing an unanswered review as a side effect.
+        exclude_reviews = ('''AND NOT EXISTS(SELECT 1 FROM review_plan p WHERE p.run_id=r.id)'''
+                           if getattr(self.learning,'accounts_enabled',False) else '')
+        return c.execute(f'''SELECT r.id,r.mode,r.run_type,r.started_at,
             (SELECT count(*) FROM learning_attempt a WHERE a.run_id=r.id) AS answers
             FROM learning_run r WHERE r.profile_id=%s AND (r.finished_at IS NULL OR EXISTS
-            (SELECT 1 FROM exam_attempt e WHERE e.run_id=r.id AND e.status='active')) ORDER BY r.started_at,r.id''',(profile,)).fetchall()
+            (SELECT 1 FROM exam_attempt e WHERE e.run_id=r.id AND e.status='active'))
+            {exclude_reviews} ORDER BY r.started_at,r.id''',(profile,)).fetchall()
     def reset_status(self,profile):
         with self.pool.connection() as c,c.transaction():
             c.execute('SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY')
@@ -150,15 +165,21 @@ class PreferenceStore:
                 removed['exams']=c.execute('DELETE FROM exam_attempt e USING learning_run r WHERE e.run_id=r.id AND '+where,args).rowcount
                 c.execute('DELETE FROM learning_run_question q USING learning_run r WHERE q.run_id=r.id AND '+where,args)
                 removed['sessions']=c.execute('DELETE FROM learning_run r WHERE '+where,args).rowcount
+                if getattr(self.learning,'accounts_enabled',False) and mode!='exam':
+                    c.execute('DELETE FROM review_lesson WHERE account_id=%s',(profile,))
+                    c.execute('DELETE FROM review_plan WHERE account_id=%s',(profile,))
+                    c.execute('DELETE FROM review_schedule WHERE account_id=%s',(profile,))
             if chosen&{'bookmarks','all'}:
                 removed['bookmarks']=c.execute('DELETE FROM learning_bookmark WHERE profile_id=%s',(profile,)).rowcount
             if scope=='all':
+                if getattr(self.learning,'accounts_enabled',False):
+                    c.execute('DELETE FROM review_theory_seen WHERE account_id=%s',(profile,))
                 for table in ('regulation_bookmark','regulation_progress','regulation_preference'):
                     removed[table]=c.execute('DELETE FROM '+table+' WHERE profile_id=%s',(profile,)).rowcount
                 # Keep an initialized defaults row and increase its revision so
                 # stale local categories / delayed PATCHes cannot undo the reset.
                 c.execute('''INSERT INTO user_preference(profile_id) VALUES(%s) ON CONFLICT(profile_id) DO UPDATE SET
-                    categories='{}',question_count='20',auto_advance=false,sound_enabled=false,
+                    categories='{}',question_count='20',auto_advance=true,sound_enabled=false,
                     color_scheme='system',text_size='standard',revision=user_preference.revision+1,updated_at=clock_timestamp()''',(profile,))
                 c.execute('UPDATE progress_clear_challenge SET expires_at=clock_timestamp() WHERE profile_id=%s AND used_at IS NULL AND token_sha256<>%s',(profile,row['token_sha256']))
             result={'cleared':True,'scope':scope,'removed':removed,'preserved':preserved(scope),'preferences':self.read_in(c,profile)}
@@ -167,8 +188,8 @@ class PreferenceStore:
 
 def preferences_router(profile,writer,learning,selected_categories):
     from typing import Annotated
-    from fastapi import APIRouter,Depends,Query
-    from .search import SearchStore,SearchMatch,SearchSort
+    from fastapi import APIRouter,Depends,Query,Request
+    from .search import SearchStore,SearchMatch,SearchMaterial,SearchSort,require_search_admin
     router=APIRouter(tags=['Пошук і параметри'])
     def preferences(s=Depends(learning)):return PreferenceStore(s)
     @router.get('/api/me/preferences')
@@ -187,10 +208,12 @@ def preferences_router(profile,writer,learning,selected_categories):
     @router.post('/api/me/progress/clear')
     def clear(body:ClearConfirm,identity=Depends(writer),s=Depends(preferences)):return s.clear(identity,body)
     @router.get('/api/search/questions')
-    def search(q:Annotated[str,Query(max_length=200)]='',match:SearchMatch='words',sort:SearchSort='relevance',
+    def search(request:Request,q:Annotated[str,Query(max_length=200)]='',match:SearchMatch='words',sort:SearchSort='relevance',
+        material:SearchMaterial='all',
         selection_filter:Annotated[str,Query(pattern='^(all|new|mistakes|correct|saved)$')]='all',
         page:Annotated[int,Query(ge=1,le=100000)]=1,page_size:Annotated[int,Query(ge=1,le=50)]=20,
         categories=Depends(selected_categories),identity=Depends(profile),s=Depends(learning)):
+        if material!='all':require_search_admin(request,s)
         chosen=categories or PreferenceStore(s).read(identity)['categories']
-        return SearchStore(s).search(identity,chosen,selection_filter,q,match,sort,page,page_size)
+        return SearchStore(s).search(identity,chosen,selection_filter,q,match,sort,page,page_size,material)
     return router

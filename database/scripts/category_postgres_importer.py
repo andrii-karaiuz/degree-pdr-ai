@@ -5,6 +5,7 @@ All original source, answer, media, fingerprint and transaction checks are retai
 """
 from __future__ import annotations
 import argparse, json, os
+import sys
 from datetime import datetime
 from pathlib import Path
 import psycopg
@@ -39,6 +40,18 @@ def apply_migrations(conn):
             if not sql.startswith('BEGIN;') or not sql.endswith('COMMIT;'):
                 raise ImportConflict('Expected a transactional migration')
             conn.execute(sql[len('BEGIN;'):-len('COMMIT;')], prepare=False)
+            if path.name == '059_name_field_moderation.sql':
+                sys.path.insert(0, str(ROOT))
+                from backend.app.name_moderation import backfill_names
+                backfill_names(conn)
+            if path.name == '062_nickname_policy.sql':
+                sys.path.insert(0, str(ROOT))
+                from backend.app.name_moderation import backfill_nicknames
+                backfill_nicknames(conn)
+            if path.name == '074_thematic_review_materials.sql':
+                sys.path.insert(0, str(ROOT))
+                from backend.app.review_thematic import seed_thematic_materials
+                seed_thematic_materials(conn)
             conn.execute('INSERT INTO bank_schema_migration(name,sha256) VALUES(%s,%s)', (path.name,digest))
 
 
@@ -196,6 +209,21 @@ def _load_prepared(conn, bundle):
         active = conn.execute('SELECT count(*) AS n FROM active_question WHERE release_id=%s', (rid,)).fetchone()['n']
         if active != counts['active']:
             raise ImportConflict('Database readiness count mismatch')
+        projection=conn.execute('''SELECT to_regclass('question_search_document') AS search,
+            to_regclass('bank_text_correction') AS corrections''').fetchone()
+        if projection['corrections'] is not None:
+            mismatch=conn.execute('''SELECT c.source_key,c.ordinal
+                FROM bank_text_correction c
+                JOIN source_document d ON d.sha256=c.document_sha256 AND d.kind='questions'
+                JOIN practice_question q ON q.release_id=d.release_id AND q.source_key=c.source_key
+                LEFT JOIN practice_answer_option o ON o.question_id=q.id AND o.ordinal=c.ordinal
+                WHERE d.release_id=%s AND bank_display_text(q.release_id,q.source_key,c.ordinal,
+                    CASE WHEN c.ordinal=0 THEN q.body ELSE o.body END) IS DISTINCT FROM c.corrected
+                LIMIT 1''',(rid,)).fetchone()
+            if mismatch:
+                raise ImportConflict(f"Verified text boundary changed: {mismatch['source_key']} option {mismatch['ordinal']}")
+        if projection['search'] is not None:
+            conn.execute('REFRESH MATERIALIZED VIEW question_search_document')
         # Force deferred option/FK validation before returning from our transaction.
         conn.execute('SET CONSTRAINTS ALL IMMEDIATE')
     return {'release_id':rid,**counts}

@@ -1,14 +1,15 @@
-import { ArrowLeft, ChevronRight, Search } from 'lucide-react';
+import { ChevronRight, Search } from 'lucide-react';
 import { useMemo } from 'react';
 import type { Topic } from '../types';
 import { Loading, Notice } from './Shared';
 import { questionWord, topicWord } from '../labels';
 import { TopicStatistics } from './TopicStatistics';
+import { BackLink } from './BackLink';
 
 export function TopicPicker({ topics, loading, error, onRetry, onSelect, onBack, query, onQuery }: { topics: Topic[]; loading: boolean; error: string; onRetry: () => void; onSelect: (topic: Topic) => void; onBack: () => void; query: string; onQuery: (query: string) => void }) {
   const filtered = useMemo(() => topics.filter(t => `${t.code} ${t.title}`.toLocaleLowerCase('uk-UA').includes(query.trim().toLocaleLowerCase('uk-UA'))), [topics, query]);
   const total = topics.reduce((sum, t) => sum + t.question_count, 0);
-  return <section className="topics-screen" data-screen="topics"><button className="back-link" onClick={onBack}><ArrowLeft size={16} /> Назад</button>
+  return <section className="topics-screen" data-screen="topics"><BackLink onBack={onBack}/>
     <h1>Тести за темами</h1>
     <p className="lead">{loading ? 'Завантажуємо доступні теми…' : error ? 'Кількості будуть доступні після відновлення з’єднання.' : `${topics.length} ${topicWord(topics.length)} · ${total.toLocaleString('uk-UA')} ${questionWord(total)}`}</p>
     <label className="search-field"><Search size={19} /><input placeholder="Знайти тему за назвою або номером" aria-label="Знайти тему" value={query} onChange={e => onQuery(e.target.value)} /></label>

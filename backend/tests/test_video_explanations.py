@@ -7,10 +7,21 @@ from contextlib import nullcontext
 from types import SimpleNamespace
 from unittest.mock import Mock,patch
 
-from backend.app.video_explanations import hints_allowed, segment_sha, selected_videos
+from backend.app.video_explanations import hints_allowed, segment_sha
+from backend.app.video_explanations import selected_videos
 
 
 class VideoProofTests(unittest.TestCase):
+    def test_all_13_course_lectures_can_be_selected_but_reviewed_walkthroughs_cannot(self):
+        from backend.app.video_explanations import EDUCATIONAL_YOUTUBE_IDS
+        self.assertEqual(len(EDUCATIONAL_YOUTUBE_IDS),13)
+        for identity in EDUCATIONAL_YOUTUBE_IDS:
+            self.row['youtube_id']=identity;self.row['segment_sha256']=segment_sha(self.row)
+            self.assertEqual(len(self.read()),1,identity)
+        for identity in ('-CiGBr0obCI','ALSfH0pr2dI','PgW2PEgoUnA','unknown1234'):
+            self.row['youtube_id']=identity;self.row['segment_sha256']=segment_sha(self.row)
+            self.assertEqual(self.read(),[],identity)
+
     def setUp(self):
         self.question = {'id': 7, 'sha256': 'a' * 64}
         self.rule = {'block_id': 21, 'body': 'SYNTHETIC normative fixture'}

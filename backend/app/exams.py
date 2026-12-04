@@ -54,20 +54,31 @@ class ExamStore:
             else:
                 existing=conn.execute("SELECT r.* FROM learning_run r JOIN exam_attempt e ON e.run_id=r.id WHERE e.profile_id=%s AND e.status='active' FOR UPDATE OF r",(profile,)).fetchone()
                 if existing and settle_exam(conn,existing)['status']=='active':raise LearningConflict('Відновіть або завершіть поточний іспит')
-                groups,unknown=self.pools(conn,submission.category.value)
-                if any(len(groups[g])<count for g,count in QUOTAS.items()):raise LearningConflict('Недостатньо запитань із підтверджених тематичних блоків для цієї категорії')
-                chosen=[]
-                for group,count in QUOTAS.items():
-                    ids=[q['id'] for q in groups[group]]
-                    chosen.extend(conn.execute('SELECT id,release_id FROM active_question WHERE id=ANY(%s) ORDER BY random() LIMIT %s',(ids,count)).fetchall())
-                secrets.SystemRandom().shuffle(chosen)
-                if len(chosen)!=20 or len({r['id'] for r in chosen})!=20:raise RuntimeError('Invalid exam cardinality')
-                identity=uuid4()
-                conn.execute('''INSERT INTO learning_run(id,profile_id,request_id,request_sha256,release_id,mode,category_codes,selection_filter,run_type,analytics_origin)
-                    VALUES(%s,%s,%s,%s,%s,'exam',%s,'all','standard',%s)''',(identity,profile,submission.request_id,digest,chosen[0]['release_id'],[submission.category.value],self.learning.analytics_origin))
-                for pos,row in enumerate(chosen,1):conn.execute('INSERT INTO learning_run_question(run_id,position,question_id) VALUES(%s,%s,%s)',(identity,pos,row['id']))
-                conn.execute("INSERT INTO exam_attempt(run_id,profile_id,category_code,deadline_at,mapping_version) SELECT id,profile_id,%s,started_at+interval '20 minutes',%s FROM learning_run WHERE id=%s",(submission.category.value,MAPPING_VERSION,identity))
+                chosen=self.choose(conn,submission.category.value)
+                identity=self.create_in(conn,profile,submission.request_id,digest,submission.category.value,chosen)
         return self.get(profile,identity)
+
+    def choose(self,conn,category,catalogue=None):
+        groups,_=self.pools(conn,category,catalogue)
+        if any(len(groups[g])<count for g,count in QUOTAS.items()):
+            raise LearningConflict('Недостатньо запитань із підтверджених тематичних блоків для цієї категорії')
+        random=secrets.SystemRandom()
+        chosen=[q for group,count in QUOTAS.items() for q in random.sample(groups[group],count)]
+        random.shuffle(chosen)
+        if len(chosen)!=20 or len({r['id'] for r in chosen})!=20:
+            raise RuntimeError('Invalid exam cardinality')
+        return chosen
+
+    def create_in(self,conn,profile,request_id,digest,category,chosen,*,started_at=None):
+        identity=uuid4()
+        conn.execute('''INSERT INTO learning_run(id,profile_id,request_id,request_sha256,release_id,mode,category_codes,selection_filter,run_type,analytics_origin,started_at)
+            VALUES(%s,%s,%s,%s,%s,'exam',%s,'all','standard',CASE WHEN EXISTS(
+                SELECT 1 FROM study_pilot_participant p WHERE p.account_id=%s) THEN 'test' ELSE %s END,coalesce(%s,now()))''',
+            (identity,profile,request_id,digest,chosen[0]['release_id'],[category],profile,self.learning.analytics_origin,started_at))
+        for pos,row in enumerate(chosen,1):
+            conn.execute('INSERT INTO learning_run_question(run_id,position,question_id) VALUES(%s,%s,%s)',(identity,pos,row['id']))
+        conn.execute("INSERT INTO exam_attempt(run_id,profile_id,category_code,deadline_at,mapping_version) SELECT id,profile_id,%s,started_at+interval '20 minutes',%s FROM learning_run WHERE id=%s",(category,MAPPING_VERSION,identity))
+        return identity
 
     def get(self,profile,identity,*,finish=False):
         with self.pool.connection() as conn,conn.transaction():

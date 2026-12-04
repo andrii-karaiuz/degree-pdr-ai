@@ -1,0 +1,58 @@
+{
+  "minLength": 4,
+  "maxLength": 20,
+  "invalidCharacter": "[^A-Za-z]",
+  "messages": {
+    "format": "Від 4 до 20 латинських літер",
+    "blocked": "Це значення містить неприйнятну лексику. Введіть інше.",
+    "reserved": "Не використовуйте ім’я адміністрації, підтримки чи автошколи.",
+    "spam": "Введіть псевдонім замість випадкових символів."
+  },
+  "blockedWords": [
+    "fuk", "fukin", "fuck", "fucking", "fucker", "fucked", "fuckers", "fuckyou", "fuckoff", "motherfucker", "motherfuckers",
+    "shit", "shits", "shitty", "bullshit", "shithead", "dipshit", "bitch", "bitches", "bitching",
+    "asshole", "assholes", "cunt", "cunts", "dickhead", "prick", "bastard", "wanker", "retard", "scumbag",
+    "slut", "whore", "twat", "nigger", "nigga", "faggot", "fag", "kike", "spic", "coon", "chink", "wetback",
+    "trannie", "tranny", "porn", "porno", "pornography", "pornstar", "sexslave", "rape", "rapist",
+    "pornohub", "pornhub", "blowjob", "gangbang", "deathtoalljews", "killallgays", "racialpurity", "whitepower",
+    "hui", "huy", "huj", "xyi", "xyj", "khui", "khuy", "khuj", "huya", "huyam", "huylo", "huilo", "khuilo", "khuylo", "hujlo", "xuy", "xuyi", "xyuy",
+    "huinya", "huynya", "hujnya", "huinia", "huynia", "khuynya", "khuinia", "khujnja", "huesos", "huyesos",
+    "khuesos", "hueplet", "khueplet", "huyovy", "khuyovyi", "huyovyi", "huevyi", "khuevyi",
+    "nahui", "nahuy", "nahuj", "nakhui", "nakhuy", "naher", "nakher", "pohui", "pohuy", "pokhui", "pokhuy",
+    "dohuya", "dokhuya", "nihuya", "nikhuya", "idinahui", "idinahuy", "idynahui", "idynahuy",
+    "ohuet", "okhuet", "ohuiti", "okhuyity", "ohuenniy", "ohuenno", "akhuyet",
+    "pizda", "pyzda", "pizdu", "pyzdu", "pizdy", "pizdoi", "pizdoy", "pizdoyu", "pizdoiu",
+    "pizdec", "pyzdec", "pizdets", "pyzdets", "pizdetsu", "pizduk", "pizdyuk", "pizdiuk", "pyzdiuk",
+    "pizdobol", "pyzdobol", "pizdit", "pizdyty", "pizditi", "spizdil", "otpizdit",
+    "blyad", "bliad", "bljad", "blyady", "blyadi", "bliadi", "blyat", "bliat", "bljat", "bljatj",
+    "blyadina", "bliadyna", "blyadun", "blyadota",
+    "ebat", "yebat", "yebaty", "iebat", "yobat", "iobaty", "yobaty", "yibaty", "ebati", "ebalo", "yebalo", "yibalo",
+    "ebal", "ebala", "ebali", "eblo", "yeblo", "yoblo", "ebanat", "ebanaya", "ebanyi", "ebanyy", "ebanii",
+    "ebaniy", "yebanyi", "yibanyi", "yibaniy", "yobanyi", "yobaniy", "yobannyi", "yobana", "ebanutyi",
+    "ebanuty", "eblan", "yeblan", "yoblan", "ebanko", "zaebal", "zayebal", "zayibav", "zaebis", "zayebis",
+    "dolboeb", "dalbaeb", "dolboyob", "dolboyeb", "dolbaeb", "dolbaiob", "dovboyob", "dovboyeb", "dovboiob", "mudoeb",
+    "mudoyob", "uyobok", "uebok", "uyebok", "mudak", "mudaki", "mudila", "mudylo", "muden",
+    "suka", "suki", "sukam", "suchara", "suchka", "suchki", "shluha", "shlyuha", "shliukha", "shlyukha",
+    "shalava", "shliondra", "shlyondra", "manda", "zalupa", "zalupu", "gandon", "gondon", "gandoni",
+    "debil", "debyl", "debiloid", "debilka", "degenerat", "chmo", "chmoshnik", "padla", "padliuka",
+    "merzota", "mraz", "svoloch", "svolochi", "pydor", "pidor", "pidory", "pidoras", "pydoras", "pideras",
+    "piderast", "pidar", "pydar", "pidaras", "pydaras", "pederast", "pedik", "pedyk", "pidryla", "churka",
+    "zhydara", "zhidara", "zhidovnya", "khokhol", "hohol", "katsap", "kacap", "moskal",
+    "pornuha", "pornukha", "minet", "minetchitsa", "dildo", "trahat", "trakhati", "shmara", "kurva", "kurwa"
+  ],
+  "blockedParts": [
+    "motherfuck", "fuckyou", "fuckoff", "fucker", "fuck", "shithead", "bullshit", "dipshit",
+    "asshole", "dickhead", "pornhub", "blowjob", "gangbang",
+    "dolboeb", "dalbaeb", "dolboyob", "dovboyob", "pidoras", "pidaras", "pydoras",
+    "pizdec", "pizdets", "pyzdec", "pyzdets", "huylo", "khuylo", "khuilo", "huilo", "huynya",
+    "khuynya", "huinya", "nakhuy", "nakhui", "nahuy", "nahui", "huesos", "khuesos"
+  ],
+  "reservedWords": [
+    "admin", "administrator", "moderator", "modstaff", "support", "teamadmin", "supportteam", "helpdesk", "official",
+    "autoschool", "avtoshkola", "avtoshkoly", "avtoshkolyua", "drivingschool", "drivinginstructor",
+    "korporatsiiaavtoshkil", "korporatsiyaavtoshkil", "tekhpidtrymka", "techsupport"
+  ],
+  "reviewWords": ["huyu", "xyiu", "ebann", "przntlk", "dick", "cock", "pussy"],
+  "reviewParts": ["pizda", "pyzda", "blyat", "bliat", "bljat", "yobani", "ebanui", "kurwa", "chmoshnik", "zalupa", "shluha"],
+  "spamWords": ["qwerty", "qwertyuiop", "asdf", "asdfgh", "asdfghjkl", "zxcv", "zxcvbn", "spam", "testtest"]
+}

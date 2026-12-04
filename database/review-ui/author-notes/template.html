@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Примітки автора — попередній перегляд</title><link rel="stylesheet" href="review.css"></head>
+<body>
+<header><h1>Примітки автора</h1><p>Попередній перегляд · <span id="scope"></span></p></header>
+<div class="layout">
+<aside class="sidebar" aria-label="Навігація перегляду">
+  <label for="question">Запитання</label><select id="question" size="12"></select>
+  <label for="filter">Рішення</label><select id="filter"><option value="all">Усі примітки</option><option value="unreviewed">Очікують рішення</option><option value="approved">Погоджені</option><option value="rejected">Відхилені</option></select>
+  <p id="counts" aria-live="polite"></p>
+  <button id="export" type="button" class="secondary">Експорт JSON</button><button id="import" type="button" class="secondary">Імпорт JSON</button><input id="file" type="file" accept="application/json,.json" hidden>
+  <p class="hint">Рішення зберігаються в цьому браузері. Для передачі збережіть JSON. Ця форма не публікує примітки в застосунку.</p>
+  <p id="save" role="status"></p>
+</aside>
+<main>
+  <p id="message" role="status" hidden></p>
+  <article id="card">
+    <div class="card-title"><h2 id="number"></h2><span id="decision"></span></div>
+    <h3 id="body" class="question-text"></h3><div id="images"></div><ol id="options"></ol>
+    <section><h3>Офіційна відповідь для оцінювання</h3><p id="answer"></p></section>
+    <section><h3>Чинна норма або вимога безпеки</h3><p id="reference" class="reference"></p><p id="rule"></p></section>
+    <section><h3>Проєкт «Примітки автора»</h3><label for="note" class="sr-only">Текст примітки автора</label><textarea id="note" rows="7" maxlength="6000"></textarea><p class="hint">Після редагування текст потрібно погодити знову.</p></section>
+    <section><h3>Джерела</h3><ul id="sources"></ul></section>
+    <details><summary>Деталі перевірки</summary><p id="proof"></p><p>Джерельна перевірка виконана Codex. Вона не є незалежним експертним підтвердженням. Редакторське погодження зберігається окремо від майбутньої публікації.</p><h4>Наявне пояснення — без змін</h4><div id="explanation"></div></details>
+    <label for="comment">Ваше зауваження</label><textarea id="comment" rows="2" maxlength="6000"></textarea>
+    <div class="actions"><button id="approve" type="button">Погоджую</button><button id="reject" type="button" class="secondary">Відхилити</button></div>
+    <nav class="steps" aria-label="Перегляд приміток"><button id="previous" type="button" class="secondary">Попереднє</button><button id="next" type="button" class="secondary">Наступне</button></nav>
+  </article>
+  <p id="empty" hidden>Немає приміток із таким рішенням.</p>
+  <details id="excluded"><summary id="excluded-heading"></summary><p>До черги погодження включені лише випадки з підтвердженою конкретною підставою. Для решти приміток не створено.</p><div id="excluded-list"></div></details>
+</main></div>
+<script id="dataset" type="application/json">@@DATA@@</script>
+<script src="../model.js"></script><script src="review-model.js"></script><script src="app.js"></script>
+</body></html>

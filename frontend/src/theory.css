@@ -1,5 +1,57 @@
-.theory-home-row,.theory-section-row,.theory-video-row,.theory-search-row{display:flex;width:100%;gap:1rem;align-items:center;text-align:left;border:0;border-bottom:1px solid var(--line,#e5e7eb);padding:1.25rem;background:white;color:inherit;cursor:pointer}.theory-home-row>svg:first-child{color:var(--red,#D62839);min-width:28px}.theory-home-row span,.theory-video-row>span{flex:1;min-width:0}.theory-home-row strong{display:block;font-size:1.2rem}.theory-home-row small,.theory-video-row small{display:block;margin-top:.5rem;color:#657080;line-height:1.6}.theory-source,.theory-muted{color:#657080;font-size:.9rem;line-height:1.7}.theory-source a{display:inline-flex;align-items:center;gap:.2rem}.theory-reader-tools{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:.8rem;background:#fff;border-bottom:2px solid #D62839;font-size:.9rem}.theory-reader-tools select{padding:.4rem;margin-left:.5rem}.theory-section-list,.theory-video-list,.theory-bookmarks{margin:1.5rem 0;border:1px solid #e5e7eb;border-radius:16px;overflow:hidden}.theory-section-row>span{color:#D62839;min-width:2rem}.theory-section-row>strong{flex:1}.theory-section-row:hover,.theory-home-row:hover,.theory-search-row:hover,.theory-video-row:hover{background:#fff6f7}.theory-groups{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.2rem 0}.theory-groups a{border:1px solid #eadade;background:#fff;padding:.6rem .8rem;border-radius:8px}.theory-blocks{line-height:1.8}.rule-block{position:relative;padding:1rem 3rem 1rem 1.2rem;border-bottom:1px solid #e5e7eb;scroll-margin-top:90px;background:#fff;overflow-wrap:anywhere}.rule-block p{white-space:pre-wrap;margin:0}.rule-block:target{border-left:3px solid #D62839}.rule-actions{position:absolute;right:.4rem;top:.8rem;display:flex;align-items:center;flex-direction:column;gap:.3rem;font-size:14px}.rule-actions button{background:none;border:0;padding:.4rem;color:#D62839;cursor:pointer}.rule-editorial{color:#647080;font-size:.85em}.rule-editorial summary{cursor:pointer}.rule-table{overflow-x:auto}.rule-table table{border-collapse:collapse;width:100%;font-size:.85em}.rule-table td{border:1px solid #adb3bc;padding:.6rem;min-width:5rem}.theory-section-navigation{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:1.5rem 0;flex-wrap:wrap}.theory-video-row img{width:150px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#eceef1}.theory-video-row strong{font-size:1.05rem}.theory-player{width:100%;min-width:0;aspect-ratio:16/9;min-height:200px;background:#17191d;border-radius:14px;overflow:hidden;display:grid;place-items:center;color:white}.theory-player iframe{border:0;width:100%;height:100%;min-width:0;max-width:100%}.theory-player p{padding:2rem}.theory-description{white-space:pre-wrap;line-height:1.7}.theory-search-row{display:flex;flex-direction:column;align-items:flex-start;line-height:1.7;overflow-wrap:anywhere}.theory-bookmarks summary{padding:1rem;cursor:pointer;background:white}.theory-segment{display:flex;gap:1rem;flex-wrap:wrap;margin:.7rem 0}.theory-reader h1{overflow-wrap:anywhere}@media(max-width:600px){.theory-video-row{gap:.7rem;padding:1rem .7rem;align-items:flex-start}.theory-video-row img{width:100px}.theory-video-row>svg{display:none}.theory-home-row{padding:1.25rem .8rem}.theory-reader-tools{flex-wrap:wrap}.rule-block{padding-left:.8rem}.theory-section-row{padding:1rem .7rem;gap:.5rem}.theory-section-navigation .button{font-size:.85rem;padding:.7rem}}
+.theory-home-row,.theory-section-row,.theory-video-row,.theory-search-row{display:flex;width:100%;gap:1rem;align-items:center;text-align:left;border:0;border-bottom:1px solid var(--line,#e5e7eb);padding:1.25rem;background:white;color:inherit;cursor:pointer}.theory-home-row>.menu-row-icon{margin-inline:2px}.theory-home-row span,.theory-video-row>span{flex:1;min-width:0}.theory-home-row strong{display:block;font-size:1.2rem}.theory-home-row small,.theory-video-row small{display:block;margin-top:.5rem;color:#657080;line-height:1.6}.theory-source,.theory-muted{color:#657080;font-size:.9rem;line-height:1.7}.theory-source a{display:inline-flex;align-items:center;gap:.2rem}.theory-reader-tools{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:.8rem;background:#fff;border-bottom:2px solid #D62839;font-size:.9rem}.theory-reader-tools select{padding:.4rem;margin-left:.5rem}.theory-section-list,.theory-video-list,.theory-bookmarks{margin:1.5rem 0;border:1px solid #e5e7eb;border-radius:16px;overflow:hidden}.theory-section-row>span{color:#D62839;min-width:2rem}.theory-section-row>strong{flex:1}.theory-section-row:hover,.theory-home-row:hover,.theory-search-row:hover,.theory-video-row:hover{background:#fff6f7}.theory-groups{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.2rem 0}.theory-groups a{border:1px solid #eadade;background:#fff;padding:.6rem .8rem;border-radius:8px}.theory-blocks{line-height:1.8}.rule-block{position:relative;padding:1rem 3rem 1rem 1.2rem;border-bottom:1px solid #e5e7eb;scroll-margin-top:90px;background:#fff;overflow-wrap:anywhere}.rule-block p{white-space:pre-wrap;margin:0}.rule-block:target{border-left:3px solid #D62839}.rule-actions{position:absolute;right:.4rem;top:.8rem;display:flex;align-items:center;flex-direction:column;gap:.3rem;font-size:14px}.rule-actions button{background:none;border:0;padding:.4rem;color:#D62839;cursor:pointer}.rule-editorial{color:#647080;font-size:.85em}.rule-editorial summary{cursor:pointer}.rule-table{overflow-x:auto}.rule-table table{border-collapse:collapse;width:100%;font-size:.85em}.rule-table td{border:1px solid #adb3bc;padding:.6rem;min-width:5rem}.theory-section-navigation{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:1.5rem 0;flex-wrap:wrap}.theory-video-row img{width:150px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#eceef1}.theory-video-row strong{font-size:1.05rem}.theory-player{width:100%;min-width:0;aspect-ratio:16/9;min-height:200px;background:#17191d;border-radius:14px;overflow:hidden;display:grid;place-items:center;color:white}.theory-player iframe{border:0;width:100%;height:100%;min-width:0;max-width:100%}.theory-player p{padding:2rem}.theory-description{white-space:pre-wrap;line-height:1.7}.theory-search-row{display:flex;flex-direction:column;align-items:flex-start;line-height:1.7;overflow-wrap:anywhere}.theory-bookmarks summary{padding:1rem;cursor:pointer;background:white}.theory-segment{display:flex;gap:1rem;flex-wrap:wrap;margin:.7rem 0}.theory-reader h1{overflow-wrap:anywhere}@media(max-width:600px){.theory-video-row{gap:.7rem;padding:1rem .7rem;align-items:flex-start}.theory-video-row img{width:100px}.theory-video-row>svg{display:none}.theory-home-row{padding:1.25rem .8rem}.theory-reader-tools{flex-wrap:wrap}.rule-block{padding-left:.8rem}.theory-section-row{padding:1rem .7rem;gap:.5rem}.theory-section-navigation .button{font-size:.85rem;padding:.7rem}}
+.theory-reader > h1 { scroll-margin-top: 16px; }
 .rule-illustrations { font-size: .875rem; clear: both; margin-top: 1rem; }
+
+.theory-signs { --sign-toolbar-height: 60px; --sign-switcher-height: 48px; }
+.theory-signs .rule-block { scroll-margin-top: calc(var(--sign-toolbar-height) + 12px); }
+.sign-reader-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 23%); gap: 16px; }
+.sign-reader-content { min-width: 0; grid-column: 1; grid-row: 1; }
+.sign-navigation {
+  position: sticky; top: calc(var(--sign-toolbar-height) + 12px); z-index: 2;
+  align-self: start; justify-self: end; width: 58px; grid-column: 2; grid-row: 1;
+}
+.sign-navigation[data-expanded=true] { width: 100%; }
+.sign-nav-desktop {
+  display: grid; gap: 4px; padding: 5px; background: #fff; border: 1px solid var(--border); border-radius: 12px;
+  max-height: max(90px, calc(100dvh - var(--sign-toolbar-height) - 105px)); overflow: auto;
+}
+.sign-nav-links { display: grid; gap: 3px; }
+.sign-nav-link {
+  display: flex; align-items: center; gap: 8px; min-height: 42px; padding: 5px;
+  border-radius: 7px; color: inherit; text-decoration: none; font-size: .84rem; line-height: 1.35;
+}
+.sign-nav-link:not([aria-current]):hover, .sign-nav-toggle:hover, .sign-nav-mobile:hover { background: #fff3f4; }
+.sign-nav-link:focus-visible { outline-offset: -2px; }
+.sign-nav-image {
+  flex: 0 0 32px; width: 32px; height: 32px; display: grid; place-items: center;
+  background: #fff; color: #28282e; border-radius: 6px; font-size: .75rem;
+}
+.sign-nav-image img { object-fit: contain; }
+.sign-navigation[data-expanded=false] .sign-nav-desktop .sign-nav-label { display: none; }
+.sign-navigation[data-expanded=false] .sign-nav-desktop .sign-nav-link { justify-content: center; }
+.sign-nav-toggle, .sign-nav-mobile, .sign-nav-dialog-header button {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 34px; border: 1px solid var(--border); border-radius: 8px; background: #fff; color: inherit;
+}
+.sign-nav-mobile { display: none; }
+.sign-nav-dialog {
+  width: min(400px, calc(100% - 24px)); max-height: calc(100dvh - 24px); padding: 12px;
+  border: 1px solid var(--border); border-radius: 14px; background: #fff; color: #28282e;
+}
+.sign-nav-dialog::backdrop { background: #14151a80; }
+.sign-nav-dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.sign-nav-dialog-header h2 { margin: 0; font-size: 1.12rem; }
+.sign-nav-dialog-header button { min-width: 44px; min-height: 44px; }
+@media (max-width: 899px) {
+  .theory-signs .rule-block { scroll-margin-top: calc(var(--sign-toolbar-height) + var(--sign-switcher-height) + 12px); }
+  .sign-reader-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .sign-reader-content { grid-row: 2; }
+  .sign-navigation, .sign-navigation[data-expanded=true] {
+    grid-column: 1; top: var(--sign-toolbar-height); width: 100%; background: #f5f5f7;
+  }
+  .sign-nav-desktop { display: none; }
+  .sign-nav-mobile { display: flex; width: 100%; height: var(--sign-switcher-height); font-size: .9rem; font-weight: 650; }
+}
 .lecture-page h1 { overflow-wrap: anywhere; }
 .lecture-scroll-anchor { height: 0; }
 .lecture-study { min-width: 0; overflow-anchor: none; }

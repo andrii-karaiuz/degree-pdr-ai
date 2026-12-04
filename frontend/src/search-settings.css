@@ -1,9 +1,24 @@
 .settings-page,.question-search-screen{max-width:850px;margin:0 auto;min-width:0}
+.search-description{margin:0 0 16px;color:var(--muted);font-size:.9rem;line-height:1.6}
+.account-settings{overflow-wrap:anywhere}
+.account-settings h3{margin:18px 0 8px}
+.account-fields{display:grid;gap:10px;max-width:28rem;margin-bottom:10px}
+.account-fields label{display:grid;gap:5px;font-weight:600}
+.account-fields input{width:100%;min-width:0;min-height:44px;padding:8px 12px;border:1px solid var(--border);border-radius:8px;background:var(--app-surface,#fff);color:inherit;font-size:16px}
+.account-devices{list-style:none;padding:0}
+.account-devices li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;border-top:1px solid var(--border)}
+.account-devices small{display:block;color:var(--muted)}
 .settings-section{padding:22px;margin:20px 0;border:1px solid var(--border);border-radius:16px;background:var(--app-surface,#fff)}
 .settings-section h2{font-size:1.12rem;margin-bottom:18px}
 .settings-fields{margin:0;padding:0;border:0;display:grid;gap:18px;min-width:0}
 .settings-fields>label{display:grid;gap:8px;font-size:calc(14px * var(--app-text-scale,1));font-weight:600;min-width:0}
-.settings-fields select{width:100%;min-width:0;font-size:calc(14px * var(--app-text-scale,1));min-height:44px}
+.settings-select-control{display:block;position:relative;min-width:0}
+.settings-select-control :is(select,.pilot-survey-choice){appearance:none;width:100%;min-width:0;min-height:44px;padding:9px 38px 9px 12px;border:1px solid var(--border);border-radius:9px;background:var(--app-surface,#fff);color:inherit;font:inherit;font-weight:500;cursor:pointer}
+.settings-select-control svg{position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.cabinet-settings .settings-select-control select:hover:not(:disabled){border-color:var(--muted)}
+.settings-select-control :is(select,.pilot-survey-choice):focus-visible{outline:2px solid var(--accent-focus);outline-offset:2px}
+.settings-select-control:has(select:disabled){opacity:.6}
+.settings-select-control select:disabled{cursor:not-allowed}
 .settings-fields>.settings-toggle{display:flex;align-items:center;justify-content:space-between;gap:20px}
 .settings-toggle small{display:block;font-size:12px;font-weight:400;line-height:1.7;color:var(--muted);margin-top:5px}
 .settings-toggle input{width:22px;height:22px;flex-shrink:0;accent-color:var(--primary);cursor:pointer}
@@ -34,7 +49,14 @@
 .question-explanation h2{font-size:20px}.question-explanation h3{font-size:16px}
 .question-explanation blockquote{white-space:pre-wrap;margin:12px 0;padding:10px 14px;border-left:3px solid var(--primary)}
 .question-explanation article+article{border-top:1px solid var(--border);margin-top:18px;padding-top:18px}
-.question-explanation .author-note{border-top:1px solid var(--border);margin-top:18px;padding-top:18px}
+.explanation-rule-group h3{margin:0 0 10px}
+.question-explanation .explanation-rule-fragment blockquote{margin:8px 0}
+.explanation-rule-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 14px;margin-top:12px}
+.question-explanation .explanation-rule-footer small{margin:0}
+.question-explanation .author-note{margin-top:16px;padding:14px 16px;border:1px solid var(--border);border-radius:10px;background:color-mix(in srgb,var(--app-surface,#fff) 94%,var(--muted));overflow-wrap:anywhere}
+.question-explanation .author-note h3{margin:0 0 8px}
+.question-explanation .author-note p{margin:8px 0;font-weight:400;white-space:pre-wrap}
+.question-explanation .author-note>a{display:inline-block;margin-top:4px;font-size:13px;line-height:1.6;max-width:100%}
 .question-explanation small{display:block;color:var(--muted);margin-bottom:12px}
 .search-clear{background:transparent;border:0;display:grid;place-items:center;min-width:38px;min-height:44px;padding:0}
 .question-search-screen .search-field input{font-size:16px;height:50px;color:inherit}
@@ -70,6 +92,57 @@
 @media(max-width:520px){.compact-filters .collection-heading{display:grid;grid-template-columns:minmax(0,1fr)}.formats-intro{padding-bottom:12px}.formats-intro h1{margin-bottom:0}}
 
 .formats-page .format-row{min-height:92px;padding:16px 22px}
+@media(min-width:641px){.formats-page .format-row:not(:last-child){min-height:93px}}
 .exam-result-screen .result-card>.result-stats{margin-top:0;padding-top:0;border-top:0}
 .quiz-bottom-note:has(>.text-button:only-child){justify-content:flex-end}
 @media(max-width:640px){.formats-page .format-row{min-height:86px;padding:14px 20px}}
+
+.account-settings{overflow-wrap:anywhere}
+.account-settings h3{margin:20px 0 8px;font-size:1rem}
+.account-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0}
+.account-recovery-links{display:grid;justify-items:center;gap:4px;margin-top:4px}
+.account-recovery-links .text-button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 12px;font-size:.875rem;font-weight:700;line-height:1.4}
+.account-fields{display:grid;gap:10px;max-width:420px;margin:12px 0}
+.account-fields label{display:grid;gap:5px;font-size:0.875rem}
+.account-fields input,.account-fields select{width:100%;min-width:0;min-height:44px;font-size:1rem}
+.account-fields .button{justify-self:start}
+.school-purchase{margin:12px 0;max-width:420px}
+.school-purchase-button{max-width:100%;text-align:left}
+.school-purchase-button[aria-expanded=true] svg{transform:rotate(180deg)}
+.school-purchase-panel{margin-top:8px;padding:12px;border:1px solid var(--border);border-radius:10px;font-size:.875rem}
+.school-purchase-panel p{margin:0 0 8px;line-height:1.5}
+.school-purchase-panel p[role=status]{margin:8px 0 0}
+.school-purchase-phone{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;width:100%;min-height:44px;margin-bottom:6px;border:1px solid var(--border);border-radius:8px}
+.school-purchase-phone>a,.school-purchase-phone>span{grid-column:2;text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums}
+.school-purchase-phone>a{display:grid;place-items:center;min-height:44px;text-decoration:none}
+.school-purchase-phone>button{grid-column:3;display:grid;place-items:center;min-height:44px;border:0;border-radius:8px;background:transparent;color:inherit}
+.school-purchase-phone>button:hover{background:var(--app-hover)}
+.school-purchase-links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.school-purchase-links li{min-width:0}
+.school-purchase-links a{gap:8px}
+.school-purchase-links img{flex-shrink:0}
+[data-theme=dark] .school-purchase-links img{filter:invert(1)}
+.school-purchase-links a,.school-purchase-links button{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;padding:5px 8px;border:1px solid var(--border);border-radius:8px;background:var(--app-surface,#fff);color:inherit;font:inherit;font-weight:650;text-decoration:none}
+.school-purchase-links :is(a,button):hover{background:var(--app-hover)}
+.school-purchase-links :is(a,button):focus-visible{outline-offset:-2px}
+.school-purchase-panel .school-purchase-viber-help{margin:8px 0 0}
+.school-purchase-viber-help .text-button{padding:0;font:inherit;text-decoration:underline;text-underline-offset:2px}
+.account-password{display:grid;gap:6px}
+.account-password-control{position:relative}
+.account-password-control input{padding-inline-end:48px}
+.account-password-control input::-ms-reveal{display:none}
+.account-password-toggle{position:absolute;inset-inline-end:2px;inset-block:2px;display:grid;place-items:center;width:42px;padding:0;border:0;background:transparent;color:var(--muted);border-radius:6px}
+.account-password-toggle:hover{color:var(--primary)}
+.account-password-requirements{margin:0;padding:0;list-style:none;display:grid;gap:5px;font-size:0.875rem;color:var(--muted)}
+.account-password-requirements li{display:flex;align-items:center;gap:7px}
+.account-password-requirements svg{width:16px;flex:none}
+.account-password-requirements [data-state=valid]{color:var(--password-valid,#15803d)}
+.account-password-requirements [data-state=invalid]{color:var(--password-invalid,#a3203a)}
+[data-theme=dark] .account-password-requirements{--password-valid:#86efac;--password-invalid:#fda4af}
+.auth-entry .account-password-requirements{--password-valid:#15803d;--password-invalid:#a3203a}
+#registration-requirements{display:grid;gap:4px}
+.account-devices{list-style:none;padding:0;margin:8px 0}
+.account-devices li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid var(--border)}
+.account-devices small{display:block;color:var(--muted)}
+.account-profile{text-align:start;overflow-wrap:anywhere;max-width:100%}
+.account-security{margin-top:12px;padding-top:10px;border-top:1px solid var(--border)}

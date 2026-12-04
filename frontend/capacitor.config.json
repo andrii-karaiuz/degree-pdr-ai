@@ -1,0 +1,6 @@
+{
+  "appId": "ua.karaiuz.pdr",
+  "appName": "ПДР України",
+  "webDir": "dist-android",
+  "android": { "appendUserAgent": " PDRAndroid/1.0" }
+}

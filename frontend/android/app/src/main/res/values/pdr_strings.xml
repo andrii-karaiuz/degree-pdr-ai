@@ -1,0 +1,4 @@
+<resources>
+    <string name="server_unavailable">Сервер недоступний. Перевірте підключення до комп’ютера та повторіть спробу.</string>
+    <string name="retry_connection">Спробувати ще раз</string>
+</resources>

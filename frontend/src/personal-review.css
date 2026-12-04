@@ -1,0 +1,63 @@
+.personal-review{max-width:760px;margin-inline:auto}
+.personal-review h1{margin:12px 0 18px}
+.review-progress{margin:10px 0 16px}
+.review-progress-label{color:var(--muted);font-size:.86rem;margin-bottom:6px}
+.review-progress .progress-track{height:4px;margin-top:0}
+.review-full-rule{margin:12px 0}
+.review-full-rule summary{cursor:pointer;font-weight:650;margin-bottom:8px}
+.review-list{list-style:none;padding:0;margin:14px 0;border:1px solid var(--border);border-radius:16px;background:var(--app-surface);overflow:hidden}
+.review-list li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 16px}
+.review-list li+li{border-top:1px solid var(--border)}
+.review-list h2{font-size:1rem;margin:2px 0 4px}
+.review-list p,.review-tip p{margin:0}
+.review-list .button{flex-shrink:0}
+.review-path{font-size:.86rem;font-weight:650;color:var(--muted);margin:0}
+.review-rule-number{font-weight:500}
+.review-lesson .theory-blocks{margin:0 0 10px}
+.review-lesson h1,.review-theory-item h2{overflow-wrap:anywhere}
+.review-theory-item h2{font-size:1.05rem;margin:12px 0 6px}
+.review-theory-links{margin-block:12px;color:var(--muted)}
+.review-theory-links summary{cursor:pointer;font-weight:650}
+.review-theory-links ul{margin-block:6px;padding-inline-start:24px}
+.review-thematic-sections{margin-block:14px;overflow-wrap:anywhere}
+.review-thematic-sections p{margin:0 0 8px}
+.review-thematic-sections .review-thematic-detail{border-inline-start:2px solid var(--border);padding-inline-start:12px}
+.review-thematic-editor{min-width:0;overflow-wrap:anywhere}
+.review-thematic-form{margin-block:12px}
+.review-thematic-evidence{padding-inline-start:20px}
+.review-thematic-evidence p{margin:4px 0}
+.review-lesson .rule-illustrations-compact .rule-illustration-open{position:relative}
+.review-lesson .rule-illustrations-compact .rule-illustration-open img{max-height:280px;object-fit:contain}
+.review-lesson .rule-illustrations-compact .rule-illustration-open>span{position:absolute;bottom:8px;right:8px;background:var(--app-surface);border-radius:8px;padding:6px}
+.review-illustration-credit{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:8px 12px;border-top:1px solid var(--border)}
+.review-missed-numbers{display:block;color:var(--muted);margin-top:3px}
+.review-quick-start{margin-bottom:12px}
+.review-summary dl{display:flex;flex-wrap:wrap;gap:8px 24px;margin:12px 0 16px}
+.review-summary dd{margin:2px 0 0;font-weight:700}
+.review-summary h2{font-size:1rem;margin-bottom:4px}
+.review-summary ul{margin-top:4px;padding-inline-start:20px}
+.review-tip,.review-empty,.review-video{background:var(--app-surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px;margin-block:12px}
+.review-tip p{margin-top:5px}
+.review-video h2{margin:0;font-size:1.1rem}
+.review-video-title{margin:4px 0 0}
+.review-video .cabinet-muted{margin:2px 0 10px}
+.review-step-actions{margin-top:16px}
+.admin-review-preview{min-width:0}
+.admin-review-preview article+article{border-top:1px solid var(--border);padding-top:12px}
+.admin-review-preview h4,.admin-review-preview ol{margin:5px 0 12px}
+.admin-review-preview ol{padding-inline-start:22px;line-height:1.55}
+.admin-review-preview li+li{margin-top:6px}
+.admin-review-preview h4 a,.admin-review-preview li a{font-weight:650}
+.review-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.review-comparison>div{border:1px solid var(--border);border-radius:12px;padding:12px;min-width:0;overflow-wrap:anywhere}
+.review-comparison h5{font-size:1rem;margin:0}
+.review-comparison p{margin:4px 0 8px}
+.review-stage-evidence summary{cursor:pointer;color:var(--muted)}
+.review-stage-evidence ul{padding-inline-start:20px}
+@media(max-width:760px){.review-comparison{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:1100px){.review-comparison-trial{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){
+  .review-list li{padding:12px;gap:8px}
+  .review-list .button{padding-inline:11px}
+  .review-list h2{overflow-wrap:anywhere}
+}

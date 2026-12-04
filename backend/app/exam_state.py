@@ -19,4 +19,7 @@ def settle_exam(conn,run,*,voluntary=False,now=None):
               correct_count=%s,incorrect_count=%s,unanswered_count=%s,elapsed_seconds=%s
               WHERE run_id=%s RETURNING *''',(status,reason,ended,counts['correct'],counts['errors'],20-counts['answered'],elapsed,run['id'])).fetchone()
     if ended:conn.execute('UPDATE learning_run SET finished_at=%s WHERE id=%s',(ended,run['id']))
+    if status=='passed':
+        from .rating import award_exam
+        award_exam(conn,exam)
     return exam

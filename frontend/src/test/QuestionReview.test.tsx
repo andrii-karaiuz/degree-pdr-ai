@@ -66,7 +66,7 @@ describe('Category-scoped normal question search',()=>{
   history.replaceState({},'',questionLink('43:34'));render(<App/>);await screen.findByText(/Запитання 43:34 не належить/);expect(calls('/api/runs')).toHaveLength(0);expect(categories).toEqual(['B']);
  });
  it('requires a selected category instead of searching all categories',async()=>{
-  categories=[];await search('33:293');await screen.findByRole('button',{name:'оберіть категорії'});expect(calls('/api/search/questions')).toHaveLength(0);expect(calls('/api/runs')).toHaveLength(0);
+  categories=[];await search('33:293');await screen.findByRole('button',{name:'Кабінет → Категорії'});expect(calls('/api/search/questions')).toHaveLength(0);expect(calls('/api/runs')).toHaveLength(0);
  });
  it('respects the backend exam guard for direct links and never shows a key',async()=>{
   blocked=true;history.replaceState({},'',questionLink('33:293'));render(<App/>);expect(await screen.findByRole('alert')).toHaveTextContent('Завершіть іспит перед початком навчального тесту');

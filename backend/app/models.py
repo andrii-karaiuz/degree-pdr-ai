@@ -2,7 +2,7 @@ from pydantic import BaseModel,ConfigDict,Field,model_validator
 from uuid import UUID
 from datetime import datetime
 from enum import Enum
-from typing import Annotated
+from typing import Annotated,Literal
 from .categories import VehicleCategory
 from .modes import TestMode
 
@@ -92,9 +92,11 @@ class RunRequest(BaseModel):
     size:int=Field(ge=1,le=2332,strict=True)
     mode:TestMode=TestMode.practice
     run_type:RunType=RunType.standard
+    study_source:Literal['topic','random','search','mistakes','saved','difficult','author']|None=None
     search_query:str|None=Field(default=None,max_length=200)
     search_match:Annotated[str,Field(pattern='^(words|phrase)$')]='words'
     search_sort:Annotated[str,Field(pattern='^(relevance|number)$')]='relevance'
+    search_material:Literal['all','rules','school_note','video']='all'
     focus_question_id:int|None=Field(default=None,gt=0,le=9223372036854775807,strict=True)
 
     @model_validator(mode='after')
@@ -104,7 +106,7 @@ class RunRequest(BaseModel):
         if self.run_type==RunType.search:
             if self.mode!=TestMode.practice or self.topic_id is not None or self.question_ids is not None or self.search_query is None or (self.focus_question_id is not None and self.size!=1):
                 raise ValueError('Search practice uses a server-selected result set or one focused result')
-        elif self.search_query is not None or self.focus_question_id is not None or self.search_match!='words' or self.search_sort!='relevance':
+        elif self.search_query is not None or self.focus_question_id is not None or self.search_match!='words' or self.search_sort!='relevance' or self.search_material!='all':
             raise ValueError('Search fields require a search session')
         return self
 

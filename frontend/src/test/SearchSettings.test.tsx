@@ -17,6 +17,7 @@ beforeEach(()=>{
  vi.stubGlobal('matchMedia',vi.fn(()=>({matches:true,addEventListener:vi.fn(),removeEventListener:vi.fn()})));
  vi.stubGlobal('fetch',vi.fn((url:string,init?:RequestInit)=>{
   const u=new URL(url,'http://localhost');
+  if(u.pathname==='/api/account/leaderboard')return ok({items:[]});
   if(u.pathname==='/api/session')return ok({csrf_token:'synthetic-csrf'});
   if(u.pathname==='/api/me/preferences'){
    if(init?.method==='PATCH')preferences={...preferences,...JSON.parse(init.body as string),initialized:true,revision:preferences.revision+1};
@@ -68,27 +69,27 @@ describe('Search and profile settings',()=>{
   fireEvent.click(screen.getByRole('button',{name:'Назад'}));fireEvent.click(screen.getByRole('button',{name:'Вийти'}));await screen.findByRole('heading',{name:'Пошук запитань'});
  });
  it('saves appearance and defaults on the server and restores them after remount despite stale local categories',async()=>{
-  const app=render(<App/>);fireEvent.click(screen.getByRole('button',{name:'Параметри'}));await screen.findByRole('heading',{name:'Мій прогрес'});
+  const app=render(<App/>);fireEvent.click(screen.getByRole('button',{name:'Кабінет'}));fireEvent.click(await screen.findByRole('button',{name:'Налаштування'}));await screen.findByRole('combobox',{name:'Тема оформлення'});
   fireEvent.change(screen.getByRole('combobox',{name:'Тема оформлення'}),{target:{value:'dark'}});await waitFor(()=>expect(document.documentElement.dataset.theme).toBe('dark'));
   fireEvent.change(screen.getByRole('combobox',{name:'Розмір тексту застосунку'}),{target:{value:'large'}});await waitFor(()=>expect(document.documentElement.dataset.textSize).toBe('large'));
   fireEvent.change(screen.getByRole('combobox',{name:'Стандартна кількість запитань'}),{target:{value:'10'}});await waitFor(()=>expect(preferences.question_count).toBe('10'));
-  app.unmount();localStorage.setItem('pdr:categories:v1','["A"]');render(<App/>);fireEvent.click(screen.getByRole('button',{name:'Параметри'}));await screen.findByRole('combobox',{name:'Тема оформлення'});
+  app.unmount();localStorage.setItem('pdr:categories:v1','["A"]');render(<App/>);fireEvent.click(screen.getByRole('button',{name:'Кабінет'}));fireEvent.click(await screen.findByRole('button',{name:'Налаштування'}));await screen.findByRole('combobox',{name:'Тема оформлення'});
   expect(screen.getByRole('combobox',{name:'Тема оформлення'})).toHaveValue('dark');expect(screen.getByRole('combobox',{name:'Стандартна кількість запитань'})).toHaveValue('10');expect(preferences.categories).toEqual(['B']);
   fireEvent.change(screen.getByRole('combobox',{name:'Тема оформлення'}),{target:{value:'system'}});await waitFor(()=>expect(preferences.color_scheme).toBe('system'));expect(document.documentElement.dataset.theme).toBe('dark');
  });
  it('shows all fourteen categories and preserves multiple choices on PostgreSQL-backed preferences',async()=>{
-  render(<App/>);fireEvent.click(screen.getByRole('button',{name:'Параметри'}));fireEvent.click(await screen.findByRole('button',{name:/Вибір категорій/}));expect(await screen.findAllByRole('checkbox')).toHaveLength(15);
-  fireEvent.click(screen.getByRole('checkbox',{name:'Категорія D'}));fireEvent.click(screen.getByRole('button',{name:'Зберегти вибір'}));await waitFor(()=>expect(preferences.categories).toEqual(['B','D']));await screen.findByRole('heading',{name:'Параметри'});
+  render(<App/>);fireEvent.click(screen.getByRole('button',{name:'Кабінет'}));fireEvent.click(await screen.findByRole('button',{name:'Налаштування'}));fireEvent.click(screen.getByRole('button',{name:'Назад'}));fireEvent.click(screen.getByRole('button',{name:'Категорії'}));expect(await screen.findAllByRole('checkbox')).toHaveLength(15);
+  fireEvent.click(screen.getByRole('checkbox',{name:'Категорія D'}));fireEvent.click(screen.getByRole('button',{name:'Зберегти вибір'}));await waitFor(()=>expect(preferences.categories).toEqual(['B','D']));await screen.findByRole('heading',{name:'Кабінет'});
  });
  it('restores the last saved appearance if a server write fails',async()=>{
   const original=vi.mocked(fetch).getMockImplementation()!;
   vi.mocked(fetch).mockImplementation((url,init)=>String(url)==='/api/me/preferences'&&init?.method==='PATCH'?Promise.resolve({ok:false,status:503,json:async()=>({})} as Response):original(url,init));
-  render(<App/>);fireEvent.click(screen.getByRole('button',{name:'Параметри'}));const theme=await screen.findByRole('combobox',{name:'Тема оформлення'});
+  render(<App/>);fireEvent.click(screen.getByRole('button',{name:'Кабінет'}));fireEvent.click(await screen.findByRole('button',{name:'Налаштування'}));const theme=await screen.findByRole('combobox',{name:'Тема оформлення'});
   expect(theme).toHaveValue('system');fireEvent.change(theme,{target:{value:'light'}});
   await waitFor(()=>expect(theme).toHaveValue('system'));expect(preferences.color_scheme).toBe('system');expect(await screen.findByRole('alert')).toHaveTextContent('тимчасово недоступний');
  });
  it('requires two confirmations and the exact phrase before the mocked clear request, and cancellation issues no clear',async()=>{
-  render(<App/>);fireEvent.click(screen.getByRole('button',{name:'Параметри'}));await waitFor(()=>expect(screen.getByRole('button',{name:/^Обнулити дані/})).toBeEnabled());fireEvent.click(screen.getByRole('button',{name:/^Обнулити дані/}));fireEvent.click(screen.getByRole('button',{name:'Скинути все до початкового стану'}));
+  render(<App/>);fireEvent.click(screen.getByRole('button',{name:'Кабінет'}));fireEvent.click(await screen.findByRole('button',{name:'Налаштування'}));await waitFor(()=>expect(screen.getByRole('button',{name:/^Обнулити дані/})).toBeEnabled());fireEvent.click(screen.getByRole('button',{name:/^Обнулити дані/}));fireEvent.click(screen.getByRole('button',{name:'Скинути все до початкового стану'}));
   await waitFor(()=>expect(within(screen.getByRole('dialog')).getByRole('button',{name:'Скасувати'})).toBeEnabled());let dialog=screen.getByRole('dialog');fireEvent.click(within(dialog).getByRole('button',{name:'Скасувати'}));expect(vi.mocked(fetch).mock.calls.some(([u])=>u==='/api/me/progress/clear')).toBe(false);
   fireEvent.click(screen.getByRole('button',{name:/^Обнулити дані/}));fireEvent.click(screen.getByRole('button',{name:'Скинути все до початкового стану'}));await waitFor(()=>expect(within(screen.getByRole('dialog')).getByRole('button',{name:'Перейти до підтвердження'})).toBeEnabled());fireEvent.click(within(screen.getByRole('dialog')).getByRole('button',{name:'Перейти до підтвердження'}));
   const input=await screen.findByRole('textbox',{name:'Підтвердження очищення'});dialog=screen.getByRole('dialog');expect(within(dialog).getByRole('button',{name:'Підтвердити скидання'})).toBeDisabled();
@@ -96,7 +97,7 @@ describe('Search and profile settings',()=>{
   fireEvent.click(within(dialog).getByRole('button',{name:'Скасувати'}));expect(vi.mocked(fetch).mock.calls.some(([u])=>u==='/api/me/progress/clear')).toBe(false);
  });
  it('resets only settings after explicit confirmation and never submits a progress-clear request',async()=>{
-  render(<App/>);fireEvent.click(screen.getByRole('button',{name:'Параметри'}));await waitFor(()=>expect(screen.getByRole('button',{name:'Відновити стандартні параметри'})).toBeEnabled());fireEvent.click(screen.getByRole('button',{name:'Відновити стандартні параметри'}));
+  render(<App/>);fireEvent.click(screen.getByRole('button',{name:'Кабінет'}));fireEvent.click(await screen.findByRole('button',{name:'Налаштування'}));await waitFor(()=>expect(screen.getByRole('button',{name:'Відновити стандартні параметри'})).toBeEnabled());fireEvent.click(screen.getByRole('button',{name:'Відновити стандартні параметри'}));
   fireEvent.click(within(screen.getByRole('dialog')).getByRole('button',{name:'Відновити'}));await waitFor(()=>expect(preferences.categories).toEqual([]));
   expect(preferences.question_count).toBe('20');expect(vi.mocked(fetch).mock.calls.some(([u])=>u==='/api/me/progress/clear')).toBe(false);
  });

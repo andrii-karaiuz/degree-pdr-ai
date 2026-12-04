@@ -46,41 +46,80 @@ def reference_code(section,number,body,inherited):
         return ''
     if section==34:return number or ''
     return inherited or ''
+def question_snapshots(c,identities):
+    if not identities:
+        return {}
+    rows=c.execute('''SELECT q.id,q.source_key,q.body,
+        coalesce((SELECT jsonb_agg(jsonb_build_object('ordinal',o.ordinal,'body',o.body,'is_correct',o.is_correct)
+            ORDER BY o.ordinal) FROM practice_answer_option o WHERE o.question_id=q.id),'[]'::jsonb) AS options,
+        coalesce((SELECT jsonb_agg(jsonb_build_object('id',a.id,'sha256',a.sha256) ORDER BY m.ordinal,a.id)
+            FROM question_media m JOIN media_asset a ON a.id=m.media_id WHERE m.question_id=q.id),'[]'::jsonb) AS images
+        FROM practice_question q WHERE q.id=ANY(%s)''',(list(identities),)).fetchall()
+    for q in rows:
+        q['sha256']=text_sha(json.dumps(q,sort_keys=True,ensure_ascii=False,default=str))
+    return {q['id']:q for q in rows}
+
+
 def question_snapshot(c,identity):
-    q=c.execute('SELECT id,source_key,body FROM practice_question WHERE id=%s',(identity,)).fetchone()
-    if not q:raise ValueError('Unknown practice question')
-    q['options']=c.execute('SELECT ordinal,body,is_correct FROM practice_answer_option WHERE question_id=%s ORDER BY ordinal',(identity,)).fetchall()
-    q['images']=c.execute('''SELECT a.id,a.sha256 FROM question_media m JOIN media_asset a ON a.id=m.media_id
-        WHERE m.question_id=%s ORDER BY m.ordinal,a.id''',(identity,)).fetchall()
-    q['sha256']=text_sha(json.dumps(q,sort_keys=True,ensure_ascii=False,default=str))
-    return q
+    result=question_snapshots(c,[identity]).get(identity)
+    if result is None:
+        raise ValueError('Unknown practice question')
+    return result
 
 
 class ExplanationStore:
-    def __init__(self,learning):self.pool=learning.pool
-    @staticmethod
-    def authorize(c,profile,run_id,question_id):
+    def __init__(self,learning,settings=None):self.pool=learning.pool;self.settings=settings
+    def authorize(self,c,profile,run_id,question_id):
         c.execute('SELECT id FROM anonymous_profile WHERE id=%s FOR UPDATE',(profile,))
         run=c.execute('''SELECT r.* FROM learning_run r JOIN learning_run_question q ON q.run_id=r.id
             WHERE r.id=%s AND r.profile_id=%s AND q.question_id=%s FOR UPDATE OF r''',(run_id,profile,question_id)).fetchone()
         if not run:raise RunNotFound()
+        research=c.execute('SELECT protocol_version,phase FROM study_pilot_run WHERE run_id=%s',(run_id,)).fetchone()
+        if research:
+            from .study_pilot import WEB_VERSIONS, current_protocol, participant
+            if research['protocol_version'] in WEB_VERSIONS:
+                if self.settings is None:
+                    raise RunNotFound()
+                participant(c,{'id':profile},self.settings,
+                            ready=current_protocol(self.settings)==research['protocol_version'])
+            elif research['phase']!='review':
+                raise RunNotFound()
         if c.execute("SELECT 1 FROM exam_attempt WHERE profile_id=%s AND status='active'",(profile,)).fetchone():
             raise HTTPException(403,'Пояснення доступні лише після завершення іспиту')
         if run['mode']=='exam':
             exam=c.execute('SELECT status FROM exam_attempt WHERE run_id=%s',(run_id,)).fetchone()
             if not exam or exam['status']=='active' or not run['finished_at']:raise HTTPException(403,'Спочатку завершіть іспит')
-        elif not c.execute('SELECT 1 FROM learning_attempt WHERE run_id=%s AND profile_id=%s AND question_id=%s',(run_id,profile,question_id)).fetchone():
+        elif not run['finished_at'] and not c.execute(
+                'SELECT 1 FROM learning_attempt WHERE run_id=%s AND profile_id=%s AND question_id=%s',
+                (run_id,profile,question_id)).fetchone():
             raise HTTPException(403,'Спочатку дайте відповідь на це запитання')
     def read(self,profile,run_id,question_id):
         with self.pool.connection() as c,c.transaction():
             return self._read(c,profile,run_id,question_id)
 
-    def _read(self,c,profile,run_id,question_id):
+    def _read(self,c,profile,run_id,question_id,*,with_normative_context=True):
         self.authorize(c,profile,run_id,question_id)
         question=question_snapshot(c,question_id)
-        payload=self._read_existing(c,question,run_id)
-        from .difficulty import question_sources
-        payload['video_sources']=question_sources(c,question)
+        payload=self._approved_content(c,question,self._read_existing(c,question,run_id))
+        if with_normative_context and payload['rules'] and not c.execute('SELECT 1 FROM study_pilot_run WHERE run_id=%s',(run_id,)).fetchone():
+            from .review_regulation_context import resolve_regulation_context
+            revision=c.execute("SELECT id FROM regulation_revision WHERE document_code='1306-2001-п' AND is_current").fetchone()
+            if revision:
+                # Keep the published proof and question-specific artwork separate.
+                # The normative reader may supply additional approved artwork.
+                payload['normative_context']=resolve_regulation_context(
+                    c,[rule['block_id'] for rule in payload['rules']],revision['id'])
+        return payload
+
+    @staticmethod
+    def reviewed_content(c,question,run_id):
+        return ExplanationStore._approved_content(c,question,ExplanationStore._read_existing(c,question,run_id))
+
+    @staticmethod
+    def _approved_content(c,question,payload):
+        question_id=question['id']
+        # Analysis walkthroughs are never part of question explanation payloads.
+        payload.pop('video_sources',None)
         approved=c.execute("SELECT * FROM question_explanation WHERE question_id=%s AND question_sha256=%s AND review_status='editor_approved'",
                            (question_id,question['sha256'])).fetchone()
         if approved:
@@ -103,7 +142,8 @@ class ExplanationStore:
                     'rules':[{**r,'application_text':''} for r in payload['rules']]}
         return payload
 
-    def _read_existing(self,c,question,run_id):
+    @staticmethod
+    def _read_existing(c,question,run_id):
         question_id=question['id']
         review=c.execute('''SELECT a.*,r.edition_date FROM question_rule_review a JOIN regulation_revision r ON r.id=a.revision_id
             WHERE a.question_id=%s AND r.is_current AND a.question_sha256=%s''',(question_id,question['sha256'])).fetchone()
@@ -152,7 +192,7 @@ class ExplanationStore:
         # The byte endpoint uses the same authorization and freshness proof;
         # knowing or guessing an image ID never reveals a question's hint.
         with self.pool.connection() as c,c.transaction():
-            payload=self._read(c,profile,run_id,question_id)
+            payload=self._read(c,profile,run_id,question_id,with_normative_context=False)
             if not any(i['id']==selection_id for i in payload.get('illustrations',[])):
                 raise HTTPException(404,'Ілюстрація пояснення недоступна')
             row=c.execute('''SELECT i.* FROM explanation_illustration m
@@ -170,15 +210,19 @@ class ExplanationStore:
             return Response(content=data,media_type=kind,headers=headers)
 
 
-def explanation_router(profile,learning):
+def explanation_router(profile,learning,settings=None):
     from typing import Annotated
     from uuid import UUID
     from fastapi import APIRouter,Depends,Path,Request
     router=APIRouter(tags=['Пояснення'])
     @router.get('/api/runs/{run_id}/questions/{question_id}/explanation')
-    def read(run_id:UUID,question_id:Annotated[int,Path(gt=0)],identity=Depends(profile),store=Depends(learning)):
-        return ExplanationStore(store).read(identity,run_id,question_id)
+    def read(run_id:UUID,question_id:Annotated[int,Path(gt=0)],request:Request,identity=Depends(profile),store=Depends(learning)):
+        from .identity import require_school_access
+        require_school_access(request,store)
+        return ExplanationStore(store,settings).read(identity,run_id,question_id)
     @router.get('/api/runs/{run_id}/questions/{question_id}/explanation/illustrations/{selection_id}')
     def illustration(run_id:UUID,question_id:Annotated[int,Path(gt=0)],selection_id:Annotated[int,Path(gt=0)],request:Request,identity=Depends(profile),store=Depends(learning)):
-        return ExplanationStore(store).illustration(identity,run_id,question_id,selection_id,request.headers.get('if-none-match'))
+        from .identity import require_school_access
+        require_school_access(request,store)
+        return ExplanationStore(store,settings).illustration(identity,run_id,question_id,selection_id,request.headers.get('if-none-match'))
     return router

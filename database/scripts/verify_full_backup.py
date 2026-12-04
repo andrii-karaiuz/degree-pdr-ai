@@ -75,7 +75,10 @@ def table_manifest(c):
 
 def structural_manifest(c):
     return {
-        'columns': c.execute("""SELECT table_schema,table_name,column_name,ordinal_position,
+        # pg_dump discards storage slots of previously dropped columns. Compare
+        # the order visible to SQL callers, not the old physical attribute numbers.
+        'columns': c.execute("""SELECT table_schema,table_name,column_name,
+            row_number() OVER (PARTITION BY table_schema,table_name ORDER BY ordinal_position) AS ordinal_position,
             data_type,udt_name,is_nullable,column_default,is_identity,identity_generation
             FROM information_schema.columns WHERE table_schema='public'
             ORDER BY table_name,ordinal_position""").fetchall(),
@@ -86,8 +89,9 @@ def structural_manifest(c):
             ORDER BY t.relname,k.conname""").fetchall(),
         'indexes': c.execute("""SELECT tablename,indexname,indexdef FROM pg_indexes
             WHERE schemaname='public' ORDER BY tablename,indexname""").fetchall(),
-        'views': c.execute("""SELECT table_name,view_definition FROM information_schema.views
-            WHERE table_schema='public' ORDER BY table_name""").fetchall(),
+        'views': c.execute("""SELECT c.relname AS table_name,pg_get_viewdef(c.oid,true) AS view_definition
+            FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace
+            WHERE n.nspname='public' AND c.relkind='v' ORDER BY c.relname""").fetchall(),
         'functions': c.execute("""SELECT p.proname,pg_get_function_identity_arguments(p.oid) AS args,
             pg_get_functiondef(p.oid) AS definition FROM pg_proc p
             JOIN pg_namespace n ON n.oid=p.pronamespace WHERE n.nspname='public'

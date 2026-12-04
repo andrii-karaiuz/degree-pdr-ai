@@ -11,3 +11,12 @@ it('waits for complete images, handles a broken image, and retries before enabli
   expect(screen.getByRole('button', { name: /Synthetic A/ })).toBeEnabled(); fireEvent.click(screen.getByRole('button', { name: /Synthetic A/ })); expect(answer).toHaveBeenCalledOnce();
   expect(document.querySelector('.correct')).not.toBeInTheDocument();
 });
+
+it('shows the stable question number as text above the heading',()=>{
+  render(<QuestionCard question={{...q,id:315,source_key:'8.2:7'}} pending={null} onAnswer={vi.fn()}/>);
+  const number=screen.getByText('№ 8.2:7');
+  expect(number).toBeVisible();
+  expect(number.closest('button, a, [tabindex]')).toBeNull();
+  expect(number.parentElement?.nextElementSibling).toBe(screen.getByRole('heading',{name:q.body}));
+  expect(screen.queryByRole('button',{name:/Скопіювати/})).toBeNull();
+});

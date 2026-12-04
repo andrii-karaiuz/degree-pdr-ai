@@ -1,0 +1,27 @@
+.practice-resume-button{margin-bottom:12px}
+.completed-list{list-style:none;display:grid;gap:8px;padding:0}
+.completed-list .topic-row{width:100%;justify-content:space-between;text-align:left}
+.completed-list small{display:block;color:var(--muted);margin-top:4px}
+.completed-practice .question-actions{flex-wrap:wrap}
+.completed-practice .answer-option{cursor:default}
+.review-answer-label{display:block;margin-top:3px;font-size:.76rem;font-weight:650}
+.completed-practice .review-unanswered{margin:.7rem 0 0;color:var(--muted)}
+.completed-practice .quiz-topbar .quiz-counter{margin-inline-start:auto}
+.question-images figure{position:relative}
+.image-zoom-button{position:absolute;bottom:8px;right:8px;width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--border);border-radius:9px;background:var(--app-surface);color:inherit}
+.question-image-dialog{width:min(850px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:16px;border:1px solid var(--border);border-radius:16px;background:var(--app-surface);color:inherit}
+.question-image-dialog::backdrop{background:#141825a8}
+.question-image-dialog>div{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.question-image-dialog img{display:block;margin-inline:auto;max-inline-size:100%;max-block-size:calc(100dvh - 118px);object-fit:contain}
+.analytics-consent-panel{margin-block:6px}
+.analytics-consent-panel summary,.admin-learning summary{cursor:pointer}
+.analytics-consent-panel label{display:flex;align-items:flex-start;gap:8px;margin-block:12px}
+.analytics-consent-panel input{margin-top:4px}
+.admin-learning .admin-actions{flex-wrap:wrap}
+.admin-learning-list,.admin-learning-questions{list-style:none;margin:12px 0;padding:0;display:grid;gap:8px}
+.admin-learning-list button{width:100%;display:grid;justify-content:stretch;justify-items:start;gap:4px;text-align:left}
+.admin-learning-questions>li{border:1px solid var(--border);border-radius:12px;padding:12px}
+.admin-learning-questions p,.admin-learning-list small{margin:5px 0;overflow-wrap:anywhere}
+@media(max-width:620px){
+  .admin-learning .admin-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+}

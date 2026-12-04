@@ -20,5 +20,5 @@ export function useSplashScreen() {
 }
 
 export function SplashScreen() {
-  return <div className="splash-screen" role="status" aria-label="Тести від Корпорації Автошкіл. by karaiuz"><div className="splash-brand"><img className="splash-logo" src="/brand/logo.png" alt="Логотип Корпорації Автошкіл" width="108" height="108" /><div className="splash-copy"><div className="splash-title"><span>Тести від</span><strong>Корпорації</strong><strong>Автошкіл</strong></div><span className="splash-credit">by karaiuz</span></div></div></div>;
+  return <div className="splash-screen" role="status" aria-label="Тести від Корпорації Автошкіл. by karaiuz"><div className="splash-brand"><img className="splash-logo" src="/brand/steering-wheel.svg" alt="Логотип Корпорації Автошкіл" width="108" height="108" /><div className="splash-copy"><div className="splash-title"><span>Тести від</span><strong>Корпорації</strong><strong>Автошкіл</strong></div><span className="splash-credit">by karaiuz</span></div></div></div>;
 }

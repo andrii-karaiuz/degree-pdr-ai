@@ -39,7 +39,7 @@ def main():
             explanation=page.locator('.question-explanation')
             for paragraph in text.split('\n\n'):expect(explanation.get_by_text(paragraph,exact=True)).to_be_visible()
             assert explanation.locator('p strong,p b').count()==0
-            assert page.get_by_role('heading',name='Примітка автора').count()==0
+            assert page.get_by_role('heading',name='Примітка автошколи').count()==0
             for width in report['widths']:
                 page.set_viewport_size({'width':width,'height':900})
                 assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(key,width)
@@ -58,7 +58,7 @@ def main():
             route.fulfill(response=response,json=data)
         page.route('**/explanation',with_note)
         page.get_by_role('button',name='Пояснення',exact=True).click()
-        note=page.get_by_role('complementary',name='Примітка автора')
+        note=page.get_by_role('complementary',name='Примітка автошколи')
         expect(note).to_be_visible();assert note.locator('p').count()==2
         for width in report['widths']:
             page.set_viewport_size({'width':width,'height':900})

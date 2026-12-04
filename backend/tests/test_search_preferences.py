@@ -133,7 +133,7 @@ class SearchPreferenceDatabaseTests(unittest.TestCase):
             self.client.post('/api/runs/'+run['id']+'/finish',headers=self.headers)
         self.client.put(f'/api/bookmarks/{q}?categories=B',headers=self.headers)
         for selection,expected in [('all',1),('new',0),('mistakes',1),('correct',1),('saved',1)]:self.assertEqual(self.search(q='1:1',selection_filter=selection)['total'],expected)
-        stats=self.client.get('/api/me/statistics?categories=B').json();self.assertEqual(stats['overall'],{'answered_unique':1,'correct_answers':1,'incorrect_answers':1,'bookmarked':1,'completed_exams':0})
+        stats=self.client.get('/api/me/statistics?categories=B').json();self.assertEqual(stats['overall'],{'answered_unique':1,'correct_unique':1,'correct_answers':1,'incorrect_answers':1,'bookmarked':1,'completed_exams':0})
         self.assertEqual(stats['selected']['answered_unique'],1)
         history=self.client.get('/api/me/history?categories=B').json();self.assertEqual(history['total'],2);self.assertTrue(all(x['run_type']=='search' for x in history['items']))
         run,_=self.start(size=1,focus_question_id=q,search_query='1:1',selection_filter='saved');self.assertEqual(run['questions'][0]['id'],q)

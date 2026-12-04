@@ -42,7 +42,7 @@ class TheoryStore:
         return rows
     def videos(self):
         with self.pool.connection() as c:return self.videos_in(c)
-    def section(self,number,*,with_video_links=True):
+    def section(self,number,*,with_video_links=True,with_lectures=True,with_presentation=False):
         with self.pool.connection() as c:
             rev=self.revision(c)
             s=c.execute('SELECT * FROM regulation_section WHERE revision_id=%s AND number=%s',(rev['id'],number)).fetchone()
@@ -54,10 +54,25 @@ class TheoryStore:
                     WHERE b.section_id=%s AND i.revision_id=%s ORDER BY i.id''',(s['id'],rev['id'])).fetchall()
                 illustrations=public_illustrations(rows)
                 for block in s['blocks']:block['illustrations']=illustrations.get(block['id'],[])
-            s['videos']=self.videos_in(c,number)
+            s['videos']=self.videos_in(c,number) if with_lectures else []
             from .video_explanations import block_videos
             links=block_videos(c,s['id']) if with_video_links else {}
             for block in s['blocks']:block['video_explanations']=links.get(block['id'],[])
+            if with_presentation:
+                from .review_regulation_context import CURATED_SOURCE_SHA, SHARED_SIGN_TEXT, contexts, outline
+                blocks=[{**block,'section_number':number} for block in s['blocks']]
+                by_locator={block['locator']:block['id'] for block in blocks}
+                curated=rev['source_sha256']==CURATED_SOURCE_SHA
+                _,labels=contexts(blocks,(block['id'] for block in blocks),source_lists=curated)
+                allowed=c.execute('''SELECT i.id FROM regulation_illustration i
+                    JOIN regulation_block b ON b.id=i.block_id
+                    JOIN explanation_artwork_permission p ON p.illustration_id=i.id AND p.allowed AND p.illustration_sha256=i.sha256
+                    WHERE b.section_id=%s AND i.status='approved'
+                    AND i.body_sha256=encode(sha256(convert_to(b.body,'UTF8')),'hex') ORDER BY i.id''',(s['id'],)).fetchall()
+                s['presentation']={'parents':outline(blocks,source_lists=curated),'labels':labels,
+                    'learning_illustrations':[item['id'] for item in allowed],
+                    'shared':{by_locator[locator]:[by_locator[ref] for ref in refs if ref in by_locator]
+                              for locator,refs in SHARED_SIGN_TEXT.items() if locator in by_locator}}
         return {'revision':rev,'section':s}
     def illustration(self,identity,if_none_match=None):
         with self.pool.connection() as c:
@@ -165,25 +180,32 @@ class TheoryStore:
                     WHERE m.block_id=%s AND g.review_status='verified' ORDER BY g.start_seconds''',(ref['block_id'],)).fetchall()
         return refs
 
-def theory_router(profile,writer,learning):
+def theory_router(profile,writer,learning,settings=None):
     router=APIRouter(prefix='/api/theory',tags=['Теорія'])
     def store(learning_store=Depends(learning)):return TheoryStore(learning_store.pool)
     @router.get('')
     def catalogue(s=Depends(store)):return s.catalogue()
     @router.get('/sections/{number}')
-    def section(number:Annotated[int,Path(ge=1,le=34)],request:Request,s=Depends(store)):
+    def section(number:Annotated[int,Path(ge=1,le=34)],request:Request,s=Depends(store),learning_store=Depends(learning)):
         from .video_explanations import hints_allowed
-        return s.section(number,with_video_links=hints_allowed(s.pool,request))
+        from .identity import school_access
+        allowed=school_access(request,learning_store)
+        return s.section(number,with_lectures=allowed,with_video_links=allowed and hints_allowed(s.pool,request,learning_store))
     @router.get('/illustrations/{identity}')
     def illustration(identity:Annotated[int,Path(gt=0)],request:Request,s=Depends(store)):return s.illustration(identity,request.headers.get('if-none-match'))
     @router.get('/search')
     def search(q:Annotated[str,Query(min_length=1,max_length=200)],page:Annotated[int,Query(ge=1,le=100000)]=1,page_size:Annotated[int,Query(ge=1,le=100)]=20,s=Depends(store)):return s.search(q,page,page_size)
     @router.get('/videos')
-    def videos(s=Depends(store)):return s.videos()
+    def videos(request:Request,s=Depends(store),learning_store=Depends(learning)):
+        from .identity import require_school_access
+        require_school_access(request,learning_store)
+        return s.videos()
     @router.get('/videos/{identity}')
-    def video(identity:Annotated[int,Path(gt=0)],request:Request,start:Annotated[int,Query(ge=0,le=86400)]=0,end:Annotated[int|None,Query(ge=1,le=86400)]=None,s=Depends(store)):
+    def video(identity:Annotated[int,Path(gt=0)],request:Request,start:Annotated[int,Query(ge=0,le=86400)]=0,end:Annotated[int|None,Query(ge=1,le=86400)]=None,s=Depends(store),learning_store=Depends(learning)):
         from .video_explanations import hints_allowed
-        allowed=hints_allowed(s.pool,request)
+        from .identity import require_school_access
+        require_school_access(request,learning_store)
+        allowed=hints_allowed(s.pool,request,learning_store)
         if not allowed and (start>0 or end is not None):raise HTTPException(403,'Відеопояснення доступні після завершення іспиту')
         return s.video(identity,start,end,with_video_links=allowed)
     @router.get('/state')
@@ -197,9 +219,11 @@ def theory_router(profile,writer,learning):
     @router.put('/font')
     def font(body:FontWrite,identity=Depends(writer),s=Depends(store)):return s.font(identity,body.font_size)
     @router.get('/question-links/{question_id}')
-    def question_links(question_id:Annotated[int,Path(gt=0)],run_id:UUID,identity=Depends(profile),learning_store=Depends(learning),s=Depends(store)):
+    def question_links(question_id:Annotated[int,Path(gt=0)],run_id:UUID,request:Request,identity=Depends(profile),learning_store=Depends(learning),s=Depends(store)):
         from .explanations import ExplanationStore
+        from .identity import require_school_access
+        require_school_access(request,learning_store)
         # The legacy link route must obey the same gate as full explanations.
-        payload=ExplanationStore(learning_store).read(identity,run_id,question_id)
+        payload=ExplanationStore(learning_store,settings).read(identity,run_id,question_id)
         return payload['rules']
     return router

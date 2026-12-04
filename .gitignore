@@ -10,6 +10,11 @@ secrets/
 *.key
 *.p12
 *.pfx
+*.jks
+*.keystore
+study_participants_access.xlsx
+.study_participants_access.xlsx.*
+/deploy/*.env
 credentials.json
 credentials.*.json
 secrets.json
@@ -26,6 +31,12 @@ pgpass.conf
 # Frontend dependencies and generated files
 node_modules/
 dist/
+frontend/dist-google-play/
+frontend/dist-android/
+frontend/android/.gradle/
+frontend/android/local.properties
+frontend/android/.idea/
+frontend/android/app/src/debug/res/raw/pdr_test_ca.crt
 build/
 .vite/
 *.tsbuildinfo
@@ -69,6 +80,12 @@ temp/
 /database/local-media/
 /database/backups/
 /backups/
+# Protected research exports and screenshots retained on this workstation
+/notes/experiment-audit/*.json
+/notes/experiment-audit/*.xlsx
+/notes/experiment-audit/*.png
+/notes/telemetry-verification/*.json
+/notes/telemetry-verification/*.xlsx
 pgdata/
 *.db
 *.sqlite

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ПДР України</string>
+    <string name="title_activity_main">ПДР України</string>
+    <string name="package_name">ua.karaiuz.pdr</string>
+    <string name="custom_url_scheme">ua.karaiuz.pdr</string>
+    <string name="offline_profile">Автономний режим</string>
+</resources>

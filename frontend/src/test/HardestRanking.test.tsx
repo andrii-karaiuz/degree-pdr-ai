@@ -39,11 +39,12 @@ describe('Dynamic hardest collection',()=>{
   render(<DifficultQuestions onBack={vi.fn()} onCollectionChange={vi.fn()} onStart={vi.fn()} starting={false} startError=""/>);
   expect(await screen.findByText('До повної сотні бракує 99 запитань.')).toBeVisible();expect(screen.queryByText('Основні: 1 / 100')).not.toBeInTheDocument();expect(screen.getByRole('button',{name:'Пройти всі'})).toHaveClass('ranking-start-all');
  });
- it('shows external video timestamps only inside the authorized after-answer explanation payload',async()=>{
+ it('ignores legacy analysis-video payloads in question explanations',async()=>{
   const url='https://www.youtube.com/watch?v=-CiGBr0obCI&t=435s';
   vi.mocked(fetch).mockImplementation((u)=>u==='/api/session'?ok({csrf_token:'synthetic'}):ok({status:'ready',rules:[],video_sources:[{youtube_id:'-CiGBr0obCI',title:'Synthetic source',url,start_seconds:435,note:'Synthetic source caveat'}]}));
   render(<ExplanationPanel runId="synthetic" questionId={1}/>);
-  const link=await screen.findByRole('link',{name:'Synthetic source · 7:15'});
-  expect(link).toHaveAttribute('href',url);expect(link).toHaveAttribute('target','_blank');expect(link).toHaveAttribute('rel','noopener noreferrer');
+  await screen.findByRole('heading',{name:'Пояснення'});
+  expect(screen.queryByText('Synthetic source caveat')).not.toBeInTheDocument();
+  expect(screen.queryByRole('link',{name:'Synthetic source · 7:15'})).not.toBeInTheDocument();
  });
 });

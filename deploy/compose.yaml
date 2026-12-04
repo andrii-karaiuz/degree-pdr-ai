@@ -1,0 +1,67 @@
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      target: web
+    restart: unless-stopped
+    environment:
+      PDR_PUBLIC_HOST: ${PDR_PUBLIC_HOST:?provide the public DNS name without scheme or path}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - caddy-data:/data
+      - caddy-config:/config
+    networks:
+      edge:
+      proxy:
+        ipv4_address: ${PDR_PROXY_IP:-10.91.104.2}
+
+  api:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      target: api
+    restart: unless-stopped
+    env_file:
+      - path: ${PDR_PRODUCTION_ENV:?provide the path to the private backend environment file}
+        format: raw
+    environment:
+      PDR_PUBLIC_MODE: "true"
+      PDR_ACCOUNTS_ENABLED: "true"
+      PDR_COOKIE_SECURE: "true"
+      PDR_SMTP_LOCAL_TEST: "false"
+      PDR_PUBLIC_ORIGIN: https://${PDR_PUBLIC_HOST}
+      PDR_ALLOWED_ORIGINS: '["https://${PDR_PUBLIC_HOST}"]'
+      PDR_MEDIA_ROOT: /app/database/generated
+      FORWARDED_ALLOW_IPS: ${PDR_PROXY_IP:-10.91.104.2}
+    volumes:
+      - type: bind
+        source: ${PDR_MEDIA_DIRECTORY:?provide the staged runtime media directory}
+        target: /app/database/generated
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os,urllib.request; r=urllib.request.Request('http://127.0.0.1:8000/api/health',headers={'Host':os.environ['PDR_PUBLIC_ORIGIN'].split('://',1)[1]}); urllib.request.urlopen(r,timeout=7).close()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+    networks:
+      - proxy
+      - egress
+
+networks:
+  edge:
+  proxy:
+    internal: true
+    ipam:
+      config:
+        - subnet: ${PDR_PROXY_SUBNET:-10.91.104.0/28}
+  egress:
+
+volumes:
+  caddy-data:
+  caddy-config:

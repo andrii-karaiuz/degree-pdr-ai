@@ -28,6 +28,17 @@ describe('Permission-aware rule illustrations',()=>{
     render(<RuleIllustrations items={[approved]}/>);fireEvent.error(screen.getByRole('img'));
     expect(screen.queryByRole('img')).not.toBeInTheDocument();expect(screen.getByRole('link',{hidden:true,name:/Переглянути/})).toHaveAttribute('href',approved.source_url);
   });
+  it('keeps the alternative description and attribution in the compact illustration viewer',()=>{
+    render(<RuleIllustrations items={[{...approved,permission_url:'https://example.org/terms'}]} compact/>);
+    expect(screen.getByRole('img',{name:approved.title})).toBeVisible();
+    expect(document.querySelector('figcaption')).toBeNull();
+    expect(screen.queryByText(approved.copyright_holder)).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button',{name:/Збільшити: Synthetic/}));
+    expect(screen.getByRole('dialog')).toBeVisible();
+    expect(screen.getByText(approved.copyright_holder)).toBeVisible();
+    expect(screen.getByRole('link',{name:'Оригінал'})).toHaveAttribute('href',approved.source_url);
+    expect(screen.getByRole('link',{name:'Умови використання'})).toHaveAttribute('href','https://example.org/terms');
+  });
   it('refuses remote image URLs, dangerous source schemes and credentials',()=>{
     render(<RuleIllustrations items={[{...approved,url:'https://example.org/remote.png'}, {...pending,id:200,source_url:'javascript:alert(1)'},{...pending,id:201,source_url:'https://user:secret@example.org/a'}]}/>);
     expect(screen.queryByRole('img')).not.toBeInTheDocument();expect(screen.getAllByRole('link',{hidden:true})).toHaveLength(1);

@@ -49,13 +49,15 @@ class PostgresRepository:
 
     def topics(self,categories=(),mode=TestMode.practice):
         with self.pool.connection() as conn:
-            # Materialize eligibility before the coalesced taxonomy join. Without
-            # this boundary PostgreSQL may re-evaluate the expensive bank/category
-            # views for every study topic, especially in official-only mode.
+            # Resolve category evidence as a set, as in the personal topic list.
+            # Calling question_matches_categories for every row reopens the bank views.
             return conn.execute(f'''WITH eligible AS MATERIALIZED (
                 SELECT q.id,q.topic_id FROM {question_view(mode)} q
-                JOIN bank_release r ON r.id=q.release_id WHERE r.edition=%s
-                AND question_matches_categories(q.id,%s::text[])
+                JOIN bank_release r ON r.id=q.release_id
+                JOIN topic_category_scope s ON s.topic_id=q.topic_id
+                JOIN source_document d ON d.id=s.source_document_id AND d.release_id=q.release_id AND d.kind='questions'
+                WHERE r.edition=%s AND (s.scope='common' OR (s.scope='specific' AND q.id IN (
+                    SELECT question_id FROM practice_question_category WHERE category_code=ANY(%s::text[]))))
                 ) SELECT t.id,t.code,t.title,count(q.id) AS question_count
                 FROM eligible q
                 LEFT JOIN question_study_topic st ON st.question_id=q.id
@@ -73,7 +75,8 @@ class PostgresRepository:
             scope=('q.id IN (SELECT question_id FROM question_study_topic WHERE topic_id=%s)' if topic['is_child'] else 'q.topic_id=%s')+' AND question_matches_categories(q.id,%s::text[])'
             args=(topic_id,list(categories))
             total=conn.execute(f'SELECT count(*) AS n FROM {question_view(mode)} q WHERE '+scope,args).fetchone()['n']
-            rows=conn.execute(f'''SELECT q.id,coalesce(st.topic_id,q.topic_id) AS topic_id,q.source_key,q.body FROM {question_view(mode)} q
+            rows=conn.execute(f'''SELECT q.id,coalesce(st.topic_id,q.topic_id) AS topic_id,q.source_key,
+                bank_display_text(q.release_id,q.source_key,0,q.body) AS body FROM {question_view(mode)} q
                 LEFT JOIN question_study_topic st ON st.question_id=q.id
                 WHERE {scope}
                 ORDER BY split_part(source_key,':',2)::integer,id LIMIT %s OFFSET %s''',
@@ -81,7 +84,7 @@ class PostgresRepository:
             byid={q['id']:{**q,'options':[],'images':[]} for q in rows}
             if byid:
                 ids=list(byid)
-                for o in conn.execute(f'SELECT question_id,ordinal,body FROM {option_view(mode)} WHERE question_id=ANY(%s) ORDER BY question_id,ordinal',(ids,)):
+                for o in self.display_options(conn,ids,mode):
                     byid[o['question_id']]['options'].append({'ordinal':o['ordinal'],'body':o['body']})
                 for image in conn.execute('''SELECT qm.question_id,qm.ordinal,m.id,m.local_path,m.sha256
                     FROM question_media qm JOIN media_asset m ON m.id=qm.media_id AND m.release_id=qm.release_id
@@ -91,7 +94,7 @@ class PostgresRepository:
 
     def answer_options(self,question_id,categories=(),mode=TestMode.practice):
         with self.pool.connection() as conn:
-            rows=conn.execute(f'''SELECT q.release_id,o.ordinal,o.body,o.is_correct
+            rows=conn.execute(f'''SELECT q.release_id,o.ordinal,bank_display_text(q.release_id,q.source_key,o.ordinal,o.body) AS body,o.is_correct
                 FROM {question_view(mode)} q JOIN bank_release r ON r.id=q.release_id
                 JOIN {option_view(mode)} o ON o.question_id=q.id WHERE q.id=%s AND r.edition=%s
                 AND question_matches_categories(q.id,%s::text[]) ORDER BY o.ordinal''',
@@ -102,17 +105,24 @@ class PostgresRepository:
     def public_questions(self,ids,mode=TestMode.practice):
         if not ids:return []
         with self.pool.connection() as conn:
-            rows=conn.execute(f'''SELECT q.id,coalesce(st.topic_id,q.topic_id) AS topic_id,q.source_key,q.body
+            rows=conn.execute(f'''SELECT q.id,coalesce(st.topic_id,q.topic_id) AS topic_id,q.source_key,
+                bank_display_text(q.release_id,q.source_key,0,q.body) AS body
                 FROM {question_view(mode)} q LEFT JOIN question_study_topic st ON st.question_id=q.id
                 WHERE q.id=ANY(%s) ORDER BY array_position(%s::bigint[],q.id)''',(ids,ids)).fetchall()
             byid={q['id']:{**q,'options':[],'images':[]} for q in rows}
-            for option in conn.execute(f'SELECT question_id,ordinal,body FROM {option_view(mode)} WHERE question_id=ANY(%s) ORDER BY question_id,ordinal',(ids,)):
+            for option in self.display_options(conn,ids,mode):
                 if option['question_id'] in byid:byid[option['question_id']]['options'].append({'ordinal':option['ordinal'],'body':option['body']})
             for asset in conn.execute('''SELECT qm.question_id,qm.ordinal,m.id,m.local_path,m.sha256
                 FROM question_media qm JOIN media_asset m ON m.id=qm.media_id AND m.release_id=qm.release_id
                 WHERE qm.question_id=ANY(%s) ORDER BY qm.question_id,qm.ordinal''',(ids,)):
                 if asset['question_id'] in byid:byid[asset['question_id']]['images'].append(asset)
             return list(byid.values())
+
+    @staticmethod
+    def display_options(conn,ids,mode):
+        return conn.execute(f'''SELECT o.question_id,o.ordinal,bank_display_text(q.release_id,q.source_key,o.ordinal,o.body) AS body
+            FROM {option_view(mode)} o JOIN learning_question_ref q ON q.question_id=o.question_id
+            WHERE o.question_id=ANY(%s) ORDER BY o.question_id,o.ordinal''',(ids,))
 
     def image(self,media_id):
         with self.pool.connection() as conn:

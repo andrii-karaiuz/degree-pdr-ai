@@ -1,0 +1,122 @@
+apply plugin: 'com.android.application'
+
+def origin = providers.gradleProperty('pdrOrigin').getOrElse('https://127.0.0.1:8443')
+def server = new URI(origin)
+if (server.scheme != 'https' || !server.host || server.userInfo || server.rawPath || server.query || server.fragment || server.toASCIIString() != origin) {
+    throw new GradleException('pdrOrigin must be a single HTTPS origin without a trailing slash')
+}
+def localTls = providers.gradleProperty('pdrLocalTls').map { it.toBoolean() }
+        .getOrElse(server.host == '127.0.0.1')
+if (localTls && !server.host.matches('127\\.0\\.0\\.1|10(?:\\.\\d{1,3}){3}|192\\.168(?:\\.\\d{1,3}){2}|172\\.(?:1[6-9]|2[0-9]|3[01])(?:\\.\\d{1,3}){2}')) {
+    throw new GradleException('Local test CA is restricted to a loopback or private IPv4 origin')
+}
+
+def releaseKey = [
+    file: providers.environmentVariable('PDR_ANDROID_RELEASE_STORE').orNull,
+    storePassword: providers.environmentVariable('PDR_ANDROID_RELEASE_STORE_PASSWORD').orNull,
+    alias: providers.environmentVariable('PDR_ANDROID_RELEASE_KEY_ALIAS').orNull,
+    keyPassword: providers.environmentVariable('PDR_ANDROID_RELEASE_KEY_PASSWORD').orNull,
+    sha256: providers.environmentVariable('PDR_ANDROID_RELEASE_CERT_SHA256').orNull
+]
+def signPublicRelease = !localTls && releaseKey.values().any { it }
+if (signPublicRelease) {
+    if (!releaseKey.values().every { it } || origin != 'https://pdr.karaiuz.app') {
+        throw new GradleException('Release signing requires all PDR_ANDROID_RELEASE settings and the public origin')
+    }
+    def keyFile = new File(releaseKey.file).canonicalFile
+    def repository = rootProject.projectDir.parentFile.parentFile.canonicalFile
+    if (!new File(releaseKey.file).isAbsolute() || !keyFile.isFile() || keyFile.toPath().startsWith(repository.toPath())
+            || keyFile.name.equalsIgnoreCase('debug.keystore') || releaseKey.alias.equalsIgnoreCase('androiddebugkey')) {
+        throw new GradleException('Use a private release keystore outside the repository')
+    }
+    def certificate
+    try {
+        def keystore = java.security.KeyStore.getInstance(keyFile, releaseKey.storePassword.toCharArray())
+        if (keystore.isKeyEntry(releaseKey.alias)) certificate = keystore.getCertificate(releaseKey.alias)
+    } catch (java.security.GeneralSecurityException | IOException ignored) {
+        throw new GradleException('Could not open the configured release keystore')
+    }
+    def fingerprint = certificate == null ? null :
+        java.security.MessageDigest.getInstance('SHA-256').digest(certificate.encoded).encodeHex().toString()
+    if (!fingerprint || fingerprint != releaseKey.sha256.toLowerCase(java.util.Locale.ROOT)
+            || fingerprint == 'a523f3311c9c2a2f6bf229d79f77a86dd421b42eba9bcec33ed53b1a45a6fb13') {
+        throw new GradleException('Release signing certificate differs from the pinned certificate or belongs to debug')
+    }
+}
+
+android {
+    namespace = "ua.karaiuz.pdr"
+    compileSdk = rootProject.ext.compileSdkVersion
+    buildFeatures { buildConfig = true }
+    defaultConfig {
+        applicationId "ua.karaiuz.pdr"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode providers.gradleProperty('pdrVersionCode').getOrElse('11').toInteger()
+        versionName "0.1.0"
+        buildConfigField 'String', 'PDR_SERVER_ORIGIN', '"' + origin + '"'
+        buildConfigField 'boolean', 'PDR_LOCAL_RESEARCH', localTls.toString()
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        aaptOptions {
+             // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
+             // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
+            ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+        }
+    }
+    // Keep the debug CA and its manifest entirely out of public APKs, even during QA.
+    if (!localTls) {
+        sourceSets.debug {
+            manifest.srcFile 'src/cloudDebug/AndroidManifest.xml'
+            res.setSrcDirs([])
+        }
+    }
+    if (signPublicRelease) {
+        signingConfigs {
+            pdrRelease {
+                storeFile new File(releaseKey.file)
+                storePassword releaseKey.storePassword
+                keyAlias releaseKey.alias
+                keyPassword releaseKey.keyPassword
+                enableV2Signing true
+                enableV3Signing true
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            if (signPublicRelease) signingConfig signingConfigs.pdrRelease
+        }
+    }
+}
+
+repositories {
+    flatDir{
+        dirs '../capacitor-cordova-android-plugins/src/main/libs', 'libs'
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
+    implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
+    implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion"
+    implementation "androidx.webkit:webkit:$androidxWebkitVersion"
+    implementation project(':capacitor-android')
+    testImplementation "junit:junit:$junitVersion"
+    androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
+    androidTestImplementation "androidx.test.espresso:espresso-core:$androidxEspressoCoreVersion"
+    implementation project(':capacitor-cordova-android-plugins')
+}
+
+apply from: 'capacitor.build.gradle'
+
+try {
+    def servicesJSON = file('google-services.json')
+    if (servicesJSON.text) {
+        apply plugin: 'com.google.gms.google-services'
+    }
+} catch(Exception e) {
+    logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
+}

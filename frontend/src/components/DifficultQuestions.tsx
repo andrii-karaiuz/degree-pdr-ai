@@ -4,23 +4,24 @@ import { fetchDifficultQuestions } from '../api';
 import type { DifficultyList, Topic } from '../types';
 import { Loading, Notice } from './Shared';
 
-export function DifficultQuestions({onBack,onStart,starting,startError,collection='main',onCollectionChange}:{
+export function DifficultQuestions({onBack,onStart,starting,startError,collection='main',onCollectionChange,provider=fetchDifficultQuestions,local=false}:{
   onBack:()=>void;onStart:(topic:Topic,ids:number[])=>void;starting:boolean;startError:string;
-  collection?:'main'|'author';onCollectionChange:(collection:'main'|'author')=>void;
+  collection?:'main'|'author';onCollectionChange:(collection:'main'|'author')=>void;provider?:typeof fetchDifficultQuestions;local?:boolean;
 }){
   const [data,setData]=useState<DifficultyList|null>(null),[loading,setLoading]=useState(true),[error,setError]=useState(''),[retry,setRetry]=useState(0);
   useEffect(()=>{
     const controller=new AbortController();setLoading(true);setError('');setData(null);
-    fetchDifficultQuestions(controller.signal,collection).then(value=>{if(!controller.signal.aborted)setData(value);})
+    provider(controller.signal,collection).then(value=>{if(!controller.signal.aborted)setData(value);})
       .catch(e=>{if(!controller.signal.aborted)setError(e instanceof Error?e.message:'Не вдалося завантажити рейтинг.');})
       .finally(()=>{if(!controller.signal.aborted)setLoading(false);});
     return()=>controller.abort();
-  },[retry,collection]);
+  },[retry,collection,provider]);
   const additional=collection==='author',title=additional?'Додаткові 100 запитань автошколи':'Основні 100';
   function start(ids:number[]){onStart({id:0,code:'',title,question_count:ids.length},ids);}
   return <section className="question-collection" data-screen={additional?'author':'difficult'}>
     <button className="back-link" onClick={()=>additional?onCollectionChange('main'):onBack()}><ArrowLeft size={16}/>{additional?'До основних 100':'Назад'}</button>
     <h1>100 найпоширеніших помилок</h1>
+    {local&&<p className="lead">Збережена добірка з навчального пакета.</p>}
     <div className="ranking-tabs" role="tablist" aria-label="Добірка запитань" onKeyDown={e=>{
       if(starting||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
       e.preventDefault();const next=e.key==='Home'?'main':e.key==='End'?'author':additional?'main':'author';
@@ -33,7 +34,7 @@ export function DifficultQuestions({onBack,onStart,starting,startError,collectio
       {data.total<100&&<p className="collection-shortfall">До повної сотні бракує {100-data.total} запитань.</p>}
       {!!data.items.length&&<div className="collection-list">{data.items.map((q,index)=><article key={q.id}><button className="collection-question" disabled={starting} onClick={()=>start([q.id])}>
         <span className="question-source">№ {q.ranking.position??index+1} · {q.source_key}</span><strong>{q.body}</strong>
-        {!additional&&<small>Складність: {(q.ranking.current_score??0).toFixed(1)}</small>}
+        {!local&&!additional&&<small>Складність: {(q.ranking.current_score??0).toFixed(1)}</small>}
         <span className="text-button">Пройти запитання <ChevronRight size={16}/></span>
       </button></article>)}</div>}
     </>:null}

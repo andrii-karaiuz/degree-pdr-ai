@@ -29,6 +29,30 @@ beforeEach(()=>{
 });
 afterEach(()=>{vi.useRealTimers();history.replaceState({},'','/');vi.unstubAllGlobals();});
 describe('Theory screens',()=>{
+  it.each([1,12,33,34])('returns to section %s heading and repeats the scroll on an unchanged route',async number=>{
+    const original=vi.mocked(fetch).getMockImplementation()!;
+    vi.mocked(fetch).mockImplementation((url,init)=>String(url)===`/api/theory/sections/${number}`
+      ?ok({revision,section:{...section,number}}):original(url,init));
+    history.replaceState({},'',ruleLink(number,block.locator));
+    render(<TheoryPage/>);
+    const heading=await screen.findByRole('heading',{level:1,name:`${number}. Synthetic section`});
+    await waitFor(()=>expect(Element.prototype.scrollIntoView).toHaveBeenCalled());
+    const scroll=vi.mocked(Element.prototype.scrollIntoView);
+    scroll.mockClear();
+    const top=screen.getByRole('link',{name:'На початок розділу'});
+    expect(top).toHaveAttribute('href',`#theory/section/${number}`);
+    fireEvent.click(top);
+    await waitFor(()=>expect(scroll.mock.instances.at(-1)).toBe(heading));
+    expect(location.hash).toBe(`#theory/section/${number}`);
+    expect(heading).toHaveFocus();
+    const historyLength=history.length;
+    scroll.mockClear();
+    fireEvent.click(top);
+    await waitFor(()=>expect(scroll.mock.instances.at(-1)).toBe(heading));
+    expect(location.hash).toBe(`#theory/section/${number}`);
+    expect(history.length).toBe(historyLength);
+    expect(vi.mocked(fetch).mock.calls.filter(([url])=>url===`/api/theory/sections/${number}`)).toHaveLength(1);
+  });
   it('records only observed reading, flushes once on exit and does not write on the theory home',async()=>{
     vi.useFakeTimers();
     let callback:IntersectionObserverCallback|undefined;
