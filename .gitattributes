@@ -1,5 +1,11 @@
 # Migration checksums must remain identical across Windows and Unix checkouts.
 database/migrations/*.sql text eol=lf
+# Preserve the exact original bytes of these already applied migrations.
+database/migrations/026_theory_normative_tables.sql -text !eol
+database/migrations/028_theory_section_note_labels.sql -text !eol
+database/migrations/039_account_identity_and_access.sql -text !eol
+database/migrations/071_verified_bank_text.sql -text !eol
+database/migrations/085_fixed_pilot_topics.sql -text !eol
 # Preserve checksums of approved exports and runtime media on every platform.
 *.json -text
 *.svg -text

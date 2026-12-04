@@ -12,6 +12,8 @@ secrets/
 *.pfx
 *.jks
 *.keystore
+*.dpapi
+*.gpg
 study_participants_access.xlsx
 .study_participants_access.xlsx.*
 /deploy/*.env
@@ -37,6 +39,8 @@ frontend/android/.gradle/
 frontend/android/local.properties
 frontend/android/.idea/
 frontend/android/app/src/debug/res/raw/pdr_test_ca.crt
+*.apk
+*.aab
 build/
 .vite/
 *.tsbuildinfo
@@ -80,12 +84,26 @@ temp/
 /database/local-media/
 /database/backups/
 /backups/
-# Protected research exports and screenshots retained on this workstation
-/notes/experiment-audit/*.json
-/notes/experiment-audit/*.xlsx
-/notes/experiment-audit/*.png
-/notes/telemetry-verification/*.json
-/notes/telemetry-verification/*.xlsx
+# Local thesis materials and research evidence. Version only the analysis code and methodology.
+/notes/*
+!/notes/experiment-analysis/
+/notes/experiment-analysis/*
+!/notes/experiment-analysis/.gitignore
+!/notes/experiment-analysis/README.md
+!/notes/experiment-analysis/requirements.txt
+!/notes/experiment-analysis/src/
+!/notes/experiment-analysis/tests/
+!/notes/experiment-analysis/methodology/
+/docs/diploma/comparative-analysis/*
+!/docs/diploma/comparative-analysis/README.md
+!/docs/diploma/comparative-analysis/feature-matrix.md
+!/docs/diploma/comparative-analysis/sources.md
+/docs/pilot-approval-for-supervisor.md
+/docs/pilot-azure-cutover.md
+/docs/pilot-azure-denmark-consent-drafts.md
+/docs/participant-guide/screenshots/
+*.xlsx
+*.xls
 pgdata/
 *.db
 *.sqlite
