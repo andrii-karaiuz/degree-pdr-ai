@@ -138,7 +138,7 @@ class SearchPreferenceDatabaseTests(unittest.TestCase):
         history=self.client.get('/api/me/history?categories=B').json();self.assertEqual(history['total'],2);self.assertTrue(all(x['run_type']=='search' for x in history['items']))
         run,_=self.start(size=1,focus_question_id=q,search_query='1:1',selection_filter='saved');self.assertEqual(run['questions'][0]['id'],q)
     def test_persistent_preferences_validation_csrf_revisions_and_profile_isolation(self):
-        initial=self.client.get('/api/me/preferences').json();self.assertEqual(initial['question_count'],'20');self.assertFalse(initial['initialized'])
+        initial=self.client.get('/api/me/preferences').json();self.assertEqual(initial['question_count'],'20');self.assertFalse(initial['initialized']);self.assertFalse(initial['auto_advance'])
         body={'categories':['D','B','B'],'question_count':'10','auto_advance':True,'sound_enabled':True,'color_scheme':'dark','text_size':'large','expected_revision':0}
         self.assertEqual(self.client.patch('/api/me/preferences',json=body).status_code,403)
         result=self.client.patch('/api/me/preferences',headers=self.headers,json=body);self.assertEqual(result.status_code,200);self.assertEqual(result.json()['categories'],['B','D'])
@@ -147,7 +147,7 @@ class SearchPreferenceDatabaseTests(unittest.TestCase):
         with TestClient(create_app(Settings(pool_size=1,analytics_origin='test'))) as other:
             other.get('/api/session');self.assertEqual(other.get('/api/me/preferences').json()['categories'],[])
         for bad in [{'auto_advance':'true'},{'categories':['Z']},{'color_scheme':'purple'},{'profile_id':str(uuid4()),'text_size':'large'},{'categories':None},{}]:self.assertEqual(self.client.patch('/api/me/preferences',headers=self.headers,json=bad).status_code,422)
-        reset=self.client.post('/api/me/preferences/reset',headers=self.headers);self.assertEqual(reset.status_code,200);self.assertEqual(reset.json()['categories'],[]);self.assertEqual(reset.json()['question_count'],'20')
+        reset=self.client.post('/api/me/preferences/reset',headers=self.headers);self.assertEqual(reset.status_code,200);self.assertEqual(reset.json()['categories'],[]);self.assertEqual(reset.json()['question_count'],'20');self.assertFalse(reset.json()['auto_advance'])
     def test_clear_prepare_and_invalid_confirmations_never_delete_any_rows(self):
         before=bank_snapshot(self.db)
         self.assertEqual(self.client.post('/api/me/progress/prepare',json={'confirmation':'prepare','scope':'tests'}).status_code,403)

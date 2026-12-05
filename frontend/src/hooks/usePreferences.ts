@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ensureSession, personal } from '../api';
-import { WEB_DEFAULT_PREFERENCES as DEFAULT_PREFERENCES } from '../preferences';
+import { DEFAULT_PREFERENCES } from '../preferences';
 import type { Preferences } from '../preferences';
 import { normalizeCategories, useCategories } from './useCategories';
 import type { CategoryCode } from '../types';

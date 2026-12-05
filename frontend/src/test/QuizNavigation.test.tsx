@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { Layout } from '../components/Layout';
 import { Quiz } from '../components/Quiz';
+import { DEFAULT_PREFERENCES } from '../preferences';
 import type { AnswerResult, Session } from '../types';
 
 vi.mock('../components/ExplanationPanel',()=>({ExplanationPanel:()=> <aside>Текст пояснення</aside>}));
@@ -78,6 +79,17 @@ describe('confirmed test progress',()=>{
 });
 
 describe('answer and navigation',()=>{
+  it('keeps the answered question open with the default preference until Next is pressed',async()=>{
+    const {ack,go}=setup(DEFAULT_PREFERENCES.auto_advance);
+    fireEvent.click(answerButton());
+    await ack();
+    await wait(3000);
+    expect(counter()).toHaveTextContent('1 / 3');
+    expect(go).not.toHaveBeenCalled();
+    fireEvent.click(next());
+    expect(counter()).toHaveTextContent('2 / 3');
+  });
+
   it('locks throughout a slow save and automatic transition, then allows manual movement from a previous answer',async()=>{
     const {ack,go,request}=setup();
     act(()=>{const answer=answerButton();fireEvent.click(answer);fireEvent.click(answer);});

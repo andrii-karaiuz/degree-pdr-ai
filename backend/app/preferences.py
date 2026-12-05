@@ -8,7 +8,7 @@ from psycopg.types.json import Jsonb
 from .categories import VehicleCategory,category_codes
 from .learning import LearningConflict, PROGRESS_PERCENT
 
-DEFAULTS={'categories':[],'question_count':'20','auto_advance':True,'sound_enabled':False,'color_scheme':'system','text_size':'standard'}
+DEFAULTS={'categories':[],'question_count':'20','auto_advance':False,'sound_enabled':False,'color_scheme':'system','text_size':'standard'}
 ResetScope=Literal['tests','bookmarks','exams','all']
 PartialReset=Literal['tests','bookmarks','exams']
 RESET_ORDER=('tests','bookmarks','exams')
@@ -178,9 +178,10 @@ class PreferenceStore:
                     removed[table]=c.execute('DELETE FROM '+table+' WHERE profile_id=%s',(profile,)).rowcount
                 # Keep an initialized defaults row and increase its revision so
                 # stale local categories / delayed PATCHes cannot undo the reset.
-                c.execute('''INSERT INTO user_preference(profile_id) VALUES(%s) ON CONFLICT(profile_id) DO UPDATE SET
-                    categories='{}',question_count='20',auto_advance=true,sound_enabled=false,
-                    color_scheme='system',text_size='standard',revision=user_preference.revision+1,updated_at=clock_timestamp()''',(profile,))
+                c.execute('''INSERT INTO user_preference(profile_id,auto_advance) VALUES(%s,%s) ON CONFLICT(profile_id) DO UPDATE SET
+                    categories='{}',question_count='20',auto_advance=excluded.auto_advance,sound_enabled=false,
+                    color_scheme='system',text_size='standard',revision=user_preference.revision+1,updated_at=clock_timestamp()''',
+                    (profile,DEFAULTS['auto_advance']))
                 c.execute('UPDATE progress_clear_challenge SET expires_at=clock_timestamp() WHERE profile_id=%s AND used_at IS NULL AND token_sha256<>%s',(profile,row['token_sha256']))
             result={'cleared':True,'scope':scope,'removed':removed,'preserved':preserved(scope),'preferences':self.read_in(c,profile)}
             c.execute('UPDATE progress_clear_challenge SET used_at=clock_timestamp(),result=%s WHERE token_sha256=%s AND profile_id=%s',(Jsonb(result),row['token_sha256'],profile))
