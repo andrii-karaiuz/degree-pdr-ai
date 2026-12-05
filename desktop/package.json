@@ -1,0 +1,23 @@
+{
+  "name": "degree-pdr-ai-desktop",
+  "version": "0.1.0",
+  "description": "Тести ПДР України для Windows",
+  "author": "Андрій Караюз",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "make": "electron-forge make --platform win32 --arch x64"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "8.0.1",
+    "@electron-forge/maker-squirrel": "8.0.1",
+    "electron": "45.6.1"
+  },
+  "overrides": {
+    "@electron/asar": "4.3.4",
+    "rimraf": { "glob": "14.0.6" },
+    "tar": "8.0.2"
+  }
+}

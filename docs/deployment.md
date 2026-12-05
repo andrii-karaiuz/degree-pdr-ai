@@ -79,11 +79,20 @@ pg_restore --no-owner --no-acl --exit-on-error --single-transaction \
 
 На Windows доступні Android Studio (збірка `AI-252.27397.103.2522.14617522`) з JBR 21.0.8, Android SDK Platform 36, Build Tools 35.0.0/36.1.0 та `adb.exe` поза `PATH`. Системна команда `java` показує Java 24, а `JAVA_HOME` вказує на іншу версію. Після вибору версії Capacitor узгодьте налаштування JDK у Studio та Gradle, перевірте вимоги Node/npm і використайте Gradle Wrapper. Для наступного етапу потрібні пакети Capacitor, пристрій або емулятор і ключ підпису.
 
-## Наступний етап Windows EXE
+## Windows EXE
 
-1. Для першого EXE використайте тонкий Electron-клієнт, який відкриває той самий HTTPS deployment React. Так URL, CSP, API, сесії та правила довірених пристроїв однакові з Web, а збережені авторизації продовжуються в окремому persistent partition Electron. Версіонуйте інсталятор незалежно від Web. Локальний React bundle всередині EXE варто оцінити окремо, якщо потрібна версія UI, зафіксована в інсталяторі.
-2. Увімкніть `contextIsolation`, `sandbox` і стандартні `webSecurity`. Залиште `nodeIntegration` вимкненим. Дозволяйте навігацію лише на свій HTTPS origin. Зовнішні сторінки відкривайте в системному браузері після перевірки URL. Не надавайте сторінці загальний IPC, доступ до файлів або команд. Для OAuth перевірте системний браузер і повернення до застосунку окремим сценарієм. [Electron Security](https://www.electronjs.org/docs/latest/tutorial/security/)
-3. Встановіть Electron та Electron Forge, зберіть `Setup.exe` через Squirrel.Windows, перевірте чисте встановлення, оновлення, вихід, видалення й підпис. Node/npm та Windows SDK SignTool x64 уже є. Потрібні пакувальні npm-залежності, Windows-машина для перевірки та рішення щодо сертифіката підпису. Для першого пілота підходить контрольована ручна видача версій із контрольними сумами. [Electron Forge Squirrel.Windows](https://www.electronforge.io/config/makers/squirrel.windows)
+`desktop/` містить Windows-клієнт на Electron. Він завантажує актуальний React із `https://pdr.karaiuz.app` і використовує той самий API. Chromium зберігає авторизацію у власному профілі клієнта. Серверний прогрес спільний для того самого акаунта. Для звичайної роботи потрібен інтернет.
+
+Щоб підтвердити пошту, почніть реєстрацію в Windows-клієнті, скопіюйте адресу посилання з листа й виберіть **Застосунок → Відкрити посилання з листа**. Це відкриє його в початковому профілі. Так само можна відкрити посилання відновлення пароля. Клієнт приймає лише підтримувані HTTPS-посилання з `pdr.karaiuz.app`. Сторінка працює в sandbox без Node.js та привілейованого IPC. Зовнішні HTTPS-сторінки відкриваються системним браузером. [Electron Security](https://www.electronjs.org/docs/latest/tutorial/security/)
+
+```powershell
+Set-Location desktop
+npm.cmd ci
+npm.cmd test
+npm.cmd run make
+```
+
+Якщо політика npm пропустила завантаження офіційного Electron runtime, перед `make` виконайте `node node_modules/electron/install.js`. Інсталятор для x64 з’явиться в `desktop/out/make/squirrel.windows/x64/PDR-Windows-Setup.exe`. Для версії `0.1.0` Authenticode відсутній. Для підписаного випуску потрібен чинний сертифікат. Перевіряйте `Get-AuthenticodeSignature` і SHA-256 конкретного файлу перед передаванням. [Electron Forge Squirrel.Windows](https://www.electronforge.io/config/makers/squirrel.windows)
 
 ## Платформа й однаковість дослідження
 

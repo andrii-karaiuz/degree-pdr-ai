@@ -3,7 +3,7 @@
 ## Запуск, платформи та доступ
 
 - [Архітектура й розгортання](deployment.md), [пакування Azure App Service](azure-app-service.md) та [запуск FastAPI](../backend/README.md).
-- [Android](android.md), [автономна робота й синхронізація](offline-mode.md), [порівняння можливостей Web і Android](android-parity.md) та [план Windows EXE](deployment.md#наступний-етап-windows-exe).
+- [Android](android.md), [автономна робота й синхронізація](offline-mode.md), [матриця Web, Android і Windows](android-parity.md) та [збірка Windows EXE](deployment.md#windows-exe).
 - [Акаунти й доступ](accounts.md). Реєстрація через email і відновлення доступу реалізовані в [бекенді](../backend/app/email_auth.py) та перевіряються [модульними тестами](../backend/tests/test_email_auth.py).
 
 Журнал міграцій PostgreSQL перевіряє SHA‑256 файлів. Для міграцій 026, 028, 039, 071 і 085 [правила Git](../.gitattributes) зберігають оригінальні закінчення рядків. Це забезпечує збіг із раніше застосованими файлами у перевірених локальних базах.

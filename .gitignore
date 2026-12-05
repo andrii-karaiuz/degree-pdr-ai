@@ -32,6 +32,7 @@ pgpass.conf
 
 # Frontend dependencies and generated files
 node_modules/
+desktop/out/
 dist/
 frontend/dist-google-play/
 frontend/dist-android/
