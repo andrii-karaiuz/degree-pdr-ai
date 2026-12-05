@@ -124,7 +124,7 @@ it('requests password change from the signed-in profile and resends after the co
       expect(init?.method).toBe('POST');expect(init?.body).toBeUndefined();
       expect(init?.headers).toMatchObject({'X-CSRF-Token':'fixture'});
       sent++;
-      return Promise.resolve(Response.json({status:'accepted',resend_after:1}));
+      return Promise.resolve(Response.json({status:'accepted',resend_after:60}));
     }
     return original(url,init);
   });
@@ -153,11 +153,16 @@ it('requests password change from the signed-in profile and resends after the co
   fireEvent.click(save);
   await waitFor(()=>expect(account.phone).toBe(''));
   expect(save).toBeDisabled();
-  fireEvent.click(changePassword);
-  expect(await screen.findByText(/Лист із посиланням для зміни пароля надіслано/)).toBeVisible();
-  expect(screen.getByRole('button',{name:/Надіслати повторно через/})).toBeDisabled();
-  fireEvent.click(await screen.findByRole('button',{name:'Надіслати лист повторно'},{timeout:3000}));
-  await waitFor(()=>expect(sent).toBe(2));
+  const now=Date.now();
+  const clock=vi.spyOn(Date,'now').mockReturnValue(now);
+  try{
+    fireEvent.click(changePassword);
+    expect(await screen.findByText(/Лист із посиланням для зміни пароля надіслано/)).toBeVisible();
+    expect(await screen.findByRole('button',{name:/Надіслати повторно через/})).toBeDisabled();
+    clock.mockReturnValue(now+61_000);
+    fireEvent.click(await screen.findByRole('button',{name:'Надіслати лист повторно'},{timeout:3000}));
+    await waitFor(()=>expect(sent).toBe(2));
+  }finally{clock.mockRestore();}
   expect(screen.queryByRole('region',{name:'Безпека акаунта'})).toBeNull();
 });
 

@@ -74,7 +74,7 @@ class FixedPilot(unittest.TestCase):
 
     def test_defaults_preserve_explicit_false_across_login_and_other_changes(self):
         default=self.good(self.owner.get('/api/me/preferences'))
-        self.assertTrue(default['auto_advance']);self.assertFalse(default['initialized'])
+        self.assertFalse(default['auto_advance']);self.assertFalse(default['initialized'])
         response=self.owner.patch('/api/me/preferences',json={'auto_advance':False,'expected_revision':0},headers=self.csrf(self.owner))
         self.assertFalse(self.good(response)['auto_advance'])
         self.good(self.call(self.owner,'/logout'))

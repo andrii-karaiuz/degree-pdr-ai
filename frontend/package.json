@@ -19,7 +19,9 @@
     "react-dom": "19.3.1"
   },
   "overrides": {
-    "@ionic/utils-subprocess": { "cross-spawn": "7.1.0" }
+    "@ionic/utils-subprocess": { "cross-spawn": "7.1.1" },
+    "@capacitor/cli": { "tar": "8.0.2" },
+    "glob": { "minimatch": "11.0.10" }
   },
   "devDependencies": {
     "@capacitor/cli": "8.6.3",
