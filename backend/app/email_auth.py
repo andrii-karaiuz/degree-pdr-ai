@@ -295,7 +295,9 @@ def install(router,learning,settings,guest,authenticate,member,cookies):
                     spend(conn,row)
                     return {'status':'invalid'}
                 require_terms(payload['terms_version'],settings)
-                claim_guest(conn,owner,**payload['names'],is_test=store.analytics_origin=='test')
+                # Production can classify learning observations as test data independently of signup.
+                is_test=not settings.public_mode and store.analytics_origin=='test'
+                claim_guest(conn,owner,**payload['names'],is_test=is_test)
                 conn.execute('UPDATE learner_account SET password_hash=%s,phone=%s WHERE id=%s',
                              (payload['password_hash'],payload['phone'],owner))
                 record_terms(conn,owner,{'registration_terms_version':payload['terms_version'],

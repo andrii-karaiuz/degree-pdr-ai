@@ -117,6 +117,15 @@ class EmailAccountTests(unittest.TestCase):
                 self.assertEqual(self.good(request),{'status':'requested','message':NEUTRAL})
         self.assertEqual(self.good(self.confirm(self.owner,token)),{'status':'signed_in'})
 
+    def test_public_site_creates_ordinary_accounts_independently_of_analytics_origin(self):
+        self.assertEqual(self.app.state.learning.analytics_origin,'test')
+        with patch.object(self.config,'public_mode',True):
+            self.assertEqual(self.good(self.signup()),{'status':'requested'})
+            self.assertEqual(self.good(self.confirm(self.owner,self.sent[-1][2])),{'status':'signed_in'})
+        with accounts.connect() as conn:
+            owner=self.info(self.owner)['id']
+            self.assertFalse(conn.execute('SELECT is_test FROM learner_account WHERE id=%s',(owner,)).fetchone()['is_test'])
+
     def test_confirmation_signs_in_the_original_browser_without_a_password(self):
         self.good(self.owner.put('/api/bookmarks/1004',headers=self.csrf(self.owner)))
         run=self.practice(self.owner,1004)
