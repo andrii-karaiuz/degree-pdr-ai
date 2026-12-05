@@ -6,6 +6,9 @@
 2. Скриншоти видавця в Google Play. Дата отримання 30.11.2026. Для ілюстрації сценаріїв використано [зображення тематик та іспиту](screenshots/android/02-store-workflows.png) і [рекламний макет](screenshots/android/03-store-promo.png). [Каталог Google Play](https://play.google.com/store/apps/details?id=com.pdd.kh)
 3. Головний сервісний центр МВС України. «Теоретичний іспит у сервісному центрі МВС: коли видно результат і як працює система тестування». 12.02.2026. Дата звернення 30.11.2026. [Офіційне роз’яснення](https://hsc.gov.ua/2026/02/12/teoretichnij-ispit-u-servisnomu-tsentri-mvs-koli-vidno-rezultat-i-yak-pratsyuye-sistema-testuvannya/)
 4. «Тести ПДР України». Розгорнутий сайт і HTTPS API. Дата перевірки 30.11.2026. [Публічна вебверсія](https://pdr.karaiuz.app) · [Зафіксовані результати](evidence/web-public.json)
+5. Корпорація автошкіл. Політика конфіденційності, на яку посилається Google Play. Адреса відповіла HTTP 200 при перевірці 05.12.2026. [Політика видавця](https://app.drivingschools.com.ua/privacy-policy.html)
+6. «Тести ПДР України». Актуальні форми доступу в Google Chrome, 390 CSS px, перевірено 05.12.2026. [Початковий екран](https://pdr.karaiuz.app/) · [Вхід](https://pdr.karaiuz.app/?auth=password) · [Реєстрація](https://pdr.karaiuz.app/?auth=register) · [Відновлення](https://pdr.karaiuz.app/?auth=recover)
+7. Офіційні джерела розгортання і клієнтських перевірок. Дата звернення 05.12.2026. [Android App Links](https://developer.android.com/training/app-links/verify-applinks) · [Microsoft Azure Backup and Restore](https://learn.microsoft.com/en-us/azure/postgresql/backup-restore/concepts-backup-restore) · [Resend API](https://resend.com/docs/introduction) · [Electron Security](https://www.electronjs.org/docs/latest/tutorial/security)
 
 ## Джерела в репозиторії
 
