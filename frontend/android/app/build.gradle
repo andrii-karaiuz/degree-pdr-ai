@@ -52,7 +52,7 @@ android {
         applicationId "ua.karaiuz.pdr"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode providers.gradleProperty('pdrVersionCode').getOrElse('11').toInteger()
+        versionCode providers.gradleProperty('pdrVersionCode').getOrElse('12').toInteger()
         versionName "0.1.0"
         buildConfigField 'String', 'PDR_SERVER_ORIGIN', '"' + origin + '"'
         buildConfigField 'boolean', 'PDR_LOCAL_RESEARCH', localTls.toString()

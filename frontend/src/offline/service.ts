@@ -119,7 +119,7 @@ async function downloadPack(prepared:Pick<Prepared,'content'|'package'|'asset_si
       if(!blob){
         if(known[index]&&transferBytes!==undefined&&declared)transferBytes+=declared[hash];
         if(!/^\/api\/(account\/offline\/media|theory\/illustrations)\/[1-9]\d*$/.test(url))throw new Error('Невідома адреса ілюстрації.');
-        const response=await fetch(url,{credentials:'same-origin',cache:'no-store',signal});
+        const response=await offlineMedia(url,signal);
         if(!response.ok)throw new Error('Завантаження ілюстрації перервано. Повторіть, щоб продовжити.');
         blob=await response.blob();
         if(await sha(await blob.arrayBuffer())!==hash)throw new Error('Контрольна сума ілюстрації не збігається.');
@@ -134,7 +134,7 @@ async function downloadPack(prepared:Pick<Prepared,'content'|'package'|'asset_si
     }
   }
   if(!verifiedPack||missing.length||verifyStored){
-    const results=await Promise.allSettled(Array.from({length:4},()=>worker().catch(error=>{stopped=true;throw error;})));
+    const results=await Promise.allSettled(Array.from({length:2},()=>worker().catch(error=>{stopped=true;throw error;})));
     const failed=results.find(result=>result.status==='rejected');
     if(failed?.status==='rejected')throw failed.reason;
   }
@@ -143,6 +143,22 @@ async function downloadPack(prepared:Pick<Prepared,'content'|'package'|'asset_si
     updatedAt:new Date().toISOString()};
   if(pack!==verifiedPack)await savePack(pack);
   return pack;
+}
+
+async function offlineMedia(url:string,signal:AbortSignal){
+  for(let retry=0;;retry++){
+    const response=await fetch(url,{credentials:'same-origin',cache:'no-store',signal,
+      headers:{'X-PDR-Offline-Media':'1'}});
+    const retryAfter=Number(response.headers.get('Retry-After'));
+    if(response.status!==503||retryAfter<1||retryAfter>15||retry===4)return response;
+    await response.body?.cancel();
+    await new Promise<void>((resolve,reject)=>{
+      const cancel=()=>{window.clearTimeout(timer);reject(signal.reason);};
+      const timer=window.setTimeout(()=>{signal.removeEventListener('abort',cancel);resolve();},
+        retryAfter*1000+Math.random()*300);
+      if(signal.aborted)cancel();else signal.addEventListener('abort',cancel,{once:true});
+    });
+  }
 }
 
 function beforeOfflineReset(previous:Permit,current:Permit){

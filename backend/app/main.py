@@ -27,6 +27,7 @@ from .exam_state import ExamClosed
 from .theory import theory_router
 from .preferences import preferences_router
 from .account_providers import LOCAL_HTTP_HOSTS, validate_local_smtp
+from .request_limits import RequestLimits
 
 log=logging.getLogger(__name__)
 
@@ -123,6 +124,7 @@ def create_app(settings=None,repository=None,history=None):
         description='Банк ПДР, історія відповідей, статистика та закладки.',
         docs_url=None if settings.public_mode else '/docs',redoc_url=None if settings.public_mode else '/redoc',
         openapi_url=None if settings.public_mode else '/openapi.json')
+    app.add_middleware(RequestLimits)
     if settings.public_mode:
         app.add_middleware(TrustedHostMiddleware,allowed_hosts=[origin.hostname],www_redirect=False)
 
