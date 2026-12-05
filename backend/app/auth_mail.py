@@ -33,18 +33,18 @@ COPY={
 }
 
 
-def render(origin, kind, token=None, *, pilot=False, requested_at=None):
+def render(origin, kind, token=None, *, requested_at=None):
     subject,body,action,footer=COPY[kind]
     path={'verify':'email-confirm','recover':'email-reset'}.get(kind)
     title=subject
     stamp=''
     if path:
-        target=origin+('/?email-pilot=1' if pilot else '/?email-link=1')+'#'+path+'/'+token
+        target=origin+'/?email-link=1#'+path+'/'+token
         if requested_at:
             stamp=requested_at.strftime('%d.%m.%Y, %H:%M UTC')
             subject=f'{subject} · {stamp}'
     else:
-        target=origin+('/' if kind=='welcome' else '/?auth=password'+('&email-pilot=1' if pilot else ''))
+        target=origin+('/' if kind=='welcome' else '/?auth=password')
     logo=escape(origin+'/brand/app-192.png',quote=True)
     safe_target=escape(target,quote=True)
     request_detail=f'Час запиту: {stamp}' if stamp else ''
@@ -85,8 +85,7 @@ def reserve_mail(conn, settings):
 
 
 def send(settings, address, kind, identifier, token=None):
-    content=render(settings.public_base_url.rstrip('/'),kind,token,pilot=settings.email_auth_mode=='pilot',
-                   requested_at=datetime.now(timezone.utc))
+    content=render(settings.public_base_url.rstrip('/'),kind,token,requested_at=datetime.now(timezone.utc))
     send_message(settings,address,kind,identifier,content)
 
 

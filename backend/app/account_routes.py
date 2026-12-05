@@ -283,7 +283,8 @@ def build_router(learning, settings):
                  for channel in ('email','phone','google')}
         return {**methods,'registration_terms':{'version':settings.terms_version,
             'controller':settings.terms_controller.strip(),'contact':settings.terms_privacy_contact.strip(),
-            'retention':settings.terms_retention.strip()},'email_auth':settings.email_auth_mode}
+            'retention':settings.terms_retention.strip()},'email_auth':settings.email_auth_mode,
+            'email_registration_open':settings.email_registration_open}
 
     @router.get('/identities')
     def identities(request:Request,store=Depends(learning)):

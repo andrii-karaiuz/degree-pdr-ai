@@ -39,7 +39,8 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
 }) {
   const [account, setAccount] = useState<AccountAccess>();
   const [service, setService] = useState<'loading'|'ready'|'unavailable'>('loading');
-  const [methods, setMethods] = useState<{email:boolean;phone:boolean;google:boolean;email_auth?:'off'|'pilot'|'public';registration_terms?:ServiceTerms}>({email:false, phone:false, google:false});
+  const [methods, setMethods] = useState<{email:boolean;phone:boolean;google:boolean;email_auth?:'off'|'public';
+    email_registration_open?:boolean;registration_terms?:ServiceTerms}>({email:false, phone:false, google:false});
   const [acceptedTerms,setAcceptedTerms]=useState<string>();
   const [identities, setIdentities] = useState<{provider:keyof typeof labels; address:string|null}[]>([]);
   const entry = page==='auth';
@@ -77,9 +78,9 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
   const heading = useRef<HTMLHeadingElement>(null);
   const security = useRef<HTMLElement>(null);
   const codeBased = mode === 'register' || mode === 'recover';
-  const emailAuth=methods.email_auth==='public'||
-    methods.email_auth==='pilot'&&new URLSearchParams(location.search).get('email-pilot')==='1';
+  const emailAuth=methods.email_auth==='public';
   const linkBased=emailAuth&&codeBased;
+  const registrationUnavailable=mode==='register'&&linkBased&&methods.email_registration_open===false;
   const canVerifyContact = linkBased || methods.email || methods.phone;
   const inputChannel = linkBased?'email':codeBased && !methods[channel] ? (methods.phone ? 'phone' : 'email') : channel;
   const passwordReady = passwordRequirements(password).every(requirement=>requirement.met);
@@ -102,7 +103,7 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
   const schoolCodeError=nameErrors.school_code||(!schoolCodeReady?'Код автошколи має містити рівно 8 цифр.':'');
   const optionalPhone=phoneInput(registrationPhone);
   const nicknameIssue=mode==='register'?nicknameError(nickname):'';
-  const registrationReady=termsAccepted&&namesReady&&destinationReady&&!nicknameIssue&&
+  const registrationReady=!registrationUnavailable&&termsAccepted&&namesReady&&destinationReady&&!nicknameIssue&&
     (inputChannel!=='email'||(registrationPasswordReady&&schoolCodeReady))&&(!linkBased||!optionalPhone.error);
   // Signup keeps the guest profile ID, including any unfinished practice run.
   const guestTrainingBlocked = mode !== 'register' && activeTraining;
@@ -441,7 +442,8 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
           </>}
           {guestTrainingBlocked && <small>Завершіть активний тест або іспит, щоб продовжити.</small>}
           {!offlineLogin&&entry && mode==='password' && <button type="button" className="text-button auth-forgot" onClick={()=>switchMode('recover','email')}>Забули пароль?</button>}
-          {mode==='register'&&!registrationReady&&<div id="registration-requirements" className="cabinet-muted">
+          {registrationUnavailable?<p id="registration-requirements" role="status">Реєстрація тимчасово недоступна.</p>:
+            mode==='register'&&!registrationReady&&<div id="registration-requirements" className="cabinet-muted">
             {!!missingFields.length&&<small>Обов’язкові поля, які ще потрібно заповнити: {missingFields.join(', ')}.</small>}
             {!termsAccepted&&<small>Погодьтеся з умовами користування та обробки даних.</small>}
             {!missingFields.length&&termsAccepted&&<small>Перевірте підказки під виділеними полями.</small>}

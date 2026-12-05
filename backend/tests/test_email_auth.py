@@ -51,6 +51,9 @@ class EmailAccountTests(unittest.TestCase):
             'school_code_secret': SecretStr('email-auth-school-isolated-'*3),
             'school_code_encryption_key':SecretStr('cHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHA='),
             'email_auth_mode': 'public',
+            'terms_controller': 'Технічне середовище',
+            'terms_privacy_contact': 'privacy@test.invalid',
+            'terms_retention': 'Тестові записи видаляються після перевірки.',
             'resend_tracking_disabled': True,
             'resend_from_email': 'noreply@karaiuz.app',
             'resend_api_key': SecretStr('mocked-key'),
@@ -90,6 +93,29 @@ class EmailAccountTests(unittest.TestCase):
             conn.execute('''UPDATE account_email_link SET sent_at=now()-interval '61 seconds',
                 expires_at=CASE WHEN %s THEN now()-interval '1 second' ELSE expires_at END
                 WHERE address=%s AND purpose=%s''',(expired,self.email,purpose))
+
+    def test_public_registration_accepts_addresses_without_an_allowlist(self):
+        for domain in ('gmail.com','nure.ua','example.org'):
+            with self.subTest(domain=domain),self.client() as client:
+                address=f'pdr-mail-test-{uuid4().hex}@{domain}'
+                self.assertTrue(client.get('/api/account/methods').json()['email_registration_open'])
+                self.assertEqual(self.good(self.signup(client,email=address)),{'status':'requested'})
+                recipient,kind,token=self.sent[-1]
+                self.assertEqual((recipient,kind),(address,'verify'))
+                self.assertEqual(self.good(self.confirm(client,token)),{'status':'signed_in'})
+                self.assertEqual(self.info(client)['email'],address)
+
+    def test_missing_service_terms_only_blocks_registration(self):
+        self.assertEqual(self.good(self.signup()),{'status':'requested'})
+        token=self.sent[-1][2]
+        for field in ('terms_controller','terms_privacy_contact','terms_retention'):
+            with self.subTest(field=field),patch.object(self.config,field,' '):
+                self.assertFalse(self.owner.get('/api/account/methods').json()['email_registration_open'])
+                self.assertEqual(self.signup().status_code,503)
+                self.assertEqual(self.confirm(self.owner,token).status_code,503)
+                request=self.call(self.owner,'/email/recover',{'email':self.email})
+                self.assertEqual(self.good(request),{'status':'requested','message':NEUTRAL})
+        self.assertEqual(self.good(self.confirm(self.owner,token)),{'status':'signed_in'})
 
     def test_confirmation_signs_in_the_original_browser_without_a_password(self):
         self.good(self.owner.put('/api/bookmarks/1004',headers=self.csrf(self.owner)))

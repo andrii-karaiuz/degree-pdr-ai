@@ -45,8 +45,7 @@ class Settings(BaseSettings):
     terms_privacy_contact:str=Field(default='',max_length=254,validation_alias='PDR_TERMS_PRIVACY_CONTACT')
     terms_retention:str=Field(default='',max_length=600,validation_alias='PDR_TERMS_RETENTION')
     accounts_enabled:bool=Field(default=False,validation_alias='PDR_ACCOUNTS_ENABLED')
-    email_auth_mode:Literal['off','pilot','public']=Field(default='off',validation_alias='PDR_EMAIL_AUTH_MODE')
-    email_auth_test_addresses:frozenset[str]=Field(default_factory=frozenset,validation_alias='PDR_EMAIL_AUTH_TEST_ADDRESSES')
+    email_auth_mode:Literal['off','public']=Field(default='off',validation_alias='PDR_EMAIL_AUTH_MODE')
     resend_api_key:SecretStr|None=Field(default=None,validation_alias='RESEND_API_KEY')
     resend_from_email:str=Field(default='',validation_alias='RESEND_FROM_EMAIL')
     public_base_url:str=Field(default='',validation_alias='PDR_PUBLIC_BASE_URL')
@@ -79,6 +78,17 @@ class Settings(BaseSettings):
     sms_token:SecretStr|None=Field(default=None,validation_alias='PDR_TWILIO_AUTH_TOKEN')
     sms_from:str=Field(default='',validation_alias='PDR_TWILIO_FROM')
     allowed_origins:list[str]=Field(default=['http://127.0.0.1:5173','http://localhost:5173','http://127.0.0.1:8000','http://localhost:8000'],validation_alias='PDR_ALLOWED_ORIGINS')
+
+    @field_validator('email_auth_mode',mode='before')
+    @classmethod
+    def migrate_email_auth_mode(cls,value):
+        # Azure can still supply the old setting during a rolling deployment.
+        return 'public' if value=='pilot' else value
+
+    @property
+    def email_registration_open(self):
+        return self.email_auth_mode=='public' and all(value.strip() for value in
+            (self.terms_controller,self.terms_privacy_contact,self.terms_retention))
 
     @field_validator('passfile','media_root')
     @classmethod

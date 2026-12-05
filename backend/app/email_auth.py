@@ -57,19 +57,16 @@ def confirmed_password(password,confirmation):
     return validate_new_password(value)
 
 
-def active(settings):
-    return settings.email_auth_mode!='off'
-
-
-def allowed(settings,address):
-    return settings.email_auth_mode=='public' or address in settings.email_auth_test_addresses
-
-
 def require_ready(settings):
-    if not active(settings):
+    if settings.email_auth_mode=='off':
         raise HTTPException(404,'Підтвердження за посиланням ще недоступне')
     if not auth_mail.ready(settings):
         raise HTTPException(503,'Надсилання листів тимчасово недоступне')
+
+
+def require_registration_open(settings):
+    if not settings.email_registration_open:
+        raise HTTPException(503,'Реєстрація тимчасово недоступна')
 
 
 def lock_address(conn,address):
@@ -141,10 +138,9 @@ def install(router,learning,settings,guest,authenticate,member,cookies):
     @router.post('/email/register')
     def register(body:Registration,request:Request,response:Response,tasks:BackgroundTasks,store=Depends(learning)):
         require_ready(settings)
+        require_registration_open(settings)
         profile=guest(request,store)
         address=clean_destination('email',body.email)
-        if not allowed(settings,address):
-            raise HTTPException(403,'Реєстрація за посиланням поки доступна лише для технічної перевірки')
         if throttle(request,store,'register',address):
             raise HTTPException(429,'Забагато запитів. Спробуйте пізніше')
         require_terms(body.terms_version,settings)
@@ -177,9 +173,10 @@ def install(router,learning,settings,guest,authenticate,member,cookies):
     @router.post('/email/resend')
     def resend(body:Address,request:Request,response:Response,tasks:BackgroundTasks,store=Depends(learning)):
         require_ready(settings)
+        require_registration_open(settings)
         profile=guest(request,store)
         address=clean_destination('email',body.email)
-        if not allowed(settings,address) or throttle(request,store,'resend',address):
+        if throttle(request,store,'resend',address):
             return {'status':'requested'}
         try:
             with store.pool.connection() as conn,conn.transaction():
@@ -203,7 +200,7 @@ def install(router,learning,settings,guest,authenticate,member,cookies):
         require_ready(settings)
         actor=member(request,store)
         address=actor.get('email') or actor.get('login','')
-        if not address or '@' not in address or actor.get('pilot_alias') or not allowed(settings,address):
+        if not address or '@' not in address or actor.get('pilot_alias'):
             return {'eligible':False,'verified':False}
         with store.pool.connection() as conn:
             row=email_owner(conn,address)
@@ -214,7 +211,7 @@ def install(router,learning,settings,guest,authenticate,member,cookies):
         require_ready(settings)
         actor=member(request,store,write=True,recent=True)
         address=actor.get('email') or actor.get('login','')
-        if not address or '@' not in address or actor.get('pilot_alias') or not allowed(settings,address):
+        if not address or '@' not in address or actor.get('pilot_alias'):
             raise HTTPException(403,'Підтвердження цієї адреси недоступне')
         if throttle(request,store,'legacy',address):
             raise HTTPException(429,'Забагато запитів. Спробуйте пізніше')
@@ -241,7 +238,7 @@ def install(router,learning,settings,guest,authenticate,member,cookies):
         require_ready(settings)
         guest(request,store)
         address=clean_destination('email',body.email)
-        if allowed(settings,address) and not throttle(request,store,'recover',address):
+        if not throttle(request,store,'recover',address):
             tasks.add_task(send_recovery,store,address)
         return {'status':'requested','message':NEUTRAL}
 
@@ -269,7 +266,7 @@ def install(router,learning,settings,guest,authenticate,member,cookies):
         lock_address(conn,found['address'])
         row=conn.execute('''SELECT *,expires_at<=clock_timestamp() AS expired FROM account_email_link
             WHERE token_sha256=%s AND purpose=ANY(%s) FOR UPDATE''',(hashed,purposes)).fetchone()
-        if not row or row['consumed_at'] or not allowed(settings,row['address']):
+        if not row or row['consumed_at']:
             return None,'invalid'
         return (None,'expired') if row['expired'] else (row,None)
 
@@ -289,6 +286,7 @@ def install(router,learning,settings,guest,authenticate,member,cookies):
                 return {'status':status}
             address,owner,payload=row['address'],row['profile_id'],row['payload']
             if row['purpose']=='register':
+                require_registration_open(settings)
                 if 'device_id' in actor:
                     return {'status':'account_open'}
                 if not registration_browser(request,actor,row):
@@ -297,7 +295,7 @@ def install(router,learning,settings,guest,authenticate,member,cookies):
                     spend(conn,row)
                     return {'status':'invalid'}
                 require_terms(payload['terms_version'],settings)
-                claim_guest(conn,owner,**payload['names'],is_test=store.analytics_origin=='test' or settings.email_auth_mode=='pilot')
+                claim_guest(conn,owner,**payload['names'],is_test=store.analytics_origin=='test')
                 conn.execute('UPDATE learner_account SET password_hash=%s,phone=%s WHERE id=%s',
                              (payload['password_hash'],payload['phone'],owner))
                 record_terms(conn,owner,{'registration_terms_version':payload['terms_version'],
