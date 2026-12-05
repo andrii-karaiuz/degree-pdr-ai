@@ -39,10 +39,13 @@ export function AccountProfile({account,phoneVerification,phoneOnly=false,onSave
   const [phoneTarget,setPhoneTarget]=useState(''),[confirmIdentity,setConfirmIdentity]=useState(false);
   const [phoneChallenge,setPhoneChallenge]=useState<{id:string;number:string}>();
   const parsedPhone=phoneInput(phone);
-  const legacyPhone=!!account.phone&&!!phoneInput(account.phone).error;
+  const savedPhone=phoneInput(account.phone||'');
+  const legacyPhone=!!savedPhone.error;
   const unchangedLegacy=legacyPhone&&phone===account.phone;
-  const shownVerified=!!account.phone_verified&&!parsedPhone.error&&!!parsedPhone.number&&parsedPhone.number===phoneInput(account.phone||'').number;
+  const phoneChanged=!unchangedLegacy&&!parsedPhone.error&&(legacyPhone||parsedPhone.number!==savedPhone.number);
+  const shownVerified=!!account.phone_verified&&!parsedPhone.error&&!!parsedPhone.number&&parsedPhone.number===savedPhone.number;
   const changingVerifiedPhone=account.phone_verified&&!shownVerified&&!unchangedLegacy;
+  const saveDisabled=busy||phoneBusy||rejectedPhone||(phoneOnly&&(!phoneChanged||account.phone_verified));
   function editPhone(value:string){
     try{
       const digits=phoneNationalDigits(value);
@@ -81,7 +84,7 @@ export function AccountProfile({account,phoneVerification,phoneOnly=false,onSave
       </div>}
     </div>
     <form className="account-fields profile-fields" onSubmit={e=>{
-      e.preventDefault();if(busy||phoneBusy||rejectedPhone)return;
+      e.preventDefault();if(saveDisabled)return;
       setSaveToast(null);
       const nicknameChanged=!phoneOnly&&nickname!==(account.nickname||'');
       const invalidNickname=nicknameChanged&&nicknameError(nickname);
@@ -92,7 +95,7 @@ export function AccountProfile({account,phoneVerification,phoneOnly=false,onSave
       void accountCall<AccountAccess>('/profile','PATCH',{...(!phoneOnly?{first_name:firstName,last_name:lastName,middle_name:middleName}:{}),
         ...(nicknameChanged?{nickname}:{}),
         ...(!account.phone_verified&&!unchangedLegacy?{phone:number}:{})}).then(saved=>{onSaved(saved);
-          setSaveToast({message:'Особисті дані збережено'});
+          setSaveToast({message:phoneOnly?'Номер телефону збережено':'Особисті дані збережено'});
           const review=Object.values(saved.name_reviews||{}).some(item=>item.status==='pending');
           setNotice(review?'Виділені поля очікують перевірки модератором.':
             account.phone_verified&&number!==account.phone?(phoneVerification?'Щоб змінити телефон, підтвердьте новий номер через SMS.':
@@ -124,7 +127,8 @@ export function AccountProfile({account,phoneVerification,phoneOnly=false,onSave
         onClick={confirmPhone}>{phoneBusy?'Надсилаємо SMS…':'Підтвердити номер'}</button>}
       {phoneError&&<p role="alert" className="account-phone-error">{phoneError}</p>}
       {error&&<Notice>{error}</Notice>}{notice&&<p role="status">{notice}</p>}
-      <button className="button primary" disabled={busy||phoneBusy||rejectedPhone}>{busy?'Зберігаємо…':'Зберегти особисті дані'}</button>
+      <button className="button primary" disabled={saveDisabled}>{busy?'Зберігаємо…':
+        phoneOnly?'Зберегти номер телефону':'Зберегти особисті дані'}</button>
     </form>
     {confirmIdentity&&<div className="account-phone-confirmation">
       <AdminConfirmation account={account} requireAdmin={false} onConfirmed={current=>{

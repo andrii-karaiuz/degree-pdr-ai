@@ -597,7 +597,6 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
     {account?.authenticated&&<div hidden={page!=='all'&&page!=='profile'}>
       <AccountProfile account={account} phoneVerification={methods.phone} phoneOnly={emailAuth} onSaved={acceptProfile}>
         <div className="account-fields account-password-actions">
-          {(legacyEmail?.verified||(!emailAuth&&account.email_verified))&&<p>Електронну пошту підтверджено.</p>}
           {legacyEmail?.verified&&<>
             <button type="button" className="button secondary" disabled={passwordMailBusy||passwordMailSeconds>0}
               onClick={()=>void sendPasswordLink()}>{passwordMailBusy?'Надсилаємо лист…':passwordMailSeconds>0?

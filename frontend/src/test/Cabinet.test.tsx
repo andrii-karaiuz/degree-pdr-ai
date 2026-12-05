@@ -114,6 +114,7 @@ it.each([true,false])('keeps email read-only without edit controls when email de
 });
 
 it('requests password change from the signed-in profile and resends after the countdown',async()=>{
+  account={...account,phone:'+380501234567'};
   const original=vi.mocked(fetch).getMockImplementation()!;
   let sent=0;
   vi.mocked(fetch).mockImplementation((url,init)=>{
@@ -128,13 +129,31 @@ it('requests password change from the signed-in profile and resends after the co
     return original(url,init);
   });
   render(<AccountSettings page="profile"/>);
-  expect(await screen.findByText('Електронну пошту підтверджено.')).toBeVisible();
+  const changePassword=await screen.findByRole('button',{name:'Змінити пароль'});
+  expect(screen.queryByText('Електронну пошту підтверджено.')).toBeNull();
   expect(screen.queryByText(/SMS-провайдер/)).toBeNull();
   const phone=screen.getByLabelText('Номер телефону');
+  const save=screen.getByRole('button',{name:'Зберегти номер телефону'});
+  expect(save).toBeDisabled();
+  expect(changePassword.closest('form')).toBeNull();
+  fireEvent.change(phone,{target:{value:'050 123 45 67'}});
+  expect(save).toBeDisabled();
+  fireEvent.change(phone,{target:{value:'067'}});
+  expect(save).toBeDisabled();
   fireEvent.change(phone,{target:{value:'0671234567'}});
   expect(phone).toHaveValue('671234567');
+  expect(save).toBeEnabled();
   expect(screen.queryByRole('button',{name:'Підтвердити номер'})).toBeNull();
-  fireEvent.click(screen.getByRole('button',{name:'Змінити пароль'}));
+  fireEvent.click(save);
+  expect(await screen.findByText('Номер телефону збережено')).toBeVisible();
+  expect(save).toBeDisabled();
+  expect(account.phone).toBe('+380671234567');
+  fireEvent.change(phone,{target:{value:''}});
+  expect(save).toBeEnabled();
+  fireEvent.click(save);
+  await waitFor(()=>expect(account.phone).toBe(''));
+  expect(save).toBeDisabled();
+  fireEvent.click(changePassword);
   expect(await screen.findByText(/Лист із посиланням для зміни пароля надіслано/)).toBeVisible();
   expect(screen.getByRole('button',{name:/Надіслати повторно через/})).toBeDisabled();
   fireEvent.click(await screen.findByRole('button',{name:'Надіслати лист повторно'},{timeout:3000}));

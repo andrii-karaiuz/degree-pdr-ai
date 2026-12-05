@@ -70,6 +70,7 @@
 .account-phone-control:has(input[aria-invalid=true]){border-color:#b91d32}
 .account-phone-confirmation{padding:12px 0;border-top:1px solid var(--border)}
 .account-profile-editor .profile-fields .text-button{justify-self:start}
+.account-profile-editor>.account-password-actions{margin-top:16px}
 .account-password-actions>button{justify-self:start}
 .cabinet-exit{justify-content:space-between;padding:0 0 12px;gap:16px}.account-delete-button{color:var(--primary);font-size:0.875rem;min-height:44px}
 .account-deletion .admin-fields{display:grid;gap:10px}.account-deletion input{width:100%;min-width:0;min-height:44px;font-size:1rem}
