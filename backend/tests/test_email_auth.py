@@ -245,6 +245,8 @@ class EmailAccountTests(unittest.TestCase):
             self.good(self.call(recovery,'/email/recover',{'email':self.email}))
         self.assertEqual(len(self.sent),2)
         self.assertEqual(self.good(self.owner.get('/api/account/email/legacy')),{'eligible':True,'verified':False})
+        self.assertEqual(self.call(self.owner,'/email/change-password').status_code,403)
+        self.assertEqual(len(self.sent),2)
         self.assertEqual(self.call(self.owner,'/email/legacy').status_code,403)
         self.good(self.call(self.owner,'/confirm/password',{'password':self.password}))
         self.assertEqual(self.good(self.call(self.owner,'/email/legacy')),{'status':'accepted'})
@@ -256,6 +258,39 @@ class EmailAccountTests(unittest.TestCase):
         self.assertEqual(self.call(self.owner,'/profile',{'email':'other@test.invalid'},method='PATCH').status_code,422)
         self.good(self.call(self.owner,'/profile',{'phone':'+380631000098'},method='PATCH'))
         self.assertEqual(self.info(self.owner)['phone'],'+380631000098')
+
+    def test_signed_in_password_change_reuses_recovery_proof_and_limits(self):
+        path='/email/change-password'
+        with closing(self.client()) as guest:
+            self.assertEqual(self.call(guest,path).status_code,401)
+        self.good(self.signup())
+        self.good(self.confirm(self.owner,self.sent[-1][2]))
+        with closing(self.client()) as other:
+            self.good(self.login(other,self.email))
+            self.assertEqual(self.owner.post('/api/account'+path).status_code,403)
+            before=self.info(self.owner)
+            self.assertFalse(before['recent_confirmation'])
+            result=self.good(self.call(self.owner,path,{'email':'another@test.invalid'}))
+            self.assertEqual(result,{'status':'accepted','resend_after':60})
+            self.assertEqual(self.sent[-1][:2],(self.email,'recover'))
+            first_token=self.sent[-1][2]
+            self.assertEqual(self.call(self.owner,path).status_code,429)
+            self.set_age('recover')
+            self.good(self.call(self.owner,path))
+            new_token=self.sent[-1][2]
+            self.assertNotEqual(first_token,new_token)
+            self.assertEqual(self.saved_link('recover')['lifetime'].total_seconds(),1800)
+            self.assertEqual(self.info(self.owner)['id'],before['id'])
+            self.assertTrue(self.info(other)['authenticated'])
+            changed='new-password1'
+            fields={'password':changed,'confirmation':changed}
+            self.assertEqual(self.good(self.call(self.owner,'/email/reset',{'token':first_token,**fields})),{'status':'invalid'})
+            self.assertEqual(self.good(self.call(self.owner,'/email/reset',{'token':new_token,**fields})),{'status':'changed'})
+            self.assertFalse(self.info(self.owner)['authenticated'])
+            self.assertFalse(self.info(other)['authenticated'])
+            self.assertEqual(self.good(self.call(self.owner,'/email/reset',{'token':new_token,**fields})),{'status':'invalid'})
+            self.good(self.login(self.owner,self.email,changed))
+            self.assertEqual(self.info(self.owner)['id'],before['id'])
 
     def test_provider_outage_and_quota_never_report_delivery(self):
         self.mail.side_effect = auth_mail.MailUnavailable

@@ -25,6 +25,7 @@ NEUTRAL='Якщо обліковий запис із цією електронн
 TOKEN=r'^[A-Za-z0-9_-]{43}$'
 REGISTRATION_COOKIE='pdr_email_registration'
 REGISTRATION_SECONDS=24*60*60
+RESEND_SECONDS=60
 
 
 class Address(BaseModel):
@@ -93,8 +94,8 @@ def issue(conn,settings,purpose,address,owner,payload):
         VALUES(%s,%s,%s,%s,%s,statement_timestamp(),statement_timestamp()+%s)
         ON CONFLICT(purpose,address) DO UPDATE SET profile_id=excluded.profile_id,payload=excluded.payload,
           token_sha256=excluded.token_sha256,sent_at=excluded.sent_at,expires_at=excluded.expires_at,consumed_at=NULL
-        WHERE account_email_link.sent_at<=clock_timestamp()-interval '60 seconds' RETURNING token_sha256''',
-        (purpose,address,owner,Jsonb(payload),hashed,lifetime)).fetchone()
+        WHERE account_email_link.sent_at<=clock_timestamp()-%s RETURNING token_sha256''',
+        (purpose,address,owner,Jsonb(payload),hashed,lifetime,timedelta(seconds=RESEND_SECONDS))).fetchone()
     if claimed:
         auth_mail.reserve_mail(conn,settings)
         return token,hashed
@@ -242,6 +243,10 @@ def install(router,learning,settings,guest,authenticate,member,cookies):
             tasks.add_task(send_recovery,store,address)
         return {'status':'requested','message':NEUTRAL}
 
+    def issue_recovery(conn,address,owner):
+        return issue(conn,settings,'recover',address,owner['id'],
+                     {'password_version':digest(owner['password_hash'] or '')})
+
     def send_recovery(store,address):
         try:
             with store.pool.connection() as conn,conn.transaction():
@@ -249,13 +254,37 @@ def install(router,learning,settings,guest,authenticate,member,cookies):
                 owner=email_owner(conn,address)
                 if not owner or not owner['proven']:
                     return
-                result=issue(conn,settings,'recover',address,owner['id'],
-                             {'password_version':digest(owner['password_hash'] or '')})
+                result=issue_recovery(conn,address,owner)
         except (auth_mail.MailQuotaExceeded,DatabaseError,PoolTimeout):
             log.warning('Recovery email deferred by quota')
             return
         if result:
             deliver(settings,address,'recover',*result)
+
+    @router.post('/email/change-password')
+    def change_password(request:Request,store=Depends(learning)):
+        require_ready(settings)
+        actor=member(request,store,write=True)
+        address=actor.get('email')
+        if actor.get('pilot_alias') or not address:
+            raise HTTPException(403,'Для зміни пароля за посиланням потрібна підтверджена електронна пошта')
+        if throttle(request,store,'recover',address):
+            raise HTTPException(429,'Забагато запитів. Спробуйте пізніше')
+        try:
+            with store.pool.connection() as conn,conn.transaction():
+                lock_address(conn,address)
+                current=lock_member(conn,request,actor)
+                owner=email_owner(conn,address)
+                if current.get('email')!=address or not owner or owner['id']!=actor['id'] or not owner['proven']:
+                    raise HTTPException(403,'Спочатку підтвердьте електронну пошту')
+                result=issue_recovery(conn,address,owner)
+        except auth_mail.MailQuotaExceeded:
+            raise HTTPException(503,'Ліміт надсилання листів вичерпано. Спробуйте пізніше.') from None
+        if not result:
+            raise HTTPException(429,f'Зачекайте {RESEND_SECONDS} секунд між запитами')
+        if not deliver(settings,address,'recover',*result):
+            raise HTTPException(503,'Поштовий сервіс не підтвердив прийняття листа. Спробуйте пізніше.')
+        return {'status':'accepted','resend_after':RESEND_SECONDS}
 
     def locked_link(conn, token, purposes):
         hashed=digest(token)

@@ -1,4 +1,5 @@
 import { useEffect, useId, useState } from 'react';
+import type { ReactNode } from 'react';
 import { Check } from 'lucide-react';
 import { ApiError } from '../api';
 import type { AccountAccess,NameField } from '../api';
@@ -11,9 +12,9 @@ import { nicknameError } from '../nicknamePolicy';
 
 const requiredMark = <span aria-hidden="true"> *</span>;
 
-export function AccountProfile({account,phoneVerification,phoneOnly=false,onSaved,onSecurity}:{
+export function AccountProfile({account,phoneVerification,phoneOnly=false,onSaved,children}:{
   account:AccountAccess;phoneVerification:boolean;phoneOnly?:boolean;onSaved:(account:AccountAccess)=>void;
-  onSecurity:()=>void;
+  children?:ReactNode;
 }) {
   const [firstName,setFirstName]=useState(account.first_name||''),[lastName,setLastName]=useState(account.last_name||'');
   const [middleName,setMiddleName]=useState(account.middle_name||'');
@@ -60,7 +61,6 @@ export function AccountProfile({account,phoneVerification,phoneOnly=false,onSave
     let number:string;
     try{number=normalizePhone(phone);}catch(e){setPhoneError((e as Error).message);return;}
     setPhone(number);setPhoneError('');setNotice('');setPhoneTarget(number);
-    if(!phoneVerification){setPhoneError('Підтвердження через SMS поки недоступне: SMS-провайдер не налаштований.');return;}
     if(!account.recent_confirmation){setConfirmIdentity(true);return;}
     void sendPhoneCode(number);
   }
@@ -95,7 +95,8 @@ export function AccountProfile({account,phoneVerification,phoneOnly=false,onSave
           setSaveToast({message:'Особисті дані збережено'});
           const review=Object.values(saved.name_reviews||{}).some(item=>item.status==='pending');
           setNotice(review?'Виділені поля очікують перевірки модератором.':
-            account.phone_verified&&number!==account.phone?'Щоб змінити телефон, підтвердьте новий номер через SMS.':'');})
+            account.phone_verified&&number!==account.phone?(phoneVerification?'Щоб змінити телефон, підтвердьте новий номер через SMS.':
+              'Підтверджений номер можна змінити лише після перевірки нового номера.'):'');})
         .catch(e=>{if(e instanceof ApiError&&Object.keys(e.fields).length){
           setFieldErrors(e.fields);
           if(e.fields.phone)setPhoneError(e.fields.phone);
@@ -119,9 +120,8 @@ export function AccountProfile({account,phoneVerification,phoneOnly=false,onSave
       {shownVerified&&<p className="account-phone-verified"><Check size={16} aria-hidden="true"/>Підтверджено</p>}
       {legacyPhone&&<small>Наявний номер: {account.phone}. Іноземні номери поки не підтримуємо; для входу використовуйте email.</small>}
       {changingVerifiedPhone&&<small id={phoneHint}>Новий номер не підтверджено. Чинний номер: {account.phone}</small>}
-      {!shownVerified&&phone&&!unchangedLegacy&&<button type="button" className="text-button" disabled={!phoneVerification||busy||phoneBusy||confirmIdentity||!!phoneChallenge||rejectedPhone||!!parsedPhone.error}
+      {phoneVerification&&!shownVerified&&phone&&!unchangedLegacy&&<button type="button" className="text-button" disabled={busy||phoneBusy||confirmIdentity||!!phoneChallenge||rejectedPhone||!!parsedPhone.error}
         onClick={confirmPhone}>{phoneBusy?'Надсилаємо SMS…':'Підтвердити номер'}</button>}
-      {!phoneVerification&&<small>Підтвердження через SMS поки недоступне: SMS-провайдер не налаштований. Номер не позначатиметься підтвердженим.</small>}
       {phoneError&&<p role="alert" className="account-phone-error">{phoneError}</p>}
       {error&&<Notice>{error}</Notice>}{notice&&<p role="status">{notice}</p>}
       <button className="button primary" disabled={busy||phoneBusy||rejectedPhone}>{busy?'Зберігаємо…':'Зберегти особисті дані'}</button>
@@ -145,6 +145,6 @@ export function AccountProfile({account,phoneVerification,phoneOnly=false,onSave
       <button className="button secondary" disabled={phoneBusy||!/^[0-9]{8}$/.test(phoneCode)}>Підтвердити SMS-код</button>
       <button type="button" className="text-button" disabled={phoneBusy} onClick={cancelPhone}>Інший номер</button>
     </form>}
-    <button className="button secondary" type="button" onClick={onSecurity}>Безпека та зміна пароля</button>
+    {children}
   </section>;
 }

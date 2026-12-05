@@ -33,6 +33,22 @@ function newPasswordField(pending: Pending) {
     (pending.channel === 'email' && (pending.purpose === 'register' || pending.purpose === 'link'));
 }
 
+function useResendCountdown(until:number){
+  const [seconds,setSeconds]=useState(0);
+  useEffect(()=>{
+    if(!until)return;
+    let timer:number;
+    function tick(){
+      const remaining=Math.max(0,Math.ceil((until-Date.now())/1000));
+      setSeconds(remaining);
+      if(remaining)timer=window.setTimeout(tick,1000);
+    }
+    tick();
+    return ()=>window.clearTimeout(timer);
+  },[until]);
+  return seconds;
+}
+
 export function AccountSettings({activeTraining = false,initialLogin = false,onAdmin,progress,onAccountChange,children,settings,notificationSettingsLink,dataManagement,page='all',offlineLogin}: {
   activeTraining?: boolean;initialLogin?: boolean;onAdmin?:()=>void;progress?:number;onAccountChange?:(account:AccountAccess)=>void;children?:ReactNode;settings?:ReactNode;notificationSettingsLink?:ReactNode;dataManagement?:ReactNode;page?:string;
   offlineLogin?:(login:string,password:string)=>Promise<void>;
@@ -58,7 +74,11 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
   const [registrationPhone,setRegistrationPhone]=useState('');
   const [emailRequested,setEmailRequested]=useState('');
   const [resendUntil,setResendUntil]=useState(0);
-  const [resendSeconds,setResendSeconds]=useState(0);
+  const resendSeconds=useResendCountdown(resendUntil);
+  const [passwordMailUntil,setPasswordMailUntil]=useState(0);
+  const passwordMailSeconds=useResendCountdown(passwordMailUntil);
+  const [passwordMailBusy,setPasswordMailBusy]=useState(false);
+  const [passwordMailError,setPasswordMailError]=useState('');
   const [legacyEmail,setLegacyEmail]=useState<{eligible:boolean;verified:boolean}>();
   const [firstName,setFirstName]=useState(''),[lastName,setLastName]=useState('');
   const [middleName,setMiddleName]=useState('');
@@ -70,7 +90,6 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
   const [activation, setActivation] = useState('');
   const [benefitsOpen, setBenefitsOpen] = useState(false);
   const [recoveryKey, setRecoveryKey] = useState('');
-  const [keys, setKeys] = useState<string[]>([]);
   const [securityOpen, setSecurityOpen] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -79,6 +98,9 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
   const security = useRef<HTMLElement>(null);
   const codeBased = mode === 'register' || mode === 'recover';
   const emailAuth=methods.email_auth==='public';
+  const profileVisible=page==='all'||page==='profile';
+  const directPasswordChange=service==='ready'&&(!emailAuth||!!account?.pilot_alias);
+  const canManageLoginMethods=methods.google||(account?.providers?.length??0)>1;
   const linkBased=emailAuth&&codeBased;
   const registrationUnavailable=mode==='register'&&linkBased&&methods.email_registration_open===false;
   const canVerifyContact = linkBased || methods.email || methods.phone;
@@ -125,17 +147,6 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
   },[entry,mode]);
   useEffect(()=>{setEmailRequested('');},[mode]);
   useEffect(()=>{
-    if(!resendUntil)return;
-    let timer:number;
-    function tick(){
-      const remaining=Math.max(0,Math.ceil((resendUntil-Date.now())/1000));
-      setResendSeconds(remaining);
-      if(remaining)timer=window.setTimeout(tick,1000);
-    }
-    tick();
-    return ()=>window.clearTimeout(timer);
-  },[resendUntil]);
-  useEffect(()=>{
     if(mode!=='register'||!emailRequested)return;
     let live=true,inFlight=false;
     async function check(){
@@ -155,13 +166,19 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
     return ()=>{live=false;window.clearInterval(timer);document.removeEventListener('visibilitychange',check);};
   },[mode,emailRequested]);
   useEffect(()=>{
-    if(!emailAuth||!securityOpen||!account?.authenticated||account.pilot_alias)return;
+    if(!emailAuth||!profileVisible||!account?.authenticated||!account.email||account.pilot_alias)return;
     let live=true;
-    void accountCall<{eligible:boolean;verified:boolean}>('/email/legacy').then(value=>{
-      if(live)setLegacyEmail(value);
-    }).catch(()=>{if(live)setLegacyEmail(undefined);});
-    return ()=>{live=false;};
-  },[emailAuth,securityOpen,account?.authenticated,account?.id,account?.pilot_alias]);
+    setLegacyEmail(undefined);
+    function checkVerification(){
+      if(document.visibilityState==='hidden')return;
+      void accountCall<{eligible:boolean;verified:boolean}>('/email/legacy').then(value=>{
+        if(live)setLegacyEmail(value);
+      }).catch(()=>{});
+    }
+    checkVerification();
+    document.addEventListener('visibilitychange',checkVerification);
+    return ()=>{live=false;document.removeEventListener('visibilitychange',checkVerification);};
+  },[emailAuth,profileVisible,account?.authenticated,account?.email,account?.id,account?.pilot_alias]);
 
   async function load() {
     const current = await accountCall<AccountAccess>('');
@@ -283,7 +300,7 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
         if(mode==='register')await accountCall('/email/register','POST',{...registrationNames,email:destination,
           phone:optionalPhone.number,password,confirmation:repeatPassword,school_code:schoolCode,terms_version:acceptedTerms});
         else await accountCall('/email/recover','POST',{email:destination});
-        setEmailRequested(destination);setResendSeconds(60);setResendUntil(Date.now()+60_000);setPassword('');setRepeatPassword('');
+        setEmailRequested(destination);setResendUntil(Date.now()+60_000);setPassword('');setRepeatPassword('');
       } else if (mode === 'password') {
         await accountCall('/login', 'POST', {login:smsEntry?normalizePhone(address):address, password});
         await reloadIdentity();
@@ -370,7 +387,7 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
       {notice&&<p role="status">{notice}</p>}{error&&<p role="alert">{error}</p>}
       <button type="button" className="button secondary" disabled={busy||resendSeconds>0} onClick={()=>perform(async()=>{
         await accountCall(mode==='register'?'/email/resend':'/email/recover','POST',{email:emailRequested});
-        setResendSeconds(60);setResendUntil(Date.now()+60_000);setNotice('Запит прийнято. Перевірте свою пошту.');
+        setResendUntil(Date.now()+60_000);setNotice('Запит прийнято. Перевірте свою пошту.');
       })}>{resendSeconds>0?`Надіслати повторно через ${resendSeconds} с`:'Надіслати лист повторно'}</button>
       {mode==='recover'&&recoveryLinks()}
     </>;
@@ -483,8 +500,17 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
   function toggleSecurity() {
     switchMode('closed');
     setSecurityOpen(!securityOpen);
-    setKeys([]);
     if (!securityOpen) perform(async()=>setIdentities(await accountCall<typeof identities>('/identities')));
+  }
+
+  async function sendPasswordLink(){
+    if(passwordMailBusy||passwordMailSeconds)return;
+    setPasswordMailBusy(true);setPasswordMailError('');
+    try{
+      const result=await accountCall<{resend_after:number}>('/email/change-password','POST');
+      setPasswordMailUntil(Date.now()+result.resend_after*1000);
+    }catch(error){setPasswordMailError((error as Error).message);}
+    finally{setPasswordMailBusy(false);}
   }
 
   function identityConfirmation(current: AccountAccess) {
@@ -569,12 +595,32 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
     </section>
     {children}
     {account?.authenticated&&<div hidden={page!=='all'&&page!=='profile'}>
-      <AccountProfile account={account} phoneVerification={methods.phone} phoneOnly={emailAuth} onSaved={acceptProfile}
-        onSecurity={()=>{toggleSecurity();if(!securityOpen)focusSecurity();}}/>
+      <AccountProfile account={account} phoneVerification={methods.phone} phoneOnly={emailAuth} onSaved={acceptProfile}>
+        <div className="account-fields account-password-actions">
+          {(legacyEmail?.verified||(!emailAuth&&account.email_verified))&&<p>Електронну пошту підтверджено.</p>}
+          {legacyEmail?.verified&&<>
+            <button type="button" className="button secondary" disabled={passwordMailBusy||passwordMailSeconds>0}
+              onClick={()=>void sendPasswordLink()}>{passwordMailBusy?'Надсилаємо лист…':passwordMailSeconds>0?
+                `Надіслати повторно через ${passwordMailSeconds} с`:passwordMailUntil?'Надіслати лист повторно':'Змінити пароль'}</button>
+            {!!passwordMailUntil&&<p role="status">Лист із посиланням для зміни пароля надіслано на {account.email}. Посилання діє 30 хвилин.</p>}
+            {passwordMailError&&<p role="alert">{passwordMailError}</p>}
+          </>}
+          {legacyEmail?.eligible&&!legacyEmail.verified&&<>
+            <p>Підтвердьте електронну пошту, щоб змінювати пароль за посиланням.</p>
+            <button type="button" className="button secondary" aria-expanded={securityOpen}
+              onClick={()=>{toggleSecurity();if(!securityOpen)focusSecurity();}}>Підтвердити електронну пошту</button>
+          </>}
+          {directPasswordChange&&<button type="button" className="button secondary" aria-expanded={securityOpen}
+            onClick={()=>{toggleSecurity();if(!securityOpen)focusSecurity();}}>Змінити пароль</button>}
+          {canManageLoginMethods&&!directPasswordChange&&!(legacyEmail?.eligible&&!legacyEmail.verified)&&
+            <button type="button" className="text-button" aria-expanded={securityOpen}
+              onClick={()=>{toggleSecurity();if(!securityOpen)focusSecurity();}}>Способи входу</button>}
+        </div>
+      </AccountProfile>
       {securityOpen && <section ref={security} tabIndex={-1} className="settings-section account-security" aria-label="Безпека акаунта">
         <h3>Безпека акаунта</h3>
         {error&&<p role="alert">{error}</p>}{notice&&<p role="status">{notice}</p>}
-        {account.recent_confirmation ? <p>Особу підтверджено на 5 хвилин.</p> : identityConfirmation(account)}
+        {!account.recent_confirmation&&identityConfirmation(account)}
         <h3>Способи входу</h3>
         <ul className="account-devices">{identities.map(i => <li key={i.provider}>
           <span>{labels[i.provider]}{i.address ? ' · '+i.address : ''}</span>
@@ -584,12 +630,11 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
             setNotice('Спосіб входу від’єднано.');
           })}>Від’єднати {labels[i.provider]}</button>}
         </li>)}</ul>
-        {legacyEmail?.eligible&&(!legacyEmail.verified?<div className="account-actions">
-          <p>Підтвердьте свою чинну адресу, щоб увімкнути відновлення пароля через email.</p>
+        {legacyEmail?.eligible&&!legacyEmail.verified&&<div className="account-actions">
           <button className="button secondary" disabled={busy||!account.recent_confirmation} onClick={()=>perform(async()=>{
             await accountCall('/email/legacy','POST');setNotice('Поштовий сервіс прийняв лист. Перевірте свою скриньку.');
-          })}>Підтвердити електронну пошту</button>
-        </div>:<p>Електронну пошту підтверджено.</p>)}
+          })}>Надіслати лист підтвердження</button>
+        </div>}
         {account.recent_confirmation && <>
           <div className="account-actions">
             {methods.google && <button className="text-button" onClick={() => google('link')}>Прив’язати Google</button>}
@@ -604,16 +649,8 @@ export function AccountSettings({activeTraining = false,initialLogin = false,onA
             <PasswordField label="Новий пароль" value={password} onChange={setPassword} markRequired/>
             <PasswordField label="Повторіть пароль" value={repeatPassword} onChange={setRepeatPassword} autoComplete="new-password" markRequired/>
             {repeatPassword && password!==repeatPassword && <small>Паролі не збігаються.</small>}
-            <button className="button secondary" disabled={busy || activeTraining || !passwordReady || password!==repeatPassword}>Змінити пароль</button>
+            <button className="button secondary" disabled={busy || activeTraining || !passwordReady || password!==repeatPassword}>Зберегти новий пароль</button>
           </form>}
-          <button className="button secondary" disabled={busy} onClick={() => perform(async () => {
-            if (window.confirm('Створити новий набір? Попередні невикористані ключі буде відкликано.')) {
-              setKeys((await accountCall<{keys:string[]}>('/recovery-keys','POST')).keys);
-            }
-          })}>Створити резервні ключі</button>
-          {!!keys.length && <section><p>Збережіть ці одноразові ключі в безпечному місці.</p>
-            <ul>{keys.map(key => <li key={key}><code>{key}</code></li>)}</ul>
-            <button className="text-button" onClick={() => setKeys([])}>Приховати ключі</button></section>}
         </>}
       </section>}
     </div>}

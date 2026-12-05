@@ -105,10 +105,41 @@ it.each([true,false])('keeps email read-only without edit controls when email de
   expect(field.closest('label')?.nextElementSibling).toHaveTextContent('Номер телефону');
   expect(screen.queryByRole('button',{name:'Змінити email'})).toBeNull();
   expect(screen.queryByText(/Зміна email стане доступною/)).toBeNull();
-  fireEvent.click(screen.getByRole('button',{name:'Безпека та зміна пароля'}));
+  fireEvent.click(await screen.findByRole('button',{name:'Змінити пароль'}));
   expect(await screen.findByRole('region',{name:'Безпека акаунта'})).toBeVisible();
+  expect(screen.queryByText('Особу підтверджено на 5 хвилин.')).toBeNull();
+  expect(screen.queryByRole('button',{name:'Створити резервні ключі'})).toBeNull();
   expect(screen.queryByRole('button',{name:'Прив’язати email'})).toBeNull();
   expect(screen.getAllByLabelText(/^Email(?: \*)?$/)).toHaveLength(1);
+});
+
+it('requests password change from the signed-in profile and resends after the countdown',async()=>{
+  const original=vi.mocked(fetch).getMockImplementation()!;
+  let sent=0;
+  vi.mocked(fetch).mockImplementation((url,init)=>{
+    if(url==='/api/account/methods')return Promise.resolve(Response.json({email:false,phone:false,google:false,email_auth:'public'}));
+    if(url==='/api/account/email/legacy')return Promise.resolve(Response.json({eligible:true,verified:true}));
+    if(url==='/api/account/email/change-password'){
+      expect(init?.method).toBe('POST');expect(init?.body).toBeUndefined();
+      expect(init?.headers).toMatchObject({'X-CSRF-Token':'fixture'});
+      sent++;
+      return Promise.resolve(Response.json({status:'accepted',resend_after:1}));
+    }
+    return original(url,init);
+  });
+  render(<AccountSettings page="profile"/>);
+  expect(await screen.findByText('Електронну пошту підтверджено.')).toBeVisible();
+  expect(screen.queryByText(/SMS-провайдер/)).toBeNull();
+  const phone=screen.getByLabelText('Номер телефону');
+  fireEvent.change(phone,{target:{value:'0671234567'}});
+  expect(phone).toHaveValue('671234567');
+  expect(screen.queryByRole('button',{name:'Підтвердити номер'})).toBeNull();
+  fireEvent.click(screen.getByRole('button',{name:'Змінити пароль'}));
+  expect(await screen.findByText(/Лист із посиланням для зміни пароля надіслано/)).toBeVisible();
+  expect(screen.getByRole('button',{name:/Надіслати повторно через/})).toBeDisabled();
+  fireEvent.click(await screen.findByRole('button',{name:'Надіслати лист повторно'},{timeout:3000}));
+  await waitFor(()=>expect(sent).toBe(2));
+  expect(screen.queryByRole('region',{name:'Безпека акаунта'})).toBeNull();
 });
 
 it('still verifies a new phone number after identity confirmation without changing email',async()=>{
