@@ -387,7 +387,7 @@ class ResendTransportTests(unittest.TestCase):
             first=auth_mail.render('https://pdr.karaiuz.app',kind,'sample',requested_at=issued)
             reminder=auth_mail.render('https://pdr.karaiuz.app',kind,'sample',requested_at=issued+timedelta(minutes=1))
             self.assertNotEqual(first['subject'],reminder['subject'])
-            self.assertIn('?email-link=1#email-',first['text'])
+            self.assertIn('/email/link?email-link=1#email-',first['text'])
             self.assertLess(first['html'].index('href='),first['html'].index('Час запиту'))
 
     def test_four_templates_and_retry_use_valid_utf8_and_stable_idempotency_key(self):

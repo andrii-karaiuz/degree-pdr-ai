@@ -39,7 +39,7 @@ def render(origin, kind, token=None, *, requested_at=None):
     title=subject
     stamp=''
     if path:
-        target=origin+'/?email-link=1#'+path+'/'+token
+        target=origin+'/email/link?email-link=1#'+path+'/'+token
         if requested_at:
             stamp=requested_at.strftime('%d.%m.%Y, %H:%M UTC')
             subject=f'{subject} · {stamp}'

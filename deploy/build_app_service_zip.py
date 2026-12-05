@@ -40,7 +40,9 @@ def build(destination):
     with destination.open("xb") as file, ZipFile(file, "w", compression=ZIP_STORED) as archive:
         for path in sorted(include):
             relative = path.relative_to(ROOT)
-            if not path.resolve(strict=True).is_relative_to(ROOT) or any(part.startswith(".") for part in relative.parts):
+            verified_android_links = relative.as_posix() == "frontend/dist/.well-known/assetlinks.json"
+            hidden = any(part.startswith(".") for part in relative.parts)
+            if not path.resolve(strict=True).is_relative_to(ROOT) or (hidden and not verified_android_links):
                 raise ValueError(f"Unexpected deployment path: {relative}")
             archive.write(path, relative.as_posix())
         archive.writestr("requirements.txt", "-r backend/requirements.txt\n-c deploy/constraints.txt\n")

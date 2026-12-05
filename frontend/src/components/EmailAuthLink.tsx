@@ -51,7 +51,8 @@ export function EmailAuthLink({kind,token,onComplete}:{kind:'confirm'|'reset';to
   }
 
   useEffect(()=>{
-    history.replaceState(history.state,'',location.pathname+location.search);
+    const cleanPath=location.pathname==='/email/link'?'/':location.pathname;
+    history.replaceState(history.state,'',cleanPath+location.search);
     if(!valid||reset)return;
     const confirm=()=>{
       if(started.current)return;

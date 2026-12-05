@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ua.karaiuz.pdr",
+      "sha256_cert_fingerprints": ["3C:A9:D3:0B:A6:64:30:9F:3A:80:77:73:E7:43:F5:4A:D4:83:26:4B:EC:5F:E3:09:57:83:58:9C:2A:51:CE:F7"]
+    }
+  }
+]
