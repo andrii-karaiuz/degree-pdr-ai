@@ -143,13 +143,33 @@ public class MainActivity extends BridgeActivity {
             }
         });
         web.stopLoading();
-        web.loadUrl(origin.toString());
+        String emailLink = takeEmailLink(getIntent());
+        web.loadUrl(emailLink == null ? origin.toString() : emailLink);
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
             @Override public void handleOnBackPressed() {
                 if (offline.getVisibility() != View.VISIBLE && web.canGoBack()) web.goBack();
                 else moveTaskToBack(true);
             }
         });
+    }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        String emailLink = takeEmailLink(intent);
+        super.onNewIntent(intent);
+        if (emailLink != null && bridge != null) bridge.getWebView().loadUrl(emailLink);
+    }
+
+    private String takeEmailLink(Intent intent) {
+        if (intent == null || !Intent.ACTION_VIEW.equals(intent.getAction())) return null;
+        Uri link = intent.getData();
+        if (link == null || !"https://pdr.karaiuz.app".equals(origin.toString()) || !sameOrigin(link)
+                || link.getEncodedUserInfo() != null || !"/email/link".equals(link.getEncodedPath())
+                || !"email-link=1".equals(link.getEncodedQuery())) return null;
+        String fragment = link.getEncodedFragment();
+        if (fragment == null || !fragment.matches("email-(confirm|reset)/[A-Za-z0-9_-]{43}")) return null;
+        intent.setData(null);
+        return origin + "/?email-link=1#" + fragment;
     }
 
     private void installOfflineBridge(WebView web) {
